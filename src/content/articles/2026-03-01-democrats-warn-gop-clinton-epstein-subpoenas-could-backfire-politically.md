@@ -3,7 +3,7 @@ title: "Democrats Warn GOP Clinton Epstein Subpoenas Could Backfire Politically"
 publishedAt: "2026-03-01T11:00:00.000Z"
 source: "The Hill"
 sourceUrl: "https://thehill.com/homenews/house/5759749-trump-precedent-congressional-subpoena/"
-summary: "House Republicans secured closed-door testimony from former President Bill Clinton and former Secretary of State Hillary Clinton before the House Oversight and"
+summary: "House Republicans secured closed-door testimony from former President Bill Clinton and former Secretary of State Hillary Clinton before the House Oversight and Government Reform Committee regarding Jeffrey Epstein this week, but Democrats warned the move will backfire when they regain control of Congress."
 image: "/images/articles/2026-03-01-democrats-warn-gop-clinton-epstein-subpoenas-could-backfire-politically.jpg"
 people:
   - bill-clinton
@@ -29,21 +29,19 @@ confidence: 0.85
 
 House Republicans secured closed-door testimony from **former President Bill Clinton** and **former Secretary of State Hillary Clinton** before the **House Oversight and Government Reform Committee** regarding Jeffrey Epstein this week, but Democrats warned the move will backfire when they regain control of Congress.<sup>[1](#ref-1)</sup>
 
-**Bill Clinton was deposed** about his relationship with Epstein, according to FOX Carolina.<sup>[2](#ref-2)</sup> The testimony follows the [subpoena issued to Hillary Clinton](/news/2026-02-26-hillary-clinton-subpoenaed-for-closed-door-epstein-testimony) in late February and Bill Clinton's [scheduled deposition](/news/2026-02-27-bill-clinton-scheduled-for-deposition-in-epstein-probe) days before the hearing.
+**Bill Clinton was deposed** about his relationship with Epstein, according to FOX Carolina.<sup>[2](#ref-2)</sup> The Clintons testified on February 26 and 27, 2026, [under subpoena](/news/2026-02-26-hillary-clinton-subpoenaed-for-closed-door-epstein-testimony).
 
 ## Democratic Response to GOP Subpoenas
 
-Democrats characterized the Republican-led hearings as a political victory for the GOP but cautioned that the precedent will allow future Democratic majorities to issue similar subpoenas.<sup>[1](#ref-1)</sup> The Hill reported that Democrats are "already warning that the extraordinary development will boomerang on the GOP whenever Democrats win back the House."<sup>[1](#ref-1)</sup>
+The Hill reported that Democrats are "already warning that the extraordinary development will boomerang on the GOP whenever Democrats win back the House."<sup>[1](#ref-1)</sup>
 
-The depositions represent the first time both Clintons have been compelled to testify before Congress about their connections to Epstein. Bill Clinton previously provided testimony analyzed in a [February report](/news/2026-02-28-bill-clinton-s-epstein-testimony-analysis-and-skepticism) that documented skepticism about his statements regarding the disgraced financier.
+Neither Clinton has been accused of a crime in connection with Epstein.
 
 ## Broader Epstein Investigation Context
 
-The Clinton depositions occur as the Epstein case continues to generate congressional scrutiny and international investigations. **Rep. Ro Khanna (D-Calif.)** stated in late February that [more names will emerge from Epstein files](/news/2026-02-28-rep-ro-khanna-more-names-will-emerge-from-epstein-files), while [nine investigations launched overseas](/news/2026-02-28-nine-epstein-investigations-launch-overseas-while-u-s-probes-stall) as U.S. probes faced delays.
+**Rep. Ro Khanna (D-Calif.)** said in late February that he believes [more people will be implicated by the Epstein files](/news/2026-02-28-rep-ro-khanna-more-names-will-emerge-from-epstein-files). [At least nine investigations](/news/2026-02-28-nine-epstein-investigations-launch-overseas-while-u-s-probes-stall) have opened overseas.
 
-**Rep. Nancy Mace (R-S.C.)** said in February that [Epstein files reveal a "much bigger" criminal network](/news/2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network) than previously understood. The FBI has begun reviewing Epstein-related records under the Epstein Transparency Act, which was [signed into law](/news/epstein-transparency-act-signed-into-law) after bipartisan congressional support.
-
-The House Oversight Committee has not announced additional scheduled hearings related to the Epstein investigation.
+**Rep. Nancy Mace (R-S.C.)** said in February that [Epstein files reveal a "much bigger" criminal network](/news/2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network) than previously understood. President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026.
 
 ## References
 

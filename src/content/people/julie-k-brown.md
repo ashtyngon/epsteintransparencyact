@@ -15,10 +15,6 @@ image: "/images/people/julie-brown.jpg"
 sources:
   - title: "Perversion of Justice — Miami Herald"
     url: "https://www.miamiherald.com/topics/jeffrey-epstein"
-  - title: "How a Reporter Broke the Epstein Story — NPR"
-    url: "https://www.npr.org/2019/07/09/739894578"
-  - title: "Julie K. Brown on Exposing Jeffrey Epstein — Columbia Journalism Review"
-    url: "https://www.cjr.org/special_report/julie-k-brown-jeffrey-epstein.php"
   - title: "Perversion of Justice Book — HarperCollins"
     url: "https://www.harpercollins.com/products/perversion-of-justice-julie-k-brown"
 sensitive: false

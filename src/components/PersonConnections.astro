@@ -5,31 +5,25 @@ import { categoryColorHex } from '../utils/categories';
 
 interface Props {
   personSlug: string;
-  personName: string;
-  notableConnections?: string[];
 }
 
-const { personSlug, personName, notableConnections = [] } = Astro.props;
+const { personSlug } = Astro.props;
 
 const people = await getCollection('people');
-const articles = await getCollection('articles', (a) => a.data.status === 'published');
 const peopleIndex = getPeopleIndex(people);
-const connections = getConnectionsFor(personSlug, peopleIndex, articles, notableConnections);
+const connections = getConnectionsFor(personSlug, peopleIndex);
 
 const TOP = 12;
 const top = connections.slice(0, TOP);
 const rest = connections.slice(TOP);
 
-function countLabel(articleCount: number, manual: boolean): string {
-  if (articleCount > 0) return `${articleCount} ${articleCount === 1 ? 'article' : 'articles'}`;
-  return manual ? 'Documented' : '';
-}
+const countLabel = (emails: number) => `${emails} ${emails === 1 ? 'email' : 'emails'}`;
 ---
 
 {connections.length > 0 && (
   <div class="mt-10 pt-8 border-t-2 border-primary">
     <div class="flex items-center justify-between gap-4 mb-2">
-      <h2 class="text-sm font-semibold uppercase tracking-wider text-primary">Connections</h2>
+      <h2 class="text-sm font-semibold uppercase tracking-wider text-primary">On the same emails</h2>
       <a
         href={`/connections/?focus=${personSlug}`}
         class="text-xs font-semibold uppercase tracking-wider text-accent hover:text-primary transition-colors whitespace-nowrap"
@@ -37,10 +31,6 @@ function countLabel(articleCount: number, manual: boolean): string {
         View in network &rarr;
       </a>
     </div>
-    <p class="text-xs text-text-muted leading-relaxed mb-4 max-w-2xl">
-      People most often named alongside {personName} in coverage, plus documented connections.
-      Counts reflect shared articles, not verified relationships.
-    </p>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
       {top.map((c) => (
@@ -58,7 +48,7 @@ function countLabel(articleCount: number, manual: boolean): string {
             </span>
           </span>
           <span class="text-xs font-mono text-text-muted flex-shrink-0">
-            {countLabel(c.articleCount, c.manual)}
+            {countLabel(c.emails)}
           </span>
         </a>
       ))}
@@ -85,7 +75,7 @@ function countLabel(articleCount: number, manual: boolean): string {
                 </span>
               </span>
               <span class="text-xs font-mono text-text-muted flex-shrink-0">
-                {countLabel(c.articleCount, c.manual)}
+                {countLabel(c.emails)}
               </span>
             </a>
           ))}

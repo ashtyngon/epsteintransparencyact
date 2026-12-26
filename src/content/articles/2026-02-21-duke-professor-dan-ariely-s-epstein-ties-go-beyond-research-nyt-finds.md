@@ -6,11 +6,10 @@ sourceUrl: "https://www.nytimes.com/2026/02/21/business/jeffrey-epstein-dan-arie
 image: "/images/people/dan-ariely.jpg"
 imageCaption: "Dan Ariely"
 imageCredit: "Wikimedia Commons"
-summary: "Dan Ariely, a Duke University behavioral scientist known for studying dishonesty, corresponded with convicted sex offender Jeffrey Epstein for years beyond academic research."
+summary: "Duke professor Dan Ariely exchanged messages with Jeffrey Epstein for years, and the contact went beyond research, The New York Times reported. Ariely denies wrongdoing."
 people:
   - dan-ariely
   - jeffrey-epstein
-  - lawrence-summers
 tags:
   - associates
   - investigation
@@ -21,22 +20,24 @@ articleType: news
 confidence: 1
 ---
 
-Dan Ariely, a Duke University professor known for his research on irrational behavior and ethics, exchanged messages with convicted sex offender Jeffrey Epstein that extended beyond research collaboration, according to documents reviewed by The New York Times.<sup>[1](#ref-1)</sup>
 
-The correspondence between the two men spanned multiple years and included discussions that were not strictly academic in nature.<sup>[1](#ref-1)</sup> Ariely sought out Epstein for his research work, according to The New York Times.<sup>[1](#ref-1)</sup>
+Dan Ariely, a Duke University professor known for his research on dishonesty and irrational behavior, exchanged messages with Jeffrey Epstein for years that went beyond research, The New York Times reported.<sup>[1](#ref-1)</sup>
 
-## Post-Conviction Contact
+The files released by the Justice Department show that Ariely and Epstein met at least seven times from 2010 to 2016 and wrote to each other until 2019. That was after Epstein's 2008 conviction in Florida.<sup>[2](#ref-2)</sup>
 
-Ariely's communication with Epstein occurred after the financier's 2008 conviction for soliciting a minor, a plea deal that allowed Epstein to avoid federal charges at the time.<sup>[1](#ref-1)</sup> The newly disclosed emails suggest Ariely maintained contact with Epstein despite the conviction and its public disclosure.<sup>[1](#ref-1)</sup>
+Ariely has denied wrongdoing.<sup>[3](#ref-3)</sup>
 
-Ariely built his career at Duke studying dishonesty, behavioral economics, and ethical decision-making. He is the author of several books on the subject, including works examining why people lie and cheat. The revelation that a scholar of dishonesty corresponded extensively with a convicted sex offender has drawn scrutiny from the university community and the public.<sup>[1](#ref-1)</sup>
+## Duke University
 
-## Duke University Response
+On February 5, 2026, Duke said it would close three research centers, including Ariely's Center for Advanced Hindsight. The university said the decision was made in December as part of a cost-saving review and had nothing to do with the Epstein files.<sup>[2](#ref-2)</sup>
 
-Duke University has not yet announced any formal review of Ariely's position or his relationship with Epstein. Ariely remains a faculty member at the university's Fuqua School of Business.<sup>[1](#ref-1)</sup>
+## Background
 
-The disclosure adds Duke to a growing list of academic institutions facing questions about faculty ties to Epstein. Columbia University has already removed officials connected to Epstein, and Harvard placed Larry Summers on leave pending an investigation into his Epstein correspondence.
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[4](#ref-4)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[New York Times — "He Researched Dishonesty. He Got Friendly With Jeffrey Epstein."](https://www.nytimes.com/2026/02/21/business/jeffrey-epstein-dan-ariely-dishonesty.html)
+2. <span id="ref-2"></span>[The Chronicle (Duke University) — "Duke shutters 3 research centers, including Dan Ariely's Center for Advanced Hindsight"](https://www.dukechronicle.com/article/duke-university-professor-dan-ariely-center-for-advanced-hindsigh-closes-epstein-files-strategic-realignment-20260206)
+3. <span id="ref-3"></span>[The Guardian — "Why are so many academics in the Epstein files? It's not just about money"](https://www.theguardian.com/commentisfree/2026/feb/20/epstein-files-professors-academics)
+4. <span id="ref-4"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

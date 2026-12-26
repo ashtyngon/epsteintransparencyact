@@ -1,11 +1,11 @@
 ---
-title: "Pam Bondi Faces Contempt Threat After Skipping Epstein Deposition"
+title: "Pam Bondi Faces Contempt Threat Over Epstein Deposition"
 publishedAt: "2026-04-08T14:51:00.000Z"
 source: "CNBC"
 sourceUrl: "https://www.cnbc.com/2026/04/08/jeffrey-epstein-pam-bondi-house-oversight.html"
 image: "/images/people/pam-bondi.jpg"
 imageCaption: "Pam Bondi"
-summary: "Former Attorney General Pam Bondi faces contempt proceedings after failing to appear for a House Oversight deposition on the Epstein files."
+summary: "A senior House Democrat threatened contempt proceedings against former Attorney General Pam Bondi if she does not testify about the Epstein files."
 people:
   - pam-bondi
   - donald-trump
@@ -20,48 +20,34 @@ tags:
   - testimony
   - investigation
 keyTakeaways:
-  - "Trump fired Attorney General Pam Bondi on April 2 over her handling of the Epstein files."
-  - "Bondi skipped her April 14 House Oversight deposition, with DOJ arguing the subpoena no longer applies."
-  - "Both Democrats and Republican Rep. Nancy Mace say the subpoena was issued to Bondi personally."
-  - "Rep. Jasmine Crockett announced Democrats will move to hold Bondi in contempt of Congress."
+  - "Rep. Robert Garcia threatened contempt proceedings if Pam Bondi does not testify."
+  - "The Justice Department said she would not appear for a deposition on 14 April 2026."
+  - "It said she had been subpoenaed as attorney general, a job she no longer holds."
+  - "Bondi later agreed to testify on 29 May."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Former Attorney General **Pam Bondi** is facing the prospect of contempt of Congress proceedings after she is expected to skip her scheduled April 14 deposition before the House Oversight Committee, after the DOJ informed lawmakers she would not appear, escalating a bipartisan standoff over her handling of the Jeffrey Epstein files during her tenure at the Department of Justice.<sup>[1](#ref-1)</sup>
+Former Attorney General **Pam Bondi** could face contempt proceedings if she does not testify to the House Oversight Committee about the Epstein files, the committee's senior Democrat said on 8 April 2026.<sup>[1](#ref-1)</sup>
 
-Bondi was fired by President **Donald Trump** on April 2, reportedly over disagreements about how the DOJ managed the release and redaction of documents related to **Jeffrey Epstein**.<sup>[2](#ref-2)</sup> Less than two weeks later, the DOJ announced she would not appear for sworn testimony that lawmakers on both sides of the aisle had demanded.
+Rep. **Robert Garcia** (D-Calif.) spoke after the Justice Department said Bondi would not appear for a deposition on 14 April. "She must come in to testify immediately, and if she defies the subpoena, we will begin contempt charges in the Congress," he said.<sup>[1](#ref-1)</sup>
 
-## Subpoena Dispute
+Rep. **Nancy Mace** (R-S.C.), who proposed the subpoena, said Bondi "was subpoenaed by name, not by title."<sup>[2](#ref-2)</sup>
 
-The House Oversight Committee had subpoenaed Bondi in early March, with five Republican members joining Democrats in the vote to compel her appearance.<sup>[1](#ref-1)</sup> The deposition was set for April 14, but Bondi did not appear as scheduled.<sup>[3](#ref-3)</sup>
+## The subpoena
 
-The Department of Justice argued that the subpoena no longer applied to Bondi because she had been terminated and was no longer leading the agency.<sup>[1](#ref-1)</sup> That legal argument was immediately rejected by lawmakers from both parties.
+The committee voted on 4 March to subpoena Bondi, who was then attorney general. Five Republicans joined every Democrat. President Trump removed her on 2 April.<sup>[1](#ref-1)</sup>
 
-**Rep. Robert Garcia** (D-Calif.), the ranking member of the House Oversight Committee, issued a statement blasting Bondi's failure to appear. Garcia called the no-show an affront to congressional authority and to the public's right to understand how the Epstein files were handled at the highest levels of the Justice Department.<sup>[1](#ref-1)</sup>
+In a letter to Chairman **James Comer** (R-Ky.), the Justice Department said the subpoena was issued to Bondi in her official capacity, so she could no longer testify in that role.<sup>[1](#ref-1)</sup>
 
-**Rep. Nancy Mace** (R-S.C.) pushed back on the DOJ's reasoning directly. Mace said the subpoena was issued to Bondi as an individual, not in her capacity as attorney general, and demanded that the deposition be rescheduled immediately.<sup>[2](#ref-2)</sup> Mace's position aligned her with Democrats on the committee who have argued that Bondi's firing does not relieve her of the obligation to testify about actions she took while in office.
+## What happened next
 
-## Contempt Proceedings
-
-**Rep. Jasmine Crockett** (D-Texas) announced that Democrats would move to hold Bondi in contempt of Congress for defying the subpoena.<sup>[3](#ref-3)</sup> A contempt referral, if approved by the full committee, would represent a significant escalation and could ultimately be referred to the DOJ for potential criminal prosecution, though enforcement of congressional contempt has historically been uneven.
-
-The bipartisan nature of the original subpoena vote could bolster the case for contempt. Five Republicans broke with party leadership to support compelling Bondi's testimony when the subpoena was first issued in March, reflecting broad frustration with the pace and transparency of the Epstein document releases.<sup>[1](#ref-1)</sup>
-
-Bondi served as attorney general during the period when the Epstein Files Transparency Act was signed into law, legislation that mandated the disclosure of federal records related to Epstein's criminal activities and the broader network of individuals connected to his operations.<sup>[4](#ref-4)</sup> She faced bipartisan criticism throughout her tenure for how the DOJ handled redactions in those files, with lawmakers accusing the department of shielding information that Congress and the public had a right to see.<sup>[2](#ref-2)</sup>
-
-The question now is whether the committee can enforce the subpoena against a private citizen who is no longer serving in government. Legal experts have noted that congressional subpoena power extends to former officials and private individuals, not only to sitting government employees. The DOJ's argument that Bondi's termination nullifies the subpoena has no clear precedent in its favor, according to several constitutional law scholars who have weighed in on the matter.<sup>[4](#ref-4)</sup>
-
-Neither Bondi nor her legal representatives have issued a public statement explaining her decision not to appear on April 14.
+Bondi did not appear on 14 April. Democrats filed a civil contempt resolution on 29 April. Republicans announced less than an hour later that she would testify on 29 May.<sup>[3](#ref-3)</sup>
 
 ## References
 
-1. <span id="ref-1"></span>[CNBC — "Jeffrey Epstein files: Pam Bondi faces House Oversight subpoena battle"](https://www.cnbc.com/2026/04/08/jeffrey-epstein-pam-bondi-house-oversight.html)
-
-2. <span id="ref-2"></span>[The Hill — "Mace demands Bondi deposition be rescheduled after no-show"](https://thehill.com/homenews/house/5822929-mace-bondi-epstein-files-contempt/)
-
-3. <span id="ref-3"></span>[Courthouse News Service — "Democrats move toward contempt for former AG Bondi"](https://www.courthousenews.com/democrats-blast-bondi-for-dodging-house-deposition/)
-
-4. <span id="ref-4"></span>[Axios — "Bondi firing and Epstein files fallout"](https://www.axios.com/2026/04/08/pam-bondi-epstein-house-oversight-subpoena)
+1. <span id="ref-1"></span>[CBS News: Bondi will not appear for House Oversight deposition](https://www.cbsnews.com/news/bondi-deposition-subpoena-house-oversight-committee-epstein/)
+2. <span id="ref-2"></span>[Fox News: Ousted AG Bondi declines Epstein deposition, but lawmakers say subpoena still holds](https://www.foxnews.com/politics/ousted-ag-bondi-declines-epstein-deposition-lawmakers-say-subpoena-still-holds)
+3. <span id="ref-3"></span>[MS NOW: Bondi to testify before House Oversight Committee after Democrats file contempt resolution](https://www.ms.now/news/bondi-to-testify-house-oversight-may-contempt-resolution)

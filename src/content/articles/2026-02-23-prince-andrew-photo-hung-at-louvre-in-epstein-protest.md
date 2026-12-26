@@ -1,17 +1,15 @@
 ---
-title: "Prince Andrew Photo Hung at Louvre in Epstein Protest"
+title: "Andrew Photo Hung at Louvre in Epstein Protest"
 publishedAt: "2026-02-23T12:24:46.000Z"
 source: "RFI"
 sourceUrl: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbzhwQ19WOG1qc1BfTmc1N053TUJtQ3Jld1M5N19iQk5XU3d2T1FmeUhaYnNjMFpIcDZXbUJGak5id3NfeVVuTUh4VVpUQmItMUMtVDdxU2xKZnV0TXJVMjJnUWNUS2ZNV0VnMFprZXpSZnJ1OVFXV00ydkRDbVZieFQxYzFpTFk1QUQ0cU13SWh5RFhHTG1YUXdTNjlqUllYMWNINU1mVmxpaEZwOTJSQ0U4aUNOQUE3RHFSSA?oc=5"
 image: "/images/people/prince-andrew.jpg"
 imageCaption: "Prince Andrew"
-summary: "Activists hung a large photograph of Prince Andrew inside the Louvre Museum in Paris to protest his alleged misconduct related to Jeffrey Epstein, according to"
+summary: "Activists hung a photograph of Andrew Mountbatten-Windsor, the former Prince Andrew, inside the Louvre Museum in Paris on February 22, 2026."
 people:
   - prince-andrew
   - jeffrey-epstein
-  - ghislaine-maxwell
   - virginia-giuffre
-  - michael-jackson
 relatedArticles:
   - 2026-02-22-uk-mp-seeks-treason-probe-into-prince-andrew-over-epstein
   - 2026-02-23-france-launches-diplomat-inquiry-over-epstein-ties
@@ -19,40 +17,30 @@ tags:
   - political
   - associates
 keyTakeaways:
-  - "Activists displayed a large photograph of Prince Andrew inside the Louvre Museum in Paris to protest his Epstein-related misconduct."
-  - "The demonstration at one of the world's most visited cultural institutions targeted the Duke of York's ties to convicted sex offender Jeffrey Epstein."
-  - "Prince Andrew settled a lawsuit with Virginia Giuffre in 2022 for undisclosed terms after she accused him of sexual assault when she was 17."
-  - "The Louvre protest reflects intensifying European scrutiny of Epstein connections, with France and the UK launching separate investigations."
+  - "Activists hung a photograph of Andrew Mountbatten-Windsor in the Louvre on February 22, 2026, three days after his arrest."
+  - "The group Everyone Hates Elon said it was behind the protest. Louvre staff reportedly removed the photo after 15 minutes."
+  - "Andrew was arrested on suspicion of misconduct in public office. He has not been charged and denies wrongdoing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-Activists displayed a large photograph of **Prince Andrew** inside the **Louvre Museum** in Paris to protest his alleged misconduct related to **Jeffrey Epstein**, according to **RFI**.<sup>[1](#ref-1)</sup>
+Activists hung a photograph of Andrew Mountbatten-Windsor, the former Prince Andrew, inside the Louvre Museum in Paris on February 22, 2026.<sup>[1](#ref-1)</sup> The group Everyone Hates Elon said it was behind the protest.<sup>[2](#ref-2)</sup>
 
-The demonstration took place inside the museum, using one of the world's most prominent cultural venues to draw attention to the Duke of York's ties to the convicted sex offender.<sup>[1](#ref-1)</sup> The photograph was hung within the Louvre's galleries, where millions of international visitors pass through each year.<sup>[1](#ref-1)</sup>
+The picture, by Reuters photographer Phil Noble, shows Andrew being driven away after his release from police custody on February 19. The caption read "He's Sweating Now — 2026," a phrase from the front page of The Sun.<sup>[2](#ref-2)</sup> It refers to a 2019 BBC interview in which Andrew said he did not sweat.<sup>[2](#ref-2)</sup>
 
-## Background on Prince Andrew's Epstein Ties
+Louvre staff reportedly took the photograph down after 15 minutes. A spokesperson for the group said: "Justice for all Epstein survivors."<sup>[2](#ref-2)</sup>
 
-Prince Andrew's association with Epstein has generated sustained controversy since the financier's 2008 conviction on state charges of procuring a minor for prostitution in Florida. The Duke of York continued meeting with Epstein after that conviction, including a 2010 visit to Epstein's New York mansion that was photographed and later became a focal point of public criticism.
+## The Arrest
 
-Epstein died in federal custody in August 2019 while awaiting trial on federal sex trafficking charges. His associate **Ghislaine Maxwell** was convicted in December 2021 on charges of recruiting and grooming underage girls for Epstein to abuse. She is currently serving a 20-year federal prison sentence.
+Andrew Mountbatten-Windsor, formerly Prince Andrew, was arrested by Thames Valley Police in Norfolk on February 19, 2026, on suspicion of misconduct in public office. He was released and has not been charged. He denies wrongdoing. Authorities are investigating allegations that he shared confidential government documents with Jeffrey Epstein while he was a trade envoy.<sup>[2](#ref-2)</sup>
 
-Prince Andrew faced a civil lawsuit filed by **Virginia Giuffre**, who accused him of sexually assaulting her when she was 17 at properties owned by Epstein and Maxwell in London, New York, and the U.S. Virgin Islands. In February 2022, Andrew reached a settlement with Giuffre for undisclosed terms. The settlement included no admission of liability, though Andrew acknowledged in a statement that he "never intended to malign" Giuffre's character.
+## Background
 
-## European Investigations Intensify
-
-The Louvre demonstration reflects mounting pressure on Prince Andrew in Europe. [A UK Member of Parliament recently sought a treason probe](/news/2026-02-22-uk-mp-seeks-treason-probe-into-prince-andrew-over-epstein) into the Duke's Epstein connections, while [France has launched a diplomat inquiry](/news/2026-02-23-france-launches-diplomat-inquiry-over-epstein-ties) examining ties between French officials and Epstein's network.
-
-The choice of the Louvre as a protest venue appears calculated to maximize international visibility. The museum is France's most visited cultural institution and among the most recognizable landmarks in Paris. Staging a demonstration there guaranteed attention from both media outlets and the global public.
-
-Public scrutiny of Epstein's network has accelerated following recent U.S. government document releases. The disclosures have named hundreds of individuals who had contact with Epstein, triggering investigations and resignations across multiple countries.
-
-Prince Andrew has consistently denied all allegations of sexual misconduct. He withdrew from public royal duties in 2019 following a BBC interview about his Epstein connections that was widely criticized. In 2022, Queen Elizabeth II stripped him of his military titles and royal patronages.
-
-The activist group responsible for the Louvre demonstration was not identified in the report.<sup>[1](#ref-1)</sup>
+Virginia Giuffre accused Andrew of sexually assaulting her when she was 17. He denied it and settled her lawsuit in February 2022 for an undisclosed sum.<sup>[2](#ref-2)</sup> A British MP has [asked for a treason inquiry](/news/2026-02-22-uk-mp-seeks-treason-probe-into-prince-andrew-over-epstein), and [France has opened an inquiry](/news/2026-02-23-france-launches-diplomat-inquiry-over-epstein-ties) into a diplomat's ties to Epstein.
 
 ## References
 
 1. <span id="ref-1"></span>[RFI — "Activists hang Prince Andrew photo in Louvre to protest Epstein-related misconduct"](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbzhwQ19WOG1qc1BfTmc1N053TUJtQ3Jld1M5N19iQk5XU3d2T1FmeUhaYnNjMFpIcDZXbUJGak5id3NfeVVuTUh4VVpUQmItMUMtVDdxU2xKZnV0TXJVMjJnUWNUS2ZNV0VnMFprZXpSZnJ1OVFXV00ydkRDbVZieFQxYzFpTFk1QUQ0cU13SWh5RFhHTG1YUXdTNjlqUllYMWNINU1mVmxpaEZwOTJSQ0U4aUNOQUE3RHFSSA?oc=5)
+2. <span id="ref-2"></span>[The Art Newspaper — "Andrew Mountbatten-Windsor post-arrest photograph hung in Louvre by activists"](https://www.theartnewspaper.com/2026/02/23/andrew-mountbatten-windsor-post-arrest-photo-hung-in-louvre-by-activists)

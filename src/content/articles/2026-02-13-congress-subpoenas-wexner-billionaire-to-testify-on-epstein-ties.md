@@ -5,7 +5,7 @@ source: The Columbus Dispatch
 sourceUrl: "https://www.wosu.org/politics-government/2026-02-12/les-wexners-congressional-deposition-about-jeffrey-epstein-moved-to-ohio-from-d-c"
 image: "/images/people/leslie-wexner.jpg"
 imageCaption: "Leslie Wexner"
-summary: "Congressional investigators agreed to depose billionaire Leslie Wexner in Ohio rather than Washington, a concession in the probe of his decades-long Epstein ties."
+summary: "Leslie Wexner's deposition before the House Oversight Committee was moved from Washington to Ohio. It took place on February 18, 2026."
 articleType: news
 status: published
 people:
@@ -13,7 +13,6 @@ people:
   - jeffrey-epstein
 relatedArticles:
   - 2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act
-  - fbi-begins-epstein-records-review
   - epstein-transparency-act-signed-into-law
 tags:
   - testimony
@@ -21,31 +20,32 @@ tags:
   - investigation
   - breaking
 keyTakeaways:
-  - "Congressional investigators agreed to depose billionaire Leslie Wexner, 87, in Ohio rather than compelling him to testify in Washington, D.C."
-  - "Wexner gave Epstein power of attorney over his finances and transferred ownership of a Manhattan mansion at 9 East 71st Street that became a hub for abuse."
-  - "A House Oversight Committee member publicly labeled Wexner a 'co-conspirator' in Epstein's sex trafficking operation on the House floor."
-  - "Wexner, the founder of Victoria's Secret and L Brands, claims he severed ties with Epstein in 2007, but the depth of his knowledge about Epstein's crimes remains unclear."
-  - "The deposition terms—location, whether testimony is under oath, and whether transcripts will be public—have not been disclosed."
+  - "The House Oversight Committee subpoenaed billionaire Leslie Wexner in January 2026."
+  - "His deposition was moved from Washington to Ohio and took place on February 18, 2026."
+  - "Wexner gave Epstein power of attorney over his finances in 1991 and revoked it in 2007."
+  - "Wexner has never been charged and denies knowing about Epstein's crimes."
 aiGenerated: true
 confidence: 0.92
 ---
-Congressional investigators will depose billionaire **Leslie Wexner** about his Jeffrey Epstein ties in **Ohio**, rather than in Washington as initially planned, The Columbus Dispatch reported.<sup>[1](#ref-1)</sup>
 
-Wexner, 87, will give his deposition in Ohio rather than in the nation's capital, where Congress typically compels high-profile witnesses to appear.<sup>[1](#ref-1)</sup>
+Congressional investigators agreed to depose billionaire **Leslie Wexner**, 88, in Ohio, where he lives, rather than in Washington, WOSU reported.<sup>[1](#ref-1)</sup> The House Oversight Committee subpoenaed him in January.<sup>[2](#ref-2)</sup>
 
-## Background on Wexner's Relationship with Epstein
+## Wexner and Epstein
 
-The retail magnate's relationship with Epstein has drawn congressional attention since [a House Oversight Committee member labeled him a "co-conspirator"](/news/2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act) in Epstein's alleged sex trafficking operation earlier this month.<sup>[2](#ref-2)</sup>
+Wexner is the founder of L Brands, the former parent company of Victoria's Secret. He employed Jeffrey Epstein as his financial adviser and gave him power of attorney in 1991. He revoked it in 2007.<sup>[3](#ref-3)</sup> He has said that Epstein deceived him and stole from him.<sup>[4](#ref-4)</sup>
 
-According to public records, Wexner gave Epstein power of attorney over his finances and transferred ownership of a Manhattan mansion at **9 East 71st Street** -- a property valued at approximately $77 million -- that, according to court filings, became a location where alleged abuse occurred.<sup>[1](#ref-1)</sup> The billionaire founder of **Victoria's Secret** and **L Brands** has stated Epstein manipulated him and that he severed ties in 2007.<sup>[1](#ref-1)</sup> The extent of his knowledge about Epstein's alleged crimes has not been established. Wexner is also the largest donor to **Ohio State University**, where the **Wexner Medical Center** bears his name.<sup>[1](#ref-1)</sup>
+An internal FBI document from August 2019 listed Wexner as a possible co-conspirator. He has never been charged, and his lawyer says a prosecutor told him in 2019 that he was neither a co-conspirator nor a target.<sup>[1](#ref-1)</sup>
 
-## Deposition Details
+On Feb. 10, Rep. Ro Khanna [read Wexner's name on the House floor](/news/2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act) as one of six that he said had been wrongly redacted.<sup>[5](#ref-5)</sup> Wexner is also a major donor to Ohio State University, where the Wexner Medical Center bears his name.<sup>[3](#ref-3)</sup>
 
-The Dispatch did not report when the Ohio deposition will occur, whether testimony will be under oath, or if transcripts will be released to the public.<sup>[1](#ref-1)</sup>
+## The Deposition
 
-Wexner has never been charged with any crime related to Epstein. He has not provided detailed public testimony about his relationship with Epstein. [Federal agencies continue reviewing Epstein-related records](/news/fbi-begins-epstein-records-review) under the [Epstein Transparency Act](/news/epstein-transparency-act-signed-into-law).<sup>[1](#ref-1)</sup>
+Wexner was deposed on Feb. 18, 2026. In a prepared statement he said he had been "duped by a world-class con man" and denied any knowledge of Epstein's crimes.<sup>[4](#ref-4)</sup> See [our report on the deposition](/news/2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony).
 
 ## References
 
-1. <span id="ref-1"></span>[The Columbus Dispatch/WOSU: Les Wexner's Congressional Deposition Moved to Ohio](https://www.wosu.org/politics-government/2026-02-12/les-wexners-congressional-deposition-about-jeffrey-epstein-moved-to-ohio-from-d-c)
-2. <span id="ref-2"></span>[Lawmaker Names 6 Men Hidden in Epstein Files](/news/2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act)
+1. <span id="ref-1"></span>[Les Wexner's Congressional deposition about Jeffrey Epstein moved to Ohio from D.C. — WOSU](https://www.wosu.org/politics-government/2026-02-12/les-wexners-congressional-deposition-about-jeffrey-epstein-moved-to-ohio-from-d-c)
+2. <span id="ref-2"></span>[Under oath and unredacted: The top political stories on Epstein this week — NPR](https://www.npr.org/2026/02/14/nx-s1-5714031/epstein-files-massie-bondi-doj)
+3. <span id="ref-3"></span>[Questions swirl over Ohio billionaire Les Wexner's ties to Jeffrey Epstein — The Guardian](https://www.theguardian.com/us-news/2026/feb/17/les-wexner-jeffrey-epstein)
+4. <span id="ref-4"></span>[Billionaire Les Wexner tells lawmakers he was conned by Jeffrey Epstein — NBC News](https://www.nbcnews.com/politics/congress/billionaire-les-wexner-tells-lawmakers-was-conned-jeffrey-epstein-noth-rcna259573)
+5. <span id="ref-5"></span>[Rep. Khanna names 6 men he says were redacted from Epstein files; DOJ says some had no Epstein ties — CBS News](https://www.cbsnews.com/news/massie-khanna-epstein-files-6-men/)

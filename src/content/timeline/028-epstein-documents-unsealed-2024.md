@@ -1,17 +1,16 @@
 ---
-title: "Court unseals Giuffre v. Maxwell records — the 'Epstein list'"
+title: "Court unseals Giuffre v. Maxwell records"
 date: 2024-01-03
 era: aftermath
 category: document-release
 significance: major
-summary: "A federal judge orders the unsealing of roughly 950 pages from Virginia Giuffre's defamation case against Ghislaine Maxwell, naming some 150 associates of Epstein. Widely billed as 'the Epstein list,' the documents identify the famous and powerful — but being named is not the same as being accused."
+summary: "A federal court begins releasing sealed records from Virginia Giuffre's 2015 defamation case against Ghislaine Maxwell. The first batch has about 950 pages and names about 150 people. Being named in the documents is not an accusation of wrongdoing."
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
   - virginia-giuffre
   - prince-andrew
 relatedArticles:
-  - court-releases-new-batch-of-documents
   - 2026-02-17-full-list-of-politicians-royals-named-in-epstein-files-released
 relatedEvents:
   - 011-biden-doj-withholds-epstein-files
@@ -26,18 +25,22 @@ sources:
     url: "https://www.aljazeera.com/news/2024/1/4/jeffrey-epstein-list-whose-names-are-on-the-newly-unsealed-documents"
 ---
 
-On January 3, 2024, the U.S. District Court for the Southern District of New York began releasing a long-sealed cache of documents from *Giuffre v. Maxwell*, the 2015 defamation suit Virginia Giuffre had brought against Ghislaine Maxwell and settled in 2017. The release, ordered by Judge Loretta A. Preska, was rolled out in batches over the following days and drew enormous public attention under the shorthand "the Epstein list."
+On January 3, 2024, the U.S. District Court for the Southern District of New York began releasing sealed documents from *Giuffre v. Maxwell*. Virginia Giuffre filed that defamation suit against Ghislaine Maxwell in 2015, and it was later settled. Judge Loretta A. Preska had ordered the release on December 18, 2023. Many people online called the documents "the Epstein list," but they are court filings and do not contain a client list.
 
-## What Was Unsealed
+## What was unsealed
 
-Judge Preska ordered the unsealing of material associated with roughly 187 entries that had been litigated under the pseudonym "J. Doe." The documents — depositions, exhibits, and motions totaling some 950 pages — named approximately 150 people connected to Epstein in various capacities: associates, employees, alleged victims, and individuals mentioned only in passing. The identities of many victims who were minors at the time of their abuse were kept sealed.
+The first batch had about 950 pages and included the names of about 150 people. It contained excerpts of depositions and motions filed by lawyers. Judge Preska's order covered about 180 people who had been listed under pseudonyms such as "J. Doe." More batches followed over the next days. The names of some victims stayed sealed.
 
-## The Names — and the Caveat
+Much of the information had already been public through news reports and earlier court releases.
 
-The filings referenced a roster of prominent figures. Former President Bill Clinton was mentioned more than 50 times, though the records allege no wrongdoing on his part and his representatives did not object to the unsealing. Giuffre's deposition testimony named individuals she said Maxwell directed her toward, including Prince Andrew, former New Mexico Governor Bill Richardson, MIT cognitive scientist Marvin Minsky, modeling scout Jean-Luc Brunel, and investor Glenn Dubin — several of whom denied the claims.
+## The names
 
-News organizations and legal experts stressed a point that was repeatedly lost in viral coverage: appearing in the documents was not evidence of a crime. Many people were named as witnesses, contacts, or subjects of rumor, not as participants in abuse.
+Former President Bill Clinton was mentioned in the documents and was not accused of wrongdoing. A Clinton spokesman repeated a 2019 statement that Clinton knew nothing of Epstein's crimes.
 
-## Why It Mattered — and What It Was Not
+In her deposition, Giuffre alleged that Maxwell directed her to have sexual contact with several men. She named Prince Andrew, former New Mexico Governor Bill Richardson, scientist Marvin Minsky, modeling scout Jean-Luc Brunel and investor Glenn Dubin. CNN noted that the document did not make clear whether she then had sexual contact with any of them. Andrew has denied the allegations against him. A spokesperson for Dubin said in 2019 that he and his wife "categorically reject them."
 
-The unsealing fed years of public demand for "the list" and demonstrated how much remained hidden. But these were *civil* court records from a single defamation case — not the federal government's own investigative files. The DOJ's FBI files, financial records, and intelligence holdings stayed locked, a distinction that drove the continued push for the legislation that became the Epstein Files Transparency Act. When the DOJ finally began releasing its files in December 2025, much of the new material went well beyond what the 2024 unsealing had revealed.
+A person's name in the documents is not evidence of a crime. The papers name accusers, employees, witnesses and people mentioned only in passing.
+
+## What the release was not
+
+These were civil court records from one defamation case. They were not the federal government's investigative files. The Justice Department began releasing its own files in December 2025, after the Epstein Files Transparency Act became law.

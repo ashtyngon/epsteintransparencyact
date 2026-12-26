@@ -1,53 +1,44 @@
 ---
-title: "Mar-a-Lago Shooting Suspect's Friends Describe Epstein Obsession"
+title: "Friends of Man Killed at Mar-a-Lago Say He Was Engrossed by Epstein Files"
 publishedAt: "2026-02-24T00:11:27.000Z"
 source: "Salon.com"
 sourceUrl: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQUFKVFF6alVtdlIySENMTWYzLVhXbTk0MXpuSW5UTGgtZ3FwdDdpZ1BGRTFjTXJGemJXdWVaQkQtUkR5WVREM2l5LUlrejZ6aUlyV0ZMcnY0cmlLRFpHdl9xQWk2MFF3cmtvLWhpUDVBQko2WWRlNGxNd0tLcjZXR2w5d2s0dVJJaDEwOGNlSFRiRmlScXhyaVFKYUZSSWtuVlhkbjFmWk5Wdm9JOU1UNmV1WHpXUERkSHJSV3FDd3U?oc=5"
 image: "/images/people/jeffrey-epstein.jpg"
 imageCaption: "Jeffrey Epstein"
-summary: "Friends and family of Jonathan Lee Riches, the man shot and killed by Secret Service agents after breaching security at Mar-a-Lago on January 28, say he had"
+summary: "Friends and family of Austin Tucker Martin, the man shot dead at Mar-a-Lago on February 22, 2026, say he was engrossed by the Jeffrey Epstein files, Salon reported."
 people:
   - jeffrey-epstein
   - donald-trump
-  - ghislaine-maxwell
-  - michael-jackson
 tags:
   - breaking
 keyTakeaways:
-  - "Jonathan Lee Riches, killed by Secret Service at Mar-a-Lago on January 28, was deeply focused on Epstein files before his death."
-  - "Friends and family described Riches as a 'good kid' who had been poring over publicly released Epstein documents, according to Salon."
-  - "A former FBI agent told media outlets that Epstein-related materials were found in Riches' vehicle after the shooting."
-  - "The security breach occurred at Trump's Florida estate while he was in residence, prompting Secret Service use of lethal force."
+  - "Friends and family of Austin Tucker Martin, 21, say he was engrossed by the Epstein files."
+  - "Martin was shot dead after entering Mar-a-Lago with a shotgun on February 22, 2026."
+  - "President Donald Trump was in Washington at the time."
+  - "Authorities had not named a motive, Salon reported."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Friends and family of Jonathan Lee Riches, the man shot and killed by Secret Service agents after breaching security at Mar-a-Lago on January 28, say he had become deeply focused on the Jeffrey Epstein case in the months before his death, according to Salon.<sup>[1](#ref-1)</sup>
+Friends and family of Austin Tucker Martin, the man shot dead at Mar-a-Lago on February 22, 2026, say he was engrossed by the Jeffrey Epstein files, Salon reported.<sup>[1](#ref-1)</sup>
 
-Riches, described by those close to him as a "good kid," had been poring over the Epstein files that were released to the public, friends and family told Salon.<sup>[1](#ref-1)</sup> His preoccupation with the case intensified in the period leading up to the incident at former President Donald Trump's Florida estate.<sup>[1](#ref-1)</sup>
+"I don't know if you read up on the Epstein Files, but evil is real and unmistakable," Martin wrote to a co-worker in February. He asked the co-worker to "raise awareness."<sup>[1](#ref-1)</sup>
 
-Secret Service agents fatally shot Riches after he breached the perimeter of Mar-a-Lago carrying a firearm.<sup>[1](#ref-1)</sup> The incident occurred while Trump was in residence at the property.<sup>[1](#ref-1)</sup>
+Martin, 21, worked at a golf course and drew sketches. Family members called him a "good kid."<sup>[1](#ref-1)</sup> "I wouldn't believe he would do something like this. It's mind-blowing," said his cousin, Braeden Fields.<sup>[1](#ref-1)</sup>
 
-## Epstein Documents Found in Vehicle
+## What Happened
 
-Former FBI agent Maureen O'Connell told media outlets that materials related to Epstein were found in Riches' vehicle after the shooting.<sup>[1](#ref-1)</sup> Salon's reporting focuses on statements from friends and family about his engagement with publicly available Epstein files.<sup>[1](#ref-1)</sup>
+Austin Tucker Martin, 21, of North Carolina, entered through the north gate of Mar-a-Lago in Palm Beach, Florida, at about 1:30 a.m. on Sunday, February 22, 2026, carrying a shotgun and a gas canister.<sup>[2](#ref-2)</sup> Palm Beach County Sheriff Ric Bradshaw said two Secret Service agents and a deputy shot and killed him after he raised the shotgun.<sup>[2](#ref-2)</sup> Trump was in Washington at the time.<sup>[2](#ref-2)</sup>
 
-Those who knew Riches said his interest in the Epstein case had consumed much of his attention in recent months.<sup>[1](#ref-1)</sup> The timing coincided with ongoing document releases related to Epstein's sex trafficking operation and his connections to prominent figures.<sup>[1](#ref-1)</sup>
+Investigators found writings about the Epstein files in his car.<sup>[2](#ref-2)</sup> Salon reported that authorities had not named a motive.<sup>[1](#ref-1)</sup>
 
-Court-ordered releases of documents from civil litigation involving Epstein associate Ghislaine Maxwell have continued to emerge over the past two years, naming numerous individuals who had contact with Epstein.<sup>[1](#ref-1)</sup>
+## Background
 
-## Security Breach Details
-
-Secret Service protocols mandate the use of lethal force when an armed individual breaches secure perimeters where protectees are present.<sup>[1](#ref-1)</sup> Mar-a-Lago functions as both a private residence and a members-only club.<sup>[1](#ref-1)</sup>
-
-Public engagement with Epstein-related document releases has been substantial since courts began unsealing materials from civil litigation. The files have revealed the extent of Epstein's social connections and prompted renewed scrutiny of individuals whose names appear in flight logs, visitor records, and witness testimony.<sup>[1](#ref-1)</sup>
-
-The Jeffrey Epstein Transparency Act, signed into law in January 2025, mandated the declassification and public release of all federal documents related to Epstein.<sup>[1](#ref-1)</sup> The full release process is ongoing.<sup>[1](#ref-1)</sup>
-
-Epstein died in federal custody in 2019 after his arrest on federal sex trafficking charges. Maxwell is currently serving a 20-year federal prison sentence for her role in his trafficking operation.<sup>[1](#ref-1)</sup>
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026.
 
 ## References
 
 1. <span id="ref-1"></span>[Salon.com — "'Good kid': Friends, family of man killed at Mar-a-Lago say he was engrossed by Epstein files"](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQUFKVFF6alVtdlIySENMTWYzLVhXbTk0MXpuSW5UTGgtZ3FwdDdpZ1BGRTFjTXJGemJXdWVaQkQtUkR5WVREM2l5LUlrejZ6aUlyV0ZMcnY0cmlLRFpHdl9xQWk2MFF3cmtvLWhpUDVBQko2WWRlNGxNd0tLcjZXR2w5d2s0dVJJaDEwOGNlSFRiRmlScXhyaVFKYUZSSWtuVlhkbjFmWk5Wdm9JOU1UNmV1WHpXUERkSHJSV3FDd3U?oc=5)
+2. <span id="ref-2"></span>[WBAL News Radio — "Epstein files writings found in car of man shot, killed at Mar-a-Lago entrance, investigators say"](https://www.wbal.com/epstein-files-writings-found-in-car-of-man-shot-killed-at-mar-a-lago-entrance-investigators-say)

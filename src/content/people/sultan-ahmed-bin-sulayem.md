@@ -4,7 +4,7 @@ seoTitle: "Bin Sulayem Epstein — DP World CEO Forced Out"
 seoDescription: "DP World CEO Sultan Ahmed bin Sulayem forced out after appearing 4,700+ times in Epstein files. Managed 80+ ports globally, P&O Ferries."
 aliases:
   - "Bin Sulayem"
-role: "Former Chairman and CEO of DP World"
+role: "Executive chairman of MMC Ports (Malaysia); former chairman and CEO of DP World"
 category: "named-in-documents"
 shortBio: "Dubai-based executive forced out as head of DP World — the global port operator controlling over 80 marine terminals across six continents — after his name appeared more than 4,700 times in the Epstein files. DP World described his departure as a 'strategic realignment.'"
 notableConnections:
@@ -12,14 +12,14 @@ notableConnections:
 firstMentionedDate: 2026-02-13
 image: "/images/people/sultan-ahmed-bin-sulayem.jpg"
 sources:
-  - title: "DP World CEO Forced Out Over Epstein Emails — The Guardian"
-    url: "https://www.theguardian.com/business/2026/feb/13/dp-world-ceo-epstein-emails"
-  - title: "DP World Chair Forced Out as Epstein Documents Expose Global Ties — Reuters"
-    url: "https://www.reuters.com/business/dp-world-bin-sulayem-epstein-2026-02-13/"
-  - title: "Khanna Demands Names After Major Epstein Associate Steps Down — The Hill"
-    url: "https://thehill.com/policy/national-security/khanna-epstein-bin-sulayem-dp-world"
-  - title: "Emirati Billionaire Forced Out as CEO Following Epstein Link — Financial Times"
-    url: "https://www.ft.com/content/dp-world-bin-sulayem-epstein-2026"
+  - title: "Head of Dubai-based ports giant DP World quits after Epstein links revealed — BBC News"
+    url: "https://www.bbc.com/news/articles/ce82xgd2g3yo"
+  - title: "Rep. Khanna names 6 men he says were redacted from Epstein files; DOJ says some had no Epstein ties — CBS News"
+    url: "https://www.cbsnews.com/news/massie-khanna-epstein-files-6-men/"
+  - title: "Dubai’s DP World replaces chairman amid scrutiny over Epstein ties — CNN"
+    url: "https://www.cnn.com/2026/02/13/business/dp-world-sultan-sulayem-epstein-intl"
+  - title: "DP World replaces chief named in Epstein files — Al Jazeera"
+    url: "https://www.aljazeera.com/news/2026/2/13/logistics-giant-dp-world-replaces-chief-named-in-epstein-files"
 sensitive: false
 ---
 
@@ -64,5 +64,5 @@ The scale of his mentions in the files — more than 4,700 — raised questions 
 
 Primary-source records that reference Sultan Ahmed Bin Sulayem. Inclusion in these documents is not, by itself, evidence of wrongdoing; the specific nature of the communications remains the subject of ongoing review, and Bin Sulayem has not been charged with any crime.
 
-- **[House Oversight Committee — Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — Bin Sulayem appears in Epstein's email correspondence among the records made public in the 2025–2026 disclosures. As reported by The Guardian, Reuters, and the Financial Times, his name appeared more than 4,700 times across the released files — among the highest mention counts for any individual — in emails, scheduling records, and other communications with Epstein.
+- **[House Oversight Committee — Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — Bin Sulayem appears in Epstein's email correspondence among the records made public in the 2025–2026 disclosures. A Justice Department spokesperson said his name appears more than 4,700 times in the released files, CBS News reported.
 - **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — The Bin Sulayem correspondence forms part of the broader body of Epstein records released by the U.S. Department of Justice under the Epstein Files Transparency Act.

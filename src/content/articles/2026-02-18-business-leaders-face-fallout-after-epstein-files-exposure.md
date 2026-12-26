@@ -5,7 +5,7 @@ source: "Fast Company"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVWNfVmpWRWFqTGU3MUtOLWMxQkxRRE52TWhENHpPSExlTmp2clpHa3RGMTA5b1FaRnNnS1Y1bmRORFYxMXJjT1JOZmstblNUNlg2NE5TTnhUNDJwRGxubHVaQVVWRnA5bVhUMTNXQVU1WVEtZnJtNUpzaFVBNHRuaVJuTVp2TVJicTI5QzVqbzhQWHZfRHBaUnA1X2gxYUh4U2wyaDdINzZJRlU?oc=5"
 image: "/images/documents/flight-logs-cover.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "Several business executives and public figures named in Epstein-related documents have faced professional consequences in recent weeks, according to a Fast Comp"
+summary: "Fast Company tracked business leaders who left jobs or faced pressure after their names appeared in the Epstein files."
 people:
   - jeffrey-epstein
   - sultan-ahmed-bin-sulayem
@@ -16,60 +16,51 @@ people:
 relatedArticles:
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed
   - 2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files
-  - 2026-02-14-olympic-chief-casey-wasserman-exits-after-maxwell-email-revelations
+  - 2026-02-14-casey-wasserman-to-sell-agency-remains-la28-chair
   - 2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties
   - 2026-02-15-leon-black-named-in-epstein-files-schools-cancel-photo-day
 tags:
   - associates
 keyTakeaways:
-  - "Fast Company published a report tracking business leaders who have faced professional consequences after being named in Epstein-related documents."
-  - "At least five executives have resigned from major positions, including leaders at Dubai Ports, Goldman Sachs, and Hyatt Corporation."
-  - "The fallout spans multiple industries following court unsealing of flight logs, depositions, and witness statements from civil litigation."
-  - "Organizations have placed some named executives on administrative leave pending internal investigations into their Epstein associations."
+  - "Fast Company published a list of business leaders who faced professional consequences after being named in the Epstein files."
+  - "Thomas Pritzker stepped down as Hyatt's executive chairman and Kathryn Ruemmler resigned as Goldman Sachs' chief legal officer."
+  - "DP World replaced Sultan Ahmed bin Sulayem as its chairman."
+  - "Casey Wasserman said he would sell his talent agency. He stayed on as chairman of the LA28 Olympic committee."
+  - "NBC News reported that law enforcement has not accused any of these four people of wrongdoing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Fast Company published a report tracking the growing number of business leaders who have faced professional consequences after being named in documents related to Jeffrey Epstein, according to the outlet's coverage of the ongoing fallout.<sup>[1](#ref-1)</sup>
 
-The report follows multiple executives who have resigned, been placed on leave, or faced public pressure following their appearance in court filings and investigative materials connected to the late financier.<sup>[1](#ref-1)</sup>
+Fast Company published a list of business leaders who faced professional consequences after being mentioned in the Epstein files.<sup>[1](#ref-1)</sup>
 
-## Corporate Executives Face Resignations
+## Who Left and Who Stayed
 
-At least five high-profile business figures have resigned from leadership positions after Epstein connections emerged in released documents.
+Sultan Ahmed bin Sulayem was [replaced as chairman of the Dubai ports company DP World](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed/) days after his emails with Epstein appeared in the Justice Department files. The company's announcement did not mention Epstein.<sup>[2](#ref-2)</sup>
 
-Sultan Ahmed bin Sulayem [resigned as chairman of Dubai's DP World](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed) after hundreds of emails between him and Epstein were exposed in unsealed court records.<sup>[2](#ref-2)</sup>
+Kathryn Ruemmler, a former White House counsel, [said on February 12 that she was resigning](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files/) as chief legal officer of Goldman Sachs.<sup>[2](#ref-2)</sup>
 
-Goldman Sachs' top lawyer [stepped down after being named](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files) in released files.<sup>[3](#ref-3)</sup> Olympic organizing committee chairman Casey Wasserman [exited his position](/news/2026-02-14-olympic-chief-casey-wasserman-exits-after-maxwell-email-revelations) after Maxwell email revelations.<sup>[4](#ref-4)</sup>
+Thomas Pritzker [announced on February 16](/news/2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties/) that he was stepping down as executive chairman of Hyatt Hotels. He said he "exercised terrible judgment in maintaining contact" with Epstein and Ghislaine Maxwell.<sup>[2](#ref-2)</sup>
 
-[Hyatt billionaire Thomas Pritzker resigned](/news/2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties) from multiple board positions following disclosure of his Epstein ties.<sup>[5](#ref-5)</sup>
+Casey Wasserman told staff he was putting his talent agency up for sale because of emails he exchanged with Maxwell in 2003. He remained chairman of the LA28 Olympic committee, which dismissed calls for his resignation.<sup>[2](#ref-2)</sup>
 
-[Leon Black's connection](/news/2026-02-15-leon-black-named-in-epstein-files-schools-cancel-photo-day) to Epstein prompted multiple school districts to sever contracts with Lifetouch, a photography company linked to Black's investment firm.<sup>[6](#ref-6)</sup>
+NBC News reported that authorities have not accused bin Sulayem, Ruemmler, Pritzker or Wasserman of wrongdoing in connection with Epstein.<sup>[2](#ref-2)</sup>
 
-## Document Releases Drive Scrutiny
+## Schools and Lifetouch
 
-The professional consequences follow multiple waves of document releases from civil litigation involving Epstein's estate and associates.<sup>[1](#ref-1)</sup>
+Some school districts paused or cancelled contracts with the photography company Lifetouch after social media posts pointed to Leon Black. Funds managed by Apollo Global Management, the firm Black co-founded, bought Lifetouch's parent company, Shutterfly, in September 2019. Lifetouch says the claims linking it to Epstein are false.<sup>[3](#ref-3)</sup>
 
-Federal courts have unsealed hundreds of pages of depositions, witness statements, and other materials from civil cases filed by Epstein victims. These releases have occurred in batches over several months, with each new tranche generating media coverage and public attention.
+## The Records
 
-The documents contain varying levels of detail about individuals' relationships with Epstein, from mentions in flight logs to depositions about direct interactions. 
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[4](#ref-4)</sup>
 
-## Congressional Action
-
-Congress passed the Epstein Transparency Act requiring federal agencies to review and declassify government records related to Epstein.<sup>[7](#ref-7)</sup> The FBI [began its review](/news/fbi-begins-epstein-records-review) of records under the new law.<sup>[7](#ref-7)</sup>
-
-Multiple congressional committees have conducted hearings into how financial institutions handled Epstein's accounts and whether federal prosecutors properly investigated the scope of his criminal enterprise.
-
-Epstein was arrested in July 2019 on federal charges of sex trafficking minors. He died in his jail cell in August 2019 while awaiting trial. His longtime associate Ghislaine Maxwell was convicted in December 2021 on federal charges including sex trafficking of minors and is serving a 20-year prison sentence.
+Epstein died in a federal jail in Manhattan on August 10, 2019, while awaiting trial on sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[Fast Company — "Epstein files fallout: The growing list of business leaders who have faced consequences after being mentioned"](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVWNfVmpWRWFqTGU3MUtOLWMxQkxRRE52TWhENHpPSExlTmp2clpHa3RGMTA5b1FaRnNnS1Y1bmRORFYxMXJjT1JOZmstblNUNlg2NE5TTnhUNDJwRGxubHVaQVVWRnA5bVhUMTNXQVU1WVEtZnJtNUpzaFVBNHRuaVJuTVp2TVJicTI5QzVqbzhQWHZfRHBaUnA1X2gxYUh4U2wyaDdINzZJRlU?oc=5)
-2. <span id="ref-2"></span>[epsteintransparencyact.com — "Dubai Ports Chief Resigns After Hundreds of Secret Epstein Emails Exposed"](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed)
-3. <span id="ref-3"></span>[epsteintransparencyact.com — "Goldman Sachs Top Lawyer Resigns After Named in Epstein Files"](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files)
-4. <span id="ref-4"></span>[epsteintransparencyact.com — "Olympic Chief Casey Wasserman Exits After Maxwell Email Revelations"](/news/2026-02-14-olympic-chief-casey-wasserman-exits-after-maxwell-email-revelations)
-5. <span id="ref-5"></span>[epsteintransparencyact.com — "Hyatt Billionaire Thomas Pritzker Resigns Over Epstein Ties"](/news/2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties)
-6. <span id="ref-6"></span>[epsteintransparencyact.com — "Leon Black Named in Epstein Files: Schools Cancel Photo Day"](/news/2026-02-15-leon-black-named-in-epstein-files-schools-cancel-photo-day)
-7. <span id="ref-7"></span>[epsteintransparencyact.com — "FBI Begins Review of Epstein-Related Records Under New Law"](/news/fbi-begins-epstein-records-review)
+2. <span id="ref-2"></span>[NBC News — "Epstein files fallout: Tracking the resignations, firings and investigations"](https://www.nbcnews.com/politics/justice-department/epstein-files-fallout-resignations-firings-investigations-rcna259702)
+3. <span id="ref-3"></span>[NBC News — "How school picture day got caught up in the Epstein files fallout"](https://www.nbcnews.com/tech/internet/epstein-files-lifetouch-jeffrey-leon-black-names-people-school-rcna259348)
+4. <span id="ref-4"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

@@ -1,0 +1,131 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getCollection } from 'astro:content';
+import { getFiles, FILE_ROLE } from '../../utils/files';
+
+const people = await getCollection('people');
+const rows = people.flatMap((p) => getFiles(p.id).docs);
+const years = [...new Set(rows.map((r) => r[0].slice(0, 4)))].sort().reverse();
+---
+
+<BaseLayout
+  title="Epstein Files: Documents by Person"
+  description="Released Justice Department documents listed by person, date and role: who wrote them, who received them and who is mentioned."
+>
+  <header class="bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6">
+      <Breadcrumbs items={[{ name: 'Files', href: '/files/' }]} />
+    </div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 pb-8">
+      <h1 class="text-3xl md:text-[2.5rem] font-serif font-bold leading-[1.1]">Files</h1>
+    </div>
+  </header>
+
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8">
+    <form id="files-form" class="flex flex-wrap gap-x-8 gap-y-3 mb-6">
+      <label class="flex items-center gap-2">Name
+        <input id="files-name" type="search" autocomplete="off" class="border border-text-muted px-3 min-h-11 bg-white" />
+      </label>
+      <label class="flex items-center gap-2">Role
+        <select id="files-role" class="border border-text-muted px-3 min-h-11 bg-white">
+          <option value="">All</option>
+          {Object.entries(FILE_ROLE).map(([k, label]) => <option value={k}>{label}</option>)}
+        </select>
+      </label>
+      <label class="flex items-center gap-2">Year
+        <select id="files-year" class="border border-text-muted px-3 min-h-11 bg-white">
+          <option value="">All</option>
+          {years.map((y) => <option>{y}</option>)}
+        </select>
+      </label>
+    </form>
+    <p id="files-count" role="status" class="mb-4"></p>
+    <table class="w-full text-xs sm:text-sm">
+      <thead>
+        <tr class="text-left text-text-muted">
+          <th scope="col" class="font-normal pb-2 pr-3">Date</th>
+          <th scope="col" class="font-normal pb-2 pr-3">Name</th>
+          <th scope="col" class="font-normal pb-2 pr-3">Role</th>
+          <th scope="col" class="font-normal pb-2">Document</th>
+        </tr>
+      </thead>
+      <tbody id="files-rows"></tbody>
+    </table>
+    <button id="files-more" type="button" hidden class="mt-6 min-h-11 font-semibold text-accent hover:text-primary underline">More</button>
+    <noscript><p>The files are also listed on each person’s page.</p></noscript>
+  </div>
+</BaseLayout>
+
+<script>
+  import { documentUrl, fileDate, FILE_ROLE, type FileRole } from '../../utils/file-format';
+
+  type Row = [string, string, FileRole, string, string, number];
+  const el = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const name = el<HTMLInputElement>('files-name');
+  const role = el<HTMLSelectElement>('files-role');
+  const year = el<HTMLSelectElement>('files-year');
+  const body = el<HTMLTableSectionElement>('files-rows');
+  const count = el('files-count');
+  const more = el<HTMLButtonElement>('files-more');
+  const plain = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  let rows: Row[] = [];
+  let shown = 100;
+
+  function link(href: string, text: string) {
+    const a = document.createElement('a');
+    a.href = href;
+    a.textContent = text;
+    a.className = 'text-accent hover:text-primary underline';
+    return a;
+  }
+
+  function draw() {
+    const words = plain(name.value).split(/\s+/).filter(Boolean);
+    const hits = rows.filter(
+      (r) =>
+        (!role.value || r[2] === role.value) &&
+        (!year.value || r[0].startsWith(year.value)) &&
+        words.every((w) => plain(`${r[4]} ${r[3]}`).includes(w)),
+    );
+    count.textContent = hits.length ? `${hits.length.toLocaleString('en-US')} documents listed` : 'No match';
+    body.replaceChildren(
+      ...hits.slice(0, shown).map((r) => {
+        const tr = document.createElement('tr');
+        tr.className = 'border-t border-border align-top';
+        const doc = r[5] ? link(`/files/${r[1]}/`, r[1]) : link(documentUrl(r[1]), `${r[1]} (justice.gov)`);
+        for (const cell of [fileDate(r[0]), link(`/people/${r[3]}/`, r[4]), FILE_ROLE[r[2]], doc]) {
+          const td = document.createElement('td');
+          td.className = 'py-2 pr-3';
+          td.append(cell);
+          tr.append(td);
+        }
+        tr.cells[0].classList.add('whitespace-nowrap');
+        return tr;
+      }),
+    );
+    more.hidden = hits.length <= shown;
+  }
+
+  const reset = () => {
+    shown = 100;
+    draw();
+  };
+  name.addEventListener('input', reset);
+  role.addEventListener('change', reset);
+  year.addEventListener('change', reset);
+  el('files-form').addEventListener('submit', (e) => e.preventDefault());
+  more.addEventListener('click', () => {
+    shown += 200;
+    draw();
+  });
+  fetch('/files/data.json')
+    .then((r) => r.json())
+    .then((d) => {
+      rows = d;
+      draw();
+    })
+    .catch(() => {
+      count.textContent = 'The files could not be loaded. Reload the page to try again.';
+    });
+</script>

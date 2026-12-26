@@ -5,24 +5,17 @@ source: "The Hill"
 sourceUrl: "https://thehill.com/homenews/education/5736016-epstein-files-ohio-state-harvard-bard-yale/"
 image: "/images/documents/flight-logs-cover.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "At least three university presidents and multiple professors have been identified in recent Epstein document releases, with Columbia University emerging as one of the most deeply implicated institutions after revelations of admissions corruption and survivor exploitation."
+summary: "Released files and earlier reviews show that Jeffrey Epstein had ties to several universities after his 2008 conviction. Columbia disciplined two people over a dental school admission."
 people:
   - jeffrey-epstein
-  - leslie-wexner
   - joi-ito
   - lawrence-summers
-  - leon-botstein
   - martin-nowak
-  - seth-lloyd
-  - steven-pinker
-  - ghislaine-maxwell
   - thomas-magnani
   - letty-moss-salentijn
   - jamie-raskin
   - richard-axel
-  - l-rafael-reif
 relatedArticles:
-  - court-releases-new-batch-of-documents
   - 2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files
   - 2026-02-13-court-allows-bofa-epstein-trafficking-lawsuit-to-proceed
 tags:
@@ -30,62 +23,48 @@ tags:
   - investigation
   - document-release
 keyTakeaways:
-  - "Columbia University Nobel laureate Richard Axel visited Epstein's island post-conviction, and Epstein corrupted Columbia admissions to enroll his girlfriend — faculty were removed."
-  - "Survivor testimony revealed Epstein used Columbia tuition payments to lure and financially control trafficking victims, paying over $200,000 through his COUQ Foundation."
-  - "Harvard accepted $9.1 million from Epstein and allowed him to visit campus at least 40 times after his 2008 conviction, meeting with faculty including Lawrence Summers and Martin Nowak."
-  - "MIT Media Lab director Joi Ito resigned after the lab's ties to Epstein were exposed, including $850,000 in donations and a $225,000 grant to professor Seth Lloyd."
-  - "Les Wexner, Epstein's only confirmed financial client, is the largest donor to Ohio State University, where the Wexner Medical Center bears his name."
+  - "Columbia University said that Epstein's then girlfriend was admitted to its dental school in 2012 through 'an irregular process,' and removed two people from roles there."
+  - "Survivors told House Judiciary Committee Democrats that Epstein promised young women admission to Columbia and New York University and paid tuition for some of them."
+  - "Harvard said in 2020 that it had received $9.1 million from Epstein before his 2008 conviction, and that he visited campus more than 40 times afterward."
+  - "MIT Media Lab director Joi Ito resigned in 2019 over his ties to Epstein."
 status: published
 aiGenerated: true
 confidence: 0.92
 ---
 
-Multiple colleges and universities face scrutiny following the Epstein files, with university presidents and multiple professors named in documents as having maintained contact with the convicted sex offender, according to The Hill.<sup>[1](#ref-1)</sup> The institutions named include Harvard, MIT, Ohio State, and Bard College.
+Several universities face questions about their ties to Jeffrey Epstein after the Justice Department's release of files, The Hill reported.<sup>[1](#ref-1)</sup> They include Harvard, MIT, Ohio State, Bard, Yale and Columbia. Being named in the files is not evidence of wrongdoing.
 
-**Harvard University** accepted $9.1 million from Epstein and, according to a 2020 internal review, allowed him to visit campus at least 40 times after his 2008 conviction for soliciting a minor.<sup>[1](#ref-1)</sup> Faculty who met with Epstein included former Treasury Secretary **Lawrence Summers**, who served as Harvard's president from 2001 to 2006, and evolutionary biologist **Martin Nowak**, who ran the Epstein-funded Program for Evolutionary Dynamics.<sup>[1](#ref-1)</sup> Cognitive scientist **Steven Pinker** also appeared in connection with Epstein visits to campus.<sup>[1](#ref-1)</sup>
+## Columbia University
 
-At **MIT**, Media Lab director **Joi Ito** resigned in 2019 after internal documents showed he helped Epstein donate $1.7 million to the lab while concealing the financier's identity from university officials, according to MIT's own investigation.<sup>[1](#ref-1)</sup> Ito also accepted $1.2 million from Epstein for his personal investment funds. MIT professor **Seth Lloyd** received a $225,000 personal research grant from Epstein. MIT President L. Rafael Reif later apologized, stating the institution's handling was "a collective and significant failure of judgment."<sup>[1](#ref-1)</sup>
+On Feb. 11, 2026, Columbia said that a student close to Epstein had been admitted to its College of Dental Medicine through "an irregular process, coinciding with fundraising solicitations by former academic and alumni leadership of the school."<sup>[2](#ref-2)</sup> The student was Epstein's then girlfriend. She was rejected in February 2012 and later admitted as a transfer student.<sup>[3](#ref-3)</sup>
 
-**Bard College** president **Leon Botstein** invited Epstein to campus twice in 2013 and met with him in New York at least four times between 2012 and 2015, according to the New York Times.<sup>[2](#ref-2)</sup> Botstein told the Times he was "completely unaware" of the nature of Epstein's crimes.<sup>[2](#ref-2)</sup>
+Columbia ended the volunteer faculty appointment of **Dr. Thomas Magnani**, who was Epstein's dentist, and removed him from its admissions review committee. **Dr. Letty Moss-Salentijn** gave up her administrative roles but remains a tenured professor.<sup>[3](#ref-3)</sup> The university identified $210,000 in donations related to Epstein and said it would give the same amount to two nonprofits that support survivors.<sup>[2](#ref-2)</sup>
 
-At **Ohio State University**, the connection runs through **Les Wexner**, Epstein's only confirmed financial client and the university's largest donor.<sup>[1](#ref-1)</sup> The Wexner Medical Center bears his name, and students have called for the building to be renamed.
+Emails also show contact between Epstein and Nobel laureate **Richard Axel**, a Columbia scientist, who wrote that he had spoken with admissions about another applicant. She was not admitted.<sup>[2](#ref-2)</sup>
 
-## Columbia University: Admissions Corruption and Survivor Exploitation
+## Survivors' Accounts
 
-**Columbia University** has emerged as one of the institutions most frequently referenced in the documents. The DOJ files and a congressional inquiry led by Rep. Jamie Raskin documented multiple points of contact between Epstein and the university.<sup>[3](#ref-3)</sup>
+On Jan. 14, 2026, **Rep. Jamie Raskin**, the top Democrat on the House Judiciary Committee, wrote to Columbia and New York University. He said survivors had told his staff that Epstein lured young women with promises of college admission and paid tuition for some of them.<sup>[4](#ref-4)</sup>
 
-Nobel laureate **Dr. Richard Axel**, a Columbia neuroscience professor and 2004 Nobel Prize winner, had a relationship with Epstein spanning 11 years and visited Epstein's private island in 2011 -- three years after Epstein's conviction, according to the congressional inquiry.<sup>[3](#ref-3)</sup> Axel also contacted Columbia admissions on Epstein's behalf. Columbia acknowledged the relationship and said Axel called it "a serious error in judgment."<sup>[3](#ref-3)</sup>
+One survivor's Columbia tuition was partly paid by Epstein between 2004 and 2007, the committee's Democrats said. He sometimes paid more than was owed, so that she received several thousand dollars in refunds from the university.<sup>[4](#ref-4)</sup>
 
-Documents show that Epstein's last known girlfriend, **Karyna Shuliak**, was rejected from Columbia's College of Dental Medicine in February 2012. Within three months, she was admitted as an international transfer student after Epstein contacted multiple Columbia figures -- including **Dr. Thomas Magnani**, a dental school faculty member, and **Dr. Letty Moss-Salentijn**, vice dean of the dental school, according to the congressional inquiry.<sup>[3](#ref-3)</sup> Epstein paid Shuliak's tuition and had his accountant send $100,000 to Columbia's School of Public Health. Columbia subsequently removed Magnani from the admissions committee and terminated his faculty appointment, and required Moss-Salentijn to step down from administrative roles.<sup>[3](#ref-3)</sup>
+## Harvard
 
-Raskin's January 2026 letter to Columbia cited survivor testimony stating that Epstein promised young women he would help them gain admission to the university.<sup>[3](#ref-3)</sup> Between 2004 and 2007, Epstein paid for at least one survivor to attend Columbia as an undergraduate, making tuition payments in excess of actual costs so the survivor would receive thousands of dollars directly from the university, according to the letter.<sup>[3](#ref-3)</sup> Epstein's COUQ Foundation documented over $200,000 in scholarship payments to Columbia, NYU, and Hunter College between 2001 and 2006.<sup>[3](#ref-3)</sup>
+Harvard reported in 2020 that it had received $9.1 million from Epstein between 1998 and 2008, and that he visited its campus more than 40 times after his conviction.<sup>[5](#ref-5)</sup> In 2021 it sanctioned **Martin Nowak**, the professor whose program Epstein funded.<sup>[6](#ref-6)</sup>
 
-Columbia identified $210,000 in Epstein-related donations and stated it would donate $105,000 each to two nonprofits supporting survivors.<sup>[3](#ref-3)</sup>
+On Feb. 25, 2026, Harvard said that former Treasury Secretary **Larry Summers**, a past president of the university, would retire at the end of the academic year. Summers had been on leave since November 2025.<sup>[7](#ref-7)</sup>
 
-## Investigations Underway
+## MIT and Bard
 
-Student groups have called for full transparency about which faculty members maintained relationships with Epstein and which administrators had knowledge of those relationships.<sup>[1](#ref-1)</sup>
-
-Harvard conducted an internal review in 2020 that acknowledged Epstein's campus visits but did not discipline any faculty.<sup>[1](#ref-1)</sup> MIT's investigation led to policy changes but no faculty terminations beyond Ito's resignation. Columbia's response has focused primarily on the dental school admissions matter, according to advocates who have called for a broader review of the survivor testimony.<sup>[3](#ref-3)</sup>
-
-## "Social Cover"
-
-In a 2014 email to Ghislaine Maxwell, Epstein wrote that his university connections provided "social cover," according to the New York Times.<sup>[2](#ref-2)</sup>
-
-Ruth Simmons, former president of Brown University, served on Epstein's foundation board in 2000 but resigned before his first arrest in 2006.
-
-## Financial Relationships
-
-According to the documents, Epstein funded research programs, provided donations to faculty positions, and used those connections to maintain access to academic institutions.<sup>[1](#ref-1)</sup> At Harvard, his $9.1 million funded the Program for Evolutionary Dynamics. At MIT, $850,000 in donations went to the Media Lab. At Columbia, documents show he used admissions contacts and tuition payments in connection with survivors, according to the Raskin inquiry.<sup>[3](#ref-3)</sup>
-
-Universities that accepted his money now face questions about why faculty and administrators continued working with Epstein after his criminal history became public in 2008.<sup>[1](#ref-1)</sup>
-
-The academic scrutiny adds to [the broader Epstein files release](/news/court-releases-new-batch-of-documents), which has also led to [departures on Wall Street](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files) and prompted [a trafficking lawsuit against a financial institution](/news/2026-02-13-court-allows-bofa-epstein-trafficking-lawsuit-to-proceed).
-
-Student groups and advocacy organizations are calling on universities to provide full accountings of their financial and institutional relationships with Epstein, including a complete list of donations received, campus visits logged, and faculty who maintained contact after his conviction.<sup>[1](#ref-1)</sup>
+**Joi Ito** resigned as director of the MIT Media Lab in 2019 after his financial ties to Epstein became public.<sup>[8](#ref-8)</sup> He has said that he never saw evidence of Epstein's crimes.
 
 ## References
 
 1. <span id="ref-1"></span>[The Hill: Epstein Files Ohio State Harvard Bard Yale](https://thehill.com/homenews/education/5736016-epstein-files-ohio-state-harvard-bard-yale/)
-2. <span id="ref-2"></span>[New York Times: Epstein University Connections](https://www.nytimes.com/epstein-university-connections)
-3. <span id="ref-3"></span>[Rep. Jamie Raskin Congressional Inquiry into Columbia University and Epstein](https://raskin.house.gov/press-releases/epstein-columbia-inquiry)
+2. <span id="ref-2"></span>[Columbia's Epstein Statement Admits Dental School Corruption — Bwog](https://bwog.com/2026/02/columbias-epstein-statement-admits-dental-school-corruption-and-donates-funds-but-ignores-survivor-testimony-and-broader-network/)
+3. <span id="ref-3"></span>[Higher-Ups at Columbia's College of Dental Medicine Manipulated Admissions for Epstein's Girlfriend — Sundial](https://www.sundial-cu.org/p/sundial-exclusive-higher-ups-at-columbias)
+4. <span id="ref-4"></span>[Epstein Survivors Reveal to Judiciary Democrats that Epstein Used Relationships with NYU, Columbia — House Judiciary Committee Democrats](https://democrats-judiciary.house.gov/media-center/press-releases/epstein-survivors-reveal-to-judiciary-democrats-that-epstein-used-relationships-with-new-york-university-columbia-university-to-lure-and-silence-victims-by-promising-them-admission-tuition)
+5. <span id="ref-5"></span>[Jeffrey Epstein's Harvard ties detailed in official report — Harvard Magazine](https://www.harvardmagazine.com/2020/06/jhj-epstein-extensive-reach)
+6. <span id="ref-6"></span>[Professors in Epstein Files Begin to Face Consequences — Inside Higher Ed](https://www.insidehighered.com/news/faculty/2026/02/11/professors-epstein-files-begin-face-consequences)
+7. <span id="ref-7"></span>[Larry Summers will resign from teaching at Harvard during review of Epstein ties — PBS News](https://www.pbs.org/newshour/nation/larry-summers-will-resign-from-teaching-at-harvard-during-review-of-epstein-ties-university-says)
+8. <span id="ref-8"></span>[Powerful Dubai tycoon replaced after DOJ reveals sexually explicit emails with Epstein — CNN](https://www.cnn.com/2026/02/13/business/epstein-files-bin-sulayem-friendship-intl)

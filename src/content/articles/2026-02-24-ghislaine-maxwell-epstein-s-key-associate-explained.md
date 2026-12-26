@@ -5,21 +5,20 @@ source: "Outlook India"
 sourceUrl: "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZkdVdFZhWEFMSkN0c0RablFsTXZVMHR3TjhUQ0dsSFdKYXhnVmExeWdrbTRnMHExVTZndWhTR1VlRkd2TXJhN3pwQXpyS3pyb2NLRHROTmhVQXRYa3RSTjYyUkRrZzZPOXRyNjJtSE1jckRGcnZlNWoxVjNwcFUtN1pyOUdpTEVjWU16M0t1NTEzNkJKUnVubXA1UXVZMnhkNEQxakYzckRVMzdoSW9j0gG8AUFVX3lxTE9Jcm1zbkQ2ZDhKMjZqSmJPT09VejFNSEVtcDBqeVlNQjhrUWZOejVmd2JqM0MyNV9HaEYtOEdfUGszNllPRWcxcTBjbGtLTTA3azRSRENTZkczSEpIb043UEJBNTRra3ZxVU02ajFoSDVWUGFJX3RPXzd4NG1FdFdoU0VicGc5S3hzOTZqQ0lDWW52UTBmRGhzdEZNU0xlMi1ZREVMNkVkR0hUbEF5S3ZWdFFzc0RnTWRFVTRM?oc=5"
 image: "/images/people/jeffrey-epstein.jpg"
 imageCaption: "Jeffrey Epstein"
-summary: "Ghislaine Maxwell remains a central figure in the ongoing Epstein case, currently serving a 20-year federal prison sentence for her role in recruiting and"
+summary: "Ghislaine Maxwell is serving a 20-year federal prison sentence for her role in recruiting and grooming underage girls for sexual abuse by financier Jeffrey Epstein."
 people:
   - ghislaine-maxwell
   - jeffrey-epstein
-  - michael-jackson
 relatedArticles:
   - 2026-02-15-ghislaine-maxwell-offers-to-reveal-truth-in-exchange-for-clemency
   - 2026-02-21-ghislaine-maxwell-fights-release-of-90-000-epstein-files
 tags:
   - associates
 keyTakeaways:
-  - "Ghislaine Maxwell is serving a 20-year federal sentence for sex trafficking minors, with release expected in July 2037."
-  - "Maxwell was convicted in December 2021 on five counts related to recruiting and grooming underage girls for Jeffrey Epstein."
-  - "She was arrested in July 2020 in New Hampshire, one year after Epstein's death in a Manhattan jail cell."
-  - "Maxwell is the daughter of British media mogul Robert Maxwell, who died in 1991 near the Canary Islands."
+  - "Ghislaine Maxwell is serving a 20-year federal sentence for sex trafficking a minor and other crimes."
+  - "A jury convicted her in December 2021 on five of six counts."
+  - "She was moved in 2025 from a Florida prison to a minimum-security prison camp in Texas."
+  - "The Supreme Court rejected her appeal in October 2025."
 status: published
 aiGenerated: true
 articleType: news
@@ -28,7 +27,7 @@ confidence: 0.95
 
 **Ghislaine Maxwell** is serving a 20-year federal prison sentence for her role in recruiting and grooming underage girls for sexual abuse by financier **Jeffrey Epstein**.<sup>[1](#ref-1)</sup>
 
-Maxwell, now 63, was convicted in December 2021 on five counts related to sex trafficking minors.<sup>[1](#ref-1)</sup> She is serving her sentence at a low-security federal prison in Tallahassee, Florida, with an expected release date in July 2037.<sup>[1](#ref-1)</sup>
+A jury convicted Maxwell in December 2021 on five of six counts, including sex trafficking of a minor. In 2025 she was moved from a low-security prison in Florida to a minimum-security prison camp in Texas.<sup>[2](#ref-2)</sup>
 
 ## Background and Relationship with Epstein
 
@@ -48,14 +47,15 @@ The trial record showed Maxwell's role extended beyond recruitment. According to
 
 ## Current Status and Related Developments
 
-Maxwell continues to serve her sentence at the Federal Correctional Institution in Tallahassee.<sup>[1](#ref-1)</sup> [She has offered to reveal information about Epstein's network in exchange for clemency](/news/2026-02-15-ghislaine-maxwell-offers-to-reveal-truth-in-exchange-for-clemency), though no such agreement has been reached.<sup>[1](#ref-1)</sup>
+The Supreme Court rejected her appeal in October 2025.<sup>[2](#ref-2)</sup> [She has offered to reveal information about Epstein's network in exchange for clemency](/news/2026-02-15-ghislaine-maxwell-offers-to-reveal-truth-in-exchange-for-clemency), though no such agreement has been reached.<sup>[1](#ref-1)</sup>
 
-[Maxwell is also fighting the release of 90,000 additional Epstein-related documents](/news/2026-02-21-ghislaine-maxwell-fights-release-of-90-000-epstein-files) that remain under court seal.<sup>[1](#ref-1)</sup>
+[Maxwell is also fighting the release of 90,000 pages of Epstein-related documents](/news/2026-02-21-ghislaine-maxwell-fights-release-of-90-000-epstein-files).
 
 Her conviction is the only successful prosecution of a primary accomplice in Epstein's abuse operation. Epstein died before facing trial on federal sex trafficking charges.<sup>[1](#ref-1)</sup>
 
-The five counts on which Maxwell was convicted included conspiracy to entice minors to travel to engage in illegal sex acts, conspiracy to transport minors with intent to engage in criminal sexual activity, and three counts related to transporting minors for illegal sexual activity.<sup>[1](#ref-1)</sup>
+The five counts were sex trafficking of a minor, transporting a minor with intent to engage in criminal sexual activity, and three related conspiracy counts.
 
 ## References
 
 1. <span id="ref-1"></span>[Outlook India — "Ghislaine Maxwell: The Woman At The Centre Of The Epstein Files Saga"](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZkdVdFZhWEFMSkN0c0RablFsTXZVMHR3TjhUQ0dsSFdKYXhnVmExeWdrbTRnMHExVTZndWhTR1VlRkd2TXJhN3pwQXpyS3pyb2NLRHROTmhVQXRYa3RSTjYyUkRrZzZPOXRyNjJtSE1jckRGcnZlNWoxVjNwcFUtN1pyOUdpTEVjWU16M0t1NTEzNkJKUnVubXA1UXVZMnhkNEQxakYzckRVMzdoSW9j0gG8AUFVX3lxTE9Jcm1zbkQ2ZDhKMjZqSmJPT09VejFNSEVtcDBqeVlNQjhrUWZOejVmd2JqM0MyNV9HaEYtOEdfUGszNllPRWcxcTBjbGtLTTA3azRSRENTZkdzSEpIb043UEJBNTRra3ZxVU02ajFoSDVWUGFJX3RPXzd4NG1FdFdoU0VicGc5S3hzOTZqQ0lDWW52UTBmRGhzdEZNU0xlMi1ZREVMNkVkR0hUbEF5S3ZWdFFzc0RnTWRFVTRL)
+2. <span id="ref-2"></span>[LiveNOW from FOX — "Ghislaine Maxwell's appeal rejected by Supreme Court"](https://www.livenowfox.com/news/ghislaine-maxwells-appeal-rejected-supreme-court)

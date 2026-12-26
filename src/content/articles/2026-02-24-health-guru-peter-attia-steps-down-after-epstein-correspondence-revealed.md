@@ -6,7 +6,7 @@ sourceUrl: "https://www.independent.co.uk/news/world/americas/peter-attia-cbs-ba
 image: "/images/people/peter-attia.jpg"
 imageCaption: "Dr. Peter Attia"
 imageCredit: "Wikimedia Commons"
-summary: "Peter Attia, a physician and health podcaster, has stepped down from his role at CBS News after correspondence between him and Jeffrey Epstein became public,"
+summary: "Peter Attia, a physician and health podcaster, has resigned from CBS News after emails between him and Jeffrey Epstein became public, The Independent reported."
 people:
   - peter-attia
   - jeffrey-epstein
@@ -17,41 +17,24 @@ tags:
   - associates
   - breaking
 keyTakeaways:
-  - "Peter Attia resigned from CBS News after emails with Jeffrey Epstein became public, The Independent reported."
-  - "Attia apologized and said he was \"ashamed\" but denied involvement in any criminal activity."
-  - "Journalist Bari Weiss brought Attia to CBS News; she founded The Free Press after leaving The New York Times in 2020."
-  - "The specific content and timing of Attia's correspondence with Epstein were not disclosed in available reports."
+  - "Peter Attia resigned from CBS News after his emails with Jeffrey Epstein became public."
+  - "Attia apologized and said he was not involved in any criminal activity."
+  - "His spokesperson said the contributor role 'had not yet meaningfully begun.'"
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-**Peter Attia**, a physician and health podcaster, has stepped down from his role at **CBS News** after correspondence between him and **Jeffrey Epstein** became public, according to The Independent.<sup>[1](#ref-1)</sup>
+Peter Attia, a physician and health podcaster, has resigned from CBS News after emails between him and Jeffrey Epstein became public, The Independent reported.<sup>[1](#ref-1)</sup>
 
-Attia apologized for the correspondence and said he was "ashamed" of his behavior, but made clear he was not involved in any criminal activity, The Independent reported.<sup>[1](#ref-1)</sup> The nature and content of the emails were not specified in available reports.<sup>[1](#ref-1)</sup>
+Attia apologized and said he was "ashamed" of his behavior, but made clear he was not involved in any criminal activity.<sup>[1](#ref-1)</sup>
 
-The physician had been brought to CBS by **Bari Weiss**, a journalist and former New York Times opinion editor who founded The Free Press media outlet, according to The Independent.<sup>[1](#ref-1)</sup>
+CBS News announced him as a contributor in January 2026 under editor-in-chief Bari Weiss.<sup>[1](#ref-1)</sup> The emails were released days later by the Justice Department.<sup>[1](#ref-1)</sup> His spokesperson said the role "had not yet meaningfully begun" and that he stepped back so that he would not be a distraction.<sup>[1](#ref-1)</sup>
 
-## Attia's Medical Career and Media Presence
+## Background
 
-Attia is a physician who focuses on longevity medicine and hosts a podcast centered on health optimization and lifespan extension. He trained at Johns Hopkins Hospital and Stanford University Medical Center before moving into private practice and media work. His podcast has featured interviews with researchers, physicians, and scientists discussing topics ranging from cardiovascular health to metabolic disease.
-
-The exact nature of Attia's role at CBS News and when he joined the network were not detailed in The Independent's report.<sup>[1](#ref-1)</sup> CBS News produces health-related segments across its news programming, including on "CBS Mornings" and evening news broadcasts.
-
-## Weiss's Career and Media Ventures
-
-Weiss left The New York Times in 2020 after serving as an opinion editor and writer. She cited concerns about the publication's internal culture in her departure. Following her exit, she launched The Free Press as an independent media venture that publishes newsletters, investigative reporting, and commentary.<sup>[1](#ref-1)</sup>
-
-Her role in facilitating Attia's position at CBS was noted in The Independent's reporting, though no statement from Weiss regarding Attia's departure was included in available reports.<sup>[1](#ref-1)</sup>
-
-## Timing and Disclosure
-
-The timing of when Attia's emails with Epstein were sent remains unclear from available reporting.<sup>[1](#ref-1)</sup> The disclosure comes as [multiple prominent figures have resigned](https://www.epsteintransparencyact.com/news/2026-02-23-doj-epstein-files-release-sparks-global-resignations-new-probes) after their names appeared in documents related to Epstein that have been made public in recent weeks.
-
-Epstein was convicted in 2008 on state charges of soliciting a minor. He died in federal custody in August 2019 while awaiting trial on federal sex trafficking charges. His associate **Ghislaine Maxwell** was convicted in December 2021 of sex trafficking and conspiracy charges and is serving a 20-year federal prison sentence.
-
-The Justice Department released documents in February 2025 following passage of the Epstein Transparency Act, though the release has faced criticism from members of Congress who argue significant portions remain redacted or withheld.
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence. [Several prominent people have resigned](/news/2026-02-23-doj-epstein-files-release-sparks-global-resignations-new-probes) after their names appeared in the files. Being named in the files is not evidence of wrongdoing.
 
 ## References
 

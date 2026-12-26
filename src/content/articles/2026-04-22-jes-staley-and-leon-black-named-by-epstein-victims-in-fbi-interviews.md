@@ -55,7 +55,7 @@ JPMorgan sued Staley in 2023, alleging he concealed the extent of his relationsh
 CNN's review reported allegations against Black from victims interviewed by the FBI. As with the Staley accounts, these are uncorroborated allegations recorded in interview memos; Black denies them and has not been charged:<sup>[1](#ref-1)</sup>
 
 - One woman told the FBI that Black **became "sexual" during a massage** that Epstein arranged, and that she **fled the room** during the encounter.
-- According to reporting on the files, a separate allegation describes a woman who said Black **assaulted her in an earlier incident**.
+- Separately, a woman told the FBI in 2020 that Black had **raped her** about six years earlier.
 
 Black's attorney, Susan Estrich, has said: "There is absolutely no truth to any of the allegations against Mr. Black." Black has not been charged with any crime in the Epstein case.
 
@@ -69,10 +69,9 @@ Wyden's office has said its review raises questions about payments to women that
 
 CNN emphasized that the FBI memos it reviewed:<sup>[1](#ref-1)</sup>
 
-- Generally **redacted the names** of the accused men
+- Redacted the **victims' names**
 - Did **not include corroborating investigative work**
 - Did **not document** how federal agents followed up on the allegations
-- Did **not record** any interviews with the named men
 
 In other words, the memos capture what victims told the FBI, not findings about whether those accounts are true.
 
@@ -90,6 +89,6 @@ The allegations recorded in the FBI memos are not criminal charges. Neither Stal
 
 2. <span id="ref-2"></span>[CNN Video — "Epstein victims say they were trafficked to other men, raising doubts about investigations"](https://www.cnn.com/2026/04/21/us/video/epstein-victims-say-they-were-trafficked-to-other-men-raising-doubts-about-investigations-invs)
 
-3. <span id="ref-3"></span>[Senate Finance Committee — "Continuing Epstein Investigation: Wyden Questions Leon Black Over New Revelations"](https://www.finance.senate.gov/continuing-epstein-investigation-wyden-questions-leon-black-over-new-revelations-in-epstein-files-appearance-of-hush-money-payments-and-surveillance-of-women)
+3. <span id="ref-3"></span>[Senate Finance Committee — "Continuing Epstein Investigation: Wyden Questions Leon Black Over New Revelations"](https://www.finance.senate.gov/ranking-members-news/continuing-epstein-investigation-wyden-questions-leon-black-over-new-revelations-in-epstein-files-appearance-of-hush-money-payments-and-surveillance-of-women/)
 
-4. <span id="ref-4"></span>[Reuters/JURIST — "US Justice Department inspector announces audit of Epstein files"](https://www.jurist.org/news/2026/04/us-justice-department-inspector-announces-audit-of-epstein-files/)
+4. <span id="ref-4"></span>[JURIST — "US Justice Department inspector announces audit of Epstein files"](https://www.jurist.org/news/2026/04/us-justice-department-inspector-announces-audit-of-epstein-files/)

@@ -1,18 +1,15 @@
 ---
-title: "Trump DOJ Released Only 2% of Epstein Files, Study Shows"
+title: "Channel 4 News: Released Epstein Files Are About 2% of the Data"
 publishedAt: "2026-02-16T15:59:06.000Z"
 source: "The Independent (US)"
 sourceUrl: "https://www.independent.co.uk/news/world/americas/us-politics/epstein-files-released-trump-percent-b2921206.html"
 image: "/images/people/donald-trump.jpg"
 imageCaption: "Donald Trump"
-summary: "An independent analysis found the Trump DOJ released only about 2% of Epstein files in its possession, contradicting AG Bondi's claim of releasing 'all' documents."
+summary: "Channel 4 News estimated that the released Epstein files make up about 2% of the data that investigators discussed in 2025. The Justice Department says it has released everything the law requires."
 people:
   - donald-trump
   - pam-bondi
   - jeffrey-epstein
-  - marjorie-taylor-greene
-  - nancy-mace
-  - ro-khanna
   - thomas-massie
 relatedArticles:
   - 2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts
@@ -30,43 +27,24 @@ articleType: feature
 confidence: 0.95
 ---
 
-**Attorney General Pam Bondi** stated over the weekend that the Department of Justice has released "all" files related to Jeffrey Epstein, naming over 300 individuals in a letter to Congress. An independent analysis challenges that characterization. According to research highlighted by The Independent, the DOJ has made public only approximately 2% of the Epstein-related material in its possession.<sup>[1](#ref-1)</sup>
+The Epstein files released by the Justice Department make up about 2% of the data that investigators have discussed, according to a report by the British broadcaster Channel 4 News.<sup>[1](#ref-1)</sup>
 
-The discrepancy centers on what constitutes a complete release. Bondi's office sent Congress a list that included deceased celebrities such as **Elvis Presley** and **Marilyn Monroe**, both of whom died decades before Epstein's documented activities.<sup>[4](#ref-4)</sup> The letter has drawn criticism from lawmakers who accuse the DOJ of padding the list with figures unrelated to alleged criminal activity.
+## How the Figure Was Calculated
 
-**Rep. Thomas Massie** stated to The American Conservative that the DOJ continues withholding documents despite the federal Epstein Transparency Act, which mandates disclosure. Massie [previously declared "I am not suicidal"](/news/2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts) as pressure mounted over the files, and has [said he lost confidence in AG Bondi](/news/2026-02-15-massie-loses-confidence-in-ag-bondi-over-epstein-files-clash) following recent hearings.<sup>[2](#ref-2)</sup>
+Channel 4 News saw internal emails about data taken from Epstein's properties. In 2025, officials wrote that they were "looking at approximately 14.6 terabytes of archived data." The released files total a little more than 300 gigabytes, which is about 2% of that amount.<sup>[1](#ref-1)</sup>
 
-## The 2% Figure
+The figure compares the size of the data. It does not show how many relevant documents are missing. Large files such as videos and duplicate copies can take up much of a data archive.
 
-The analysis cited by The Independent examined the volume of material released against FBI statements about total holdings.<sup>[1](#ref-1)</sup> The Bureau has acknowledged possession of thousands of files related to Epstein's network, including [thousands of documents about a Detroit millionaire's island operation](/news/2026-02-14-fbi-holds-thousands-of-files-on-detroit-millionaire-s-secret-island-operation).<sup>[3](#ref-3)</sup>
+## The Department's Position
 
-The DOJ's weekend letter to Congress provided names but offered limited context about the nature or significance of each individual's appearance in Epstein-related documents. Members of Congress accused Bondi of padding the list by including deceased celebrities who could not have had contact with Epstein during his lifetime.<sup>[4](#ref-4)</sup>
+In a letter to Congress on February 14, 2026, Attorney General Pam Bondi and Deputy Attorney General Todd Blanche said the department had released all the records the law requires.<sup>[2](#ref-2)</sup> The department says it published about 3.5 million pages. It said that it collected more than 6 million pages that might be relevant, and that it left out duplicates, unrelated material and privileged records.<sup>[3](#ref-3)</sup>
 
-**Rep. Nancy Mace** accused the DOJ of withholding names in the Epstein files release. Multiple lawmakers from both parties have pressed Bondi to explain the redactions that remain in released documents.
+Some lawmakers dispute that the release is complete. Rep. Thomas Massie has asked for internal memos on past decisions about whether to charge Epstein and his associates.<sup>[2](#ref-2)</sup>
 
-## Congressional Response
-
-The American Conservative reported that Massie continues to challenge the DOJ's disclosure compliance. The Kentucky congressman has criticized the Trump DOJ over Epstein file redactions, arguing that the federal transparency law requires unredacted release of non-classified material.<sup>[2](#ref-2)</sup>
-
-During a recent hearing, Massie stated that Bondi avoided eye contact with Epstein survivors who attended the proceedings. The survivors have called for complete disclosure of files that could identify co-conspirators.
-
-**Rep. Marjorie Taylor Greene** called Trump's Epstein file handling a "political miscalculation." Conservative commentators have also expressed frustration after Bondi's recent congressional testimony, with several calling the DOJ's responses inadequate.<sup>[1](#ref-1)</sup>
-
-**Rep. Ro Khanna** wrote that Epstein's network "knew enough to know better" about the financier's activities. Bipartisan pressure continues to mount for the DOJ to explain why the vast majority of files remain undisclosed despite the transparency act's mandate.
-
-## Bondi's Defense
-
-In response to the criticism, Bondi has defended the release as complete. She listed 300 names in the DOJ's letter to Congress, including the deceased celebrities that drew lawmaker complaints.<sup>[4](#ref-4)</sup>
-
-The Attorney General stated the DOJ released "all" Epstein files with full names listed. Her office has maintained that remaining redactions protect ongoing investigations, grand jury materials, and victim privacy.
-
-During her testimony, Bondi discussed stock market performance when questioned about the files, according to criticism reported by The Independent.<sup>[1](#ref-1)</sup>
-
-Massie continues to press the DOJ on the 98% of files that, according to the analysis, remain undisclosed. The transparency act mandates review and release of all non-classified materials. No timeline has been provided for additional document production.
+The letter also [listed about 300 prominent names](/news/2026-02-15-ag-bondi-lists-300-names-in-epstein-files-release). Being on the list is not evidence of wrongdoing.
 
 ## References
 
-1. <span id="ref-1"></span>[Trump DOJ released only 2% of Epstein files, study shows](https://www.independent.co.uk/news/world/americas/us-politics/epstein-files-released-trump-percent-b2921206.html) - The Independent
-2. <span id="ref-2"></span>[Massie loses confidence in AG Bondi over Epstein files clash](/news/2026-02-15-massie-loses-confidence-in-ag-bondi-over-epstein-files-clash)
-3. <span id="ref-3"></span>[FBI holds thousands of files on Detroit millionaire's secret island operation](/news/2026-02-14-fbi-holds-thousands-of-files-on-detroit-millionaire-s-secret-island-operation)
-4. <span id="ref-4"></span>[Bondi named dead celebrities in Epstein email list](/news/2026-02-15-bondi-named-dead-celebrities-in-epstein-email-list)
+1. <span id="ref-1"></span>[Trump’s DOJ released only 2% of Epstein files despite flagging Elvis Presley and Marilyn Monroe, study claims — The Independent](https://www.independent.co.uk/news/world/americas/us-politics/epstein-files-released-trump-percent-b2921206.html)
+2. <span id="ref-2"></span>[Bondi says all Epstein files released as lawmakers dispute claim — BBC News](https://www.bbc.com/news/articles/cz7genjx9njo)
+3. <span id="ref-3"></span>[Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act — U.S. Department of Justice](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

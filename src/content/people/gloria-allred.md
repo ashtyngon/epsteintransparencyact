@@ -12,8 +12,6 @@ notableConnections:
   - virginia-giuffre
 firstMentionedDate: 2026-01-30
 sources:
-  - title: "Gloria Allred Opposes Subpoenaing Epstein Survivors for Congressional Hearings — NBC News"
-    url: "https://www.nbcnews.com/news/us-news/gloria-allred-epstein-survivors-subpoena-hearings"
   - title: "Gloria Allred | Discrimination Attorney | Feminist Lawyer"
     url: "https://www.gloriaallred.com/"
   - title: "Jeffrey Epstein accuser Alicia Arden says files release is 'easy bi-partisan issue' — NBC Los Angeles"

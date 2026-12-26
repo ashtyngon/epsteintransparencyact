@@ -11,7 +11,7 @@ people:
   - jeffrey-epstein
   - keir-starmer
 relatedArticles:
-  - 2026-02-23-peter-mandelson-faces-misconduct-charge-in-epstein-investigation
+  - 2026-02-23-peter-mandelson-arrested-on-suspicion-of-misconduct
 tags:
   - political
   - investigation
@@ -45,9 +45,9 @@ Liberal Democrat leader **Sir Ed Davey** described Starmer's appointment of Mand
 
 The ambassador appointment had already proven to be one of the most damaging episodes of Starmer's premiership. Starmer fired Mandelson from the ambassador role on September 11, 2025, after the publication of emails detailing Mandelson's friendship with convicted sex offender **Jeffrey Epstein** — including a message in which Mandelson suggested Epstein's 2008 conviction was wrongful and should be challenged.<sup>[5](#ref-5)</sup> The renewed scrutiny followed the release by the Democrats on the US House Oversight Committee of an Epstein birthday album in which Mandelson had called Epstein his "best pal."<sup>[5](#ref-5)</sup>
 
-The fallout from the appointment also claimed senior figures in Starmer's inner circle. **Morgan McSweeney**, Starmer's chief of staff, and **Tim Allan**, his communications director, both resigned on February 9, 2026, over the handling of the Mandelson situation.<sup>[6](#ref-6)</sup>
+The fallout from the appointment also claimed senior figures in Starmer's inner circle. **Morgan McSweeney**, Starmer's chief of staff, and **Tim Allan**, his communications director, resigned on February 8 and 9, 2026. McSweeney said the decision to appoint Mandelson was wrong.<sup>[6](#ref-6)</sup>
 
-In February 2026, the crisis deepened further when Mandelson was [arrested by UK police](/news/2026-02-23-peter-mandelson-faces-misconduct-charge-in-epstein-investigation) over accusations connected to the Epstein case.<sup>[4](#ref-4)</sup> That arrest marked a significant escalation, transforming the matter from a political embarrassment into an active criminal investigation.
+In February 2026, the crisis deepened further when Mandelson was [arrested by the Metropolitan Police](/news/2026-02-23-peter-mandelson-arrested-on-suspicion-of-misconduct) on suspicion of misconduct in public office.<sup>[4](#ref-4)</sup> He was released while the investigation continues. He has not been charged and has denied wrongdoing.
 
 ## Political Fallout Intensifies
 

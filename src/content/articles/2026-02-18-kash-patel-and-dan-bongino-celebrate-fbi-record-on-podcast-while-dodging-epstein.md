@@ -6,50 +6,41 @@ sourceUrl: "https://www.independent.co.uk/news/world/americas/us-politics/kash-p
 image: "/images/people/kash-patel.jpg"
 imageCaption: "Kash Patel"
 imageCredit: "Wikimedia Commons"
-summary: "FBI Director Kash Patel appeared on Dan Bongino's podcast on February 18, 2026, in a reunion between the current director and his former deputy, but the two did"
+summary: "FBI Director Kash Patel went on former deputy director Dan Bongino's podcast. The Independent reported that they appeared to avoid discussing Jeffrey Epstein."
 people:
   - jeffrey-epstein
-  - nancy-mace
   - ghislaine-maxwell
   - kash-patel
 relatedArticles:
-  - fbi-begins-epstein-records-review
   - epstein-transparency-act-signed-into-law
 tags:
   - political
 keyTakeaways:
-  - "FBI Director Kash Patel appeared on Dan Bongino's podcast on February 18, 2026, celebrating the bureau's record."
-  - "Bongino, who previously served as Patel's deputy, reunited with the current director for the podcast episode."
-  - "Neither Patel nor Bongino addressed the FBI's ongoing Epstein-related records review during the appearance."
-  - "The FBI began reviewing Epstein records in late January 2026 under the Epstein Transparency Act."
+  - "Kash Patel appeared on Dan Bongino's podcast for the first time since Bongino left the FBI in December 2025."
+  - "Bongino was the FBI's deputy director for nine months."
+  - "The Independent reported that the two appeared to avoid discussing Jeffrey Epstein."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.75
 ---
 
-FBI Director Kash Patel appeared on Dan Bongino's podcast on February 18, 2026, in a public reunion with his former deputy, but the pair did not address the bureau's ongoing review of Epstein-related records.<sup>[1](#ref-1)</sup>
 
-The podcast episode featured Patel and Bongino celebrating the FBI's record, according to The Independent.<sup>[1](#ref-1)</sup> Bongino previously served as Patel's deputy before Patel's appointment as FBI director.<sup>[1](#ref-1)</sup>
+FBI Director Kash Patel appeared on the podcast of his former deputy director, Dan Bongino, for the first time since Bongino left the bureau in December 2025. The Independent reported that the two spent about 20 minutes praising their work at the FBI and appeared to avoid discussing Jeffrey Epstein.<sup>[1](#ref-1)</sup>
 
-The two avoided discussion of Epstein-related scrutiny facing the bureau, despite the FBI's active review process under federal transparency requirements.<sup>[1](#ref-1)</sup>
+Bongino was the FBI's second-highest official for nine months before he returned to podcasting.<sup>[1](#ref-1)</sup>
 
-## FBI Review Under Transparency Law
+The two pointed to a fall in homicides and the capture of six of the FBI's most wanted fugitives. "I think you and I did a pretty good job," Bongino said.<sup>[1](#ref-1)</sup>
 
-[The FBI announced in late January 2026 that it had begun reviewing Epstein-related records](/news/fbi-begins-epstein-records-review) following the enactment of the Epstein Transparency Act. [The law was signed in January 2026](/news/epstein-transparency-act-signed-into-law) after unanimous passage in both chambers of Congress.
+On his first show after leaving the bureau, Bongino said the FBI did not have a smoking gun in the Epstein files, but that "this administration got you the information."<sup>[1](#ref-1)</sup>
 
-The legislation requires federal agencies to conduct systematic reviews of files related to Jeffrey Epstein's trafficking network, his associates, and any government interactions with him. Multiple agencies, including the CIA, remain under congressional pressure to release their Epstein-related materials.
+## The Epstein Files
 
-Rep. Nancy Mace has called on the CIA to disclose its Epstein documents. The FBI's role in the Epstein case has drawn scrutiny over what the bureau knew about his activities during his 2008 Florida plea deal and in the years before his 2019 arrest.
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[2](#ref-2)</sup>
 
-## Epstein Case Background
-
-Epstein died in federal custody in August 2019 while awaiting trial on sex trafficking charges. His associate, Ghislaine Maxwell, was convicted in December 2021 on charges related to recruiting and grooming underage girls for abuse.
-
-Court documents unsealed in recent years have revealed extensive details about Epstein's network of associates and his international travel patterns. The FBI has faced questions about its investigation timeline and what information it possessed about Epstein's activities before his final arrest.
-
-The transparency law mandates that federal agencies review decades of files, including investigative records, correspondence, and any documentation of official contacts with Epstein or his associates. The FBI's review process is ongoing as the bureau works to comply with the disclosure requirements established by Congress.
+Epstein died in a federal jail in Manhattan on August 10, 2019, while awaiting trial on sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[The Independent (US) — "Kash Patel and Dan Bongino celebrate FBI record on podcast while dodging Epstein controversy"](https://www.independent.co.uk/news/world/americas/us-politics/kash-patel-dan-bongino-interview-trump-podcast-b2923093.html)
+2. <span id="ref-2"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

@@ -1,16 +1,15 @@
 ---
-title: "Guardian Columnist: Prince Andrew Arrest Shows Double Standard"
+title: "Guardian Columnist: Former Prince Andrew's Arrest Shows Double Standard"
 publishedAt: "2026-02-22T18:31:08.000Z"
 source: "The Guardian (US)"
 sourceUrl: "https://www.theguardian.com/commentisfree/2026/feb/22/andrew-mountbatten-windsor-epstein-us-men"
 image: "/images/people/prince-andrew.jpg"
 imageCaption: "Prince Andrew"
-summary: "A British government official stated \"nobody is above the law\" following the arrest of Andrew Mountbatten-Windsor on suspicion of misconduct in public office"
+summary: "Guardian columnist Arwa Mahdawi wrote that the arrest of Andrew Mountbatten-Windsor shows more accountability over Jeffrey Epstein in Britain than in the United States."
 people:
   - prince-andrew
   - jeffrey-epstein
   - virginia-giuffre
-  - ghislaine-maxwell
   - gordon-brown
 relatedArticles:
   - 2026-02-22-police-widen-prince-andrew-investigation-after-epstein-files-arrest
@@ -21,40 +20,36 @@ tags:
   - prince-andrew
   - arrest
 keyTakeaways:
-  - "Guardian columnist Arwa Mahdawi wrote that Andrew Mountbatten-Windsor's Thursday arrest shows UK accountability contrasts with US approach to Epstein associates."
-  - "British officials stated \"nobody is above the law\" after Andrew was arrested on suspicion of misconduct in public office on his 66th birthday."
-  - "Mahdawi observed that accountability remains rare, making Andrew's arrest on Epstein-related matters a notable exception."
+  - "Guardian columnist Arwa Mahdawi contrasted the arrest of Andrew Mountbatten-Windsor with the lack of action against powerful Americans who knew Epstein."
+  - "The head of the Crown Prosecution Service said 'nobody is above the law.' Mahdawi wrote that this is not entirely true."
+  - "Mountbatten-Windsor was arrested on suspicion of misconduct in public office and released. He has not been charged and denies wrongdoing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 1
 ---
 
-Guardian columnist Arwa Mahdawi wrote that the arrest of Andrew Mountbatten-Windsor on Thursday demonstrates a contrast between how the United Kingdom and United States hold powerful figures accountable in matters related to Jeffrey Epstein.<sup>[1](#ref-1)</sup>
 
-"Prominent Brits are facing a reckoning over Epstein. In the US, not so much," Mahdawi wrote in a column published Saturday.<sup>[1](#ref-1)</sup>
+Guardian columnist Arwa Mahdawi wrote that the arrest of Andrew Mountbatten-Windsor, the former Prince Andrew, shows a contrast between how the United Kingdom and the United States treat powerful men who knew Jeffrey Epstein.<sup>[1](#ref-1)</sup> This was an opinion column.
 
-British officials stated "nobody is above the law" following Andrew's arrest on suspicion of misconduct in public office, according to Mahdawi.<sup>[1](#ref-1)</sup> The arrest occurred on Andrew's 66th birthday.<sup>[1](#ref-1)</sup>
+"Over in the US, there seems to be very little hope that justice will come for any of the powerful men connected to Epstein," Mahdawi wrote.<sup>[1](#ref-1)</sup>
 
-## Arrest Details
+The head of the Crown Prosecution Service said after the arrest that "nobody is above the law." Mahdawi wrote that this is "not entirely true."<sup>[1](#ref-1)</sup> She also wrote that Britain should not be "patting itself on the back too much."<sup>[1](#ref-1)</sup>
 
-Andrew, formerly known as Prince Andrew, was brought in for police questioning on Thursday.<sup>[1](#ref-1)</sup> A photograph captured him leaving the police station after the questioning.<sup>[1](#ref-1)</sup>
+## The Arrest
 
-Mahdawi wrote that "bad things never seem to happen to bad people" and described accountability as "fleetingly rare," making Andrew's arrest significant.<sup>[1](#ref-1)</sup> She described the arrest as happening to Andrew "like a mere commoner" despite his royal status.<sup>[1](#ref-1)</sup>
+Andrew Mountbatten-Windsor, the former Prince Andrew, was arrested on February 19, 2026 by Thames Valley Police in Norfolk on suspicion of misconduct in public office. He was released the same day. He has not been charged and has denied wrongdoing in connection with Epstein.<sup>[2](#ref-2)</sup> Police are looking at allegations that he shared confidential information with Epstein.<sup>[1](#ref-1)</sup> The arrest was on his 66th birthday.<sup>[1](#ref-1)</sup>
 
-Police [widened their investigation](/news/2026-02-22-police-widen-prince-andrew-investigation-after-epstein-files-arrest) into Andrew following document releases under the Epstein Transparency Act, according to reports published earlier this week.<sup>[2](#ref-2)</sup> Former Prime Minister Gordon Brown [called for a probe](/news/2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings) into Andrew's meetings with Epstein at Royal Air Force bases, according to reports from Friday.<sup>[3](#ref-3)</sup>
+[Police widened the investigation after his arrest](/news/2026-02-22-police-widen-prince-andrew-investigation-after-epstein-files-arrest/), CBS News reported. Former Prime Minister Gordon Brown [asked police to look at his use of Royal Air Force bases](/news/2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings/).
 
-## Background on Epstein Connection
+## Background
 
-Virginia Giuffre alleged in court filings that she was trafficked to Andrew by Epstein and Ghislaine Maxwell when she was 17 years old.<sup>[1](#ref-1)</sup> Andrew gave a November 2019 BBC interview discussing his friendship with Epstein.<sup>[1](#ref-1)</sup>
+Virginia Giuffre sued him in New York in 2021 and alleged that he sexually assaulted her when she was 17. He denied it. The two settled in 2022, and he did not admit liability.<sup>[1](#ref-1)</sup>
 
-Andrew settled a civil lawsuit filed by Giuffre in February 2022.<sup>[1](#ref-1)</sup> The settlement included no admission of liability.<sup>[1](#ref-1)</sup>
-
-The Epstein Transparency Act, signed into law in January 2025, mandated the release of government records related to Epstein's case.<sup>[4](#ref-4)</sup>
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[3](#ref-3)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[The Guardian — "Prominent Brits are facing a reckoning over Epstein. In the US, not so much"](https://www.theguardian.com/commentisfree/2026/feb/22/andrew-mountbatten-windsor-epstein-us-men)
-2. <span id="ref-2"></span>[Police Widen Prince Andrew Investigation After Epstein Files Arrest](/news/2026-02-22-police-widen-prince-andrew-investigation-after-epstein-files-arrest)
-3. <span id="ref-3"></span>[Gordon Brown Demands Probe Into Andrew's RAF Base Epstein Meetings](/news/2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings)
-4. <span id="ref-4"></span>[Epstein Transparency Act Signed Into Law](/news/epstein-transparency-act-signed-into-law)
+2. <span id="ref-2"></span>[NBC News — "Epstein files fallout: Tracking the resignations, firings and investigations"](https://www.nbcnews.com/politics/justice-department/epstein-files-fallout-resignations-firings-investigations-rcna259702)
+3. <span id="ref-3"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

@@ -5,7 +5,7 @@ source: "The Guardian (World)"
 sourceUrl: "https://www.theguardian.com/uk-news/2026/feb/23/andrew-mountbatten-windsor-former-protection-officers-urged-share-what-they-saw"
 image: "/images/people/prince-andrew.jpg"
 imageCaption: "Prince Andrew"
-summary: "Detectives investigating Prince Andrew's ties to Jeffrey Epstein are now urging the former royal's police protection officers to come forward with information"
+summary: "Police are asking Andrew Mountbatten-Windsor's former protection officers to share what they saw while guarding him, The Guardian reported."
 people:
   - prince-andrew
   - jeffrey-epstein
@@ -18,41 +18,30 @@ tags:
   - associates
   - breaking
 keyTakeaways:
-  - "Metropolitan Police are asking Prince Andrew's former protection officers to share what they witnessed during years of guarding him."
-  - "The Guardian reports the investigation focuses on Andrew's alleged links to Epstein, including security arrangements at Epstein's New York residence."
-  - "Detectives are investigating claims Andrew shared sensitive information with Epstein while serving as UK trade envoy."
-  - "The appeal to protection officers marks a shift from the investigation's previous focus on trafficking victims' testimony."
+  - "The Metropolitan Police is contacting Andrew Mountbatten-Windsor's former protection officers and asking them to share anything relevant."
+  - "Released documents suggest police officers guarded Jeffrey Epstein's New York home during Andrew's 2010 stay, The Guardian reported."
+  - "Andrew was arrested by Thames Valley Police on February 19, 2026, on suspicion of misconduct in public office. He has not been charged and denies wrongdoing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Detectives investigating Prince Andrew's ties to Jeffrey Epstein are urging the former royal's police protection officers to come forward with information about what they witnessed during their years of duty, according to The Guardian.<sup>[1](#ref-1)</sup>
+Police are asking Andrew Mountbatten-Windsor's former protection officers to share what they saw while guarding him, The Guardian reported.<sup>[1](#ref-1)</sup>
 
-The call for testimony from Andrew's security detail represents what The Guardian described as a shift in the ongoing investigation over the weekend.<sup>[1](#ref-1)</sup> The investigation has primarily focused on testimony from women who were trafficked by Epstein and allegations that Andrew passed sensitive information to the convicted sex offender while serving as the UK's trade envoy.<sup>[1](#ref-1)</sup>
+The Metropolitan Police said it was identifying and contacting former officers who may have worked closely with Andrew, the former prince. They were asked to report anything they saw or heard that may be relevant.<sup>[1](#ref-1)</sup> The force was also assessing claims about the use of airports in and around London.<sup>[1](#ref-1)</sup>
 
-Law enforcement officials want protection officers who guarded Andrew during his tenure as a senior royal to share observations and information gathered while accompanying him on official duties, The Guardian reported.<sup>[1](#ref-1)</sup> The request comes amid what the outlet described as "fresh scrutiny" of Andrew's relationship with Epstein, including claims related to security arrangements at Epstein's New York residence.<sup>[1](#ref-1)</sup>
+Released documents suggest that Metropolitan Police officers guarded Jeffrey Epstein's New York home while Andrew stayed there in 2010, The Guardian reported.<sup>[1](#ref-1)</sup>
 
-## Investigation Encompasses Multiple Allegations
+## The Arrest
 
-The development marks a new phase in the investigation, which had previously concentrated on interviewing victims and examining Andrew's role as UK trade envoy. The Guardian reported that detectives are now asking protection officers to come forward and speak about what they saw and heard while on duty.<sup>[1](#ref-1)</sup>
+Andrew Mountbatten-Windsor, formerly Prince Andrew, was arrested by Thames Valley Police in Norfolk on February 19, 2026, on suspicion of misconduct in public office. He was released and has not been charged. He denies wrongdoing. Thames Valley Police is running that investigation. He is accused of passing confidential information to Epstein while he was a UK trade envoy.<sup>[1](#ref-1)</sup>
 
-The investigation encompasses multiple aspects of Andrew's association with Epstein, including alleged information sharing while Andrew served in his official government capacity as trade envoy, according to The Guardian.<sup>[1](#ref-1)</sup>
+Former civil servants separately told the BBC that Andrew [charged taxpayers for massages](/news/2026-02-23-prince-andrew-charged-taxpayers-for-massages-as-trade-envoy-guardian) as trade envoy.
 
-The request for protection officer testimony follows earlier reporting on Andrew's use of taxpayer funds while serving as trade envoy. [Documents revealed Andrew charged British taxpayers for massage services during official trips](/news/2026-02-23-prince-andrew-charged-taxpayers-for-massages-as-trade-envoy-guardian), The Guardian previously reported, raising questions about his expense claims during the period when he maintained contact with Epstein after the financier's 2008 conviction.
+## Background
 
-Protection officers assigned to senior members of the British royal family maintain close proximity to their subjects during both public and private engagements. The Guardian reported that investigators are seeking information about what these officers witnessed while guarding Andrew.<sup>[1](#ref-1)</sup>
-
-## Background on Epstein Case
-
-Jeffrey Epstein died in federal custody in August 2019 while awaiting trial on sex trafficking charges. His associate Ghislaine Maxwell was convicted in December 2021 on charges of recruiting and grooming underage girls for Epstein to abuse.
-
-Andrew, who now uses the surname Mountbatten-Windsor after being stripped of his royal titles and military affiliations, has faced ongoing scrutiny over his friendship with Epstein. He settled a civil lawsuit brought by Virginia Giuffre in 2022, who alleged she was trafficked to Andrew by Epstein when she was 17. Andrew has consistently denied the allegations.
-
-The current police investigation examining whether Andrew shared sensitive government information during his time as trade envoy represents a separate line of inquiry from the civil settlement. The Guardian's report indicates investigators are seeking information about Andrew's activities across multiple jurisdictions, including security protocols at Epstein's properties.<sup>[1](#ref-1)</sup>
-
-The Guardian reported that the investigation now includes claims about security arrangements at Epstein's New York home, though the outlet did not specify the nature of those claims.<sup>[1](#ref-1)</sup>
+Virginia Giuffre said Epstein trafficked her to Andrew when she was 17. Andrew denied it and settled her lawsuit in 2022 without admitting liability. Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence.
 
 ## References
 

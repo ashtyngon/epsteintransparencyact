@@ -18,8 +18,6 @@ sources:
     url: "https://www.independent.co.uk/news/world/americas/jeffrey-epstein-steve-bannon-norway-donald-trump-larry-summers-b2920430.html"
   - title: "College Presidents, Professors Named in Epstein Files Fallout — The Hill"
     url: "https://thehill.com/homenews/education/5736016-epstein-files-ohio-state-harvard-bard-yale/"
-  - title: "DOJ Files: Epstein Pulled Strings at University of Alabama — WVTM"
-    url: "https://www.wvtm13.com/article/epstein-university-alabama/63491922"
   - title: "Report Regarding Jeffrey Epstein's Connections to Harvard (2020) — Harvard University"
     url: "https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/"
   - title: "How Jeffrey Epstein Used the Glamour of the Nobel Peace Prize to Entice Elites — The Philadelphia Inquirer / Washington Post"

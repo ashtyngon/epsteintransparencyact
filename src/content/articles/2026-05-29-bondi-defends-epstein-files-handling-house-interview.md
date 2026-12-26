@@ -39,7 +39,7 @@ Former Attorney General **Pam Bondi** defended the Trump administration's handli
 
 "The bottom line is: justice and transparency in this matter have been delivered at the direction of President Trump and his administration," Bondi said in her opening statement, according to the Associated Press. She described the disclosure of records on **Jeffrey Epstein** as "an enormously complicated and labor-intensive process."<sup>[1](#ref-1)</sup>
 
-Bondi sat for a transcribed interview rather than a sworn deposition — an arrangement Democrats agreed to only after months of conflict. She conceded that the Justice Department "had made redaction errors," a reference to releases that exposed personal information and, in some cases, nude images of potential victims.<sup>[2](#ref-2)</sup><sup>[3](#ref-3)</sup>
+Bondi sat for a transcribed interview rather than a sworn deposition — an arrangement Democrats criticized. She conceded that the Justice Department had made redaction errors, a reference to releases that exposed personal information and, in some cases, nude images of potential victims.<sup>[2](#ref-2)</sup><sup>[3](#ref-3)</sup>
 
 ## Pointing to Blanche
 
@@ -49,7 +49,7 @@ Bondi led the department when the releases drew the harshest criticism, includin
 
 ## Declining to Discuss Trump
 
-Bondi declined to answer questions about **President Donald Trump**'s own involvement. Democratic lawmakers said she told them at the outset she would not speak about the president, citing the terms of her voluntary appearance. When Democratic **Rep. James Walkinshaw** asked about the extent of Trump's knowledge, Bondi answered, "I'm not certain of the extent of his knowledge," according to the Associated Press.<sup>[2](#ref-2)</sup>
+Bondi declined to answer questions about **President Donald Trump**'s own involvement. Democratic lawmakers said she told them at the outset she would not speak about the president, citing the terms of her voluntary appearance. When Democratic **Rep. James Walkinshaw** asked whether Trump knew of Epstein's crimes before they became public, he said Bondi answered, "I'm not certain of the extent of his knowledge," according to the Associated Press.<sup>[2](#ref-2)</sup>
 
 Democrats left frustrated. **Rep. Yassamin Ansari** of Arizona said, "I think she absolutely could clear up many missing pieces if she wanted to."<sup>[1](#ref-1)</sup> **Rep. Robert Garcia** of California, the panel's ranking Democrat, objected to the format itself: "We continue to be incredibly disappointed of the decision to not have this interview videotaped" and released to the public.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup>
 
@@ -76,7 +76,7 @@ Bondi has now given Congress an on-the-record defense of the administration's ha
 
 2. <span id="ref-2"></span>[KOLD / Associated Press — "Bondi refuses to answer lawmakers' questions about Trump's involvement in Epstein files release"](https://www.kold.com/2026/05/29/bondi-defends-trump-administrations-release-epstein-case-files-she-testifies-before-lawmakers/)
 
-3. <span id="ref-3"></span>[OPB / Associated Press — "Bondi defends Trump administration's release of Epstein case files as she testifies before lawmakers"](https://www.opb.org/article/2026/05/29/bondi-defends-trump-administration-s-release-of-epstein-case-files-as-she-testifies-before-lawmakers/)
+3. <span id="ref-3"></span>[WAFB / Associated Press — "Bondi defends Trump administration's release of Epstein case files as she testifies before lawmakers"](https://www.wafb.com/2026/05/29/bondi-defends-trump-administrations-release-epstein-case-files-she-testifies-before-lawmakers/)
 
 4. <span id="ref-4"></span>[Newsweek — "Read Pam Bondi's House Testimony Statement That Defends Jeffrey Epstein Files Dump"](https://www.newsweek.com/pam-bondi-testimony-hearing-jeffrey-epstein-files-trump-12010127)
 

@@ -19,8 +19,6 @@ sources:
     url: "https://www.nytimes.com/2019/07/22/us/politics/jeffrey-epstein-associates.html"
   - title: "Virginia Giuffre's Sealed Deposition Released — Miami Herald"
     url: "https://www.miamiherald.com/news/state/florida/article232809762.html"
-  - title: "Inside Jeffrey Epstein's Social Circle — Vanity Fair"
-    url: "https://www.vanityfair.com/news/2019/07/jeffrey-epstein-high-society-contacts"
   - title: "Harvard Kennedy School Donor Glenn Dubin Implicated in Epstein's Alleged Sex Ring, Unsealed Filings Allege — The Harvard Crimson"
     url: "https://www.thecrimson.com/article/2019/8/18/dubin-epstein-unsealed-docs/"
   - title: "US Virgin Islands Wants Jeffrey Epstein-Related Documents From NY Hedge Fund Billionaire — ABC News"

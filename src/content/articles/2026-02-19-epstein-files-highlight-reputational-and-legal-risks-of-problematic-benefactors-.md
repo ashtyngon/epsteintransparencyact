@@ -1,54 +1,53 @@
 ---
-title: "Epstein Files Highlight Reputational And Legal Risks Of Problematic Benefactors - Mondaq"
+title: "Law Firm: Epstein Files Highlight Risks of Problematic Benefactors"
 publishedAt: "2026-02-19T08:27:26.000Z"
 source: "Mondaq"
 sourceUrl: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQjM3U0FrMEFpRi0waXF3QUNNLXZmR1IzQ2NINjladGhJeUt3TVpUT0tzM2VpX1dkdHI3REpGekN0N3BDNTIxbVlKUTVLTGJPaFZheEt2bUp3UjlDLWZURkUwMmdTVHRIMUFmV2lnY3hnaHhpdklwWXhoR21ZRlBVWWF4cHowSUgxWDYxOEFmLXdFZFpIcDZhWDVvMmdYZjVPRUxBQ3lLSmlqaE1VODROMlFnV2NGY1N5enk5anhpeDNwU0pkVTRabE5WSHphd2lCWmVvWXJrbjZyY1NhbVE?oc=5"
 image: "/images/documents/flight-logs-page.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "A legal analysis published by law firm Skadden, Arps, Slate, Meagher & Flom warns that recent document releases related to Jeffrey Epstein underscore significan"
+summary: "The law firm Foley & Lardner said the Epstein files have sent charities searching for donors' names, and advised them to plan their responses and review gift agreements."
 people:
   - jeffrey-epstein
 tags:
   []
 keyTakeaways:
-  - "Skadden law firm analysis warns Epstein document releases expose institutions to reputational and legal risks from problematic donor relationships."
-  - "MIT received at least $7.5 million from Epstein, with some donations accepted after his 2008 guilty plea to solicitation charges."
-  - "JPMorgan Chase settled with Epstein victims for $290 million in 2023; Deutsche Bank paid $75 million over similar facilitation claims."
-  - "Legal experts cite derivative liability risks for institutions that ignored warning signs about donor criminal activity."
+  - "The law firm Foley & Lardner published advice for charities whose donors appear in the Epstein files."
+  - "It said charities should prepare a careful response to questions and involve lawyers to avoid defamation claims."
+  - "It advised charities to review the morals clauses in their gift agreements."
+  - "MIT received $850,000 from Epstein. Harvard received $9.1 million, all before his 2008 conviction."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.7
 ---
 
-A legal analysis published by law firm Skadden, Arps, Slate, Meagher & Flom warns that document releases related to Jeffrey Epstein expose significant reputational and legal risks for institutions that accepted donations from problematic benefactors.<sup>[1](#ref-1)</sup>
 
-The analysis highlights how Epstein-related documents have subjected universities, nonprofits, and other organizations to scrutiny over their relationships with the financier, who was convicted of sex trafficking crimes.<sup>[1](#ref-1)</sup>
+The law firm Foley & Lardner said the release of the Epstein files has created reputational and legal risks for charities whose donors are named in them. Mondaq republished the analysis.<sup>[1](#ref-1)</sup>
 
-Organizations face potential legal exposure beyond reputational damage when accepting funds from donors later revealed to have engaged in criminal activity, according to the Skadden analysis.<sup>[1](#ref-1)</sup> The firm's attorneys note that institutions may need to review their due diligence procedures for vetting major donors and benefactors.<sup>[1](#ref-1)</sup>
+## The Firm's Advice
 
-## Universities Face Scrutiny
+The firm said charities are searching millions of pages for their own names and the names of their donors. It said a donor's name can appear for very different reasons, from misconduct to lawful business dealings, false reports or passing references.<sup>[2](#ref-2)</sup>
 
-MIT, Harvard University, and other academic organizations have faced questions about millions of dollars in donations they received from Epstein over multiple years.<sup>[1](#ref-1)</sup> Several universities have faced lawsuits from victims who allege the institutions enabled Epstein's crimes by maintaining relationships with him after his 2008 conviction on solicitation charges.<sup>[1](#ref-1)</sup>
+It advised charities to:
+- Prepare a standard response to questions from the media and donors, with help from lawyers, so that statements do not lead to defamation claims.
+- Review gift agreements for a "morals clause," which lets a charity remove a donor's name if the donor's conduct harms its reputation.<sup>[2](#ref-2)</sup>
 
-Financial records show Epstein donated at least $7.5 million to MIT through various channels, with some donations coming after his 2008 guilty plea.<sup>[1](#ref-1)</sup> The university's president resigned in 2020 amid controversy over the institution's acceptance of Epstein's money and efforts to conceal his involvement.<sup>[1](#ref-1)</sup>
+## Universities That Took Epstein's Money
 
-The Epstein Transparency Act, which became federal law, has triggered reviews of government records related to Epstein's activities and associations.<sup>[1](#ref-1)</sup> Additional court-ordered releases have made public thousands of pages of documents detailing Epstein's connections to prominent individuals and institutions.<sup>[1](#ref-1)</sup>
+MIT received 10 donations from Epstein between 2002 and 2017, worth $850,000 in total. A 2020 review found that the decision to accept gifts after his 2008 conviction showed "collective and significant errors in judgment."<sup>[3](#ref-3)</sup>
 
-## Legal Recommendations
+Harvard received $9.1 million from Epstein between 1998 and 2008. Its 2020 review found no gifts after his conviction.<sup>[4](#ref-4)</sup>
 
-The Skadden analysis advises organizations to implement enhanced screening procedures for major donors and to establish clear policies for addressing situations where a benefactor's conduct raises ethical or legal concerns.<sup>[1](#ref-1)</sup> The firm recommends that institutions consider forming committees to evaluate potentially problematic donations and create protocols for returning funds when appropriate.<sup>[1](#ref-1)</sup>
+## Background
 
-Legal experts quoted in the analysis note that institutions may face derivative liability claims if they are shown to have ignored warning signs about a donor's criminal activity.<sup>[1](#ref-1)</sup> Organizations could also face regulatory scrutiny if they fail to report suspicious financial activity or maintain relationships with individuals under investigation.<sup>[1](#ref-1)</sup>
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[5](#ref-5)</sup>
 
-## Banking Settlements
-
-The financial services industry has confronted questions about Epstein's banking relationships. JPMorgan Chase reached a $290 million settlement with Epstein victims in 2023 over allegations the bank facilitated his sex trafficking operation by maintaining his accounts despite internal warnings.<sup>[1](#ref-1)</sup> Deutsche Bank separately agreed to a $75 million settlement with victims over similar claims.<sup>[1](#ref-1)</sup>
-
-Nonprofit organizations have begun reviewing their donor acceptance policies in response to the Epstein case.<sup>[1](#ref-1)</sup> Several foundations have established ethics committees to evaluate gifts from high-net-worth individuals with potential reputational risks.<sup>[1](#ref-1)</sup>
-
-The Skadden analysis emphasizes that institutions should document their decision-making processes regarding donor relationships and maintain clear records of any due diligence conducted on major benefactors.<sup>[1](#ref-1)</sup>
+Epstein was convicted in Florida in 2008 of prostitution offenses, one of them involving a minor. He died in August 2019 before his federal trial on sex trafficking charges.
 
 ## References
 
 1. <span id="ref-1"></span>[Mondaq — "Epstein Files Highlight Reputational And Legal Risks Of Problematic Benefactors"](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQjM3U0FrMEFpRi0waXF3QUNNLXZmR1IzQ2NINjladGhJeUt3TVpUT0tzM2VpX1dkdHI3REpGekN0N3BDNTIxbVlKUTVLTGJPaFZheEt2bUp3UjlDLWZURkUwMmdTVHRIMUFmV2lnY3hnaHhpdklwWXhoR21ZRlBVWWF4cHowSUgxWDYxOEFmLXdFZFpIcDZhWDVvMmdYZjVPRUxBQ3lLSmlqaE1VODROMlFnV2NGY1N5enk5anhpeDNwU0pkVTRabE5WSHphd2lCWmVvWXJrbjZyY1NhbVE?oc=5)
+2. <span id="ref-2"></span>[Foley & Lardner — "Epstein Files Highlight Reputational and Legal Risks of Problematic Benefactors"](https://www.foley.com/insights/publications/2026/02/epstein-files-highlight-reputational-and-legal-risks-of-problematic-benefactors/)
+3. <span id="ref-3"></span>[MIT News — "MIT releases results of fact-finding on engagements with Jeffrey Epstein"](https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110)
+4. <span id="ref-4"></span>[Harvard University — "Report Regarding Jeffrey Epstein's Connections to Harvard"](https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/)
+5. <span id="ref-5"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

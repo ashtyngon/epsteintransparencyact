@@ -1,15 +1,15 @@
 ---
-title: "New Mexico Reopens Zorro Ranch Investigation After FBI Search Gap Revealed"
+title: "New Mexico Reopens Zorro Ranch Investigation After Report That Agents Never Searched It"
 publishedAt: "2026-02-20T18:14:21.000Z"
 source: "The Guardian (US)"
 sourceUrl: "https://www.theguardian.com/us-news/2026/feb/20/new-mexico-epstein-zorro-ranch-investigation"
 image: "/images/documents/black-book-p2.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "The New Mexico Department of Justice will reopen its criminal investigation into Jeffrey Epstein's Zorro Ranch after records revealed gaps in the FBI's original search."
+summary: "The New Mexico Department of Justice reopened its criminal investigation of Jeffrey Epstein's Zorro Ranch. The Guardian had reported that federal agents never appeared to search it."
 people:
   - jeffrey-epstein
 relatedArticles:
-  - 2026-02-19-new-mexico-ag-opens-criminal-probe-into-bodies-buried-at-epstein-ranch
+  - 2026-02-19-new-mexico-ag-reopens-criminal-investigation-of-ranch
 tags:
   - investigation
   - breaking
@@ -34,9 +34,9 @@ The Guardian's February report revealed an apparent gap in federal investigation
 
 The reopened investigation will focus on possible sex trafficking that may have occurred at Zorro Ranch.<sup>[1](#ref-1)</sup> The property was one of several locations associated with Epstein's criminal network.
 
-Earlier this month, [New Mexico Attorney General Raúl Torrez announced a separate criminal investigation](/news/2026-02-19-new-mexico-ag-opens-criminal-probe-into-bodies-buried-at-epstein-ranch) into reports of bodies buried at the ranch, following claims in newly released documents.
+[Attorney General Raúl Torrez ordered the reopening](/news/2026-02-19-new-mexico-ag-reopens-criminal-investigation-of-ranch/) on February 19 after his office reviewed newly released files. The state had closed its earlier investigation in 2019 at the request of federal prosecutors in New York.<sup>[1](#ref-1)</sup> The files include an unverified claim that bodies were buried near the ranch.
 
-The New Mexico Department of Justice did not specify a timeline for the reopened investigation or detail what evidence investigators would examine.
+The department said its agents would seek the complete, unredacted federal case file. The state legislature separately approved a truth commission on the ranch, which is due to report by the end of the year.<sup>[1](#ref-1)</sup>
 
 ## References
 

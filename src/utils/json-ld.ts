@@ -3,10 +3,10 @@ export function websiteJsonLd() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'Epstein Files Tracker',
-    alternateName: ['Epstein Transparency Project', 'Epstein Transparency Act News'],
+    alternateName: ['Epstein Transparency Project', 'Epstein Files Transparency Act News'],
     url: 'https://epsteintransparencyact.com',
     description:
-      'Track every name, document, and DOJ release from the Epstein Files. Searchable database of people named in documents, timeline of events, and daily sourced coverage.',
+      'People, documents and events in the Epstein files.',
     potentialAction: {
       '@type': 'SearchAction',
       target: 'https://epsteintransparencyact.com/search?q={search_term_string}',
@@ -150,7 +150,7 @@ export function connectionsPageJsonLd(people: { name: string; slug: string }[]) 
     '@type': 'CollectionPage',
     name: 'The Epstein Network — Connections Between People Named in the Files',
     description:
-      'An interactive network mapping the documented and co-reported connections between people named in the Jeffrey Epstein files.',
+      'People named in the Jeffrey Epstein files who appear on the same emails in the released documents.',
     url: 'https://epsteintransparencyact.com/connections/',
     mainEntity: {
       '@type': 'ItemList',

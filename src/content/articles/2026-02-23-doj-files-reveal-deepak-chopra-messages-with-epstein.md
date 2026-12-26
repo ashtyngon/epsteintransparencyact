@@ -6,15 +6,13 @@ sourceUrl: "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZld3SC1pei1zVmN
 image: "/images/people/deepak-chopra.jpg"
 imageCaption: "Deepak Chopra"
 imageCredit: "Wikimedia Commons"
-summary: "Messages between alternative medicine advocate Deepak Chopra and Jeffrey Epstein have surfaced in newly released Department of Justice files, according to"
+summary: "Emails between author Deepak Chopra and Jeffrey Epstein appear in the released Justice Department files. Chopra said he regrets their tone and took no part in any crime."
 people:
   - jeffrey-epstein
   - deepak-chopra
   - ghislaine-maxwell
-  - michael-jackson
 relatedArticles:
   - epstein-transparency-act-signed-into-law
-  - fbi-begins-epstein-records-review
   - 2026-02-23-doj-epstein-files-release-sparks-global-resignations-new-probes
   - 2026-02-23-engineers-build-tools-to-help-public-search-epstein-files
 tags:
@@ -22,44 +20,39 @@ tags:
   - document-release
   - associates
 keyTakeaways:
-  - "WION reported that messages between alternative medicine advocate Deepak Chopra and Jeffrey Epstein appear in newly released DOJ files."
-  - "The DOJ has been releasing Epstein-related documents under the Epstein Transparency Act signed into law earlier this year."
-  - "Chopra is a prominent author and speaker who founded the Chopra Foundation and co-founded the Chopra Center for Wellbeing."
-  - "The document releases have revealed Epstein maintained contacts across multiple industries including academia, business, entertainment, and politics."
+  - "Emails and messages between Deepak Chopra and Jeffrey Epstein appear in the files released by the Justice Department."
+  - "Chopra said some of the emails reflected 'poor judgment in tone' and that he regrets them."
+  - "Chopra said he was 'never involved in' any criminal or exploitative conduct. He has not been charged with a crime."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-Messages between alternative medicine advocate Deepak Chopra and Jeffrey Epstein appear in newly released Department of Justice files, WION reported.<sup>[1](#ref-1)</sup>
 
-The communications were included in documents made public by the DOJ under ongoing transparency efforts related to the Epstein case.<sup>[1](#ref-1)</sup> WION reported that the messages reveal contact between Chopra, a prominent figure in holistic health and wellness circles, and the convicted sex offender.<sup>[1](#ref-1)</sup>
+Messages between author Deepak Chopra and Jeffrey Epstein appear in the files released by the Justice Department, WION reported.<sup>[1](#ref-1)</sup>
 
-## Chopra's Public Profile
+Chopra seems to have first met Epstein in July 2016, about eight years after Epstein's guilty plea in Florida, and the two were in contact until a few months before Epstein's arrest in July 2019, according to Voice of San Diego.<sup>[2](#ref-2)</sup>
 
-Chopra has built a career as an author and speaker on topics including meditation, Ayurvedic medicine, and spirituality. He founded the Chopra Foundation and co-founded the Chopra Center for Wellbeing. He has written dozens of books and has been a fixture in American alternative medicine circles since the 1990s.
+In some of the emails the two men discussed consciousness and philosophy. In others Chopra referred to "cute girls."<sup>[3](#ref-3)</sup><sup>[2](#ref-2)</sup>
 
-Chopra has appeared on numerous television programs and collaborated with figures across entertainment, business, and technology sectors throughout his career. He has positioned himself as a bridge between Eastern spiritual traditions and Western audiences.
+## Chopra's Response
 
-## Context of Document Releases
+Chopra posted a statement on X in early February 2026. "I was never involved in, nor did I participate in, any criminal or exploitative conduct," he wrote. "Any contact I had was limited and unrelated to abusive activity."<sup>[3](#ref-3)</sup>
 
-The DOJ has been releasing batches of Epstein-related files following the enactment of federal transparency legislation. The [Epstein Transparency Act was signed into law](/news/epstein-transparency-act-signed-into-law) earlier this year, requiring federal agencies to declassify and make public records related to Epstein's criminal activities and associates.
+He said some of the emails showed "poor judgment in tone" and that he regretted the language. He also said he was "deeply saddened" by the suffering of the victims.<sup>[3](#ref-3)</sup>
 
-The [FBI began its review of Epstein-related records](/news/fbi-begins-epstein-records-review) under the new law, with multiple agencies conducting systematic searches of their files for responsive documents. The release of documents has triggered [global resignations and new investigations](/news/2026-02-23-doj-epstein-files-release-sparks-global-resignations-new-probes) as names of previously unknown associates have emerged in the files.
+Chopra has not been charged with a crime. A person's name in the files is not evidence of a crime.
 
-[Engineers have built tools to help the public search the Epstein files](/news/2026-02-23-engineers-build-tools-to-help-public-search-epstein-files) as the volume of released materials grows.
+## The Files
 
-## Epstein's Network
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[4](#ref-4)</sup>
 
-The document releases have revealed the extent of Epstein's contact with figures across multiple industries, including academia, business, entertainment, and politics. Previous disclosures have shown Epstein maintained relationships with scientists, executives, and public figures, often positioning himself as a philanthropist and financier despite his 2008 conviction for soliciting a minor.
-
-Epstein died in federal custody in August 2019 while awaiting trial on sex trafficking charges. His former associate Ghislaine Maxwell was convicted in December 2021 on charges related to her role in recruiting and grooming underage girls for Epstein to abuse.
-
-The newly released DOJ files continue to shed light on the scope of Epstein's network of contacts. Public interest groups and journalists have been systematically reviewing the documents as they become available.
-
-The DOJ has not announced a timeline for completing the release of all Epstein-related documents in its possession.
+Epstein died in a federal jail in Manhattan on August 10, 2019, while awaiting trial on sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[WION — "Deepak Chopra's messages with Jeffrey Epstein revealed in new DOJ files"](https://news.google.com/rss/articles/CBMilwFBVV95cUxNZld3SC1pei1zVmNhd09xUk1kdmF4OTRSNWhUR0xjVFU1RUR4eVNzS3F3WnprMjlXSzZsMnJTZ2lIQ2NDamJQV29idWMzQVNDNm5ZVFZPRHNsSWhEYllYNXBPejJaZi1NcUo1OTB6cmE4NGZ1THctdGhiczUzRG01V21NSUJpWktOUUtpRXRtR2t6dEVZT2d30gGcAUFVX3lxTE94RmFaaW1vbnBGQk5aSW9HTXI1UkdPcnYtbnZ2U0ZfU3h3Qkw3WTdaTmdENHJvbHB5TlVadnNKVGR0Y2lsOHZ6X0RnRzh4cDRmVmQwSlRIb0ZtOE0zS3Y4ZHo5U251bnRibU5jOEU0VGp6TjN2OUprdXdWOGFXMVZiQThGVWJ0aUVWWnI4LWh6UTJKelAxVUd5ZzVMRw?oc=5)
+2. <span id="ref-2"></span>[Voice of San Diego — "Deepak Chopra: New Age Guru, UCSD Prof – and Epstein Confidant"](https://voiceofsandiego.org/2026/02/05/deepak-chopra-new-age-guru-ucsd-prof-and-epstein-confidant/)
+3. <span id="ref-3"></span>[The American Bazaar — "'Cute girls are real': Deepak Chopra responds after name appears in Epstein case"](https://americanbazaaronline.com/2026/02/05/cute-girls-are-real-deepak-chopra-responds-after-epstein-case-474542/)
+4. <span id="ref-4"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

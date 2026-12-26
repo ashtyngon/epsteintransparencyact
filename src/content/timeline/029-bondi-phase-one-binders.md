@@ -1,10 +1,10 @@
 ---
-title: "Bondi's 'Phase 1' Epstein binder rollout falls flat"
+title: "Bondi gives influencers 'Phase 1' Epstein binders"
 date: 2025-02-27
 era: transparency
 category: document-release
 significance: standard
-summary: "Six days after Attorney General Pam Bondi tells Fox News a client list is 'sitting on my desk,' the DOJ hands right-wing influencers binders labeled 'The Epstein Files: Phase 1' at the White House. They contain almost nothing new — a fiasco that begins the collapse of the administration's credibility on the case."
+summary: "Six days after Attorney General Pam Bondi tells Fox News that an Epstein client list is 'sitting on my desk,' 15 right-wing influencers receive binders labeled 'The Epstein Files: Phase 1' at the White House. The binders contain little new information."
 people:
   - pam-bondi
   - jeffrey-epstein
@@ -23,18 +23,26 @@ sources:
     url: "https://www.cbsnews.com/news/right-wing-influencers-get-binders-labeled-the-epstein-files-but-downplay-revelations/"
   - title: "Binders, 'client list,' 'burn book': Bondi's blunders on the Epstein files — ABC News"
     url: "https://abcnews.com/Politics/binders-client-list-burn-book-bondis-blunders-epstein/story?id=131662234"
+  - title: "Bondi says Epstein client list is 'sitting on my desk right now,' and is reviewing JFK, MLK files — Fox News"
+    url: "https://www.foxnews.com/politics/bondi-says-epstein-client-list-sitting-my-desk-right-now-reviewing-jfk-mlk-files"
+  - title: "Bondi briefed Trump that his name was in Epstein files — CNN via KVIA"
+    url: "https://kvia.com/news/2025/07/23/bondi-briefed-trump-that-his-name-was-in-epstein-files/"
+  - title: "Memorandum on the review of Epstein investigative holdings, July 2025 — U.S. Department of Justice and FBI"
+    url: "https://www.justice.gov/opa/media/1407001/dl"
 ---
 
-In the first weeks of the second Trump administration, Attorney General Pam Bondi raised expectations that the government was about to expose Epstein's network. In a February 2025 Fox News interview, asked about an Epstein client list, Bondi said it was "sitting on my desk right now to review." The remark electrified the administration's base, which had been promised transparency throughout the 2024 campaign.
+On February 21, 2025, Attorney General Pam Bondi was asked on Fox News whether the Justice Department would release a list of Jeffrey Epstein's clients. She answered: "It's sitting on my desk right now to review." She later said she had been referring to the Epstein case files, not to a client list.
 
-## The Binder Stunt
+## The binders
 
-On February 27, 2025, roughly a dozen right-wing influencers — among them Chaya Raichik of Libs of TikTok, Rogan O'Handley, Scott Presler, Liz Wheeler, and Chad Prather — walked out of the West Wing of the White House holding white binders emblazoned "The Epstein Files: Phase 1." The DOJ released the same material to the public shortly afterward.
+On February 27, 2025, a group of 15 right-wing influencers visited the White House and left with white binders labeled "The Epstein Files: Phase 1." The group included Chaya Raichik of Libs of TikTok, Rogan O'Handley, Scott Presler, Liz Wheeler, Chad Prather and Jack Posobiec. Bondi later released a statement with links to the documents.
 
-## A Hyped Release of Almost Nothing
+## What was in them
 
-The contents were an immediate embarrassment. Much of what the binders held was Epstein's address book and flight logs — material that had circulated publicly for years — now reprinted with redactions. There was no client list. Several of the influencers who received the binders acknowledged there was little new in them. Bondi blamed the FBI for failing to turn over a fuller set of records and promised more was coming.
+There was little new information. Most of the pages that Wheeler showed on video came from Epstein's address book, which had been public for years. Posobiec described the contents as contacts and flight logs. Bondi said in a statement that the first phase "largely contains documents that have been previously leaked but never released in a formal capacity by the U.S. Government." According to Wheeler, Bondi told the group that the FBI and federal prosecutors in New York had failed to turn over other documents.
 
-## The Credibility Hole
+## What followed
 
-The "Phase 1" fiasco was the first crack in the administration's transparency promise. It set up the betrayal that followed: after Bondi and Deputy AG Todd Blanche briefed President Trump in the spring that his own name appeared in the files, the administration's posture flipped from hype to suppression. By July 2025, the DOJ and FBI released an unsigned memo stating that a "systematic review revealed no incriminating 'client list'" — directly contradicting Bondi's "on my desk" claim — and Trump began dismissing the entire matter as a "hoax." The gap between February's promises and July's denials became the engine of the bipartisan revolt that forced the Transparency Act to a vote.
+In May 2025, Bondi and Deputy Attorney General Todd Blanche told President Trump that his name appeared in the Epstein files, according to the Wall Street Journal and CNN. White House officials told CNN it was a routine briefing. Being named in the files is not evidence of wrongdoing.
+
+In July 2025, the Justice Department and the FBI released a memo saying that their review "revealed no incriminating 'client list'" and that no further disclosure "would be appropriate or warranted." Congress later passed the Epstein Files Transparency Act, which required the department to release its files. Trump signed it in November 2025.

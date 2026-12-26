@@ -8,13 +8,13 @@ aliases:
 role: "U.S. Representative (D-WA)"
 image: "/images/people/pramila-jayapal.jpg"
 category: "official"
-shortBio: "Democratic congresswoman from Washington state who co-authored a letter to the Department of Justice demanding five steps toward transparency in the Epstein case. Jayapal, former chair of the Congressional Progressive Caucus, has pushed for full accountability regarding prosecutorial failures and the protection of co-conspirators in the original plea deal."
+shortBio: "Democratic congresswoman from Washington state who co-authored a letter to the Department of Justice in March 2026 demanding five steps on the Epstein files, including fully unredacted access for members of Congress and an end to the monitoring of their searches. Jayapal is a former chair of the Congressional Progressive Caucus."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30
 sources:
-  - title: "House Democrats Demand DOJ Take Five Steps on Epstein Transparency — The Guardian"
-    url: "https://www.theguardian.com/us-news/2023/jun/15/democrats-demand-doj-epstein-transparency"
+  - title: "Judiciary, Oversight Democrats Demand DOJ Take 5 Steps Toward Epstein File Transparency — Office of Rep. Pramila Jayapal"
+    url: "https://jayapal.house.gov/2026/03/23/judiciary-oversight-democrats-demand-doj-take-5-steps-toward-epstein-file-transparency/"
   - title: "US dispatch: Attorney General questioned over Epstein files, federal shootings, surveillance — JURIST"
     url: "https://www.jurist.org/news/2026/02/us-dispatch-attorney-general-questioned-over-epstein-files-federal-shootings-surveillance/"
   - title: "Democratic Rep. Pramila Jayapal accuses DOJ of 'spying' on her search history from unredacted Epstein files review — ABC News / Good Morning America"

@@ -36,7 +36,7 @@ The probe will examine "the DOJ's identification, collection, and production of 
 
 ## Scope of the Inspector General Investigation
 
-The investigation comes amid sustained complaints from lawmakers in both parties that the Justice Department has failed to comply with the Transparency Act, which was signed into law earlier this year and required the DOJ to disclose federal investigative records related to **Jeffrey Epstein** and **Ghislaine Maxwell**.
+The investigation comes amid sustained complaints from lawmakers in both parties that the Justice Department has failed to comply with the Transparency Act, which was signed into law on November 19, 2025 and required the DOJ to disclose federal investigative records related to **Jeffrey Epstein** and **Ghislaine Maxwell**.
 
 The DOJ missed the law's 30-day statutory deadline for full disclosure, according to multiple outlets covering the inspector general announcement.<sup>[2](#ref-2)</sup><sup>[4](#ref-4)</sup>
 
@@ -46,7 +46,7 @@ The watchdog will produce a public report on its findings, although officials ha
 
 ## Background and Political Pressure
 
-The investigation lands in the middle of a turbulent period for the Justice Department's handling of the Epstein matter. **President Donald Trump** fired Attorney General **Pam Bondi** on April 2, in a move multiple outlets reported was tied to dissatisfaction with her management of the file releases. Deputy Attorney General **Todd Blanche** has been serving as acting attorney general since then.
+**President Donald Trump** fired Attorney General **Pam Bondi** on April 2, and several outlets reported that he was dissatisfied with her, in part over the file releases. Deputy Attorney General **Todd Blanche** has been serving as acting attorney general since then.
 
 Lawmakers from both parties have accused the Trump administration of using heavy redactions to shield politically connected figures named in the files. House Oversight Committee Democrats have separately moved to hold Bondi in contempt of Congress for refusing to appear at an April 14 deposition about the file releases.
 

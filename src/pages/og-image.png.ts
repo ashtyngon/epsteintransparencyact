@@ -5,7 +5,7 @@ export const GET: APIRoute = async () => {
   const png = await generateOgImage({
     title: 'The Epstein Files: Every Document. Every Name. Every Update.',
     subtitle:
-      'Tracking every development around the Epstein Files and the Epstein Transparency Act. News from major outlets with full source attribution.',
+      'People, documents and events in the Epstein files.',
     tag: 'ACTIVE INVESTIGATION',
   });
 

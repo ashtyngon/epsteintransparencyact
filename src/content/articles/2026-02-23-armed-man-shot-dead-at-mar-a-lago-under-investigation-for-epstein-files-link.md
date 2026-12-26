@@ -1,65 +1,54 @@
 ---
-title: "Armed Man Shot Dead at Mar-a-Lago Under Investigation for Epstein Files Link"
+title: "Investigators Look at Epstein Files as Possible Motive of Armed Man Killed at Mar-a-Lago"
 publishedAt: "2026-02-23T19:06:00.000Z"
 source: "The Hill"
 sourceUrl: "https://news.google.com/rss/articles/CBMigwFBVV95cUxORG1pbHFvLXR2M0Iza1RSMkNJcFZ5dk1lR3VPRldRZmt6RVI5cThFcjhqOXZCLU9Rb1VwSUxaMWdDQU5Vc3FLOXdfN01Ga29WQXdTcGhBZXhuajBRd0diTDJ0VDJiaEh0OHVER21ucjVqaTh1SHd1WHZkRFVyN25qRzZIYw?oc=5"
 image: "/images/documents/black-book-cover.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "Federal investigators are examining whether Jeffrey Epstein-related files may have motivated an armed man who was fatally shot by Secret Service agents at"
+summary: "Investigators are looking at whether the Epstein files angered Austin Tucker Martin, 21, who was shot dead by officers at Mar-a-Lago on February 22, 2026. No motive has been confirmed."
 people:
   - jeffrey-epstein
   - donald-trump
-  - pam-bondi
-  - thomas-massie
-  - nancy-mace
-  - ghislaine-maxwell
 relatedArticles:
   - epstein-transparency-act-signed-into-law
-  - fbi-begins-epstein-records-review
   - 2026-02-15-rep-mace-accuses-doj-of-hiding-names-in-epstein-files-release
-  - court-releases-new-batch-of-documents
 tags:
   - breaking
   - investigation
   - associates
 keyTakeaways:
-  - "Federal investigators are examining whether Epstein-related files motivated an armed man fatally shot at Mar-a-Lago, The Hill reported."
-  - "The security breach occurred at Donald Trump's Florida estate, where an armed individual was killed by law enforcement."
-  - "The incident follows heightened public attention to Epstein files after passage of the Epstein Transparency Act in January 2026."
+  - "Austin Tucker Martin, 21, of North Carolina, was shot dead at Mar-a-Lago at about 1:30 a.m. on February 22, 2026."
+  - "Officials said he carried a shotgun and a gas can and raised the gun at officers."
+  - "Writings in his vehicle mentioned the Epstein files, sources told ABC News. Investigators have not confirmed a motive."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-Federal investigators are examining whether documents related to **Jeffrey Epstein** may have motivated an armed man who was fatally shot at **Mar-a-Lago**, according to **The Hill**.<sup>[1](#ref-1)</sup>
 
-The incident occurred at **Donald Trump's** Florida estate, where an armed individual was killed after a security breach.<sup>[1](#ref-1)</sup> Authorities are reviewing whether Epstein-related files played a role in the incident, The Hill reported.<sup>[1](#ref-1)</sup>
+Investigators are looking at whether the Epstein files may have motivated an armed man who was shot dead at **Mar-a-Lago**, President **Donald Trump's** resort in Palm Beach, Florida, The Hill reported.<sup>[1](#ref-1)</sup>
 
-The nature of any documents under review and how they may have influenced the individual's actions has not been publicly disclosed.<sup>[1](#ref-1)</sup>
+The man was Austin Tucker Martin, 21, of Moore County, North Carolina, Palm Beach County Sheriff Ric Bradshaw said. Two Secret Service agents and a deputy sheriff shot him at about 1:30 a.m. on Sunday, February 22, 2026.<sup>[2](#ref-2)</sup>
 
-## Heightened Attention to Epstein Files
+## What Officials Said
 
-The incident follows increased public focus on Epstein-related disclosures after Trump [signed the Epstein Transparency Act into law](/news/epstein-transparency-act-signed-into-law) in January 2026.<sup>[2](#ref-2)</sup> The legislation mandates federal agencies release records related to Epstein's criminal activities and associates.
+Bradshaw said Martin got inside the inner perimeter with a shotgun and a gas can and refused orders to drop them. He said officers fired when Martin raised the shotgun to a shooting position.<sup>[2](#ref-2)</sup>
 
-The [FBI began reviewing Epstein-related records](/news/fbi-begins-epstein-records-review) under the new law in January 2026.<sup>[3](#ref-3)</sup> Multiple agencies have compiled documents for potential declassification and public release.
+Trump was in Washington. No one under Secret Service protection was at the resort.<sup>[2](#ref-2)</sup>
 
-Attorney General **Pam Bondi** faced congressional scrutiny in February 2026 over the extent of document redactions in files released under the transparency law. Rep. **Thomas Massie (R-Ky.)** and Rep. **Nancy Mace (R-S.C.)** have [accused the DOJ of hiding names](/news/2026-02-15-rep-mace-accuses-doj-of-hiding-names-in-epstein-files-release) in the released materials.
+## The Motive
 
-Federal courts have also unsealed materials from civil litigation involving Epstein and his associate **Ghislaine Maxwell**. In January 2024, a New York federal court [released documents](/news/court-releases-new-batch-of-documents) containing depositions, emails and flight records naming individuals who had contact with Epstein.
+Investigators have not confirmed a motive. One theory is that Martin was angered by the Epstein files, sources told ABC News. The sources said writings found in his vehicle mentioned the files. Investigators are also looking at his psychiatric history.<sup>[2](#ref-2)</sup>
 
-## Epstein Case Background
+His family had reported him missing before the shooting. A cousin described him as "very quiet" and said he did not know how to use a gun.<sup>[2](#ref-2)</sup>
 
-Epstein died in federal custody in August 2019 while awaiting trial on federal sex trafficking charges. He had been convicted in 2008 on state charges of soliciting a minor in Florida, serving 13 months under a controversial non-prosecution agreement.
+## The Files
 
-Maxwell is serving a 20-year federal prison sentence for sex trafficking crimes related to Epstein's abuse network.
-
-Mar-a-Lago has served as Trump's primary residence since he left office in January 2021. In August 2022, FBI agents executed a search warrant at the estate, recovering classified documents from Trump's time in office. A resulting federal indictment alleged unlawful retention of national defense information, though a federal judge dismissed that case in July 2024.
-
-The investigation into the security breach continues.<sup>[1](#ref-1)</sup>
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[3](#ref-3)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[The Hill — "Epstein files investigated as possible motive of armed man fatally shot at Mar-a-Lago"](https://news.google.com/rss/articles/CBMigwFBVV95cUxORG1pbHFvLXR2M0Iza1RSMkNJcFZ5dk1lR3VPRldRZmt6RVI5cThFcjhqOXZCLU9Rb1VwSUxaMWdDQU5Vc3FLOXdfN01Ga29WQXdTcGhBZXhuajBRd0diTDJ0VDJiaEh0OHVER21ucjVqaTh1SHd1WHZkRFVyN25qRzZIYw?oc=5)
-2. <span id="ref-2"></span>[Epstein Transparency Act Signed Into Law](/news/epstein-transparency-act-signed-into-law)
-3. <span id="ref-3"></span>[FBI Begins Review of Epstein-Related Records Under New Law](/news/fbi-begins-epstein-records-review)
+2. <span id="ref-2"></span>[ABC News — "Motive probed in fatal Mar-a-Lago shooting of armed man as Trump speaks out"](https://abcnews.com/US/motive-probed-fatal-mar-lago-shooting-armed-man/story?id=130418542)
+3. <span id="ref-3"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

@@ -1,12 +1,12 @@
 ---
 name: "Joanna Rubinstein"
-seoTitle: "Joanna Rubinstein Epstein — UNHCR Chair Resigns After Island Visit Revealed"
-seoDescription: "Joanna Rubinstein resigned as chair of Sweden for the UN High Commission for Refugees after unsealed documents revealed she visited Jeffrey Epstein's private island in 2012."
+seoTitle: "Joanna Rubinstein Epstein — Sweden for UNHCR Chair Resigns After Island Visit Revealed"
+seoDescription: "Joanna Rubinstein resigned as chair of Sweden for UNHCR after unsealed documents revealed she visited Jeffrey Epstein's private island in 2012."
 aliases: []
-role: "Former Chair of Sweden for the U.N. High Commission for Refugees"
+role: "Former Chair of Sweden for UNHCR"
 image: "/images/people/joanna-rubinstein.jpg"
 category: "named-in-documents"
-shortBio: "Former chair of Sweden for the U.N. High Commission for Refugees who resigned in February 2026 after newly unsealed documents revealed that she and her family visited Jeffrey Epstein's private island in 2012."
+shortBio: "Former chair of Sweden for UNHCR who resigned in February 2026 after newly unsealed documents revealed that she and her family visited Jeffrey Epstein's private island in 2012."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-02-07

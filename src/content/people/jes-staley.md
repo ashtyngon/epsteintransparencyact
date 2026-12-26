@@ -14,8 +14,8 @@ notableConnections:
 firstMentionedDate: 2020-02-13
 sensitive: false
 sources:
-  - title: "Barclays CEO Jes Staley to Step Down Over Epstein Investigation — BBC News"
-    url: "https://www.bbc.com/news/business-59134498"
+  - title: "Barclays bank CEO Jes Staley resigns in shadow of probe of Jeffrey Epstein ties — CBS News"
+    url: "https://www.cbsnews.com/news/barclays-bank-ceo-quits-in-shadow-of-probe-of-jeffrey-epstein-ties/"
   - title: "JPMorgan to Pay $290 Million to Settle Epstein Victims' Lawsuit — New York Times"
     url: "https://www.nytimes.com/2023/06/12/business/jpmorgan-epstein-settlement.html"
   - title: "Jes Staley Exchanged 1,200 Emails With Epstein — Financial Times"

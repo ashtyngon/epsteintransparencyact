@@ -1,11 +1,11 @@
 ---
-title: "Maria Farmer Calls Wexner Testimony 'Abhorrent' After Estate Abuse"
+title: "Maria Farmer Calls Wexner Testimony 'Abhorrent' and Says She Was Abused at His Estate"
 publishedAt: "2026-02-22T00:41:17.000Z"
 source: "The Independent (US)"
 sourceUrl: "https://www.independent.co.uk/news/world/americas/maria-farmer-epstein-survivor-leslie-wexner-b2925109.html"
 image: "/images/people/leslie-wexner.jpg"
 imageCaption: "Leslie Wexner"
-summary: "Maria Farmer, an Epstein survivor, has condemned testimony given by billionaire Leslie Wexner before the House Oversight Committee, calling his statements"
+summary: "Maria Farmer, who says Jeffrey Epstein and Ghislaine Maxwell abused her at Les Wexner's Ohio estate in 1996, called his House testimony 'abhorrent.' His spokesperson disputes her statement."
 people:
   - maria-farmer
   - leslie-wexner
@@ -19,36 +19,35 @@ tags:
   - survivors
   - victims
 keyTakeaways:
-  - "Maria Farmer called Leslie Wexner's congressional testimony 'abhorrent' in a statement published Sunday."
-  - "Farmer said she 'suffered abuse at the hands of Jeffrey Epstein and Ghislaine Maxwell' at Wexner's estate."
-  - "Wexner testified before the House Oversight Committee about his decades-long relationship with Epstein."
+  - "Maria Farmer called Leslie Wexner's congressional testimony 'abhorrent' in a statement on February 21, 2026."
+  - "Farmer says Epstein and Ghislaine Maxwell abused her on Wexner's Ohio estate in 1996."
+  - "Wexner says he never met Farmer and did not know of any abuse. He has not been charged."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 1
 ---
 
-Maria Farmer, an Epstein survivor, called billionaire Leslie Wexner's recent congressional testimony "abhorrent" in a statement published Sunday.<sup>[1](#ref-1)</sup>
 
-Farmer said she "suffered abuse at the hands of Jeffrey Epstein and Ghislaine Maxwell" at Wexner's estate.<sup>[1](#ref-1)</sup> The statement responds to Wexner's appearance before the House Oversight Committee, where the former Victoria's Secret parent company CEO [testified about his relationship with Epstein](/news/2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony).<sup>[1](#ref-1)</sup>
+Maria Farmer, an Epstein survivor, called Leslie Wexner's account to Congress "abhorrent" in a statement shared with The Independent on Saturday, February 21.<sup>[1](#ref-1)</sup>
 
-## Wexner Testified Before Congress
+Farmer said she was an artist in residence at Wexner's estate in Ohio in the summer of 1996. "While working and living on Wexner's estate, I suffered abuse at the hands of Jeffrey Epstein and Ghislaine Maxwell," she said.<sup>[1](#ref-1)</sup>
 
-Wexner appeared before the House Oversight Committee earlier this month to answer questions about his association with Epstein, who managed his personal finances during the 1980s and 1990s. Wexner has said he severed ties with Epstein in 2007 after learning of his guilty plea to state charges of soliciting a minor in Florida.
+## Wexner's Response
 
-[Rep. Nasir Ansari (D-Minn.) publicly questioned](/news/2026-02-19-rep-ansari-doubts-wexner-s-epstein-testimony-credibility) the credibility of Wexner's testimony, stating he found it "difficult to believe" that Wexner was unaware of Epstein's activities.
+Wexner [answered questions from the House Oversight Committee](/news/2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony/) on February 18. Asked about Farmer, he said: "I never met her, didn't know she was here, didn't know she was abused."<sup>[1](#ref-1)</sup>
 
-## Farmer's Allegations
+His spokesperson said Farmer's statement is "incorrect in many respects." The spokesperson said Epstein's house was not on land owned by the Wexners and was reached by a separate driveway that Wexner security did not control.<sup>[1](#ref-1)</sup>
 
-Farmer has publicly stated that abuse occurred at a property owned by Wexner.<sup>[1](#ref-1)</sup> She is one of the earliest known accusers of Epstein and Maxwell, having filed a complaint with the FBI in 1996 about her experiences.
+Wexner has not been charged with a crime and denies knowing about Epstein's crimes. He says he cut ties with Epstein in 2007 after finding that Epstein was stealing from him.<sup>[1](#ref-1)</sup>
 
-Ghislaine Maxwell was convicted in December 2021 on federal charges of sex trafficking and conspiracy. She is currently serving a 20-year prison sentence. Epstein died by suicide in a Manhattan jail cell in August 2019 while awaiting trial on federal sex trafficking charges.
+[Rep. Yassamin Ansari (D-Ariz.) said Wexner's testimony was "very hard to believe"](/news/2026-02-19-rep-ansari-doubts-wexner-s-epstein-testimony-credibility/).
 
-## Ongoing Congressional Investigation
+## Farmer's Report to the FBI
 
-Wexner has not been charged with any crimes related to Epstein's activities. He told Congress he was misled by Epstein during their business relationship.
+Farmer said she reported Epstein and Maxwell to the FBI. Her report was among the Epstein files released in late 2025.<sup>[1](#ref-1)</sup>
 
-The House Oversight Committee's investigation into Epstein's network and the institutions that enabled his activities remains ongoing. Multiple witnesses have appeared before the committee as part of its inquiry into how Epstein maintained access to wealthy and powerful individuals for decades.
+Epstein died in a federal jail in Manhattan on August 10, 2019, while awaiting trial on sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence.
 
 ## References
 

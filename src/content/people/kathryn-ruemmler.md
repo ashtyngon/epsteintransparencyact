@@ -14,8 +14,6 @@ image: "/images/people/kathryn-ruemmler.jpg"
 sources:
   - title: "Goldman Sachs Top Lawyer Resigns After Named in Epstein Files — Axios"
     url: "https://www.axios.com/2026/02/13/epstein-files-goldman-sachs-lawyer-kathryn-ruemmler-resigns"
-  - title: "Goldman Sachs General Counsel Steps Down Over Epstein Emails — Reuters"
-    url: "https://www.reuters.com/business/finance/goldman-sachs-general-counsel-ruemmler-epstein-2026-02-13/"
   - title: "Epstein Files Reveal 'Uncle Jeffrey' Emails from Obama White House Counsel — New York Times"
     url: "https://www.nytimes.com/2026/02/13/business/epstein-ruemmler-goldman-sachs.html"
   - title: "Goldman Sachs' top lawyer Kathy Ruemmler to resign after emails show close ties to Jeffrey Epstein — PBS NewsHour"

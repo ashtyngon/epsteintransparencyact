@@ -1,13 +1,13 @@
 ---
 name: "Steve Tisch"
 seoTitle: "Steve Tisch & Epstein Files — Named in Documents"
-seoDescription: "Steve Tisch, NFL co-owner of the New York Giants and film producer, was named in unsealed Epstein-related documents."
+seoDescription: "Steve Tisch, chairman and former co-owner of the New York Giants and film producer, was named in unsealed Epstein-related documents."
 aliases:
   - "Steven Tisch"
-role: "NFL Co-Owner, New York Giants; Film Producer"
+role: "New York Giants chairman and executive vice president, former co-owner; film producer"
 image: "/images/people/steve-tisch.jpg"
 category: "named-in-documents"
-shortBio: "American businessman, co-owner of the New York Giants, and Academy Award-winning film producer (Forrest Gump). His name appeared more than 440 times in released Epstein documents. Files showed Epstein scouted women for Tisch and the two discussed whether women were 'pro or civilian.' Tisch has not been charged with any crime related to Epstein."
+shortBio: "American businessman, chairman and former co-owner of the New York Giants, and Academy Award-winning film producer (Forrest Gump). His name appeared more than 440 times in released Epstein documents. Files showed Epstein scouted women for Tisch and the two discussed whether women were 'pro or civilian.' Tisch has not been charged with any crime related to Epstein."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30

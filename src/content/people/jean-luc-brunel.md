@@ -6,19 +6,19 @@ aliases:
   - "Brunel"
 role: "French Modeling Agent"
 category: "associate"
-shortBio: "French modeling agent and close Epstein associate whose MC2 Model Management agency was allegedly used to recruit young women for Epstein. Arrested in Paris in December 2020 on charges of rape of minors and sex trafficking. Found dead in his cell at La Sante prison in February 2022 — ruled a suicide by hanging."
+shortBio: "French modeling agent and close Epstein associate whose MC2 Model Management agency was allegedly used to recruit young women for Epstein. Arrested in Paris in December 2020 and charged with sexual harassment and the rape of at least one minor over 15. Found dead in his cell at La Sante prison in February 2022 — ruled a suicide by hanging."
 notableConnections:
   - jeffrey-epstein
   - ghislaine-maxwell
 firstMentionedDate: 2019-08-01
 image: "/images/people/jean-luc-brunel.jpg"
 sources:
-  - title: "Brunel Found Dead in Jail — BBC"
-    url: "https://www.bbc.com/news/world-europe-60359655"
+  - title: "Jean-Luc Brunel: Ex-Epstein associate found dead in French jail — Al Jazeera"
+    url: "https://www.aljazeera.com/news/2022/2/19/modeling-agent-close-to-epstein-found-dead-in-french-jail"
   - title: "Epstein Associate Jean-Luc Brunel Found Dead in French Jail — NPR"
     url: "https://www.npr.org/2022/02/19/1081961087/jeffrey-epstein-jean-luc-brunel-dead"
-  - title: "Modeling Agent Jean-Luc Brunel Arrested in Epstein Investigation — The Guardian"
-    url: "https://www.theguardian.com/us-news/2020/dec/17/jean-luc-brunel-arrested-jeffrey-epstein-investigation"
+  - title: "Modeling agent linked to Jeffrey Epstein found dead in prison cell — NBC News (via Yahoo)"
+    url: "https://www.yahoo.com/news/modeling-agent-linked-jeffrey-epstein-171537505.html"
   - title: "Former Modeling Agent Jean-Luc Brunel Charged in France — Reuters"
     url: "https://www.reuters.com/article/us-people-jeffrey-epstein-brunel-idUSKBN28R1K0"
   - title: "Virginia Giuffre Accuses Modeling Agent — Miami Herald"
@@ -52,7 +52,7 @@ Former MC2 employees described Brunel sending young models to Epstein's Manhatta
 
 ## Arrest
 
-On December 16, 2020, French authorities arrested Brunel at Charles de Gaulle Airport as he attempted to board a flight to Dakar, Senegal. He was charged with rape of minors, sexual harassment, and sex trafficking in connection with the Epstein investigation. French prosecutors had opened a formal inquiry in August 2019, shortly after Epstein's death.
+On December 16, 2020, French authorities arrested Brunel at Charles de Gaulle Airport as he attempted to board a flight to Dakar, Senegal. He was charged with sexual harassment and the rape of at least one minor over 15, NBC News reported. The investigation also covered trafficking of minors for sexual exploitation, according to the Paris prosecutor. French prosecutors had opened a formal inquiry in August 2019, shortly after Epstein's death.
 
 Brunel denied all charges. He was held in pretrial detention at La Sante prison in Paris.
 

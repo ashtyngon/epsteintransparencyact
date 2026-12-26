@@ -9,7 +9,6 @@ imageCredit: "Official portrait via Wikimedia Commons"
 summary: "An interim staff report from House Oversight Democrats argues that the lenient 2008 non-prosecution agreement negotiated by U.S. Attorney Alex Acosta did not just spare Epstein — it allowed him to expand his abuse into an international operation."
 people:
   - jeffrey-epstein
-  - ghislaine-maxwell
   - alexander-acosta
   - robert-garcia
   - jean-luc-brunel
@@ -49,13 +48,13 @@ The Democrats' report stresses how far the federal investigation had already adv
 
 The report's central argument is captured in its subtitle. Democrats say the years after 2008 — when Epstein was a registered sex offender but free — were when his operation went global, drawing women from abroad. **Rep. Robert Garcia**, the panel's ranking Democrat, said the records show Epstein exploited the visa system to bring women into the United States, part of what Democrats describe as the network's expansion beyond Florida.<sup>[3](#ref-3)</sup>
 
-One survivor who testified at the accompanying hearing, a former model identified as **Roza**, said she was trafficked from Uzbekistan through a modeling pipeline tied to Epstein associate **Jean-Luc Brunel**, and that Epstein abused her even while he was under house arrest, according to Latin Post.<sup>[2](#ref-2)</sup> Brunel, a French modeling agent who was charged in France with rape of minors and human trafficking, died in a Paris jail cell in 2022.
+One survivor who testified at the accompanying hearing, a former model identified as **Roza**, said she was trafficked from Uzbekistan through a modeling pipeline tied to Epstein associate **Jean-Luc Brunel**, and that Epstein abused her even while he was under house arrest, according to Latin Post.<sup>[2](#ref-2)</sup> Brunel, a French modeling agent died in custody in France in 2022 while awaiting trial for sexual assault.
 
 ## Political Frame
 
 Garcia paired the report's historical findings with the Democrats' present-day complaint against the Trump administration, accusing the Justice Department of "breaking the law" by withholding Epstein records that Congress required it to disclose under the Epstein Files Transparency Act.<sup>[3](#ref-3)</sup>
 
-As an interim report from the committee's minority, the document does not carry the force of an official committee finding, and it revisits an agreement that has been the subject of litigation and a 2020 Justice Department ethics review. That earlier review found Acosta used "poor judgment" but did not conclude he committed professional misconduct. What the new report adds is a through-line argument: that the cost of the 2008 leniency was measured in the additional victims harmed in the years that followed.
+As an interim report from the committee's minority, the document does not carry the force of an official committee finding, and it revisits an agreement that has been the subject of litigation and a 2020 Justice Department ethics review. That earlier review found Acosta used "poor judgment" but did not conclude he committed professional misconduct. The new report argues that the 2008 deal led to more victims in the years that followed.
 
 Acosta, who went on to serve as President Trump's Labor secretary before resigning in July 2019 amid renewed scrutiny of the Epstein deal, has defended his handling of the case, saying his office's intervention ensured Epstein served jail time and registered as a sex offender when the state had been prepared to let him avoid both.
 

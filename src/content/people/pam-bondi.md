@@ -1,11 +1,11 @@
 ---
 name: "Pam Bondi"
 seoTitle: "Pam Bondi Epstein Files — AG Oversight, Hearing, Redactions"
-seoDescription: "As U.S. AG, Pam Bondi oversaw the Epstein-files release. Her 'on my desk' remark, the July 2025 'no client list' memo, and the redacted releases drew bipartisan criticism."
+seoDescription: "As U.S. attorney general until April 2026, Pam Bondi oversaw the Epstein-files release. Her 'on my desk' remark, the July 2025 'no client list' memo, and the redacted releases drew bipartisan criticism."
 aliases:
   - "Pamela Bondi"
   - "Attorney General Bondi"
-role: "U.S. Attorney General"
+role: "Former U.S. Attorney General (2025–2026)"
 category: "official"
 shortBio: "U.S. Attorney General (2025–April 2026) who, as head of the Justice Department, oversaw the release of the Epstein files and drew bipartisan criticism for shifting statements and heavy redactions. A February 2025 'client list … on my desk' remark — later clarified by officials as referring to the case file generally — was contradicted by a July 2025 DOJ/FBI memo finding no such list. At a February 2026 House Judiciary hearing she was photographed with a page tracking a lawmaker's Epstein-file search history. Fired by Trump in April 2026, she returned in May 2026 for a transcribed House Oversight interview in which she conceded 'redaction errors' but credited acting AG Todd Blanche with overseeing the release."
 notableConnections:
@@ -20,8 +20,6 @@ sources:
     url: "https://www.cnn.com/2025/07/23/politics/bondi-trump-epstein-list-files"
   - title: "Timeline of Trump's Shifting Stance on Epstein Files — NPR"
     url: "https://www.npr.org/2025/08/22/nx-s1-5508871/trump-bondi-epstein-files-release-history"
-  - title: "Bondi Caught Carrying Surveillance Document — The Guardian"
-    url: "https://www.theguardian.com/us-news/2026/feb/13/bondi-doj-epstein-surveillance"
   - title: "Fighting It for Months, Trump Signs Epstein Bill — PBS"
     url: "https://www.pbs.org/newshour/politics/fighting-it-for-months-trump-signs-bill-to-release-jeffrey-epstein-case-files"
   - title: "Epstein 'client list' doesn't exist, DOJ says — PBS"

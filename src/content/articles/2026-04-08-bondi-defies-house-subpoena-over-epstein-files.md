@@ -1,18 +1,16 @@
 ---
-title: "Bondi Defies House Subpoena Over Epstein Files After Firing"
+title: "Bondi Will Not Appear for House Deposition on Epstein Files"
 publishedAt: "2026-04-08T16:00:00.000Z"
 source: "Axios"
 sourceUrl: "https://www.axios.com/2026/04/08/pam-bondi-epstein-house-oversight-subpoena"
 image: "/images/people/pam-bondi.jpg"
 imageCaption: "Pam Bondi"
-summary: "Former Attorney General Pam Bondi's legal team informed the House Oversight Committee she would not appear for her April 14 deposition, arguing the subpoena no longer applies after her firing."
+summary: "Former Attorney General Pam Bondi will not appear for her 14 April deposition. The Justice Department says she was subpoenaed as attorney general."
 people:
   - pam-bondi
   - jeffrey-epstein
-  - nancy-mace
   - donald-trump
   - james-comer
-  - todd-blanche
 relatedArticles:
   []
 tags:
@@ -20,48 +18,39 @@ tags:
   - testimony
   - transparency-act
 keyTakeaways:
-  - "Pam Bondi's legal team told the House Oversight Committee she would not appear for the April 14 deposition on Epstein files."
-  - "DOJ argued the subpoena no longer applied since Bondi was fired and no longer leads the agency."
-  - "Rep. Nancy Mace (R-SC) countered that the subpoena was issued to Bondi as an individual, not in her capacity as AG."
-  - "The original subpoena was approved with bipartisan support, including five Republicans joining Democrats."
+  - "The House Oversight Committee said Pam Bondi would not appear for her deposition on 14 April 2026."
+  - "The Justice Department said she had been subpoenaed as attorney general, a job she no longer holds."
+  - "Rep. Robert Garcia said the subpoena still applies and threatened contempt proceedings."
+  - "Bondi later answered questions in a transcribed interview on 29 May."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Former Attorney General **Pam Bondi**'s legal team notified the House Oversight Committee on April 8 that she would not appear for her scheduled April 14 deposition regarding the handling of **Jeffrey Epstein**-related documents, Axios reported.<sup>[1](#ref-1)</sup>
+Former Attorney General **Pam Bondi** will not appear for her deposition on the Epstein files on 14 April, the House Oversight Committee said on 8 April 2026.<sup>[1](#ref-1)</sup> Axios first reported her position.<sup>[2](#ref-2)</sup>
 
-The notification set up a potential legal confrontation between Congress and the former cabinet official over the scope of congressional subpoena power and its application to individuals who have left government service.
+## The subpoena
 
-## DOJ Claims Subpoena No Longer Applies
+The committee voted on 4 March to subpoena Bondi, who was then attorney general. Five Republicans joined every Democrat. President Trump removed her on 2 April.<sup>[1](#ref-1)</sup>
 
-Attorneys representing Bondi argued that the subpoena, which was issued while she served as attorney general, no longer applied because she was fired by President **Donald Trump** on April 2 and no longer leads the Department of Justice.<sup>[1](#ref-1)</sup>
+In a letter to Chairman **James Comer** (R-Ky.), the Justice Department said the subpoena was issued to Bondi in her official capacity, so she could no longer testify in that role.<sup>[1](#ref-1)</sup>
 
-The DOJ supported that position, with a department spokesperson telling CNBC that the subpoena was directed at the office of the attorney general, not at Bondi personally, and that Acting Attorney General **Todd Blanche** was prepared to work with the committee in her place.<sup>[2](#ref-2)</sup>
+A committee spokeswoman said it would contact Bondi's personal lawyer about a new date. The committee did not withdraw the subpoena.<sup>[3](#ref-3)</sup>
 
-Rep. **Nancy Mace** (R-SC), who has been among the most vocal Republican proponents of Epstein-related transparency, rejected that interpretation. Mace told reporters that the subpoena was issued to Bondi as an individual witness, not to the attorney general's office.<sup>[3](#ref-3)</sup>
+## The response
 
-"The subpoena names Pam Bondi. It doesn't say 'the Attorney General.' She has personal knowledge of decisions that were made about these files, and leaving office doesn't erase that knowledge," Mace said, according to The Hill.<sup>[3](#ref-3)</sup>
+Rep. **Robert Garcia** (D-Calif.) said the subpoena is "to Pam Bondi, whether she is the Attorney General or not," and threatened contempt proceedings.<sup>[1](#ref-1)</sup>
 
-## Bipartisan Origins of the Subpoena
+Survivors **Maria and Annie Farmer** asked the committee to make sure the deposition "happens immediately."<sup>[1](#ref-1)</sup>
 
-The subpoena was authorized through a bipartisan committee vote in which five Republican members joined all Democrats, making the current standoff particularly significant. The rare cross-party agreement reflected deep frustration on both sides of the aisle with how the DOJ handled redactions and the pace of document releases under the Epstein Files Transparency Act.
+## What happened next
 
-House Oversight Committee Chairman **James Comer** (R-KY) has not publicly stated whether the committee will attempt to enforce the subpoena against Bondi. Legal experts noted that compelling testimony from a former executive branch official raises complex separation-of-powers questions that could take months to litigate.<sup>[2](#ref-2)</sup>
-
-## Enforcement Options Limited
-
-Congressional subpoenas carry the force of law, but enforcement mechanisms are limited. The committee could vote to hold Bondi in contempt of Congress, but any criminal contempt referral would go to the DOJ, now led by Blanche, creating a potential conflict of interest.
-
-The committee could also pursue a civil lawsuit in federal court to compel Bondi's testimony, though such cases historically move slowly and could extend well beyond the current congressional session.
-
-Survivors' advocacy groups expressed frustration with the impasse, calling on both Bondi and the current DOJ leadership to cooperate fully with congressional oversight. Several groups issued a joint statement urging the committee to use all available legal tools to secure Bondi's testimony.
-
-The standoff comes as the DOJ continues to face questions about the completeness of its document releases. Lawmakers from both parties have disputed the department's claim that it has achieved full compliance with the transparency act.
+Bondi answered the committee's questions in a transcribed interview on 29 May.<sup>[4](#ref-4)</sup>
 
 ## References
 
-1. <span id="ref-1"></span>[Axios — "Bondi defies House subpoena on Epstein files after firing"](https://www.axios.com)
-2. <span id="ref-2"></span>[CNBC — "DOJ says Bondi subpoena no longer applies after her departure"](https://www.cnbc.com)
-3. <span id="ref-3"></span>[The Hill — "Mace says Epstein subpoena was issued to Bondi personally"](https://thehill.com)
+1. <span id="ref-1"></span>[CBS News: Bondi will not appear for House Oversight deposition](https://www.cbsnews.com/news/bondi-deposition-subpoena-house-oversight-committee-epstein/)
+2. <span id="ref-2"></span>[Axios: Bondi defies House subpoena on Epstein files](https://www.axios.com/2026/04/08/pam-bondi-epstein-house-oversight-subpoena)
+3. <span id="ref-3"></span>[Fox News: Ousted AG Bondi declines Epstein deposition, but lawmakers say subpoena still holds](https://www.foxnews.com/politics/ousted-ag-bondi-declines-epstein-deposition-lawmakers-say-subpoena-still-holds)
+4. <span id="ref-4"></span>[PBS News / AP: Bondi defends release of Epstein case files as she testifies before lawmakers](https://www.pbs.org/newshour/politics/pam-bondi-will-face-a-closed-door-questioning-from-house-lawmakers-over-the-epstein-files)

@@ -22,10 +22,10 @@ tags:
   - associates
   - breaking
 keyTakeaways:
-  - "Kathryn Ruemmler, Goldman Sachs' top lawyer and former White House counsel to President Obama, resigned effective June 30 after being named in the Epstein files."
-  - "Released emails show a 'Kathy Ruemmler' referred to Epstein as 'uncle Jeffrey' and thanked him for gifts in 2018 and 2019 correspondence."
-  - "Ruemmler served as co-chair of Goldman's reputational risk committee, adding significance to her departure from the bank."
-  - "The January 30, 2026 DOJ release contained 3 million documents related to Epstein, triggering a wave of high-profile resignations."
+  - "Kathryn Ruemmler, Goldman Sachs' top lawyer and a former White House counsel to President Obama, announced that she will leave effective June 30, 2026."
+  - "Released emails show that she called Epstein 'Uncle Jeffrey' and thanked him for gifts."
+  - "Ruemmler was co-chair of Goldman's reputational risk committee."
+  - "She has not been accused of a crime."
 status: published
 aiGenerated: true
 confidence: 0.95
@@ -35,7 +35,7 @@ confidence: 0.95
 
 In a statement, Ruemmler said she "made the determination that the media attention on me, relating to my prior work as a defence attorney, was becoming a distraction."<sup>[2](#ref-2)</sup> Goldman Sachs CEO **David Solomon** said he accepted her resignation and respected her decision. As recently as December 2025, Solomon had described Ruemmler as an "excellent lawyer" with his full faith and backing.<sup>[2](#ref-2)</sup>
 
-Ruemmler also served as co-chair of Goldman's reputational risk committee, a role that added significance to her departure.<sup>[1](#ref-1)</sup>
+Ruemmler also served as co-chair of Goldman's reputational risk committee.<sup>[1](#ref-1)</sup>
 
 ## Emails and Gifts in the Files
 
@@ -53,7 +53,7 @@ A separate email from March 2019 — four months before the arrest — shows Rue
 
 ## Context
 
-Ruemmler is among several high-profile figures to lose positions following the DOJ's **January 30, 2026** release of 3 million pages under the [Epstein Transparency Act](/news/epstein-transparency-act-signed-into-law/). Other prominent departures include [DP World chairman Sultan Ahmed bin Sulayem](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed/) and [Hyatt billionaire Thomas Pritzker](/news/2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties/). Brad Karp, chairman of the law firm Paul Weiss, also stepped back from his position on Feb. 4 after his own extensive email exchanges with Epstein were revealed.<sup>[2](#ref-2)</sup>
+Ruemmler is among several high-profile figures to lose positions following the DOJ's **January 30, 2026** release of 3 million pages under the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law/). Other prominent departures include [DP World chairman Sultan Ahmed bin Sulayem](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed/) and [Hyatt billionaire Thomas Pritzker](/news/2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties/). Brad Karp, chairman of the law firm Paul Weiss, also stepped back from his position on Feb. 4 after his own extensive email exchanges with Epstein were revealed.<sup>[2](#ref-2)</sup>
 
 ## References
 

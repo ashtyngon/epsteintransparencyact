@@ -16,10 +16,6 @@ notableConnections:
 firstMentionedDate: 2026-01-30
 sensitive: false
 sources:
-  - title: "Bill Clinton Names J.B. Pritzker in Epstein Deposition — Chicago Tribune"
-    url: "https://www.chicagotribune.com/2024/01/04/jeffrey-epstein-documents-jb-pritzker/"
-  - title: "Pritzker Denies Epstein Connection After Being Named in Files — ABC7 Chicago"
-    url: "https://abc7chicago.com/jeffrey-epstein-documents-jb-pritzker-governor/14262108/"
   - title: "Pritzker says Clinton 'clearly mistaken' after ex-president testified governor was aboard Epstein's aircraft — Chicago Sun-Times"
     url: "https://chicago.suntimes.com/illinois-governor/2026/03/03/jb-pritzker-bill-clinton-erroneous-testimony-jeffrey-epstein-aircraft"
   - title: "Pritzker denies traveling on Epstein's plane after Bill Clinton's since-recanted testimony — Capitol News Illinois"

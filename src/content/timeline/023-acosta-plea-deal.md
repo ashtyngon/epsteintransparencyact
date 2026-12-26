@@ -1,47 +1,56 @@
 ---
-title: "Acosta negotiates secret plea deal for Epstein in Florida"
-date: 2007-06-30
+title: "Acosta's office signs secret non-prosecution agreement with Epstein"
+date: 2007-09-24
 endDate: 2008-06-30
 era: first-prosecution
 category: legal
 significance: standard
-summary: "U.S. Attorney Alexander Acosta negotiates a widely criticized non-prosecution agreement with Epstein's legal team, allowing him to plead to minor state charges and serve just 13 months in county jail with work release — shielding potential co-conspirators from federal prosecution."
+summary: "The office of U.S. Attorney Alexander Acosta agrees not to prosecute Jeffrey Epstein federally if he pleads guilty to state charges. The agreement also covers potential co-conspirators and is kept from the victims. Epstein serves less than 13 months in jail."
 people:
   - jeffrey-epstein
+  - alexander-acosta
 relatedEvents:
   - 002-florida-investigation
   - 003-plea-deal
   - 024-acosta-labor-secretary
 order: 23
 sources:
+  - title: "Executive summary of report on the Epstein investigation, November 2020 — DOJ Office of Professional Responsibility"
+    url: "https://www.justice.gov/opr/page/file/1336471/dl"
   - title: "The Deal — Miami Herald / Perversion of Justice"
     url: "https://www.miamiherald.com/news/local/article220097825.html"
-  - title: "Secret Epstein Plea Deal — Reuters"
-    url: "https://www.reuters.com/article/us-people-jeffrey-epstein-acosta-idUSKCN1U72FB"
+  - title: "In re: Courtney Wild, No. 19-13843, April 15, 2021 — U.S. Court of Appeals for the Eleventh Circuit"
+    url: "https://media.ca11.uscourts.gov/opinions/pub/files/201913843.enb.pdf"
+  - title: "Epstein prosecutor pressed on financier's alleged links to CIA, Mossad — Newsweek"
+    url: "https://www.newsweek.com/jeffrey-epstein-files-conspiracy-ghislaine-maxwell-mossad-agent-10898607"
 ---
 
-Between 2007 and 2008, U.S. Attorney Alexander Acosta, who led the federal prosecutor's office in Miami, negotiated a non-prosecution agreement (NPA) with Jeffrey Epstein's defense team that would become one of the most controversial plea deals in modern American history.
+On September 24, 2007, the U.S. Attorney's Office for the Southern District of Florida, led by Alexander Acosta, signed a non-prosecution agreement (NPA) with Jeffrey Epstein. Epstein pleaded guilty to state charges under the agreement on June 30, 2008.
 
 ## The Federal Investigation
 
-The FBI's investigation had identified at least 36 underage victims. Federal prosecutors had assembled a 53-page indictment that could have sent Epstein to prison for life on federal sex trafficking charges. The case appeared strong and was ready for prosecution.
+The FBI and a federal prosecutor had built a case that Epstein sexually abused underage girls in Palm Beach. In May 2007, the prosecutor submitted a draft 60-count indictment to her supervisors. It was never filed.
 
-## The Deal
+## The Agreement
 
-Instead of pursuing federal charges, Acosta's office struck a deal. Under the NPA, Epstein would plead guilty to two minor Florida state prostitution charges — soliciting a minor for prostitution and soliciting prostitution. In exchange:
+Epstein pleaded guilty in state court to felony solicitation of prostitution and procurement of minors to engage in prostitution. He was required to register as a sexual offender. In exchange, the U.S. Attorney's Office agreed not to prosecute, in the Southern District of Florida:
 
-- All potential federal charges were dropped
-- Epstein's unnamed co-conspirators were granted immunity from federal prosecution
-- Epstein would serve just 18 months in the Palm Beach County Stockade (he served 13)
-- He was granted work release, allowing him to leave jail six days a week, 12 hours a day
-- The agreement was kept secret from the victims, violating their rights under the Crime Victims' Rights Act
+- Epstein himself
+- Four named co-conspirators
+- "Any potential co-conspirators"
+
+Epstein was sentenced to 18 months in jail, followed by 12 months of community control. In October 2008 he began leaving jail for 12 hours a day on work release, which the Palm Beach County Sheriff had approved. He was released on July 22, 2009, after less than 13 months.
 
 ## The Victims
 
-The deal was made without consulting or notifying the victims, in direct violation of federal law. When survivors eventually learned of the agreement, they challenged it in court. In 2019, a federal judge ruled that prosecutors had indeed violated the Crime Victims' Rights Act — but by then, the statute of limitations on many potential charges had expired.
+Prosecutors did not consult the victims about the agreement or tell them about it before it was signed. It was filed under seal. A state judge ordered it made public in September 2009.
 
-## Why It Mattered
+On February 21, 2019, a federal judge ruled that prosecutors had violated the Crime Victims' Rights Act. In 2021 the full Eleventh Circuit ruled against the victim who had brought the case. It held that the act does not let victims bring their own suit when no federal charges have been filed. The court said the victims had been "left in the dark" and, "so it seems, affirmatively misled" by government attorneys.
 
-The NPA's immunity provision for co-conspirators was particularly significant. It effectively shielded anyone else involved in Epstein's operation from federal prosecution, closing the door on what could have been a broader investigation into his network. This immunity clause would become a central focus of scrutiny when the deal was later exposed by the Miami Herald's "Perversion of Justice" investigation.
+## The Justice Department Review
 
-Acosta would later claim he was told to "leave it alone" because Epstein "belonged to intelligence," a remark that fueled widespread speculation about Epstein's connections to government agencies — speculation that has never been fully resolved.
+In November 2020, the department's Office of Professional Responsibility concluded that Acosta had used "poor judgment" but had not committed professional misconduct. It did not find that the decision was the result of corruption.
+
+## The "Intelligence" Claim
+
+Media reports said Acosta told Trump transition officials that he had been told to back off because Epstein "belonged to intelligence." In an interview with the House Oversight Committee on September 19, 2025, Acosta denied saying it and said he had "no knowledge" of Epstein being part of the intelligence community.

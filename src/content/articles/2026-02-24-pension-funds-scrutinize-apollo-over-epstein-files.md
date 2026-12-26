@@ -5,50 +5,45 @@ source: "Pensions & Investments"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVRSQVluNDZJMjREZU1Ic3VoSC1qOThGc1F1OEFTUDg1N1FtUmNvYWpiRmZ3TUtnWWxFNDgyQVI2VExQODB0UTZkcGdmUC1PNzdpQ0pNS2FTUVRBODY5VE9JZkF3MGpZRExyLXEtQTBZU1lFM3l0aENMaDI2bkZZMmI3WUhQQlZwakRyaU1yQ0VINktZUWRJTlpLbDRLYlhVcFNpLWhEblltUQ?oc=5"
 image: "/images/documents/flight-manifests-1995.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "Several public pension funds are continuing their review of ties between Apollo Global Management and Jeffrey Epstein following the latest document releases"
+summary: "Several public pension funds are reviewing the ties between Apollo Global Management and Jeffrey Epstein after the latest release of files, Pensions & Investments reported."
 people:
   - jeffrey-epstein
   - leon-black
   - donald-trump
-  - michael-jackson
 relatedArticles:
   - 2026-02-15-leon-black-named-in-epstein-files-schools-cancel-photo-day
 tags:
   - document-release
   - associates
 keyTakeaways:
-  - "Multiple state pension funds are conducting due diligence on Apollo Global Management investments following the latest Epstein document releases, Pensions & Investments reported."
-  - "Apollo co-founder Leon Black paid Jeffrey Epstein status: 58 million between 2012 and 2017 for tax advice, according to a 2021 independent review."
-  - "Black resigned as Apollo's chairman in March 2021 after the review found no evidence of criminal involvement but noted payments exceeded initial disclosures."
-  - "Pensions & Investments did not specify which pension funds are conducting reviews or detail new information in the released documents regarding Apollo."
+  - "Several public pension funds are reviewing Apollo Global Management's ties to Jeffrey Epstein, Pensions & Investments reported."
+  - "Apollo co-founder Leon Black paid Epstein $158 million for tax and estate planning advice, according to a 2021 review."
+  - "Black has denied wrongdoing and said he did not know about Epstein's crimes."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.75
 ---
 
-Several public pension funds are continuing their review of ties between Apollo Global Management and Jeffrey Epstein following the latest document releases under the Epstein Transparency Act, according to Pensions & Investments.<sup>[1](#ref-1)</sup>
+Several public pension funds are reviewing the ties between Apollo Global Management and Jeffrey Epstein after the latest release of files, Pensions & Investments reported.<sup>[1](#ref-1)</sup>
 
-The asset management firm has faced scrutiny over co-founder Leon Black's financial relationship with Epstein. Black served as Apollo's CEO until 2021, when he stepped down amid questions about payments he made to Epstein for tax and estate planning advice.<sup>[1](#ref-1)</sup>
+## Black's Payments to Epstein
 
-Multiple state pension systems are conducting due diligence on their investments with Apollo in light of the newly released documents, Pensions & Investments reported.<sup>[1](#ref-1)</sup> The report did not specify which pension funds are conducting reviews or what the documents contain regarding Apollo or Black.
+Apollo co-founder Leon Black paid Epstein $158 million for tax and estate planning advice, according to a January 2021 review by the law firm Dechert.<sup>[2](#ref-2)</sup> The review found no evidence that Black took part in Epstein's crimes.
 
-## Black's Epstein Payments
+Black [stepped down as Apollo's chief executive and chairman](/news/2026-02-15-leon-black-named-in-epstein-files-schools-cancel-photo-day) in 2021. He has denied wrongdoing and said he did not know about Epstein's crimes.<sup>[2](#ref-2)</sup>
 
-Black previously acknowledged paying Epstein approximately $158 million between 2012 and 2017 for tax and estate planning services, according to an independent review commissioned by Apollo's board in 2021. That review, conducted by law firm Dechert LLP, found no evidence that Black was involved in Epstein's criminal activities but noted the payments were higher than initially disclosed.<sup>[1](#ref-1)</sup>
+## Apollo's Response
 
-Apollo has maintained that Black's relationship with Epstein was entirely professional and related to financial advice. The firm's board stated that Black did not introduce Epstein to Apollo clients or facilitate any business relationships between Epstein and the company.<sup>[1](#ref-1)</sup>
+In a letter to clients on February 18, 2026, Apollo said that no one at the firm other than Black had a business or personal relationship with Epstein. It said some employees gave Epstein information for his tax work for Black.<sup>[2](#ref-2)</sup>
 
-Black [resigned as Apollo's chairman in March 2021](/news/2026-02-15-leon-black-named-in-epstein-files-schools-cancel-photo-day), months after the Dechert review was completed.<sup>[1](#ref-1)</sup> He retained a role as a senior advisor to the firm until 2023.
+Shareholders sued Apollo, Black and chief executive Marc Rowan on March 2, 2026. They say the company concealed its dealings with Epstein.<sup>[2](#ref-2)</sup>
 
-## Epstein Transparency Act
+## Background
 
-The Epstein Transparency Act, signed into law in December 2024, required federal agencies to declassify and release documents related to Epstein's criminal activities and associates. The law passed the House by a vote of 382-26 and the Senate unanimously before being signed by President Trump.<sup>[1](#ref-1)</sup>
-
-The latest batch of documents was released in February 2026, though the specific contents regarding Apollo or Black have not been publicly detailed in available reporting.<sup>[1](#ref-1)</sup>
-
-Epstein died in federal custody in August 2019 while awaiting trial on federal sex trafficking charges. He had previously been convicted in 2008 on state charges of soliciting a minor in Florida, serving 13 months in a work-release program under a controversial plea agreement.<sup>[1](#ref-1)</sup>
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[Pensions & Investments — "Pension funds continue Apollo due diligence following latest release of Epstein files"](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVRSQVluNDZJMjREZU1Ic3VoSC1qOThGc1F1OEFTUDg1N1FtUmNvYWpiRmZ3TUtnWWxFNDgyQVI2VExQODB0UTZkcGdmUC1PNzdpQ0pNS2FTUVRBODY5VE9JZkF3MGpZRExyLXEtQTBZU1lFM3l0aENMaDI2bkZZMmI3WUhQQlZwakRyaU1yQ0VINktZUWRJTlpLbDRLYlhVcFNpLWhEblltUQ?oc=5)
+2. <span id="ref-2"></span>[Reuters via WHTC — "Apollo, Leon Black sued for allegedly concealing Epstein business ties from shareholders"](https://whtc.com/2026/03/02/apollo-leon-black-sued-for-allegedly-concealing-epstein-business-ties-from-shareholders/)

@@ -1,17 +1,18 @@
 ---
-title: "Rep. Massie Calls Epstein Files 'True Evil' at Launch Event"
+title: "Rep. Massie Calls Epstein Files 'True Evil' at Launch Party"
 publishedAt: "2026-02-22T13:39:00.000Z"
 source: "Cincinnati Enquirer"
 sourceUrl: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUpKUTVpVGdvMDNFeEhmLVVTVWVXanhDeDd1WmYwd2JHVE1ORjV5Mm84clVsaDVNYjQzWE1CNk9JbTZnM05YQVJ3WkxrVjRybVJCaVpqTW1IMWVmaGw2NGN4VkN3M0xzaVJlYWtab1IyUV9QNng1NFI4ZVJ2WlV0aUNtSTZtTURsYnZlUTBsSHRYQTVSTVFpWndTc3ZsWF9LR0JIVjgzQW1Pc2ZpNGRyR1dMaDgwSE9HWVpPR3hUdmE?oc=5"
 image: "/images/people/thomas-massie.jpg"
 imageCaption: "Thomas Massie"
-summary: "Rep. Thomas Massie R-Ky. described the contents of the Epstein files as revealing \"true evil\" during a public event, according to the Cincinnati Enquirer."
+summary: "Rep. Thomas Massie (R-Ky.) spoke about the 'true evil' of the Epstein files and about President Donald Trump at a launch party, the Cincinnati Enquirer reported."
 people:
   - thomas-massie
   - donald-trump
   - jeffrey-epstein
   - pam-bondi
   - ghislaine-maxwell
+  - ro-khanna
 relatedArticles:
   - 2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts
   - 2026-02-15-massie-loses-confidence-in-ag-bondi-over-epstein-files-clash
@@ -19,29 +20,32 @@ relatedArticles:
 tags:
   - political
 keyTakeaways:
-  - "Rep. Thomas Massie (R-Ky.) called the Epstein files \"true evil\" during a launch party event, according to the Cincinnati Enquirer."
-  - "Massie also discussed former President Donald Trump at the same event, though specific remarks were not detailed in the report."
-  - "The Kentucky congressman has been a vocal critic of DOJ handling of Epstein document releases in recent weeks."
+  - "Rep. Thomas Massie (R-Ky.) spoke about the 'true evil' of the Epstein files at a launch party, the Cincinnati Enquirer reported."
+  - "Massie also talked about President Donald Trump at the event."
+  - "Massie co-sponsored the law that required the Justice Department to release the files."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.75
 ---
 
-Rep. Thomas Massie (R-Ky.) described the contents of the Epstein files as revealing "true evil" during a launch party event, according to the Cincinnati Enquirer.<sup>[1](#ref-1)</sup>
 
-Massie made the remarks at an event where he also discussed former President Donald Trump, the Enquirer reported.<sup>[1](#ref-1)</sup> The newspaper did not provide additional details about what specific contents of the files Massie referenced or the nature of the launch party.
+Rep. Thomas Massie (R-Ky.) spoke about the "true evil" of the Epstein files and about President Donald Trump at a launch party, the Cincinnati Enquirer reported.<sup>[1](#ref-1)</sup>
 
-The Kentucky congressman has emerged as one of the most outspoken Republican critics of how the Justice Department has handled document releases related to the late financier Jeffrey Epstein. Massie [previously declared "I am not suicidal"](/news/2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts) as pressure mounted over the files and later [said he had lost confidence in Attorney General Pam Bondi](/news/2026-02-15-massie-loses-confidence-in-ag-bondi-over-epstein-files-clash) over redactions in the released documents.<sup>[1](#ref-1)</sup>
+Massie and Rep. Ro Khanna (D-Calif.) co-sponsored the law that required the Justice Department to release its files on Jeffrey Epstein.<sup>[2](#ref-2)</sup>
 
-Massie voted in favor of the Epstein Transparency Act, which passed the House unanimously in December 2024 and was signed into law by President Trump in January 2026.<sup>[1](#ref-1)</sup> The law requires federal agencies to review and disclose records related to Epstein and his associate Ghislaine Maxwell.
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[3](#ref-3)</sup>
 
-## Recent Tensions Over File Releases
+## Dispute With the Justice Department
 
-The congressman has [criticized the Trump Justice Department over extensive redactions](/news/2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions) in documents released under the transparency law.<sup>[1](#ref-1)</sup> Massie and other lawmakers have said the redacted releases fall short of the law's intent to provide full disclosure of government records related to Epstein's activities and connections.
+Massie has criticized [the redactions in the released files](/news/2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions/) and [said he had lost confidence in Attorney General Pam Bondi](/news/2026-02-15-massie-loses-confidence-in-ag-bondi-over-epstein-files-clash/). He also [said publicly that he is not suicidal](/news/2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts/).
 
-Epstein died in federal custody in August 2019 while awaiting trial on sex trafficking charges. Maxwell was convicted in December 2021 on charges related to recruiting and grooming underage girls for Epstein.
+## Background
+
+Epstein died in a federal jail in Manhattan on August 10, 2019, while awaiting trial on sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[Cincinnati Enquirer — "Massie talks Trump, 'true evil' of Epstein files at launch party"](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUpKUTVpVGdvMDNFeEhmLVVTVWVXanhDeDd1WmYwd2JHVE1ORjV5Mm84clVsaDVNYjQzWE1CNk9JbTZnM05YQVJ3WkxrVjRybVJCaVpqTW1IMWVmaGw2NGN4VkN3M0xzaVJlYWtab1IyUV9QNng1NFI4ZVJ2WlV0aUNtSTZtTURsYnZlUTBsSHRYQTVSTVFpWndTc3ZsWF9LR0JIVjgzQW1Pc2ZpNGRyR1dMaDgwSE9HWVpPR3hUdmE?oc=5)
+2. <span id="ref-2"></span>[BBC News — "American lawmakers call for 'justice in the US' after Andrew arrest"](https://www.bbc.com/news/articles/c86yj2vjp5go)
+3. <span id="ref-3"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

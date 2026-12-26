@@ -1,30 +1,39 @@
 ---
-title: "Massie and Khanna introduce Epstein Transparency Act in Congress"
+title: "Khanna and Massie introduce Epstein Files Transparency Act"
 date: 2025-07-15
 era: transparency
 category: legislation
 significance: standard
-summary: "Rep. Thomas Massie (R-KY) and Rep. Ro Khanna (D-CA) introduce the Epstein Transparency Act, a bipartisan bill modeled on the JFK Records Act to mandate the release of federal Epstein-related records."
+summary: "Rep. Ro Khanna (D-CA) and Rep. Thomas Massie (R-KY) introduce the Epstein Files Transparency Act, a bill to require the Attorney General to publish the Justice Department's unclassified records on Jeffrey Epstein within 30 days."
 people:
   - jeffrey-epstein
   - ro-khanna
+  - thomas-massie
 relatedEvents:
   - 021-trump-reversal-signs-transparency-act
   - 013-discharge-petition-filed
 order: 12
 sources:
-  - title: "Massie, Khanna Introduce Epstein Transparency Act — Press Release"
-    url: "https://massie.house.gov/press-releases/massie-khanna-epstein-transparency-act"
-  - title: "Massie-Khanna Epstein Files Transparency Act Passes House — Massie.house.gov"
+  - title: "H.R. 4405, Epstein Files Transparency Act, as introduced — GovInfo"
+    url: "https://www.govinfo.gov/content/pkg/BILLS-119hr4405ih/html/BILLS-119hr4405ih.htm"
+  - title: "H.Res. 581, as introduced — GovInfo"
+    url: "https://www.govinfo.gov/content/pkg/BILLS-119hres581ih/html/BILLS-119hres581ih.htm"
+  - title: "Massie-Khanna \"Epstein Files Transparency Act\" Passes House of Representatives — Office of Rep. Thomas Massie"
     url: "https://massie.house.gov/news/documentsingle.aspx?DocumentID=395780"
 ---
 
-On July 15, 2025, Rep. Ro Khanna (D-CA) and Rep. Thomas Massie (R-KY) introduced the Epstein Files Transparency Act (H.R. 4405) in the U.S. House of Representatives. Khanna was the lead sponsor of record; Massie, who would later drive the discharge-petition fight, was the principal Republican co-lead, and the two branded it a bipartisan "Massie-Khanna" effort. The bill was modeled on the framework of the JFK Records Act of 1992, which mandated the collection and public release of documents related to the assassination of President John F. Kennedy.
+On July 15, 2025, Rep. Ro Khanna (D-CA) introduced the Epstein Files Transparency Act (H.R. 4405) in the U.S. House of Representatives for himself and Rep. Thomas Massie (R-KY). It was referred to the House Judiciary Committee.
 
-The bill required all federal agencies — including the DOJ, FBI, IRS, State Department, and intelligence agencies — to identify, collect, and publicly release any records related to Jeffrey Epstein's activities, his associates, and any investigations into his conduct. It established a review board to oversee the disclosure process and set timelines for release.
+The bill directed the Attorney General to publish, within 30 days of enactment, all unclassified Justice Department records on Jeffrey Epstein in a searchable and downloadable form. This included records held by the FBI and U.S. Attorneys' Offices. It covered:
 
-Massie, a libertarian-leaning Republican known for his transparency advocacy, had been one of the earliest congressional voices calling for the release of Epstein files. Khanna, a progressive Democrat from California, brought bipartisan credibility to the effort and helped attract Democratic cosponsors.
+- records on Epstein and Ghislaine Maxwell
+- flight logs and travel records
+- people and organizations named in connection with Epstein's crimes
+- immunity deals, non-prosecution agreements and plea agreements
+- internal Justice Department communications about the case
+- records on the destruction or concealment of evidence
+- records on Epstein's detention and death
 
-The bill drew broad support from transparency organizations, survivors' advocates, and media outlets. However, it initially faced institutional resistance. The House Judiciary Committee did not schedule a markup, prompting Massie to pursue an alternative procedural strategy — the discharge petition — to bring the bill directly to the House floor without committee approval.
+Under the bill, records could not be withheld because of embarrassment, harm to a reputation or political sensitivity. The Attorney General could withhold victims' personal information, child sexual abuse material, images of death or physical abuse, classified material, and information that would harm an active investigation. A report to Congress was due within 15 days of the release.
 
-The legislative effort reflected widespread public frustration with the federal government's handling of Epstein-related information and the perception that powerful interests were being shielded from accountability.
+On the same day, Massie introduced H.Res. 581, a rule to bring the text to a vote on the House floor. He used that resolution for the discharge petition he filed in September.

@@ -5,7 +5,7 @@ source: "Australian Broadcasting Corporation"
 sourceUrl: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMElRMWhDc01aUlY1aUVMRDZSZVhBOHotSm9PR0UyWmpxWUJ3aHhObmNwaGJpeXNvbkRSaURRQzlsTmdNcWdUUXFzaFUtT1NPb0JRUTFvdC1zWXd6Q1ZYa1lKNXc5UlYxeXNnYVpIVWJDZXZIc05DUUpOaDhNbjAzOFlHNlVtYWZWS3VMU1Z0VDNQWWE3QnVqeU9FNUlPVU5pT0FGZXBRRW5sNTZJdGkxX3RsRlFQMWFuTTJIVTRKMnZxOVo4YlE5Z291QW52OGFkbUgw?oc=5"
 image: "/images/documents/black-book-p2.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "An ethics lawyer has described the absence of criminal charges in the United States following the release of the Epstein files as \"extraordinary,\" according to"
+summary: "Ethics lawyer Richard Painter described the absence of criminal charges in the United States after the release of the Epstein files as 'extraordinary,' the Australian Broadcasting Corporation reported."
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
@@ -15,26 +15,24 @@ relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network
   - 2026-02-24-rep-garcia-doj-withheld-fbi-interviews-with-trump-accuser-in-epstein-files
-  - fbi-begins-epstein-records-review
   - 2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions
 tags:
   - document-release
   - investigation
   - transparency-act
 keyTakeaways:
-  - "An ethics lawyer told the Australian Broadcasting Corporation that no new U.S. criminal charges following the Epstein files release is 'extraordinary.'"
-  - "The Epstein Transparency Act mandated federal agencies declassify records related to Jeffrey Epstein's criminal activities and associates."
-  - "Rep. Nancy Mace (R-S.C.) stated the files reveal a 'much bigger' criminal network than previously understood."
-  - "Federal prosecutors have not announced new indictments despite the release of documents containing names of Epstein contacts spanning multiple decades."
+  - "Ethics lawyer Richard Painter told the Australian Broadcasting Corporation that the lack of U.S. criminal charges after the Epstein files release is 'extraordinary.'"
+  - "Painter teaches at the University of Minnesota and was chief ethics lawyer to President George W. Bush."
+  - "Rep. Nancy Mace (R-S.C.) has said the files reveal a 'much bigger' criminal network than previously understood."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-An ethics lawyer described the absence of criminal charges in the United States following the release of the Epstein files as "extraordinary," according to the **Australian Broadcasting Corporation**.<sup>[1](#ref-1)</sup> The lawyer, who was not identified by name in the ABC report, made the assessment after reviewing the documents released under federal law.<sup>[1](#ref-1)</sup>
+Ethics lawyer Richard Painter described the absence of criminal charges in the United States after the release of the Epstein files as "extraordinary," the Australian Broadcasting Corporation reported.<sup>[1](#ref-1)</sup> Painter teaches law at the University of Minnesota and was chief ethics lawyer to President George W. Bush.<sup>[1](#ref-1)</sup>
 
-The statement comes after the release of documents under the **Epstein Transparency Act**, which was [signed into law](/news/epstein-transparency-act-signed-into-law) and mandated the declassification of records related to **Jeffrey Epstein's** criminal activities and associates.<sup>[1](#ref-1)</sup> The law required federal agencies to review and release records connected to the convicted sex offender.
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. The law required federal agencies to review and release records connected to the convicted sex offender.
 
 ## Background on Epstein's Criminal Cases
 
@@ -48,17 +46,9 @@ Members of Congress have responded to the released documents with assessments of
 
 **Rep. Robert Garcia (D-Calif.)** said the [Department of Justice withheld FBI interviews](/news/2026-02-24-rep-garcia-doj-withheld-fbi-interviews-with-trump-accuser-in-epstein-files) with a Trump accuser from the released materials.<sup>[1](#ref-1)</sup>
 
-The Epstein Transparency Act mandated that federal agencies review and declassify materials unless specific national security exceptions applied. The [FBI began its review of Epstein-related records](/news/fbi-begins-epstein-records-review) under the new law.
-
 ## Absence of New Prosecutions
 
 Federal prosecutors have not announced any new indictments or charges stemming from the file releases.<sup>[1](#ref-1)</sup> The released materials reportedly contain names of individuals who had contact with Epstein and details about his activities over multiple decades.<sup>[1](#ref-1)</sup>
-
-The ethics lawyer quoted by the Australian Broadcasting Corporation characterized this absence of prosecutorial action as "extraordinary" given the nature of the case.<sup>[1](#ref-1)</sup>
-
-The ABC report adds to ongoing debate about whether the released files contain sufficient evidence to warrant new prosecutions, and whether law enforcement agencies have adequately pursued potential criminal cases arising from the documents.<sup>[1](#ref-1)</sup>
-
-The Department of Justice has not issued a public statement explaining its prosecutorial decisions related to the Epstein files or addressing questions about why no additional charges have been filed following the document releases.<sup>[1](#ref-1)</sup>
 
 The [DOJ has faced accusations](/news/2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions) from lawmakers over redactions in the released materials and questions about the completeness of the disclosure.
 

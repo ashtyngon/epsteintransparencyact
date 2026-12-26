@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getCollection } from 'astro:content';
+import { copyIds, getCopy, peopleIn, documentUrl, fileDate, FILE_ROLE, type FileRole } from '../../utils/files';
+
+export async function getStaticPaths() {
+  const names = new Map((await getCollection('people')).map((p) => [p.id, p.data.name]));
+  const listed = peopleIn();
+  return copyIds.map((id) => ({
+    params: { id },
+    props: {
+      people: (listed.get(id) || [])
+        .filter((p) => names.has(p.slug))
+        .map((p) => ({ ...p, name: names.get(p.slug) as string })),
+    },
+  }));
+}
+
+interface Props {
+  people: { slug: string; name: string; role: FileRole; date: string }[];
+}
+
+const { id } = Astro.params;
+const { people } = Astro.props;
+const text = getCopy(id) || '';
+const date = people[0]?.date;
+---
+
+<BaseLayout title={`${id}, Epstein files`} description={`Text of document ${id} from the Epstein files.`} noindex>
+  <header class="bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6">
+      <Breadcrumbs items={[{ name: 'Files', href: '/files/' }, { name: id, href: `/files/${id}/` }]} />
+    </div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 pb-8">
+      <h1 class="text-3xl md:text-[2.5rem] font-serif font-bold leading-[1.1]">{id}</h1>
+      {date && <p class="mt-2 text-white/80">{fileDate(date)}</p>}
+    </div>
+  </header>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8">
+    {people.length > 0 && (
+      <ul class="mb-6 space-y-1">
+        {people.map((p) => (
+          <li>{FILE_ROLE[p.role]}: <a href={`/people/${p.slug}/`} class="text-accent hover:text-primary underline">{p.name}</a></li>
+        ))}
+      </ul>
+    )}
+    <p class="mb-8">
+      <a href={documentUrl(id)} target="_blank" rel="noopener noreferrer" class="text-accent hover:text-primary underline">Original PDF, justice.gov</a>
+    </p>
+    <h2 class="text-xl font-bold mb-4">Scanned text</h2>
+    <div class="whitespace-pre-wrap break-words leading-relaxed max-w-[70ch]">{text}</div>
+  </div>
+</BaseLayout>

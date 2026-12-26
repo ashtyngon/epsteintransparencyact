@@ -17,8 +17,6 @@ sensitive: false
 sources:
   - title: "Bill Gates Met With Jeffrey Epstein Many Times, Despite His Crimes — New York Times"
     url: "https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html"
-  - title: "Melinda Gates Says Bill's Relationship With Jeffrey Epstein Contributed to Divorce — CBS News"
-    url: "https://www.cbsnews.com/news/melinda-gates-bill-gates-jeffrey-epstein-divorce/"
   - title: "Bill Gates pulls out of India AI summit amid renewed scrutiny over Epstein ties — Anadolu Agency"
     url: "https://www.aa.com.tr/en/asia-pacific/bill-gates-pulls-out-of-india-ai-summit-amid-renewed-scrutiny-over-epstein-ties/3490123"
   - title: "Bill Gates Acknowledges He 'Made a Mistake in Judgment' in Meeting With Epstein — Wall Street Journal"

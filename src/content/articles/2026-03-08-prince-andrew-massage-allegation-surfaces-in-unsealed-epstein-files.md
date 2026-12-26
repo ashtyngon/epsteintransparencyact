@@ -1,22 +1,19 @@
 ---
-title: "Prince Andrew Massage Allegation Surfaces in Unsealed Epstein Files"
+title: "Prince Andrew Massage Allegation Appears in Released Epstein Files"
 publishedAt: "2026-03-08T14:00:05.000Z"
 source: "Perspective Media"
 sourceUrl: "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa3VhQUxIT05USXZYTVRXLUkyaFZUU3ZTM2NjYjdKbFFDUUNvWEJIdG15OUl1MmlxRnAyRURGNV9VcnRnVHFQYnR6VkdvbHU0TG9pRkZXQkpSSnJYdG9jdEJnUHNPa1c3aDJfODhQeFZMY09Bbl9iMXB5UWlnRncxeXE5MUNlMkctV3FRb0ozdjJCVGdhS0RLVzRxWTBjVUxObW9XQQ?oc=5"
 image: "/images/people/prince-andrew.jpg"
 imageCaption: "Prince Andrew"
-summary: "A woman told FBI agents that Andrew Mountbatten-Windsor massaged her, according to documents released as part of the Justice Department's disclosure of Jeffrey"
+summary: "A woman told the FBI that Andrew Mountbatten-Windsor massaged her at Jeffrey Epstein's New York home, according to files released by the U.S. Justice Department."
 people:
   - prince-andrew
   - jeffrey-epstein
-  - princess-eugenie
   - donald-trump
   - virginia-giuffre
   - ghislaine-maxwell
 relatedArticles:
   - epstein-transparency-act-signed-into-law
-  - 2026-03-05-doj-to-release-47-000-epstein-files-by-end-of-week
-  - fbi-begins-epstein-records-review
 tags:
   - court-documents
   - document-release
@@ -27,26 +24,21 @@ articleType: news
 confidence: 0.95
 ---
 
-A woman told FBI agents that **Andrew Mountbatten-Windsor** massaged her, according to documents released as part of the Justice Department's disclosure of **Jeffrey Epstein-related files**, Perspective Media reported.<sup>[1](#ref-1)</sup> The allegation appears in materials made public under the Epstein Transparency Act, which required the release of millions of pages of investigative records related to the disgraced financier's sex trafficking operation.
+A woman told the FBI that Andrew Mountbatten-Windsor massaged her at Jeffrey Epstein's New York home, according to files released by the U.S. Justice Department.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup>
 
-The disclosure comes as Mountbatten-Windsor's daughter, **Princess Eugenie**, stepped down as patron of **Anti-Slavery International**, the world's oldest human rights organization, The Guardian reported.<sup>[2](#ref-2)</sup> The charity confirmed her departure following the release of the Epstein files that have disgraced her father.
+The woman, who grew up in Brazil, said Epstein asked her to massage Andrew. She said Andrew then massaged her shoulders, waist and hands, and that both were clothed.<sup>[2](#ref-2)</sup> The FBI document is dated December 2020.<sup>[2](#ref-2)</sup>
 
-## DOJ Document Release
+Andrew denies wrongdoing.<sup>[2](#ref-2)</sup> He settled a lawsuit by Virginia Giuffre in 2022 without admitting liability.
 
-The Justice Department has released millions of documents and emails relating to Epstein's role in sexual abuse and trafficking women around the world, according to The Guardian.<sup>[2](#ref-2)</sup> The releases are part of an ongoing disclosure mandated by the [Epstein Transparency Act](/news/epstein-transparency-act-signed-into-law), which President Donald Trump signed into law in February after bipartisan congressional passage.
+## The Arrest
 
-The [DOJ has disclosed tens of thousands of previously withheld pages](/news/2026-03-05-doj-to-release-47-000-epstein-files-by-end-of-week) in recent days, including investigative materials, witness interviews, and internal law enforcement communications. The FBI statement to the woman about Mountbatten-Windsor was contained in materials released under this mandate.<sup>[1](#ref-1)</sup>
+Andrew Mountbatten-Windsor, formerly Prince Andrew, was arrested by Thames Valley Police in Norfolk on February 19, 2026, on suspicion of misconduct in public office. He was released and has not been charged. He denies wrongdoing. The arrest was not over this allegation.
 
-## Royal Family Connection
+## Background
 
-Mountbatten-Windsor, formerly known as Prince Andrew before being stripped of his royal titles, has faced allegations of sexual abuse connected to Epstein's trafficking operation for years. He settled a civil lawsuit in 2022 with Virginia Giuffre, who accused him of sexually abusing her when she was 17 at properties connected to Epstein and Ghislaine Maxwell.
-
-Princess Eugenie's decision to step down from Anti-Slavery International follows the latest document disclosures.<sup>[2](#ref-2)</sup> The organization, founded in 1839, works to eliminate all forms of slavery around the world. The Guardian reported her departure was announced after the Epstein files release that disgraced her father.<sup>[2](#ref-2)</sup>
-
-The timing of Eugenie's resignation from the anti-slavery charity coincides with the Justice Department's [ongoing release of Epstein-related records](/news/fbi-begins-epstein-records-review), which has included materials from FBI investigations, Drug Enforcement Administration probes, and other federal law enforcement agencies.
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[Perspective Media — "Woman told FBI Andrew Mountbatten-Windsor massaged her – Epstein files"](https://news.google.com/rss/articles/CBMipAFBVV95cUxPa3VhQUxIT05USXZYTVRXLUkyaFZUU3ZTM2NjYjdKbFFDUUNvWEJIdG15OUl1MmlxRnAyRURGNV9VcnRnVHFQYnR6VkdvbHU0TG9pRkZXQkpSSnJYdG9jdEJnUHNPa1c3aDJfODhQeFZMY09Bbl9iMXB5UWlnRncxeXE5MUNlMkctV3FRb0ozdjJCVGdhS0RLVzRxWTBjVUxObW9XQQ?oc=5)
-
-2. <span id="ref-2"></span>[The Guardian — "Princess Eugenie steps down as patron of anti-slavery charity"](https://www.theguardian.com/news/2026/mar/08/princess-eugenie-daughter-of-prince-andrew-steps-down-as-patron-of-anti-slavery-charity)
+2. <span id="ref-2"></span>[BreakingNews.ie — "Woman told FBI Andrew Mountbatten-Windsor massaged her – Epstein files"](https://www.breakingnews.ie/world/woman-told-fbi-andrew-mountbatten-windsor-massaged-her-epstein-files-1872610.html)

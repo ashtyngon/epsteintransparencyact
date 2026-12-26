@@ -5,7 +5,7 @@ source: "NBC News"
 sourceUrl: "https://www.nbcnews.com/tech/internet/epstein-files-lifetouch-jeffrey-leon-black-names-people-school-rcna259348"
 image: "/images/people/jeffrey-epstein.jpg"
 imageCaption: "Jeffrey Epstein"
-summary: "Multiple school districts have ended contracts with Lifetouch, the school photography company, following social media attention to connections between the firm'"
+summary: "At least 10 school districts in four states cancelled or paused contracts with the photography company Lifetouch after social media posts tied it to Leon Black and Jeffrey Epstein. Lifetouch says the claims are false."
 people:
   - jeffrey-epstein
   - leon-black
@@ -15,43 +15,34 @@ tags:
   - associates
   - political
 keyTakeaways:
-  - "School districts across the United States are reconsidering partnerships with Lifetouch following social media posts about Leon Black's ties to Jeffrey Epstein."
-  - "Black, who co-founded Apollo Global Management, paid Epstein status: 58 million for tax services between 2012 and 2017 after Epstein's 2008 conviction."
-  - "Black stepped down as Apollo's chief executive in 2021 following a board-commissioned review of his Epstein relationship."
-  - "Lifetouch was acquired by Shutterfly in 2018; Apollo Global Management has had investment relationships with various photography companies."
+  - "At least 10 school districts in four states cancelled or paused contracts with Lifetouch, NBC News reported."
+  - "Funds managed by Apollo Global Management bought Lifetouch's parent company, Shutterfly, in September 2019, a month after Epstein died."
+  - "NBC News found no evidence that any children's photos were accessed inappropriately."
+  - "Lifetouch called the alleged ties to Epstein 'completely false.'"
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-School districts across the United States are reconsidering their partnerships with Lifetouch, the school photography company, after online posts highlighted connections between financier Leon Black and Jeffrey Epstein.<sup>[1](#ref-1)</sup>
 
-Black, a billionaire private equity executive who co-founded Apollo Global Management, had ties to Lifetouch's corporate family. Social media users circulated information about Black's past association with Epstein and his former ownership stake in Lifetouch's parent company.<sup>[1](#ref-1)</sup>
+At least 10 school districts in four states have cancelled or paused contracts with Lifetouch, the largest school photography company in the United States, NBC News reported. The districts acted after social media posts pointed to a link between the company and Leon Black, a former associate of Jeffrey Epstein.<sup>[1](#ref-1)</sup>
 
-Districts stated they were responding to concerns raised by parents and community members.<sup>[1](#ref-1)</sup>
+## The Ownership Link
 
-## Black's Payments to Epstein
+Black is a co-founder and former chief executive of Apollo Global Management. An Apollo investment fund bought Lifetouch's parent company, Shutterfly, in September 2019. That was a month after Epstein died in jail.<sup>[1](#ref-1)</sup>
 
-Black paid Epstein $158 million for tax and estate planning services between 2012 and 2017, according to a 2021 review commissioned by Apollo's board.<sup>[1](#ref-1)</sup> The payments occurred after Epstein's 2008 conviction for soliciting a minor.
+Black left Apollo in 2021. He cited health problems that he said were made worse by public scrutiny of his dealings with Epstein. His lawyer has denied wrongdoing on his behalf.<sup>[1](#ref-1)</sup>
 
-Black stepped down as Apollo's chief executive in 2021 following the release of that review.<sup>[1](#ref-1)</sup> He has stated that his relationship with Epstein was strictly professional and related to tax advice.
+His name appears in the Epstein files more than 8,200 times, though some records may be duplicates. The files show that the two men met over the years and that Epstein gave Black financial advice.<sup>[1](#ref-1)</sup>
 
-In February 2026, [several school districts canceled photo day events](/news/2026-02-15-leon-black-named-in-epstein-files-schools-cancel-photo-day) after Black's name appeared in newly released Epstein files.<sup>[1](#ref-1)</sup>
+## No Evidence of Misuse
 
-## Corporate Structure
+NBC News said no evidence has emerged that any children's photos were accessed inappropriately.<sup>[1](#ref-1)</sup>
 
-Lifetouch was acquired by Shutterfly in 2018.<sup>[1](#ref-1)</sup> Apollo Global Management, the private equity firm Black co-founded, has had investment relationships with various photography and consumer companies.<sup>[1](#ref-1)</sup>
+Lifetouch called the alleged ties "completely false." The company said none of its executives ever had contact with Epstein, that it has never shared student images with any third party, and that Apollo has no access to them.<sup>[1](#ref-1)</sup>
 
-The social media posts focused on historical connections between Black, Apollo, and companies in Lifetouch's corporate family.<sup>[1](#ref-1)</sup>
-
-Lifetouch is one of the largest school photography companies in North America, providing yearbook photos, class pictures, and portrait services to thousands of schools.<sup>[1](#ref-1)</sup> School photography contracts typically involve multi-year agreements between districts and vendors, with services provided at no cost to schools in exchange for access to families as customers.<sup>[1](#ref-1)</sup>
-
-## Document Releases
-
-The contract reconsiderations occurred as newly unsealed documents related to Epstein have identified individuals who had business or social relationships with the convicted sex offender.<sup>[1](#ref-1)</sup> Black's name has appeared in various court filings and financial records released as part of ongoing litigation related to Epstein's activities.
-
-Black has stated he was unaware of Epstein's criminal activities and regrets his association with him.<sup>[1](#ref-1)</sup>
+Malakoff Independent School District in Texas said it would keep photos in-house "for the time being" after hearing from parents. Other districts said they would keep working with the company while they review the matter.<sup>[1](#ref-1)</sup>
 
 ## References
 

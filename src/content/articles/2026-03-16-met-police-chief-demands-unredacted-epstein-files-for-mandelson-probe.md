@@ -1,16 +1,15 @@
 ---
-title: "Met Police Chief Demands Unredacted Epstein Files for Mandelson Probe"
+title: "Met Police Chief Seeks Unredacted Epstein Files for Mandelson Investigation"
 publishedAt: "2026-03-16T14:23:00.000Z"
 source: "The Independent"
 sourceUrl: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMEFnR1BmUmJzaFlCUFJXR0tNRVJxVmt0SFh3QkJuXzZJc0c1NW9YUy1UZC04TnFubk42TkhKbVFWX042QTNsMGJ0b1ktOU1qWGpVLVdMTGY4d01pOEV5a284Z2xfSjAza0dqSzdhZDlGSXJUd05OekFaeDdCODMwQWhhMHlMcXRMamgxUEx6dU1OaU9obnphQ3QzdnJIUllsT1N2Z2ItOEJIcWUzVHRR?oc=5"
 image: "/images/people/peter-mandelson.jpg"
 imageCaption: "Peter Mandelson"
-summary: "Britain's most senior police official plans to travel to the United States to request unredacted versions of FBI documents concerning Peter Mandelson,"
+summary: "Metropolitan Police Commissioner Mark Rowley is pressing U.S. authorities for unredacted Epstein files for the investigation into Peter Mandelson."
 people:
   - jeffrey-epstein
   - peter-mandelson
   - marjorie-taylor-greene
-  - michael-jackson
 tags:
   - court-documents
   - investigation
@@ -25,25 +24,19 @@ articleType: news
 confidence: 0.95
 ---
 
-Britain's most senior police official plans to travel to the United States to request unredacted versions of FBI documents concerning **Peter Mandelson**, according to reports.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup> The Metropolitan Police Commissioner is seeking access to files released under the Epstein Transparency Act that contain references to the British politician and current ambassador to Washington.<sup>[1](#ref-1)</sup>
+Metropolitan Police Commissioner **Sir Mark Rowley** was expected to press U.S. authorities for unredacted Epstein files during a visit to Washington in March 2026, according to reports. The force is investigating former ambassador **Peter Mandelson**.<sup>[1](#ref-1)</sup>
 
-The push for full document access comes as British authorities examine materials that surfaced following recent U.S. government disclosures.<sup>[2](#ref-2)</sup> Mandelson's name appears in FBI files released in recent weeks, prompting questions about the scope of his connections to Jeffrey Epstein's network.<sup>[2](#ref-2)</sup>
+Rowley had asked U.S. Ambassador Warren Stephens in February for the full documents. The Met said it was seeking further details from law enforcement partners, including in the United States. A formal legal assistance request could take up to a year, with no guarantee of success.<sup>[1](#ref-1)</sup>
 
-## Metropolitan Police Seeks Full Files
+"At some stage we're going to need the unredacted evidence," Rowley told ABC News. "We need the original copy and where did it come from, and that's going to be necessary if we get to the stage of court cases."<sup>[2](#ref-2)</sup>
 
-The Met chief is pressing U.S. authorities to provide complete, unredacted versions of documents that have been released to the public with portions blacked out.<sup>[1](#ref-1)</sup> The visit represents an effort to obtain investigative materials that may contain details not visible in publicly available versions.<sup>[1](#ref-1)</sup>
+## The investigation
 
-British law enforcement's interest in the files follows the January 2025 enactment of legislation requiring federal agencies to declassify and release Epstein-related records.<sup>[1](#ref-1)</sup> The FBI began releasing documents pursuant to that law in recent weeks, with some files containing references to foreign nationals including British citizens.<sup>[1](#ref-1)</sup>
+The Met is investigating claims that Mandelson passed market-sensitive information to Epstein when he was business secretary. Mandelson was arrested on 23 February 2026 on suspicion of misconduct in public office and released. He has not been charged and has denied wrongdoing.<sup>[1](#ref-1)</sup> He was dismissed as ambassador on 11 September 2025.
 
-## Diplomatic Complications
-
-Mandelson currently serves as Britain's ambassador to the United States, a position he assumed in 2025.<sup>[2](#ref-2)</sup> His dual role as both a subject of the records request and a senior diplomatic official presents unusual circumstances for the cross-border inquiry.<sup>[2](#ref-2)</sup>
-
-The Metropolitan Police has not publicly disclosed the nature of its investigation or whether Mandelson is being examined as a witness, subject, or in another capacity.<sup>[2](#ref-2)</sup> British authorities have not announced whether the request for unredacted files relates to a formal criminal investigation.<sup>[2](#ref-2)</sup>
-
-The FBI has released thousands of pages of Epstein-related documents since the transparency law took effect, though many contain redactions citing privacy concerns, ongoing investigations, or national security considerations.<sup>[1](#ref-1)</sup> U.S. officials have not indicated whether they will grant foreign law enforcement access to unredacted versions of files that remain partially sealed for American requesters.<sup>[1](#ref-1)</sup>
+Thames Valley Police is running a separate investigation into Andrew Mountbatten-Windsor, the former Prince Andrew, over the same alleged offence.<sup>[1](#ref-1)</sup> He has not been charged either.
 
 ## References
 
-1. <span id="ref-1"></span>[The Independent — "Met chief 'pressing US for access to unredacted Epstein files' for Mandelson probe"](https://news.google.com/rss/articles/CBMirwFBVV95cUxPMEFnR1BmUmJzaFlCUFJXR0tNRVJxVmt0SFh3QkJuXzZJc0c1NW9YUy1UZC04TnFubk42TkhKbVFWX042QTNsMGJ0b1ktOU1qWGpVLVdMTGY4d01pOEV5a284Z2xfSjAza0dqSzdhZDlGSXJUd05OekFaeDdCODMwQWhhMHlMcXRMamgxUEx6dU1OaU9obnphQ3QzdnJIUllsT1N2Z2ItOEJIcWUzVHRR?oc=5)
-2. <span id="ref-2"></span>[The Mirror — "Britain's top cop to visit US to push for release of Mandelson's unredacted Epstein files"](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiN0lmaVRKWmcxbC01XzZhaHcwTnotMkMwRUJyN2VvYXAwTmRJY0Y2WGVucnVZaXVnNTVkX0k2MVNUVzYwZFl6ZURici1MZ1V5ZGRPS0RoTEtDMnZuLWhWYXNqYkhIR0otR0xHMnlPWkV0SHNfT19GUG1rLTV4bm_SAYQBQVVfeXFMTURSRExJNERoNVAtV25qVUp6Wjh4TjZEanBDb3dsUkZ2ZnEtMDl5amVQWm1NUjNLT25GazB1dkYzN05qenNrZWFjamJNc1Q3R1A1OGplbHVVSE5vUTN5bFVUN01xT2hKcnFNaDlLVGZ0OEg5R19WQmFOODBXc0xneXUxdmdJ?oc=5)
+1. <span id="ref-1"></span>[The Independent via Yahoo: Met commissioner 'pressing US for access to unredacted Epstein files' in Mandelson probe](https://uk.news.yahoo.com/met-commissioner-pressing-us-counterparts-112110156.html)
+2. <span id="ref-2"></span>[ABC News: Head of London's Metropolitan Police pushes for unredacted Epstein files](https://abcnews.com/International/head-londons-metropolitan-police-pushes-unredacted-epstein-files/story?id=131169044)

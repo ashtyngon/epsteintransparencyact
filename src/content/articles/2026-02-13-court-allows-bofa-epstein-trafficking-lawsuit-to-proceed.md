@@ -6,7 +6,7 @@ sourceUrl: "https://www.courthousenews.com/bofa-and-epstein/"
 image: "/images/documents/flight-manifests-1995.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
 articleType: news
-summary: "A federal court ruled an Epstein victim can proceed with trafficking claims against Bank of America, alleging the bank ignored red flags and profited from his operation."
+summary: "U.S. District Judge Jed Rakoff allowed two trafficking claims by an Epstein accuser against Bank of America to proceed. The bank later settled for $72.5 million without admitting wrongdoing."
 people:
   - jeffrey-epstein
 tags:
@@ -14,11 +14,10 @@ tags:
   - victims
   - investigation
 keyTakeaways:
-  - "A federal court in New York ruled on February 13, 2026 that an Epstein victim's trafficking claims against Bank of America can proceed."
-  - "The lawsuit alleges Bank of America failed to file Suspicious Activity Reports as required by federal banking regulations and profited from Epstein's sex trafficking operation."
-  - "Claims under the Trafficking Victims Protection Act for participation and obstruction survived the bank's motion to dismiss."
-  - "The case will now proceed to discovery, where the victim's legal team can seek internal Bank of America documents related to Epstein's accounts."
-  - "This is one of the first instances where trafficking claims against a major bank in connection with Epstein have survived initial legal challenges."
+  - "Judge Jed Rakoff ruled on January 29, 2026 that two claims against Bank of America could proceed, and explained his reasons in an opinion on February 11."
+  - "He dismissed four other claims against the bank, and a similar lawsuit against Bank of New York Mellon."
+  - "Bank of America settled in March 2026 for $72.5 million. A judge gave final approval on August 27, 2026."
+  - "The bank denies the claims."
 status: published
 aiGenerated: true
 confidence: 0.95
@@ -44,15 +43,16 @@ Rakoff rejected four other claims in the lawsuit, including allegations that Ban
 
 Bank of America said it looked forward to a full review of the facts, arguing the plaintiff had "at best" alleged the bank serviced high-net-worth clients affiliated with Epstein and had not shown intentional obstruction of law enforcement.<sup>[2](#ref-2)</sup>
 
-## Context
+## Settlement
+
+Bank of America agreed on March 27, 2026 to pay $72.5 million to settle the case. The court gave final approval on Aug. 27, 2026. The bank denies the claims.<sup>[3](#ref-3)</sup>
+
+## Background
 
 The proposed class-action lawsuit was filed in October 2025 by Doe, a Florida woman, on behalf of herself and other women who accuse Epstein of sexual abuse.<sup>[2](#ref-2)</sup> The case follows settlements Doe's legal team reached in 2023 on behalf of other accusers: $290 million with JPMorgan Chase and $75 million with Deutsche Bank. Neither bank admitted wrongdoing.<sup>[2](#ref-2)</sup>
-
-A trial has been scheduled for **May 11, 2026**. Rakoff has placed the lawsuit on a fast track, with summary judgment deadlines set for the spring, which will give Bank of America another opportunity to seek dismissal before trial.<sup>[2](#ref-2)</sup>
-
-The ruling represents one of the first instances where trafficking claims against a major financial institution in connection with the Epstein case have survived a motion to dismiss, potentially setting a precedent for how courts evaluate banks' obligations under the Trafficking Victims Protection Act.
 
 ## References
 
 1. <span id="ref-1"></span>[Courthouse News: BofA and Epstein](https://www.courthousenews.com/bofa-and-epstein/)
 2. <span id="ref-2"></span>[Banking Dive: Judge says 'blind-eye' accusation sufficient in BofA's Epstein case](https://www.bankingdive.com/news/bank-of-america-epstein-case-rakoff-bofa/812103/)
+3. <span id="ref-3"></span>[Judge approves Bank of America's $72 million settlement with Epstein accusers — ABC News](https://abcnews.com/US/judge-final-approval-bank-americas-72-million-settlement/story?id=136002279)

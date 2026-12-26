@@ -1,11 +1,11 @@
 ---
-title: "Trump Accuser's FBI Interview Records Removed From Epstein Files"
+title: "Records of FBI Interviews With Trump Accuser Missing From Epstein Files"
 publishedAt: "2026-02-21T22:08:09.000Z"
 source: "The New Republic"
 sourceUrl: "https://newrepublic.com/post/206765/department-justice-fbi-interviews-donald-trump-accuser-epstein"
 image: "/images/people/donald-trump.jpg"
 imageCaption: "Donald Trump"
-summary: "The DOJ removed FBI interview records of a woman who accused Donald Trump of sexual misconduct as a minor from the public Epstein files release, The New Republic reported."
+summary: "Records of FBI interviews with a woman who accused Donald Trump of abusing her as a minor were missing from the public Epstein files. Trump denies wrongdoing. The Justice Department later published more pages."
 people:
   - donald-trump
   - jeffrey-epstein
@@ -18,42 +18,46 @@ tags:
   - document-release
   - political
 keyTakeaways:
-  - "The DOJ removed FBI interview records of a woman who made allegations of sexual misconduct against Donald Trump as a minor from the Epstein files, The New Republic reported."
-  - "The FBI interviewed the woman on four separate occasions, but only one of those interviews appeared in the public files — and it was briefly removed and later restored."
-  - "Attorney General Pam Bondi said Feb. 15 that all Epstein files have been released; the BBC reported that multiple organizations dispute that claim."
-  - "The DOJ has released approximately 2% of the estimated 50 terabytes of Epstein-related material in government possession."
+  - "The FBI interviewed the woman four times in 2019. The New Republic and NPR reported that most of those records were missing from the public Epstein files."
+  - "President Donald Trump denies wrongdoing related to Epstein and has not been charged. The White House and the Justice Department say the files contain 'untrue and sensationalist claims.'"
+  - "On March 5, 2026, the Justice Department published 16 more pages that cover three more interview summaries. NPR said 37 pages were still missing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.90
 ---
 
-The Department of Justice removed FBI interview records of a woman who accused **Donald Trump** of sexual misconduct when she was a minor from the publicly released Epstein files, **The New Republic** reported.<sup>[1](#ref-1)</sup>
 
-The FBI spoke with the woman on four separate occasions, according to The New Republic's reporting.<sup>[1](#ref-1)</sup> Only one of those interviews appeared in the publicly searchable Epstein files — and it was briefly removed and then restored earlier this week.<sup>[1](#ref-1)</sup>
+Records of FBI interviews with a woman who accused **Donald Trump** of sexually abusing her when she was a minor were missing from the public Epstein files, **The New Republic** reported.<sup>[1](#ref-1)</sup>
 
-The government deemed the woman a "credible accuser," according to independent journalist Roger Sollenberger, who first reported the story for The New Republic.<sup>[1](#ref-1)</sup> A 21-page slideshow buried in the Epstein document trove included allegations that sometime between 1983 and 1985, Trump forced a woman to give him oral sex when she was in her early teens.<sup>[2](#ref-2)</sup>
+The FBI interviewed the woman four times between July and October 2019, according to a record found by independent journalist Roger Sollenberger.<sup>[1](#ref-1)</sup> She said Epstein introduced her to Trump in the early 1980s, when she was about 13, and that Trump forced her into a sexual act.<sup>[5](#ref-5)</sup>
 
-## DOJ Previously Removed Trump Tip Sheet
+Trump has repeatedly denied any wrongdoing related to Epstein. He has not been charged.<sup>[5](#ref-5)</sup> The White House said he has "been totally exonerated on anything relating to Epstein." The White House and the Justice Department say the files contain "untrue and sensationalist claims."<sup>[6](#ref-6)</sup>
 
-In a separate but related incident, The New Republic also reported that the DOJ briefly removed a long list of sexual abuse allegations against Trump from the latest Epstein files release.<sup>[2](#ref-2)</sup> The DOJ published approximately three million pages of Epstein files in its most recent release — more than a month past its congressionally mandated deadline — which included an FBI tip line record containing previously unreported allegations against the president, some involving minors.<sup>[2](#ref-2)</sup>
+## What the Justice Department Said
 
-The document was removed from the public release and then quietly restored, The New Republic reported.<sup>[2](#ref-2)</sup> The DOJ did not publicly explain the removal or restoration.
+NPR's own investigation found more than 50 pages that appeared to be listed by the department but not published. The department said any documents it did not publish are privileged, are duplicates or relate to an ongoing federal investigation.<sup>[6](#ref-6)</sup>
 
-## Bondi's Claim Disputed
+Attorney General **Pam Bondi** and Deputy Attorney General Todd Blanche told Congress in a letter dated February 14 that no records were withheld to avoid embarrassment or for political reasons.<sup>[3](#ref-3)</sup>
 
-Attorney General **Pam Bondi** said during a Feb. 15 statement that all Epstein files in the government's possession have been released to the public.<sup>[3](#ref-3)</sup> The BBC reported that multiple organizations tracking the Epstein case have documented that substantial portions of federal investigative records remain unreleased.<sup>[3](#ref-3)</sup>
+On March 5, 2026, the department published 16 more pages, which cover three more interview summaries, and two pages of an intake form. NPR said 37 pages were still missing.<sup>[5](#ref-5)</sup> The new files do not show how credible federal investigators found the woman's claims or how they were resolved.<sup>[5](#ref-5)</sup>
 
-An independent analysis found the Trump DOJ [released only approximately 2% of Epstein files](/news/2026-02-16-trump-doj-released-only-2-of-epstein-files-study-shows) in its possession, according to The Independent.<sup>[4](#ref-4)</sup> The New Republic reported the DOJ holds an estimated 50 terabytes of Epstein-related material, of which the recent releases — totaling roughly 300 gigabytes — represent a fraction.<sup>[1](#ref-1)</sup>
+## A Separate List of Tips
 
-FBI field offices in New York, Miami, and Albuquerque conducted investigations into Epstein's activities over two decades. The bureau has not publicly stated how many pages of investigative files it reviewed or how many it released under the Epstein Transparency Act, which was signed into law in late 2024 and required federal agencies to review their Epstein-related records.
+The New Republic also reported that the department briefly removed, and then restored, a list of tips to the FBI that contained allegations against Trump.<sup>[2](#ref-2)</sup> Tips to the FBI are unverified claims from the public.
 
-The [DOJ has been accused of flouting the Transparency Act](/news/2026-02-18-doj-accused-of-flouting-epstein-transparency-act) by releasing lists of names drawn from previously public court filings rather than conducting the comprehensive records review the statute requires.<sup>[5](#ref-5)</sup>
+## The Law
+
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[7](#ref-7)</sup>
+
+An analysis reported by The Independent found that the department had [released about 2% of the Epstein data it holds](/news/2026-02-16-trump-doj-released-only-2-of-epstein-files-study-shows/).<sup>[4](#ref-4)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[The New Republic — "DOJ Scrubs Record of Interviews With Trump Accuser From Epstein Files"](https://newrepublic.com/post/206765/department-justice-fbi-interviews-donald-trump-accuser-epstein)
 2. <span id="ref-2"></span>[The New Republic — "DOJ Briefly Erases Long List of Tips Against Trump in New Epstein Docs"](https://newrepublic.com/post/205985/department-justice-briefly-removes-tips-donald-trump-epstein-docs)
-3. <span id="ref-3"></span>[BBC — "Bondi criticised after saying all Epstein files have been released"](https://www.bbc.com/news/articles/c9vnne8gwypo)
+3. <span id="ref-3"></span>[BBC News (via AOL): Bondi criticised after saying all Epstein files have been released](https://www.aol.com/articles/bondi-faces-criticism-saying-epstein-213230824.html)
 4. <span id="ref-4"></span>[The Independent — "Trump DOJ released only 2% of Epstein files, study shows"](https://www.independent.co.uk/news/world/americas/us-politics/epstein-files-released-trump-percent-b2921206.html)
-5. <span id="ref-5"></span>[The Hill — "DOJ accused of flouting law in Epstein name dump"](https://thehill.com/homenews/house/5744386-doj-epstein-files-transparency-act/)
+5. <span id="ref-5"></span>[NPR — "Justice Department posts more Epstein files related to accusations about Trump"](https://www.npr.org/2026/03/05/nx-s1-5737562/justice-department-missing-epstein-files-trump)
+6. <span id="ref-6"></span>[NPR — "DOJ removed, withheld Epstein files related to accusations about Trump"](https://www.npr.org/2026/02/24/nx-s1-5723968/epstein-files-trump-accusation-maxwell)
+7. <span id="ref-7"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

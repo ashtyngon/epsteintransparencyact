@@ -5,10 +5,9 @@ source: "The Guardian (US)"
 sourceUrl: "https://www.theguardian.com/commentisfree/2026/feb/20/epstein-files-professors-academics"
 image: "/images/documents/black-book-cover.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "A university professor with more than two decades of experience at Harvard, Cornell and Cambridge said the recently released emails from Jeffrey Epstein's"
+summary: "Professor Christopher Marquis wrote in The Guardian that a 'hunger for status,' and not only money, explains why so many academics appear in the Epstein files."
 people:
   - jeffrey-epstein
-  - bill-gates
 tags:
   - associates
   - document-release

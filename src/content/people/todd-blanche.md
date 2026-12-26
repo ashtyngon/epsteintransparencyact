@@ -1,12 +1,12 @@
 ---
 name: "Todd Blanche"
-seoTitle: "Todd Blanche & the Epstein Files — Acting AG, Maxwell Interviews, Pardon Question"
-seoDescription: "Todd Blanche, Trump's former personal lawyer, became acting attorney general in April 2026 and oversaw the DOJ's Epstein files release. He interviewed Ghislaine Maxwell in 2025 and told the Senate he won't recommend a pardon for her."
+seoTitle: "Todd Blanche & the Epstein Files — Attorney General, Maxwell Interviews, Pardon Question"
+seoDescription: "Todd Blanche, Trump's former personal lawyer, became acting attorney general in April 2026, was confirmed as attorney general in August 2026 and oversaw the DOJ's Epstein files release. He interviewed Ghislaine Maxwell in 2025 and told the Senate he won't recommend a pardon for her."
 aliases:
   - "Todd Wallace Blanche"
-role: "Acting U.S. Attorney General; former personal defense attorney for Donald Trump"
+role: "U.S. Attorney General (since August 2026); former personal defense attorney for Donald Trump"
 category: "official"
-shortBio: "A former federal prosecutor who became Donald Trump's lead criminal-defense lawyer, Todd Blanche was confirmed Deputy Attorney General in March 2025 and became acting attorney general on April 2, 2026 after Trump fired Pam Bondi over her handling of the Epstein files. Blanche oversaw the Justice Department's release of the Epstein records, personally interviewed Ghislaine Maxwell in 2025 — after which she was moved to a minimum-security prison camp — and told a Senate panel in May 2026 that the department would not recommend a pardon for her. Critics note the conflict of running a department weighing Epstein matters that touch the president he once defended in court."
+shortBio: "A former federal prosecutor who became Donald Trump's lead criminal-defense lawyer, Todd Blanche was confirmed Deputy Attorney General in March 2025 and became acting attorney general on April 2, 2026 after Trump fired Pam Bondi over her handling of the Epstein files. The Senate confirmed him as attorney general on August 8, 2026. Blanche oversaw the Justice Department's release of the Epstein records, personally interviewed Ghislaine Maxwell in 2025 — after which she was moved to a minimum-security prison camp — and told a Senate panel in May 2026 that the department would not recommend a pardon for her. Critics note the conflict of running a department weighing Epstein matters that touch the president he once defended in court."
 notableConnections:
   - jeffrey-epstein
   - ghislaine-maxwell
@@ -29,7 +29,7 @@ sources:
     url: "https://www.cnn.com/2026/04/21/politics/blanche-tries-deliver-weaponization-attorney-general"
 ---
 
-Todd Wallace Blanche is the acting Attorney General of the United States and the official most directly responsible, since the spring of 2026, for the Justice Department's handling of the [Jeffrey Epstein](/people/jeffrey-epstein) files. He arrived in that role by an unusual route: he was [Donald Trump](/people/donald-trump)'s lead personal criminal-defense lawyer before he ran the department that holds the Epstein records.
+Todd Wallace Blanche is the Attorney General of the United States and the official most directly responsible, since the spring of 2026, for the Justice Department's handling of the [Jeffrey Epstein](/people/jeffrey-epstein) files. He arrived in that role by an unusual route: he was [Donald Trump](/people/donald-trump)'s lead personal criminal-defense lawyer before he ran the department that holds the Epstein records.
 
 ## From Prosecutor to Trump's Defense Lawyer
 

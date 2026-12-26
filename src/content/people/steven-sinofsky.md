@@ -11,8 +11,6 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30
 sources:
-  - title: "Epstein Files Reveal Undisclosed Ties to Microsoft Executives — The Guardian"
-    url: "https://www.theguardian.com/us-news/2026/jan/30/epstein-files-microsoft-executives"
   - title: "Steven Sinofsky sought Epstein's advice on exiting Microsoft — The Register"
     url: "https://www.theregister.com/2026/02/02/microsoft_sinofsky_epstein/"
   - title: "How Jeffrey Epstein pulled Bill Gates and Microsoft into a web of sex, money, and secrets — Fortune"

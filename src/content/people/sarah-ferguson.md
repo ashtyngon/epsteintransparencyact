@@ -19,8 +19,8 @@ sensitive: false
 sources:
   - title: "Six Sarah Ferguson-linked companies to close after Epstein revelations — The Guardian"
     url: "https://www.theguardian.com/uk-news/2026/feb/16/six-sarah-ferguson-linked-companies-to-close-after-epstein-revelations"
-  - title: "Sarah Ferguson says accepting Epstein's money was 'a gigantic error of judgment' — BBC News"
-    url: "https://www.bbc.com/news/uk-14004529"
+  - title: "Duchess Sarah Ferguson Cut by Charities Over Epstein Email — TIME"
+    url: "https://time.com/7319567/duchess-of-york-sarah-ferguson-jeffrey-epstein-email-controversy/"
 ---
 
 Sarah Ferguson is the former wife of [Prince Andrew](/people/prince-andrew), Duke of York, and a published author. She was married to Prince Andrew from 1986 to 1996 and has two daughters, Princesses Beatrice and Eugenie.
@@ -33,11 +33,11 @@ Documents released by the DOJ in February 2026 showed Ferguson sent messages to 
 
 [Six companies linked to Ferguson filed for dissolution](/news/2026-02-16-sarah-ferguson-s-6-companies-to-close-after-epstein-files) through Companies House, the UK's corporate registry, shortly after the document release. The applications were submitted after details of her post-conviction contact with Epstein became public.
 
-The closures followed a broader pattern of corporate consequences for individuals named in the files. [Goldman Sachs' top lawyer resigned](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files), [Dubai's DP World chief stepped down](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed), and [Casey Wasserman sold his talent agency](/news/2026-02-14-olympic-chief-casey-wasserman-exits-after-maxwell-email-revelations) after Epstein-related revelations.
+The closures followed a broader pattern of corporate consequences for individuals named in the files. [Goldman Sachs' top lawyer resigned](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files), [Dubai's DP World chief stepped down](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed), and [Casey Wasserman sold his talent agency](/news/2026-02-14-casey-wasserman-to-sell-agency-remains-la28-chair) after Epstein-related revelations.
 
 ## Earlier Epstein Connection
 
-Ferguson's connection to Epstein predates the 2026 revelations. In 2011, she acknowledged that Epstein had given her £15,000, a payment arranged through Prince Andrew. She told the BBC at the time that accepting the money was "a gigantic error of judgment" and said she was "totally and utterly used."
+Ferguson's connection to Epstein predates the 2026 revelations. In 2011, she acknowledged that Epstein had given her £15,000, a payment arranged through Prince Andrew. She told the Evening Standard in March 2011 that it was "a gigantic error of judgment on my behalf" and said she would repay the money.
 
 Prince Andrew's friendship with Epstein — facilitated through [Ghislaine Maxwell](/people/ghislaine-maxwell) — has been the subject of separate and more extensive scrutiny, including a civil lawsuit brought by Virginia Giuffre, which was settled in 2022.
 

@@ -1,14 +1,14 @@
 ---
 name: "Nadia Marcinkova"
 seoTitle: "Nadia Marcinkova — Epstein Associate, Named Co-Conspirator"
-seoDescription: "Nadia Marcinkova was brought to the U.S. by Epstein as a teenager from the former Yugoslavia. Named as a potential co-conspirator in the 2008 plea deal. Later became a licensed pilot."
+seoDescription: "Nadia Marcinkova was reportedly brought to the U.S. from Slovakia by Epstein as a teenager. Named as a potential co-conspirator in the 2008 plea deal. Later became a licensed pilot."
 aliases:
   - "Nadia Marcinko"
   - "Global Girl"
 role: "Epstein associate, named potential co-conspirator"
 image: "/images/people/nadia-marcinkova.jpg"
 category: "associate"
-shortBio: "Brought to the United States by Jeffrey Epstein from the former Yugoslavia as a teenager, reportedly purchased from her family. Victims described her as participating in abuse. Named as a potential co-conspirator in the 2008 non-prosecution agreement and received immunity. Later obtained a commercial pilot license and founded a charter aviation company."
+shortBio: "Reportedly brought to the United States from Slovakia by Jeffrey Epstein in 2001, when she was 15. Victims described her as participating in abuse. Named as a potential co-conspirator in the 2008 non-prosecution agreement and received immunity. Later obtained a commercial pilot license and became chief executive of the aviation marketing company Aviloop."
 notableConnections:
   - jeffrey-epstein
   - ghislaine-maxwell
@@ -20,11 +20,13 @@ sources:
     url: "https://www.miamiherald.com/news/local/article220097825.html"
   - title: "Epstein's Inner Circle: The Women Who Allegedly Helped Him — NBC News"
     url: "https://www.nbcnews.com/news/us-news/jeffrey-epstein-s-inner-circle-women-who-allegedly-helped-him-n1035081"
-  - title: "Jeffrey Epstein Associate Nadia Marcinkova Now Goes by a Different Name — Daily Beast"
-    url: "https://www.thedailybeast.com/jeffrey-epstein-associate-nadia-marcinkova-now-goes-by-nadia-marcinko"
+  - title: "Who is Nadia Marcinko? — The Independent (via Yahoo)"
+    url: "https://uk.news.yahoo.com/nadia-marcinko-jeffrey-epstein-sex-220811610.html"
+  - title: "As prosecutors go after Epstein's alleged co-conspirators, the line between accomplice and victim may be blurred — CNN"
+    url: "https://www.cnn.com/2019/09/27/us/jeffrey-epstein-alleged-co-conspirators"
 ---
 
-Nadia Marcinkova was brought to the United States from the former Yugoslavia by [Jeffrey Epstein](/people/jeffrey-epstein) when she was a teenager. According to court filings and victim statements cited in reporting by the Miami Herald and other outlets, Epstein reportedly acquired her from her family.
+Nadia Marcinkova is believed to have been brought to the United States from Slovakia by [Jeffrey Epstein](/people/jeffrey-epstein) in 2001, when she was 15, The Independent reported. In a police report cited by CNN, one victim said Epstein told her he had "purchased" Marcinkova. Her lawyers told CNN in 2019: "Like other victims, Nadia Marcinko is and has been severely traumatized."
 
 ## Role in Epstein's Operation
 
@@ -42,7 +44,7 @@ Marcinkova was one of four named potential co-conspirators who received immunity
 
 ## Later Life
 
-Marcinkova later changed her name to Nadia Marcinko and obtained a commercial pilot license. She founded a charter aviation company and marketed herself as "Global Girl," building a social media presence around aviation. She has not made substantive public statements about her history with Epstein.
+Marcinkova later changed her name to Nadia Marcinko and obtained a commercial pilot license. She is reported to be chief executive of Aviloop, an aviation marketing company, and marketed herself as "Global Girl," building a social media presence around aviation. She has not made substantive public statements about her history with Epstein.
 
 ## What Is Established
 

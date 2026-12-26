@@ -5,7 +5,7 @@ source: "NBC News"
 sourceUrl: "https://www.nbcnews.com/world/europe/paris-london-police-open-new-probes-epstein-files-rcna259513"
 image: "/images/documents/black-book-p2.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "European law enforcement has opened new criminal investigations following the Department of Justice's release of files related to Jeffrey Epstein, according to "
+summary: "Paris prosecutors opened two inquiries linked to Jeffrey Epstein, and Essex Police said they were assessing private flights through Stansted Airport."
 people:
   - jeffrey-epstein
   - donald-trump
@@ -14,39 +14,42 @@ relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations
   - 2026-02-18-french-prosecutors-launch-two-epstein-probes-call-for-victim-complaints
-  - fbi-begins-epstein-records-review
 tags:
   - investigation
 keyTakeaways:
-  - "Paris and London police have opened new investigations following the Department of Justice's release of Epstein-related files."
-  - "The probes mark law enforcement action in two European capitals based on information in the DOJ documents."
-  - "Authorities have not disclosed details about specific allegations or individuals under investigation in either city."
+  - "Paris prosecutor Laure Beccuau opened two inquiries, one into alleged human trafficking and one into possible financial wrongdoing."
+  - "Essex Police said they were assessing information about private flights through Stansted Airport."
+  - "A BBC investigation found that 87 Epstein-linked flights arrived at or left British airports between the early 1990s and 2018."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Police in Paris and London have opened new investigations following the Department of Justice's release of files related to Jeffrey Epstein, according to NBC News.<sup>[1](#ref-1)</sup>
 
-Law enforcement in both European capitals confirmed the probes are based on information contained in the DOJ documents.<sup>[1](#ref-1)</sup> The investigations represent new law enforcement activity stemming from the recently released files.
+French prosecutors opened two inquiries linked to Jeffrey Epstein on February 18, and British police said they were assessing private flights near London, NBC News reported.<sup>[1](#ref-1)</sup>
 
-## Details of European Probes
+## Paris
 
-Paris police launched an investigation after reviewing the released materials, NBC News reported.<sup>[1](#ref-1)</sup> London police separately initiated their own probe based on information in the files.<sup>[1](#ref-1)</sup>
+Paris prosecutor Laure Beccuau opened one inquiry into alleged human trafficking and another into possible financial wrongdoing. Five magistrates will receive complaints and reports from victims and witnesses.<sup>[1](#ref-1)</sup> [The prosecutors urged victims to come forward](/news/2026-02-18-french-prosecutors-launch-two-epstein-probes-call-for-victim-complaints/).
 
-The DOJ released the Epstein-related documents in recent weeks following passage of the Epstein Transparency Act, [which President Trump signed into law](/news/epstein-transparency-act-signed-into-law) in January 2026. The law requires federal agencies to review and release records connected to Epstein's criminal activities and associates.
+A separate French investigation concerns former culture minister Jack Lang and suspected tax fraud laundering. Lang resigned as president of the Arab World Institute. He denies the accusations.<sup>[1](#ref-1)</sup>
 
-[UK police previously announced a national task force](/news/2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations) to investigate trafficking allegations related to the files. [French prosecutors have also launched separate probes](/news/2026-02-18-french-prosecutors-launch-two-epstein-probes-call-for-victim-complaints) and called for victim complaints following the document release.
+## Britain
 
-## Background on Released Files
+Essex Police said they were "assessing the information that has emerged in relation to private flights into and out of Stansted Airport."<sup>[1](#ref-1)</sup> That is an assessment, not a criminal investigation.
 
-The Department of Justice released a tranche of Epstein-related files as part of its obligations under the transparency law. The FBI [began its formal review process](/news/fbi-begins-epstein-records-review) following the law's enactment.
+A BBC investigation found that 87 Epstein-linked flights arrived at or left British airports between the early 1990s and 2018. The airport said private flights are handled by independent operators.<sup>[1](#ref-1)</sup>
 
-Epstein, a financier who cultivated relationships with prominent figures internationally, was arrested in July 2019 on federal charges of sex trafficking minors. He died in his Manhattan jail cell in August 2019 while awaiting trial. His associate Ghislaine Maxwell was convicted in December 2021 on sex trafficking charges and is serving a 20-year federal sentence.
+British police have also [set up a national group](/news/2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations/) to look at Epstein's ties to the country.<sup>[1](#ref-1)</sup>
 
-The released files include previously sealed court documents, investigative records, and communications between Epstein and various associates. Epstein maintained properties in multiple countries, and court documents have previously referenced incidents in Paris, London, and other international locations.
+## Background
+
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[2](#ref-2)</sup>
+
+Epstein died in a federal jail in Manhattan on August 10, 2019, while awaiting trial on sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[NBC News — "Epstein files revelations spark new European police probes"](https://www.nbcnews.com/world/europe/paris-london-police-open-new-probes-epstein-files-rcna259513)
+2. <span id="ref-2"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

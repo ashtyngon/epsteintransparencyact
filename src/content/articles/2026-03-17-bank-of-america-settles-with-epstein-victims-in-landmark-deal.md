@@ -1,15 +1,13 @@
 ---
-title: "Bank of America Settles With Epstein Victims in Landmark Deal"
+title: "Bank of America Reaches Settlement in Principle With Epstein Survivors"
 publishedAt: "2026-03-17T09:27:04.000Z"
 source: "News24"
 sourceUrl: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0dDdGxOVG9MZWNWRVhydnZCU3pRN3RyMTNBYnZNeHpIazlObm53ZVd4RGR4MTBRMllhYnd1OUtEa2c4VFBuQ2FsOVdicG9sOERQM1VFbVg4N3JUSGRHemlPT2k1elEzVzktcm5SRTFfRXNpS3Z0NUpyNmYtMWRWM05aNXNVWGZuT1hlOGxNSWRJN3MyYUFmNEctSTZHNVJpQlB4eVhZQXluUU5LX2ZOWDZ4UUR6MjE1OW5z?oc=5"
 image: "/images/documents/black-book-p2.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "Bank of America has reached a settlement in principle with victims of Jeffrey Epstein, according to a report by News24. The settlement represents a resolution"
+summary: "Bank of America reached a settlement in principle with Epstein survivors in March 2026. It later agreed to pay $72.5 million without admitting wrongdoing."
 people:
   - jeffrey-epstein
-  - ghislaine-maxwell
-  - michael-jackson
 relatedArticles:
   - 2026-02-13-court-allows-bofa-epstein-trafficking-lawsuit-to-proceed
 tags:
@@ -17,48 +15,27 @@ tags:
   - court-documents
   - breaking
 keyTakeaways:
-  - "Bank of America reached a settlement in principle with Jeffrey Epstein victims, resolving litigation over the bank's alleged role in facilitating his trafficking operations."
-  - "The settlement follows similar agreements by JPMorgan Chase and Deutsche Bank, which paid $290 million and $75 million respectively to Epstein victims in 2023."
-  - "Terms of the Bank of America settlement, including the number of victims and financial details, were not disclosed in the announcement."
-  - "A federal judge previously allowed the lawsuit to proceed, finding victims presented sufficient evidence that the bank may have knowingly benefited from Epstein's crimes."
+  - "Bank of America and Epstein survivors reached a settlement in principle on 11 March 2026."
+  - "The bank later agreed to pay $72.5 million without admitting wrongdoing."
+  - "A federal judge had let two claims against the bank go ahead in January 2026 and dismissed the rest."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Bank of America has reached a settlement in principle with victims of Jeffrey Epstein, according to News24.<sup>[1](#ref-1)</sup>
+Bank of America has reached a settlement in principle with survivors of Jeffrey Epstein's abuse, News24 reported on 17 March 2026.<sup>[1](#ref-1)</sup> The two sides had agreed on 11 March, after mediation.<sup>[5](#ref-5)</sup>
 
-The settlement resolves litigation in which victims alleged the bank facilitated Epstein's sex trafficking operations by maintaining his accounts and processing related transactions. A settlement in principle indicates the parties have agreed to major terms but have not finalized all details or executed formal documents.
+The lawsuit was filed in 2025 by a woman suing as Jane Doe on behalf of a class of Epstein survivors. It alleged that the bank ignored warning signs and provided banking services that helped his sex trafficking operation. In January 2026, Judge **Jed Rakoff** let two claims go ahead and dismissed the rest, along with a separate lawsuit against Bank of New York Mellon.<sup>[2](#ref-2)</sup> The bank said it offered nothing more than "routine banking services."<sup>[2](#ref-2)</sup>
 
-The financial terms and number of victims included in the agreement were not disclosed.<sup>[1](#ref-1)</sup>
+## What happened next
 
-## Banking Litigation Against Financial Institutions
-
-Bank of America is the third major financial institution to settle claims from Epstein victims over its banking relationship with the convicted sex offender.
-
-JPMorgan Chase agreed to pay $290 million in June 2023 to settle a class-action lawsuit brought by Epstein victims. That settlement covered claims that the bank ignored red flags about Epstein's trafficking activities while he was a client from 1998 to 2013.
-
-Deutsche Bank reached a $75 million settlement with Epstein victims in May 2023. The German bank maintained Epstein as a client after JPMorgan severed ties with him in 2013.
-
-A federal judge [previously allowed the Bank of America lawsuit to proceed](/news/2026-02-13-court-allows-bofa-epstein-trafficking-lawsuit-to-proceed), finding that victims had presented sufficient evidence that the bank may have knowingly benefited from Epstein's trafficking operation.
-
-## Claims Against Banks
-
-The lawsuits against these financial institutions centered on allegations that banks violated federal anti-trafficking laws and failed to file required suspicious activity reports despite evidence of Epstein's crimes.
-
-Victims argued the banks processed payments to women who were recruited into Epstein's trafficking network, facilitated cash withdrawals that funded his operations, and maintained accounts despite knowledge of his 2008 conviction.
-
-The litigation sought to establish that financial institutions can be held liable under federal law when they provide banking services that enable sex trafficking, even if they are not directly involved in the trafficking itself.
-
-## Epstein Case Background
-
-Epstein pleaded guilty in 2008 to Florida state charges of soliciting a minor under a controversial plea agreement that allowed him to avoid federal prosecution at that time. He was arrested again in July 2019 on federal sex trafficking charges and died in federal custody in August 2019 while awaiting trial.
-
-His longtime associate Ghislaine Maxwell was convicted in December 2021 on federal charges of sex trafficking and conspiracy for her role in recruiting and grooming underage girls for Epstein. She is serving a 20-year prison sentence.
-
-The banking settlements represent one of several avenues through which Epstein's victims have sought accountability from institutions and individuals they allege enabled his trafficking operation over multiple decades.
+The bank agreed on 27 March 2026 to pay $72.5 million without admitting wrongdoing.<sup>[3](#ref-3)</sup> Rakoff later gave final approval.<sup>[4](#ref-4)</sup> JPMorgan Chase ($290 million) and Deutsche Bank ($75 million) settled similar lawsuits in 2023.<sup>[2](#ref-2)</sup>
 
 ## References
 
-1. <span id="ref-1"></span>[News24 — "Bank of America reaches 'settlement in principle' with Jeffrey Epstein victims"](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0dDdGxOVG9MZWNWRVhydnZCU3pRN3RyMTNBYnZNeHpIazlObm53ZVd4RGR4MTBRMllhYnd1OUtEa2c4VFBuQ2FsOVdicG9sOERQM1VFbVg4N3JUSGRHemlPT2k1elEzVzktcm5SRTFfRXNpS3Z0NUpyNmYtMWRWM05aNXNVWGZuT1hlOGxNSWRJN3MyYUFmNEctSTZHNVJpQlB4eVhZQXluUU5LX2ZOWDZ4UUR6MjE1OW5z?oc=5)
+1. <span id="ref-1"></span>[News24: Bank of America reaches 'settlement in principle' with Jeffrey Epstein victims](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0dDdGxOVG9MZWNWRVhydnZCU3pRN3RyMTNBYnZNeHpIazlObm53ZVd4RGR4MTBRMllhYnd1OUtEa2c4VFBuQ2FsOVdicG9sOERQM1VFbVg4N3JUSGRHemlPT2k1elEzVzktcm5SRTFfRXNpS3Z0NUpyNmYtMWRWM05aNXNVWGZuT1hlOGxNSWRJN3MyYUFmNEctSTZHNVJpQlB4eVhZQXluUU5LX2ZOWDZ4UUR6MjE1OW5z?oc=5)
+2. <span id="ref-2"></span>[Business Insider via Yahoo Finance: Judge greenlights Epstein victims' sex-trafficking lawsuit against Bank of America](https://finance.yahoo.com/news/judge-greenlights-epstein-victims-sex-225410032.html)
+3. <span id="ref-3"></span>[NBC News: Bank of America agrees to pay $72.5 million to settle Epstein survivors suit](https://www.nbcnews.com/news/us-news/bank-america-agrees-pay-72-million-epstein-survivors-rcna265607)
+4. <span id="ref-4"></span>[ABC News: Judge approves Bank of America's $72 million settlement with Epstein accusers](https://abcnews.com/US/judge-final-approval-bank-americas-72-million-settlement/story?id=136002279)
+5. <span id="ref-5"></span>[Banking Dive: Bank of America to pay $72.5M to settle Epstein-related lawsuit](https://www.bankingdive.com/news/bank-of-america-72M-settlement-epstein-related-lawsuit/816095/)

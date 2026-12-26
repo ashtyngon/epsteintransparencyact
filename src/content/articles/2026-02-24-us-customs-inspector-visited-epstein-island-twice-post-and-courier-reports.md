@@ -1,11 +1,11 @@
 ---
-title: "US Customs Inspector Visited Epstein Island Twice, Post and Courier Reports"
+title: "Former US Customs Inspector Visited Epstein Island Twice, Post and Courier Reports"
 publishedAt: "2026-02-24T10:00:00.000Z"
 source: "Post and Courier"
 sourceUrl: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaGdnNUNpdXpMa0x6c2h0R0dFTEFRVlZkelNLeEFxNG1RQzA2cUQ5YkY2blBjdUpkYmM1VWZ5VDVGM3hoWXBZd1pzd2xjNFV2NUlyeHJ0YU5aWXNhWFJwYzg1Rm5DTHd0bHcwdTNPS2ZGNzgxWWZIM1NkLVZiV2g0bDMzQXlaZ29ITmNJZEFUTVVqdFQzUnh2c0tHbkJhSEd5WTlvN0g0ckRFcWdWUHRscnpWNA?oc=5"
 image: "/images/people/jeffrey-epstein.jpg"
 imageCaption: "Jeffrey Epstein"
-summary: "A former U.S. Customs and Border Protection inspector who worked at the Port of Charleston traveled twice to Jeffrey Epstein's private island in the U.S."
+summary: "Timothy Routch, a former U.S. Customs and Border Protection inspector in Charleston, South Carolina, told the FBI that he twice visited Jeffrey Epstein's private island, The Post and Courier reported."
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
@@ -16,39 +16,28 @@ tags:
   - associates
   - breaking
 keyTakeaways:
-  - "A former U.S. Customs and Border Protection inspector at the Port of Charleston traveled twice to Jeffrey Epstein's private island, the Post and Courier reported."
-  - "The newspaper identified the former inspector but did not provide details about timing or whether trips occurred before or after Epstein's 2008 conviction."
-  - "The inspector's position at Charleston would have involved screening cargo and travelers entering the U.S. through a major Southeast shipping hub."
-  - "The Post and Courier did not report whether the inspector faced disciplinary action or whether CBP investigated the trips."
+  - "Timothy Routch, a former U.S. customs inspector, told the FBI in 2021 that he twice visited Jeffrey Epstein's island, The Post and Courier reported."
+  - "Routch has denied having a close relationship with Epstein."
+  - "An FBI investigation of customs officers' ties to Epstein has not led to charges."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-A former U.S. Customs and Border Protection inspector who worked at the Port of Charleston traveled twice to Jeffrey Epstein's private island in the U.S. Virgin Islands, according to the Post and Courier.<sup>[1](#ref-1)</sup>
+Timothy Routch, a former U.S. Customs and Border Protection inspector in Charleston, South Carolina, told the FBI that he twice visited Jeffrey Epstein's private island, The Post and Courier reported.<sup>[1](#ref-1)</sup>
 
-The newspaper identified the former inspector but did not provide details about the timing of the visits, the inspector's current employment status, or whether the trips occurred before or after Epstein's 2008 conviction on state charges of soliciting a minor.<sup>[1](#ref-1)</sup>
+Routch met Epstein while he worked as a customs inspector in the U.S. Virgin Islands. He later transferred to North Charleston.<sup>[1](#ref-1)</sup> In an April 2021 interview with federal agents, he said Epstein was a "good person to know."<sup>[1](#ref-1)</sup>
 
-The inspector's position at the Port of Charleston would have involved screening cargo and travelers entering the United States through one of the Southeast's major shipping hubs.<sup>[1](#ref-1)</sup>
+Routch told the newspaper in February 2026 that claims about a close friendship with Epstein were "total lies."<sup>[1](#ref-1)</sup> "I don't know Epstein. I don't have any relationship with him," he said.<sup>[1](#ref-1)</sup>
 
-## Federal Law Enforcement Connection
+## The FBI Investigation
 
-The Post and Courier did not report whether the inspector faced disciplinary action or whether the agency investigated the trips.<sup>[1](#ref-1)</sup>
+The FBI looked for two years at whether [customs officers gave Epstein favorable treatment](/news/2026-02-19-epstein-cultivated-ties-to-u-s-customs-officers-triggering-criminal-probe). It has not led to charges against any customs official.<sup>[1](#ref-1)</sup>
 
-Customs and Border Protection officers hold positions of significant authority, including the ability to inspect cargo, detain travelers, and access sensitive databases. Federal employees are subject to ethics rules that restrict gifts and travel from individuals who may have business before their agencies.
+## Background
 
-The revelation comes as [federal investigators examine Epstein's relationships with multiple U.S. Customs officers](/news/2026-02-19-epstein-cultivated-ties-to-u-s-customs-officers-triggering-criminal-probe), according to prior reporting.
-
-## Epstein's Island Operations
-
-Epstein owned Little St. James Island, a 70-acre property in the U.S. Virgin Islands that became central to allegations of sex trafficking. Court documents and witness testimony described the island as a location where Epstein abused underage girls.
-
-Following Epstein's arrest in July 2019 on federal sex trafficking charges, prosecutors alleged he used the island to transport victims and conduct illegal activity. Flight logs from Epstein's private jets showed hundreds of trips to the island between the 1990s and his 2019 arrest.
-
-Epstein died by suicide in August 2019 in a Manhattan federal jail while awaiting trial on federal sex trafficking charges. His longtime associate Ghislaine Maxwell was convicted in December 2021 on charges of sex trafficking minors and is currently serving a 20-year federal prison sentence.
-
-The Post and Courier's reporting did not indicate whether federal investigators have interviewed the former inspector or whether the trips are under review as part of ongoing inquiries.<sup>[1](#ref-1)</sup>
+Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence.
 
 ## References
 

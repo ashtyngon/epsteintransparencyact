@@ -17,10 +17,10 @@ sources:
     url: "https://massie.house.gov/news/documentsingle.aspx?DocumentID=395780"
   - title: "Which House Republicans Helped Force a Vote on Epstein Files — TIME"
     url: "https://time.com/7333573/epstein-files-discharge-petition-republicans-trump-massie-mace-boebert-greene/"
-  - title: "Massie and Khanna Introduce Epstein Transparency Act — Reuters"
-    url: "https://www.reuters.com/legal/massie-khanna-introduce-epstein-transparency-act-2025-07-15/"
-  - title: "Discharge Petition Reaches 218 Signatures — NPR"
-    url: "https://www.npr.org/2025/11/12/epstein-discharge-petition-218"
+  - title: "H.R. 4405, Epstein Files Transparency Act — Congress.gov"
+    url: "https://www.congress.gov/bill/119th-congress/house-bill/4405/text"
+  - title: "The Epstein files petition now has its 218th signature — CNN"
+    url: "https://www.cnn.com/2025/11/12/politics/epstein-files-discharge-petition-next-steps"
 sensitive: false
 ---
 

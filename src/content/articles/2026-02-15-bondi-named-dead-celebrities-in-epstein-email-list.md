@@ -1,21 +1,19 @@
 ---
-title: "Bondi Named Dead Celebrities in Epstein Email List"
+title: "Justice Department List of Names in Epstein Files Includes Long-Dead Celebrities"
 publishedAt: "2026-02-15T16:43:00.000Z"
 source: "The Daily Beast"
 sourceUrl: "https://www.thedailybeast.com/bondi-blasted-for-putting-long-dead-celebs-on-epstein-emails-list/"
 image: "/images/people/pam-bondi.jpg"
 imageCaption: "Pam Bondi"
-summary: "AG Pam Bondi released a DOJ list of Epstein email contacts that included deceased celebrities, drawing criticism from members of Congress over lack of vetting."
+summary: "A Justice Department list of prominent people named in the Epstein files includes Elvis Presley and Janis Joplin. A co-author of the law called their inclusion without context absurd."
 people:
   - pam-bondi
-  - donald-trump
   - jeffrey-epstein
-  - marjorie-taylor-greene
 relatedArticles:
   - 2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation
   - 2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release
   - 2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions
-  - 2026-02-13-ag-bondi-caught-spying-on-democrats-epstein-files-searches
+  - 2026-02-13-bondi-photographed-with-record-of-lawmaker-searches
   - epstein-transparency-act-signed-into-law
 tags:
   - transparency-act
@@ -23,39 +21,30 @@ tags:
   - political
   - breaking
 keyTakeaways:
-  - "AG Bondi released a DOJ list of Epstein email contacts that included individuals who had already died before the emails were sent."
-  - "The release provided no dates of death or explanatory context, raising questions about what vetting occurred before publication."
-  - "The list marks Bondi's third controversial Epstein file release in one week, following redaction accusations and surveillance of Democratic lawmakers."
+  - "The list names people mentioned anywhere in the Epstein files. It is not a list of people who emailed Epstein."
+  - "It includes Elvis Presley, Janis Joplin, Princess Diana and Michael Jackson."
+  - "Rep. Ro Khanna said the department was 'purposefully muddying the waters.'"
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Attorney General Pam Bondi released a Department of Justice list of names found in Epstein-related emails that included deceased celebrities -- individuals who had died years before the emails were sent, according to The Daily Beast.<sup>[1](#ref-1)</sup>
+A list of names that the Justice Department sent to Congress on Feb. 14, 2026 includes celebrities who died decades ago, among them **Elvis Presley** and **Janis Joplin**.<sup>[1](#ref-1)</sup> Princess Diana and Michael Jackson are also on it.<sup>[2](#ref-2)</sup>
 
-Members of Congress criticized the list after multiple figures who could not have been alive when the communications occurred appeared among names presented as Epstein email contacts.<sup>[1](#ref-1)</sup>
+The list covers about 300 government officials and other prominent people named anywhere in the Epstein files, whatever the context. It is not a list of people who wrote to Epstein. The department said that some people were mentioned only in documents, including press reports, that are unrelated to the case.<sup>[2](#ref-2)</sup>
 
-The DOJ provided no dates of death or explanatory context with the names.<sup>[1](#ref-1)</sup>
+## Criticism
 
-## Vetting Questions
+**Rep. Ro Khanna** (D-Calif.), who co-wrote the Epstein Files Transparency Act, noted that Joplin died when Epstein was 17. He said it was "absurd" to put her on the same list as **Larry Nassar**, who was imprisoned for sexual abuse, "with no clarification of how either was mentioned in the files."<sup>[1](#ref-1)</sup>
 
-The inclusion of deceased individuals prompted members of Congress to question what vetting occurred before publication.<sup>[1](#ref-1)</sup> The names were released under the Epstein Transparency Act, [signed into law in 2026](/news/epstein-transparency-act-signed-into-law), which mandates disclosure of government records related to Jeffrey Epstein's activities and network.
+The Daily Beast also reported on the criticism of Attorney General **Pam Bondi** over the list.<sup>[3](#ref-3)</sup>
 
-The law includes provisions for redacting information that could compromise ongoing investigations or violate privacy rights of uninvolved persons. It does not address verification standards for names released.
-
-## Third Disputed Disclosure
-
-The list was Bondi's third Epstein file release in one week to draw criticism. The Attorney General faced [accusations over extensive redactions](/news/2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions) in the initial document release, and was reported to have [monitored which Democratic lawmakers searched the files](/news/2026-02-13-ag-bondi-caught-spying-on-democrats-epstein-files-searches).<sup>[2](#ref-2)</sup><sup>[3](#ref-3)</sup>
-
-At a February 13 congressional hearing, Bondi defended the redaction policy but did not address document verification procedures.<sup>[1](#ref-1)</sup>
-
-Days before the deceased-names list surfaced, Rep. Marjorie Taylor Greene called the administration's Epstein file handling a "political miscalculation." President Trump has called for ending the Epstein investigation.<sup>[1](#ref-1)</sup>
-
-The Department of Justice has not announced plans to issue a corrected list or explained how deceased individuals appeared on a roster of email correspondents.
+The law requires the department to give Congress a list of government officials and "politically exposed persons" named in the released materials.<sup>[4](#ref-4)</sup>
 
 ## References
 
-1. <span id="ref-1"></span>[Bondi Blasted for Putting Long-Dead Celebs on Epstein Emails List](https://www.thedailybeast.com/bondi-blasted-for-putting-long-dead-celebs-on-epstein-emails-list/)
-2. <span id="ref-2"></span>[Trump DOJ Accused of Epstein Cover-Up Over File Redactions](/news/2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions)
-3. <span id="ref-3"></span>[AG Bondi Caught Spying on Democrats' Epstein Files Searches](/news/2026-02-13-ag-bondi-caught-spying-on-democrats-epstein-files-searches)
+1. <span id="ref-1"></span>[Bondi says all Epstein files released as lawmakers dispute claim — BBC News](https://www.bbc.com/news/articles/cz7genjx9njo)
+2. <span id="ref-2"></span>[Justice Department lists hundreds of prominent people named in Epstein files in letter to Congress — CNN](https://www.cnn.com/2026/02/15/politics/doj-epstein-files-prominent-people)
+3. <span id="ref-3"></span>[Bondi Blasted for Putting Long-Dead Celebs on Epstein Emails List](https://www.thedailybeast.com/bondi-blasted-for-putting-long-dead-celebs-on-epstein-emails-list/)
+4. <span id="ref-4"></span>[Public Law 119-38: Epstein Files Transparency Act — U.S. Congress](https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.pdf)

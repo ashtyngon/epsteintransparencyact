@@ -11,10 +11,8 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-03-01
 sources:
-  - title: "Epstein Accountant Testifies Before House Oversight Committee — Reuters"
-    url: "https://www.reuters.com/world/us/epstein-accountant-richard-kahn-testifies-house-oversight-2026-03/"
-  - title: "House Oversight Grills Epstein Financial Associates — The Guardian"
-    url: "https://www.theguardian.com/us-news/2026/mar/epstein-oversight-hearing-kahn-testimony"
+  - title: "Longtime Epstein accountant testifies behind closed doors for roughly 7 hours — CNN"
+    url: "https://www.cnn.com/2026/03/11/politics/richard-kahn-epstein-accountant-house-deposition"
   - title: "Richard Kahn, Epstein's accountant, tells Congress he didn't know about abuse, saw no red flags in spending — CBS News"
     url: "https://www.cbsnews.com/news/richard-kahn-jeffrey-epstein-house-oversight-testimony/"
   - title: "U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate of Jeffrey Epstein and Co-Defendants for Over $105 Million — U.S. Virgin Islands Department of Justice"

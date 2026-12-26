@@ -4,7 +4,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import RelatedArticles from '../components/RelatedArticles.astro';
 import RelatedTimeline from '../components/RelatedTimeline.astro';
 import PersonConnections from '../components/PersonConnections.astro';
-import PersonStats from '../components/PersonStats.astro';
+import PersonFiles from '../components/PersonFiles.astro';
 import TableOfContents from '../components/TableOfContents.astro';
 import InclusionDisclaimer from '../components/InclusionDisclaimer.astro';
 import { personJsonLd } from '../utils/json-ld';
@@ -19,7 +19,7 @@ interface Props {
 }
 
 const { person, headings = [] } = Astro.props;
-const { name, seoTitle, seoDescription, role, category, shortBio, aliases, notableConnections, sources, image, firstMentionedDate } = person.data;
+const { name, seoTitle, seoDescription, role, category, shortBio, aliases, sources, image, firstMentionedDate } = person.data;
 
 // SEO: keyword-rich title and description for search
 const pageTitle = seoTitle || `${name} & Jeffrey Epstein — Connection, Files & Documents`;
@@ -116,16 +116,14 @@ const jsonLd = personJsonLd({
 
   <!-- Content -->
   <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
-    <!-- Data-rich stats (shows for every person with articles) -->
-    <PersonStats personSlug={person.id} personName={name} />
+    <PersonFiles personSlug={person.id} />
 
     <TableOfContents headings={headings} minHeadings={4} />
     <div class="prose-article">
       <slot />
     </div>
 
-    <!-- Connections: co-mentions merged with documented connections -->
-    <PersonConnections personSlug={person.id} personName={name} notableConnections={notableConnections} />
+    <PersonConnections personSlug={person.id} />
 
     <!-- Timeline of involvement -->
     <RelatedTimeline personSlug={person.id} personName={name} />

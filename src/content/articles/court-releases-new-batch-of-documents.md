@@ -19,7 +19,7 @@ keyTakeaways:
   - "The release followed legal challenges by the Miami Herald, the New York Times, and other media organizations under the First Amendment."
   - "Released materials include deposition transcripts from Ghislaine Maxwell and references to prominent individuals in Epstein's network."
   - "The unsealing continues a process that began in January 2024, when Judge Loretta Preska ordered the first batch of documents released."
-status: published
+status: unpublished
 aiGenerated: false
 confidence: 1.0
 ---

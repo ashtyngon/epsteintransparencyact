@@ -49,7 +49,7 @@ Through her attorneys, Maxwell has signaled she would offer fuller testimony onl
 
 Ranking Member **Rep. Robert Garcia** (D-Calif.) issued a statement saying Democrats on the committee are "united in opposing any pardon" for Maxwell in exchange for testimony, according to the House Oversight Democrats' official press release.<sup>[4](#ref-4)</sup>
 
-Survivor advocate **Annie Farmer**, an Epstein accuser who testified at Maxwell's 2021 trial, also publicly opposed the proposal, framing the question of trading clemency for testimony as one that lawmakers should consider in personal terms involving the women in their own lives.<sup>[2](#ref-2)</sup>
+Survivor advocate **Annie Farmer**, an Epstein accuser who testified at Maxwell's 2021 trial, also publicly opposed the proposal.<sup>[2](#ref-2)</sup>
 
 ## Republican Splits
 

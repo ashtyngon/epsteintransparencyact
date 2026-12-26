@@ -1,17 +1,17 @@
 ---
-title: "Virginia Giuffre, leading Epstein survivor, dies by suicide"
+title: "Virginia Giuffre dies at 41"
 date: 2025-04-25
 era: transparency
 category: biography
 significance: major
-summary: "Virginia Giuffre — the most prominent of Epstein's survivors, whose accusations brought down Prince Andrew and helped convict Ghislaine Maxwell — dies by suicide at 41 in Western Australia. Her death gives the gathering transparency fight a galvanizing symbol and a martyr."
+summary: "Virginia Giuffre, one of the first women to speak publicly about abuse by Jeffrey Epstein and Ghislaine Maxwell, dies in Western Australia at 41. She had spent more than a decade advocating for survivors of sex trafficking."
 people:
   - virginia-giuffre
   - jeffrey-epstein
   - ghislaine-maxwell
   - prince-andrew
 relatedArticles:
-  - 2026-02-20-raskin-jayapal-honor-late-epstein-survivor-giuffre-at-state-of-the-union
+  - 2026-02-20-raskin-subramanyam-to-bring-giuffre-family-to-state-of-the-union
   - 2026-02-24-virginia-giuffre-s-brother-becomes-public-advocate-in-epstein-case
   - 2026-02-19-giuffre-family-broken-hearts-lifted-by-andrew-s-arrest
 relatedEvents:
@@ -23,18 +23,32 @@ sources:
     url: "https://www.nbcnews.com/news/us-news/virginia-giuffre-one-jeffrey-epsteins-prominent-abuse-survivors-dies-s-rcna203027"
   - title: "Virginia Giuffre, prominent Jeffrey Epstein accuser, dies by suicide — CBS News"
     url: "https://www.cbsnews.com/news/virginia-giuffre-jeffrey-epstein-accuser-dies/"
+  - title: "Virginia Giuffre, who accused Prince Andrew in Epstein sex trafficking scandal, has died — AP via NPR"
+    url: "https://www.npr.org/2025/04/26/g-s1-62856/virginia-giuffre-has-died"
+  - title: "Raskin, Subramanyam to Bring Family of Epstein Survivor as Guests to State of the Union Address — Office of Rep. Jamie Raskin"
+    url: "https://raskin.house.gov/2026/2/raskin-subramanyam-to-bring-family-of-epstein-survivor-the-late-virginia-roberts-giuffre-as-guests-to-trump-s-state-of-the-union-address"
+  - title: "Prince Andrew stripped of his 'prince' title, per Buckingham Palace — ABC News"
+    url: "https://abcnews.com/GMA/News/prince-andrew-longer-prince-title-buckingham-palace/story?id=127031824"
 ---
 
-On April 25, 2025, Virginia Giuffre died by suicide at her home in Neergabby, Western Australia. She was 41. For more than a decade she had been the most visible and consequential of Jeffrey Epstein's survivors, and her death — months before the federal files she had fought to expose finally began to surface — landed as a profound loss for the survivor community and a turning point in the public mood.
+Virginia Giuffre died on April 25, 2025, at her farm in Western Australia. She was 41. Her family said she died by suicide.
 
-## Who She Was
+"Virginia was a fierce warrior in the fight against sexual abuse and sex trafficking," her family said in a statement. "She was the light that lifted so many survivors."
 
-Born in 1983, Giuffre said she was recruited into Epstein's orbit as a teenager while working at Mar-a-Lago, and that Ghislaine Maxwell trafficked her to powerful men. She first went public in 2011, telling the *Daily Mail* about being directed to Prince Andrew. Her testimony and evidence were central to the case against Maxwell, and other survivors credited her with giving them the courage to come forward. In 2014 she founded the victims'-advocacy group Victims Refuse Silence, later relaunched as SOAR (Speak Out, Act, Reclaim).
+## Her life and work
 
-## Her Death
+Giuffre was born in 1983 and grew up mostly in Florida. She said Ghislaine Maxwell approached her in 2000, when she was a teenager working as a spa attendant at Mar-a-Lago in Palm Beach. She said that Maxwell and Jeffrey Epstein abused her and trafficked her to other men. She was one of the first of Epstein's victims to speak publicly, and she described her experience to a reporter in 2011.
 
-Giuffre had lived in Australia for years. Her family said in a statement that "the toll of abuse" had ultimately become "unbearable," and that she "lost her life to suicide" after "being a victim of sexual abuse and sex trafficking." Her family asked that her three children and her advocacy be remembered. The precise circumstances drew renewed attention in 2026 when correspondence accidentally released in the Epstein files referred to the cause of her death.
+She alleged that she was trafficked to Prince Andrew when she was 17. He denied it. She sued him in 2021, and they settled the case in 2022 without an admission of wrongdoing.
 
-## Aftermath and Symbolism
+NBC News reported that Giuffre gave law enforcement information that contributed to the investigation and conviction of Maxwell. Other women abused by Epstein said she gave them the courage to speak.
 
-Giuffre's death reverberated through the legislative fight that followed. As the discharge petition gathered signatures and the Transparency Act became law, survivors and lawmakers repeatedly invoked her name. In early 2026, House Democrats honored her at the State of the Union, and her brother became a public advocate in her place. The woman who had forced the first real accountability from inside Epstein's circle — a civil judgment against a prince, decisive testimony against Maxwell — did not live to see the files opened, but her absence shaped how the country reckoned with them.
+She founded an advocacy organization for survivors in 2015. It is now called Speak Out, Act, Reclaim (SOAR). She moved to Australia with her husband before Epstein's arrest in 2019. They had three children.
+
+## After her death
+
+Her memoir, *Nobody's Girl*, was published on October 21, 2025. The Epstein Files Transparency Act became law in November 2025.
+
+Representatives Jamie Raskin and Suhas Subramanyam invited her brother Sky Roberts and his wife Amanda as their guests to the State of the Union address on February 24, 2026. The family has continued to speak publicly for survivors.
+
+If you need support, you can call or text 988 in the United States, or call Lifeline on 13 11 14 in Australia.

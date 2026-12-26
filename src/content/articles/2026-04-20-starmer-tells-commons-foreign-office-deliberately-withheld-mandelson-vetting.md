@@ -18,7 +18,7 @@ tags:
   - associates
 keyTakeaways:
   - "Starmer addressed the House of Commons on April 20 about the Mandelson vetting scandal."
-  - "The PM said the Foreign Office made a 'deliberate decision' to withhold vetting information from MPs."
+  - "The PM said the Foreign Office made a 'deliberate decision' to withhold the vetting result from him."
   - "Starmer said he would not have appointed Mandelson if he had known the full vetting findings."
   - "Foreign Affairs Committee was set to question former civil service chief Olly Robbins on April 21."
 status: published
@@ -33,9 +33,9 @@ In his statement, Starmer said: "I should not have appointed Peter Mandelson." H
 
 ## Starmer's Statement to MPs
 
-In his Commons statement, the prime minister sought to push the political blame onto the Foreign Office bureaucracy, saying it "beggars belief that throughout the whole timeline of events officials in the Foreign Office saw fit to withhold this information from the most senior ministers."<sup>[4](#ref-4)</sup> Pressed by MPs on whether the omission was an oversight, he said: "This was not a lack of asking. This wasn't an oversight. It was a decision taken not to share that information on repeated occasions."<sup>[5](#ref-5)</sup> Mandelson, a senior Labour figure and former cabinet minister, was the UK's most prestigious diplomatic appointment when he took up the Washington role in February 2025.
+In his Commons statement, the prime minister blamed Foreign Office officials, saying it "beggars belief that throughout the whole timeline of events officials in the Foreign Office saw fit to withhold this information from the most senior ministers."<sup>[4](#ref-4)</sup> Pressed by MPs on whether the omission was an oversight, he said: "This was not a lack of asking. This wasn't an oversight. It was a decision taken not to share that information on repeated occasions."<sup>[5](#ref-5)</sup> Mandelson, a senior Labour figure and former cabinet minister, was the UK's most prestigious diplomatic appointment when he took up the Washington role in February 2025.
 
-Starmer fired Mandelson from the ambassadorship in September 2025 after newly released DOJ documents revealed the depth of his ongoing relationship with **Jeffrey Epstein**, including communications that continued after Epstein's 2008 conviction. UK police arrested Mandelson in February 2026 on suspicion of misconduct in public office related to passing sensitive government information to Epstein.
+Starmer fired Mandelson from the ambassadorship in September 2025 after the publication of emails in which Mandelson supported **Jeffrey Epstein** around the time of his 2008 conviction. UK police arrested Mandelson in February 2026 on suspicion of misconduct in public office over claims that he passed government information to Epstein. He has not been charged and has denied wrongdoing.
 
 The latest controversy emerged on April 16, when reports surfaced that Mandelson had failed his security vetting before the appointment but that Foreign Office officials had overruled the recommendation and cleared him for the role.<sup>[3](#ref-3)</sup>
 
@@ -53,9 +53,9 @@ Starmer's Commons statement attempted to redirect responsibility toward the Fore
 
 ## Context
 
-The Mandelson scandal has cost Starmer two of his most senior aides. Chief of staff **Morgan McSweeney** and communications director **Tim Allan** both resigned earlier in 2026 over the handling of the appointment.
+The Mandelson scandal has cost Starmer two of his most senior aides. Chief of staff **Morgan McSweeney** and communications director **Tim Allan** both resigned in February 2026.
 
-The scandal has rolled on for months, fueled by a steady stream of new disclosures from US-released DOJ documents. Among the most damaging: revelations that while serving as UK Business Secretary, Mandelson tried to arrange access to 10 Downing Street and the House of Lords for a 15-year-old "goddaughter" of Epstein while Epstein was in prison.
+Emails released by the U.S. Justice Department also show that in 2009, as Business Secretary, Mandelson agreed to try to arrange access to 10 Downing Street and the House of Lords for a 15-year-old "goddaughter" of Epstein while Epstein was in prison.
 
 ## References
 

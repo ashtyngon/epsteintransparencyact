@@ -1,12 +1,12 @@
 ---
-title: "Naomi Campbell responds to Jeffrey Epstein links after her name is mentioned over 300 times - The Tab"
+title: "Naomi Campbell Responds to Jeffrey Epstein Links After Her Name Is Mentioned Over 300 Times"
 publishedAt: "2026-02-19T11:28:04.000Z"
 source: "The Tab"
 sourceUrl: "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGxOakhZTWRyTFBuYlNiUWJFQW9Sb09PV0tEU0JSU0pORDBWUF9hY1Z3SDRJcy1FM1puSFhYemduVUNvSjZLSFZ1TEVoQnBjZ3hmREVyc2JLb3lJNTdLMDNWNklvZ2VFNXBYcEpuem1EMVN1eUptQW5nelFmaDkwVTRmYm1EM0ZoZGZ2WEVJZENfaTJkbXNjQ1RkTngwdEQxdHo0YVh5SzJEaTRRX2V4V3dXUWZGaU5TYko3VU93?oc=5"
 image: "/images/people/naomi-campbell.jpg"
 imageCaption: "Naomi Campbell"
 imageCredit: "Wikimedia Commons"
-summary: "Naomi Campbell has publicly addressed her connections to Jeffrey Epstein following the disclosure that her name appears more than 300 times in newly released co"
+summary: "Naomi Campbell said there was 'no wrongdoing on my part' after her name appeared in nearly 300 documents in the Epstein files."
 people:
   - naomi-campbell
   - jeffrey-epstein
@@ -16,9 +16,9 @@ relatedArticles:
 tags:
   - associates
 keyTakeaways:
-  - "Naomi Campbell's name appears more than 300 times in newly released Jeffrey Epstein court documents."
-  - "Campbell publicly responded to questions about her connections to Epstein following the document release."
-  - "The references to Campbell emerged from court materials and records related to the disgraced financier."
+  - "The New York Times found Naomi Campbell's name in nearly 300 documents in the Epstein files, including duplicates."
+  - "Campbell wrote: 'don't come at me when there is no wrongdoing on my part.'"
+  - "Her lawyer said she knew nothing of Epstein's crimes before his 2019 arrest. She has not been accused of wrongdoing."
 status: published
 aiGenerated: true
 articleType: news
@@ -49,7 +49,7 @@ There is no evidence in the files tying Campbell to any criminal conduct, and sh
 
 ## Background
 
-Campbell's response comes as numerous public figures named in the Epstein documents have issued statements addressing their past associations with the financier. The [Epstein Transparency Act](/news/epstein-transparency-act-signed-into-law/), signed into law in November 2025, mandated the DOJ release government records related to Epstein's criminal activities, resulting in the disclosure of more than 3 million pages on January 30, 2026.
+Campbell's response comes as numerous public figures named in the Epstein documents have issued statements addressing their past associations with the financier. The [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law/), signed into law in November 2025, mandated the DOJ release government records related to Epstein's criminal activities, resulting in the disclosure of more than 3 million pages on January 30, 2026.
 
 ## References
 

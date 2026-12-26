@@ -20,7 +20,7 @@ keyTakeaways:
   - "The review covers records from all FBI field offices, including the Southern District of New York, Palm Beach, and the U.S. Virgin Islands."
   - "Agencies must complete initial records transfers to the National Archives within 180 days of the Act's enactment."
   - "The FBI is one of multiple federal agencies complying with the law, alongside the DOJ, CIA, IRS, and State Department."
-status: published
+status: unpublished
 aiGenerated: false
 confidence: 1.0
 ---

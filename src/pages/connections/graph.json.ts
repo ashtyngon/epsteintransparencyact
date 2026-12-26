@@ -12,12 +12,7 @@ import { categoryColorHex } from '../../utils/categories';
  */
 export const GET: APIRoute = async () => {
   const people = await getCollection('people');
-  const articles = await getCollection('articles', (a) => a.data.status === 'published');
-  const { nodes, edges } = buildGlobalGraph(people, articles, {
-    excludeHubs: true,
-    minWeight: 1,
-    dropIsolated: true,
-  });
+  const { nodes, edges } = buildGlobalGraph(people);
 
   // Node radius scales with degree (sqrt keeps the biggest hubs from dwarfing
   // everyone). Computed once here so layout (overlap avoidance) and rendering
@@ -31,14 +26,13 @@ export const GET: APIRoute = async () => {
       label: n.name,
       category: n.category,
       degree: n.degree,
-      articleTotal: n.articleTotal,
       size: sizeFor(n.degree),
     });
   }
   for (const e of edges) {
     if (!g.hasNode(e.source) || !g.hasNode(e.target)) continue;
     if (g.hasEdge(e.source, e.target)) continue;
-    g.addEdge(e.source, e.target, { weight: e.weight, manual: e.manual });
+    g.addEdge(e.source, e.target, { weight: e.weight });
   }
 
   // Seed deterministic circular positions so ForceAtlas2 has room to spread.
@@ -100,14 +94,12 @@ export const GET: APIRoute = async () => {
     size: attrs.size,
     color: categoryColorHex[attrs.category] || categoryColorHex.other,
     degree: attrs.degree,
-    articleTotal: attrs.articleTotal,
   }));
 
   const outEdges = g.mapEdges((edge, attrs, source, target) => ({
     source,
     target,
     weight: attrs.weight,
-    manual: attrs.manual,
   }));
 
   return new Response(JSON.stringify({ nodes: outNodes, edges: outEdges }), {

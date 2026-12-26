@@ -4,44 +4,54 @@ date: 2008-06-30
 era: first-prosecution
 category: legal
 significance: major
-summary: "Jeffrey Epstein pleads guilty to two minor Florida state charges after U.S. Attorney Alexander Acosta's office negotiates a secret non-prosecution agreement that grants immunity to unnamed co-conspirators, shields victims from notification, and allows Epstein to serve just 13 months with daily work release."
+summary: "Jeffrey Epstein pleads guilty in Florida state court to two felonies: solicitation of prostitution and procuring a person under 18 for prostitution. In return, U.S. Attorney Alexander Acosta's office had agreed not to prosecute him or his potential co-conspirators in the Southern District of Florida. He serves less than 13 months."
 people:
   - jeffrey-epstein
+  - alexander-acosta
+relatedEvents:
+  - 051-epstein-jail-work-release
+  - 052-cvra-ruling
 order: 3
 sources:
-  - title: "Plea Deal Details — NYT"
-    url: "https://nytimes.com/topic/person/jeffrey-epstein"
-  - title: "The Deal — Miami Herald / Perversion of Justice"
+  - title: "Executive summary of report on the 2006-2008 Epstein investigation, November 2020 (PDF) — DOJ Office of Professional Responsibility"
+    url: "https://www.justice.gov/opr/page/file/1336471/download"
+  - title: "In re: Courtney Wild, en banc opinion, April 15, 2021 (PDF) — U.S. Court of Appeals for the Eleventh Circuit"
+    url: "https://media.ca11.uscourts.gov/opinions/pub/files/201913843.enb.pdf"
+  - title: "Opinion and order in Jane Doe 1 v. United States, February 21, 2019 (PDF) — U.S. District Court, S.D. Florida"
+    url: "https://oversightdemocrats.house.gov/sites/evo-subsites/democrats-oversight.house.gov/files/Court%27s%20Summary%20Judgment%20Opinion%202-21-2019.pdf"
+  - title: "Jeffrey Epstein timeline: Florida case led to 15 years of sex abuse — Palm Beach Post via Yahoo News"
+    url: "https://www.yahoo.com/news/jeffrey-epstein-timeline-florida-case-203712231.html"
+  - title: "Perversion of Justice — Miami Herald"
     url: "https://www.miamiherald.com/news/local/article220097825.html"
 ---
 
-On June 30, 2008, Jeffrey Epstein entered a guilty plea in Florida state court to two charges: one count of solicitation of prostitution and one felony count of procurement of minors for prostitution. The plea was the culmination of a non-prosecution agreement (NPA) signed on September 24, 2007, between Epstein's defense team and the U.S. Attorney's Office for the Southern District of Florida, led by Alexander Acosta.
+On June 30, 2008, Jeffrey Epstein pleaded guilty in Florida state court to two felonies. One was the 2006 indictment's charge of solicitation of prostitution. The other was a new charge of procuring a person under 18 for prostitution. The plea was required by a non-prosecution agreement (NPA) signed on September 24, 2007, with the U.S. Attorney's Office for the Southern District of Florida, led by Alexander Acosta.
 
 ## The Federal Investigation
 
-The FBI's investigation into Epstein had identified at least 36 underage victims. Federal prosecutors had assembled a 53-page indictment that carried the potential of a life sentence on federal sex trafficking charges. The case was considered strong, with extensive victim testimony and corroborating evidence gathered over more than a year of investigation.
+The FBI opened its investigation in 2006. By May 2007 a federal prosecutor had drafted a 60-count indictment. Federal charges were never filed. A federal judge later found that Epstein had sexually abused more than 30 minor girls between 1999 and 2007.
 
-## The Deal
+## The Agreement
 
-Under the terms of the NPA, all potential federal charges against Epstein were dropped. In their place, Epstein faced only the two Florida state charges. The agreement's key provisions included:
+- Epstein would plead guilty to the two state charges and serve 18 months in the county jail, followed by 12 months of community control, a form of house arrest.
+- He would register as a sex offender.
+- He would accept terms that let identified victims seek money damages from him.
+- The U.S. Attorney's Office would not prosecute him in the Southern District of Florida for the crimes under investigation. The promise also covered four named co-conspirators and "any potential co-conspirators."
 
-- A sentence of 18 months in the Palm Beach County Stockade (Epstein ultimately served 13 months)
-- Work release privileges six days a week, 12 hours per day, at the Florida Science Foundation, an Epstein-linked nonprofit located on Royal Palm Way in Palm Beach
-- Federal immunity for unnamed co-conspirators, effectively foreclosing broader investigation into Epstein's network
-- A requirement that Epstein register as a sex offender
-
-The deal was kept secret from the victims, a decision that would later be found to violate federal law.
+Work release was not part of the agreement. Epstein applied for it after he was jailed, and the Palm Beach County Sheriff approved it. He was released on July 22, 2009, after serving less than 13 months.
 
 ## The Legal Team
 
-Epstein assembled one of the most formidable defense teams ever convened for a criminal case. His attorneys included Alan Dershowitz, the Harvard Law professor and prominent appellate advocate; Kenneth Starr, the former independent counsel who investigated President Bill Clinton; Jay Lefkowitz, a former White House adviser; Gerald Lefcourt, a veteran New York criminal defense lawyer; and Martin Weinberg, a Boston-based trial attorney. Jack Goldberger served as local counsel in Palm Beach. The team drew on resources from Kirkland & Ellis, one of the nation's largest law firms. The sheer concentration of legal talent applied pressure on prosecutors and signaled Epstein's willingness to wage an extended, costly legal battle.
+Epstein's lawyers during the state and federal cases included Alan Dershowitz, Kenneth Starr, Jay Lefkowitz, Gerald Lefcourt, Roy Black and Jack Goldberger.
 
 ## The Victims
 
-The 36 identified victims were not consulted or notified about the plea agreement, as required under the Crime Victims' Rights Act (18 U.S.C. 3771). Attorneys Bradley Edwards and Paul Cassell filed suit on behalf of two victims, challenging the NPA's secrecy. The legal fight over victim notification would continue for more than a decade. In February 2019, Judge Kenneth Marra of the U.S. District Court for the Southern District of Florida ruled that federal prosecutors had violated the CVRA by failing to inform the victims before finalizing the agreement. By that time, however, the statute of limitations on many potential federal charges had long expired.
+Prosecutors did not tell the victims about the agreement before it was signed. On July 7, 2008, Courtney Wild, then identified as Jane Doe 1, asked a federal court to enforce her rights under the Crime Victims' Rights Act. Her lawyers were Bradley Edwards and Paul Cassell. A Florida judge ordered the agreement made public in September 2009.
 
-## The Aftermath
+In February 2019, U.S. District Judge Kenneth Marra ruled that the government had violated the Act. He later declined to order any remedy, and in 2021 the full U.S. Court of Appeals for the Eleventh Circuit ruled against Wild.
 
-Epstein served his sentence under conditions that bore little resemblance to incarceration. During work release, he was chauffeured to the Florida Science Foundation office, where he spent up to 12 hours a day, six days a week, outside the stockade. After his release, he resumed his life in Palm Beach and New York, required only to register as a sex offender.
+## The Review
 
-The plea deal attracted relatively little national attention at the time. It was not until the Miami Herald published its "Perversion of Justice" investigation in November 2018 that the full scope of the NPA's terms — and the scale of the underlying allegations — became widely known. That reporting reignited public outrage and ultimately contributed to Epstein's rearrest by federal prosecutors in New York on July 6, 2019.
+In November 2020, the Justice Department's Office of Professional Responsibility found that Acosta had shown "poor judgment" in resolving the federal case through the agreement. It did not find professional misconduct by him or the other prosecutors it reviewed.
+
+The agreement bound only federal prosecutors in the Southern District of Florida. Prosecutors in New York opened a new investigation in December 2018, and Epstein was arrested on July 6, 2019.

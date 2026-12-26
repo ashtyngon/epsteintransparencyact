@@ -22,7 +22,7 @@ tags:
 keyTakeaways:
   - "President Trump removed Attorney General Pam Bondi on Thursday, April 2; his Truth Social announcement praised her and gave no reason."
   - "Sources told multiple outlets Trump was frustrated on several fronts, including the DOJ's handling of Epstein files and a lack of prosecutions of his political opponents."
-  - "Bondi served as AG when the Epstein Files Transparency Act was signed into law earlier this year and faced bipartisan criticism over the DOJ's redactions and pace of releases."
+  - "Bondi served as AG when the Epstein Files Transparency Act was signed into law on 19 November 2025 and faced bipartisan criticism over the DOJ's redactions and pace of releases."
   - "Deputy Attorney General Todd Blanche stepped in as acting attorney general; EPA Administrator Lee Zeldin was reported as a likely permanent pick."
 status: published
 aiGenerated: true
@@ -34,7 +34,7 @@ President **Donald Trump** removed Attorney General **Pam Bondi** on Thursday, A
 
 "Pam Bondi is a Great American Patriot and a loyal friend, who faithfully served as my Attorney General over the past year," Trump wrote. "We love Pam, and she will be transitioning to a much needed and important new job in the private sector, to be announced at a date in the near future, and our Deputy Attorney General, and a very talented and respected Legal Mind, Todd Blanche, will step in to serve as Acting Attorney General."<sup>[1](#ref-1)</sup>
 
-Bondi had served as the nation's top law enforcement officer during the implementation of the Epstein Files Transparency Act, the landmark legislation Trump signed earlier this year requiring federal agencies to declassify and publish records tied to Epstein's activities and associates.
+Bondi had served as the nation's top law enforcement officer during the implementation of the Epstein Files Transparency Act, the law Trump signed on 19 November 2025 that requires the Justice Department to publish its unclassified records on Epstein.
 
 ## Bipartisan Criticism Preceded Firing
 

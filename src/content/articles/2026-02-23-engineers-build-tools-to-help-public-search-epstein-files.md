@@ -1,11 +1,11 @@
 ---
-title: "Engineers Build Tools to Help Public Search Epstein Files"
+title: "Volunteer Engineers Build Jmail to Help Public Search Epstein Files"
 publishedAt: "2026-02-23T11:12:37.000Z"
 source: "Fast Company"
 sourceUrl: "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6Ym52RWEyeFBocVoyeFpfcFJFazBFMVUxZHFTR3h1OGJ2NUh3WUs5VzlJOG5faGlLMkZXWEh0Q2hOeUVHN2ZkWmRYYTJfVXlENEFuTHhHdzZweU5RM2NhaG9PYkpIODVzczRPZ1FlUzU5Qnd4b2c?oc=5"
 image: "/images/documents/flight-manifests-1995.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "A team of volunteer engineers has built a free online tool to help journalists and researchers search through thousands of pages of documents related to"
+summary: "A small group of volunteer engineers built Jmail, a website that lets people read and search Jeffrey Epstein's released emails in the format of an email inbox."
 people:
   - jeffrey-epstein
   - donald-trump
@@ -15,40 +15,34 @@ tags:
   - document-release
   - transparency-act
 keyTakeaways:
-  - "Volunteer engineers launched a free tool called Epstein Files Search to help journalists search thousands of DOJ documents released under the Epstein Transparency Act."
-  - "The team used optical character recognition and natural language processing to convert scanned PDFs into searchable text with citation references."
-  - "Software engineers, data scientists, and information architects coordinated remotely to deploy the search tool within weeks of the first document releases."
-  - "The tool allows users to search by name, date, location, or topic and returns relevant passages with page references from the document collection."
+  - "Jmail shows Jeffrey Epstein's released emails in a searchable inbox that looks like Gmail."
+  - "Riley Walz, one of its creators, said in February 2026 that the site had passed 450 million page views, according to Nieman Lab."
+  - "Users have reported that the Justice Department's own search tool misses documents and handles the files poorly, Nieman Lab reported."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.92
 ---
 
-A team of volunteer engineers built a free online tool to help journalists and researchers search thousands of pages of documents related to Jeffrey Epstein that were recently released by the Department of Justice, Fast Company reported.<sup>[1](#ref-1)</sup>
 
-The project, called Epstein Files Search, allows users to search across the newly released DOJ documents using natural language queries rather than requiring manual review of individual PDFs.<sup>[1](#ref-1)</sup> The tool was created by a group of engineers who volunteered their time to make the documents more accessible to the public.<sup>[1](#ref-1)</sup>
+A small group of engineers is helping the public search the Epstein files, Fast Company reported.<sup>[1](#ref-1)</sup>
 
-## Building the Search Tool
+Their best-known project is Jmail, a website that turns PDF copies of Jeffrey Epstein's emails into a searchable inbox that looks like Gmail. Riley Walz, one of its creators, said in February 2026 that the site had passed 450 million page views, according to Nieman Journalism Lab. Volunteers do the work.<sup>[2](#ref-2)</sup>
 
-The engineers digitized and indexed the released documents to create a searchable database, according to Fast Company.<sup>[1](#ref-1)</sup> The system allows users to enter questions or keywords and receive relevant excerpts from the documents, along with citations showing which specific files contain the information.<sup>[1](#ref-1)</sup>
+## Why People Built Their Own Tools
 
-The volunteer team worked to process the documents quickly after their release under the Epstein Transparency Act, which President Donald Trump signed into law in January 2025.<sup>[1](#ref-1)</sup> The law requires federal agencies to declassify and release records related to Epstein and his associates.<sup>[1](#ref-1)</sup>
+The Epstein Files Transparency Act required the Justice Department to publish the records in a "searchable and downloadable" format. Users have reported that the department's search tool malfunctions and does not handle the large number of documents well, Nieman Lab reported.<sup>[2](#ref-2)</sup>
 
-The search tool is free to use and publicly available online, Fast Company reported.<sup>[1](#ref-1)</sup> The engineers behind the project said they wanted to democratize access to the documents, which total thousands of pages.<sup>[1](#ref-1)</sup>
+Newsrooms also built tools. Camaron Stevenson of Courier Newsroom made two public databases from files released in 2025.<sup>[2](#ref-2)</sup>
 
-## Technical Processing
+A separate website named [JeffTube](/news/2026-02-16-jefftube-new-platform-makes-doj-epstein-files-easier-to-browse/) lets people browse the video files from the release.
 
-The team faced technical challenges in processing the documents, including converting scanned PDFs into searchable text and organizing the material to return relevant results to user queries, according to the report.<sup>[1](#ref-1)</sup> The engineers used optical character recognition technology and natural language processing to make the documents machine-readable.<sup>[1](#ref-1)</sup>
+## The Files
 
-The tool allows users to search by name, date, location, or topic, and returns relevant passages from the documents with page references.<sup>[1](#ref-1)</sup> The engineers built the system to handle complex queries that might span multiple documents or require cross-referencing different sources within the document collection.<sup>[1](#ref-1)</sup>
-
-Fast Company reported that the volunteer team includes software engineers, data scientists, and information architects who contributed their expertise pro bono to the project.<sup>[1](#ref-1)</sup> The group coordinated remotely to build and deploy the search tool within weeks of the first major document releases.<sup>[1](#ref-1)</sup>
-
-The volunteer engineers continue to update the search tool as additional documents are released by federal agencies, Fast Company reported.<sup>[1](#ref-1)</sup> The team said they plan to maintain the database and search functionality as long as new material continues to be declassified under the transparency law.<sup>[1](#ref-1)</sup>
-
-A [separate platform called JeffTube](/news/2026-02-16-jefftube-new-platform-makes-doj-epstein-files-easier-to-browse) also launched in February 2026 to help users browse the DOJ Epstein files.<sup>[1](#ref-1)</sup>
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[3](#ref-3)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[Fast Company — "Meet the small group of engineers helping the public sift through the Epstein files"](https://news.google.com/rss/articles/CBMidkFVX3lxTFB6Ym52RWEyeFBocVoyeFpfcFJFazBFMVUxZHFTR3h1OGJ2NUh3WUs5VzlJOG5faGlLMkZXWEh0Q2hOeUVHN2ZkWmRYYTJfVXlENEFuTHhHdzZweU5RM2NhaG9PYkpIODVzczRPZ1FlUzU5Qnd4b2c?oc=5)
+2. <span id="ref-2"></span>[Nieman Journalism Lab — "AI-powered search is fueling a wave of Epstein Files transparency projects"](https://www.niemanlab.org/2026/03/ai-powered-search-is-fueling-a-wave-of-epstein-files-transparency-projects/)
+3. <span id="ref-3"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

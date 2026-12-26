@@ -5,24 +5,21 @@ source: "WSJ"
 sourceUrl: "https://news.google.com/rss/articles/CBMiugNBVV95cUxNdmdpLThhblFUTHhGdzd2Rk00VVQxNEpyNGZRWmREWVRqWGtUT0RJOXN1aFhGN2x2VHh4R1hEUTVNSUtKT2dPMVpOQWlDQnNPMGlldlJOS19TTEdJdDhsZ05jdmo4QXVZNmVKWDdteWdjVGt0STh0UXVWU3JWaTFKXzNaQWJWMWRTRHdzWE9IcFN5cUJ2M2x1VG45WWI2ZS1mdlhmRHNEdFdSTVdsQ2hhTHNRa2FONlVJQWxfaTdBNGUyUy16ZW5kUFc5Mm9pOUZNaFRESkQtNlc4Y00wdng1WGdFSVFSaUhmRnRoWVJiNk9SbElTT2ZqWktOOGFDRTJMSXctUG1rNy1kaWJKaXIxWHpkZGlnQWJDZnYzdDUxT1V6cW1JaG1VYk8yS0tNcktPRmdHNlVMdFpXUE96cUNRUGhlVkFfVFhQb1VtSHFyOGVJdVhlclJNUXNBNnpKYldOQVIxR0JKR3ZiQlZwUEhKeEM4c19UajdRT3JvNzdsd2YyODV1VFZJQ2huMVNxMkZDbDhtUTBLXy1hQW03Rl92TjRTLWJ2aWQxc2JMZHJ0aFhaNFJKQnFGeHFn?oc=5"
 image: "/images/documents/flight-logs-page.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "The Department of Justice examined multiple men in Jeffrey Epstein's social and business network who faced allegations of sex crimes but did not charge any of"
+summary: "The Department of Justice examined multiple men in Jeffrey Epstein's social and business network who faced allegations of sex crimes but did not charge any of them, according to The Wall Street Journal."
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
   - nancy-mace
 relatedArticles:
-  - fbi-begins-epstein-records-review
   - 2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network
 tags:
   - investigation
   - associates
   - court-documents
 keyTakeaways:
-  - "The Wall Street Journal reports DOJ examined multiple men in Epstein's network accused of sex crimes but charged none."
-  - "Federal prosecutors charged Epstein with sex trafficking in July 2019; he died in Manhattan jail in August 2019."
-  - "Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence for sex trafficking minors."
-  - "The Epstein Transparency Act became federal law in 2025, requiring agencies to review and release related documents."
-  - "Rep. Nancy Mace (R-S.C.) stated in February that Epstein files reveal a 'much bigger' criminal network than previously understood."
+  - "The Wall Street Journal reported that the Justice Department examined men in Epstein's circle who were accused of sex crimes but charged none of them."
+  - "Federal prosecutors charged Epstein with sex trafficking in July 2019. He died in a Manhattan jail in August 2019."
+  - "Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence."
 status: published
 aiGenerated: true
 articleType: news
@@ -43,11 +40,11 @@ His longtime associate Ghislaine Maxwell was convicted in December 2021 on feder
 
 ## Document Release and Congressional Oversight
 
-The Epstein Transparency Act, which became federal law in 2025, requires government agencies to review and release documents related to Epstein's activities and associates.<sup>[1](#ref-1)</sup> The [FBI began its review of Epstein-related records](/news/fbi-begins-epstein-records-review) under the new law earlier this year.<sup>[1](#ref-1)</sup>
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026.
 
-The Wall Street Journal's report emerges as multiple congressional committees have sought testimony and documents related to Epstein's network of contacts. [Rep. Nancy Mace (R-S.C.) stated in February that the Epstein files reveal a "much bigger" criminal network](/news/2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network) than previously understood.<sup>[1](#ref-1)</sup>
+[Rep. Nancy Mace (R-S.C.) stated in February that the Epstein files reveal a "much bigger" criminal network](/news/2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network) than previously understood.<sup>[1](#ref-1)</sup>
 
-The investigations spanned Epstein's decades-long operation, which involved trafficking underage girls to his properties in New York, Florida, New Mexico, and the U.S. Virgin Islands. Prosecutors have stated that Epstein's crimes involved dozens of victims and continued from at least 2002 through 2005.<sup>[1](#ref-1)</sup>
+The investigations spanned Epstein's decades-long operation, which involved trafficking underage girls to his properties in New York, Florida, New Mexico, and the U.S. Virgin Islands. The 2019 indictment said Epstein abused dozens of girls from at least 2002 through 2005.
 
 ## References
 

@@ -1,17 +1,13 @@
 ---
-title: "South Carolina Woman Named in Epstein Files Release"
+title: "Lawyer Says South Carolina Woman in Epstein Files Is a Victim Whose Name Was Released"
 publishedAt: "2026-02-15T10:00:00.000Z"
 source: "Post and Courier"
-sourceUrl: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOWpYQ3I5d2hjMDEtYUlKRnd1VkJZU0xzUV9BSFRSVklSNld0ODFlcExGNm9HYTJWem82RVVZaGc3VGxDY2xORk13ZTVBNUtTMGNvNnJiZmVTMHF5RjlJMjFZN0haVDNyVkk2QWk2bnB5MGlDNExTSGt6Mk1uc25Ua0EyXy0tczczMnE1LXk5TTFxaTg5SE9yc1JWUFpMN05OSkFCSTJoMzM0WGM3RWhFN0dmUjFnWEh4eGJ1TGR0THNQR1RELVFSUWlnakN1R2tuaTE0RDVpUGtRQlZIRGc?oc=5"
+sourceUrl: "https://www.postandcourier.com/politics/epstein-complex-relationships-included-sc-upstate-woman/article_35b02c89-268d-44d9-a336-d924b2f608eb.html"
 image: "/images/documents/flight-manifests-1995.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "A South Carolina woman maintained contact with Jeffrey Epstein over multiple years, according to documents reviewed by the Post and Courier."
+summary: "The Post and Courier reported on a South Carolina woman whose name appeared in the first version of the Epstein files. Her lawyer says she is a victim whose identity was released in violation of the law."
 people:
   - jeffrey-epstein
-  - nancy-mace
-  - pam-bondi
-  - thomas-massie
-  - michael-jackson
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-13-college-presidents-professors-named-in-epstein-files-fallout
@@ -21,43 +17,26 @@ tags:
   - associates
   - document-release
 keyTakeaways:
-  - A South Carolina Upstate woman appears in correspondence with Jeffrey Epstein spanning multiple years, according to Post and Courier.
-  - The newspaper did not identify the woman by name but confirmed her ties to the region.
-  - Documents do not detail the nature of the relationship or whether she traveled to Epstein's properties.
-  - The disclosure adds South Carolina to states with documented Epstein contacts beyond his known residences in New York, Florida, and New Mexico.
+  - "A South Carolina woman's name was visible in the first version of the released files and was later redacted, the Post and Courier reported."
+  - "Her lawyer said she is a victim 'whose identity was negligently released by the DOJ in violation of federal law.'"
+  - "The newspaper did not name her, and neither does this site."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-A South Carolina woman appeared in correspondence with Jeffrey Epstein spanning multiple years, according to documents released by federal authorities and reviewed by the Post and Courier.<sup>[1](#ref-1)</sup>
+A South Carolina woman's name was visible in Epstein flight logs and emails when the Justice Department first released them, the Post and Courier reported. The department later redacted her details and those of many other women after victims complained.<sup>[1](#ref-1)</sup>
 
-The newspaper reported the woman's name appears in correspondence spanning several years but did not identify her publicly. The Post and Courier described her as having ties to South Carolina's Upstate region.<sup>[1](#ref-1)</sup>
+The newspaper decided not to name her. Her lawyer, Jennifer Plotkin, told reporters that her client is a "victim whose identity was negligently released by the DOJ in violation of federal law."<sup>[1](#ref-1)</sup>
 
-The documents do not detail the nature of the relationship or whether the woman traveled to any of Epstein's properties in New York, Florida, New Mexico, or the U.S. Virgin Islands.<sup>[1](#ref-1)</sup>
+## What the Records Show
 
-## South Carolina Connection
+The logs show one flight on an Epstein plane in 2002. The woman emailed Epstein in 2009 and appeared not to know that he was serving a jail sentence, the newspaper reported.<sup>[1](#ref-1)</sup>
 
-The disclosure adds South Carolina to states with documented Epstein contacts, a state not previously associated with his activities.<sup>[1](#ref-1)</sup>
-
-Documents released under the [Epstein Transparency Act](/news/epstein-transparency-act-signed-into-law) show Epstein maintained contacts across multiple states, including [academics](/news/2026-02-13-college-presidents-professors-named-in-epstein-files-fallout), business executives, and public figures.<sup>[2](#ref-2)</sup> Being named in the documents does not indicate involvement in illegal activity.
-
-## Ongoing Document Releases
-
-The Department of Justice released thousands of pages in February. Attorney General Pam Bondi said DOJ had disclosed ["all" Epstein files](/news/2026-02-15-ag-bondi-defends-complete-epstein-file-release-as-lawmakers-demand-more) with full names listed.<sup>[3](#ref-3)</sup>
-
-Several members of Congress disputed that claim. Representative Nancy Mace accused DOJ of excluding names from the release.<sup>[4](#ref-4)</sup> Representative Thomas Massie said Bondi avoided eye contact with survivors during a congressional hearing on the files.<sup>[1](#ref-1)</sup>
-
-## International Developments
-
-The files have prompted resignations and investigations in multiple countries. France established a special review team to examine files for French nationals. UK police launched a national task force to investigate trafficking allegations.
-
-Goldman Sachs' top lawyer resigned after being named in the files. Dubai's ports chief stepped down after hundreds of emails were made public.
+The Epstein Files Transparency Act allows the department to withhold personal information that identifies victims.<sup>[2](#ref-2)</sup> Being named in the files is not evidence of wrongdoing.
 
 ## References
 
-1. <span id="ref-1"></span>[South Carolina Woman Named in Epstein Files](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOWpYQ3I5d2hjMDEtYUlKRnd1VkJZU0xzUV9BSFRSVklSNld0ODFlcExGNm9HYTJWem82RVVZaGc3VGxDY2xORk13ZTVBNUtTMGNvNnJiZmVTMHF5RjlJMjFZN0haVDNyVkk2QWk2bnB5MGlDNExTSGt6Mk1uc25Ua0EyXy0tczczMnE1LXk5TTFxaTg5SE9yc1JWUFpMN05OSkFCSTJoMzM0WGM3RWhFN0dmUjFnWEh4eGJ1TGR0THNQR1RELVFSUWlnakN1R2tuaTE0RDVpUGtRQlZIRGc?oc=5) - Post and Courier
-2. <span id="ref-2"></span>[College Presidents and Professors Named in Epstein Files](/news/2026-02-13-college-presidents-professors-named-in-epstein-files-fallout)
-3. <span id="ref-3"></span>[AG Bondi Defends 'Complete' Epstein File Release](/news/2026-02-15-ag-bondi-defends-complete-epstein-file-release-as-lawmakers-demand-more)
-4. <span id="ref-4"></span>[Rep. Mace Accuses DOJ of Hiding Names in Epstein Files](/news/2026-02-15-rep-mace-accuses-doj-of-hiding-names-in-epstein-files-release)
+1. <span id="ref-1"></span>[Epstein’s complex relationships included SC Upstate woman — The Post and Courier](https://www.postandcourier.com/politics/epstein-complex-relationships-included-sc-upstate-woman/article_35b02c89-268d-44d9-a336-d924b2f608eb.html)
+2. <span id="ref-2"></span>[Public Law 119-38: Epstein Files Transparency Act — U.S. Congress](https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.pdf)

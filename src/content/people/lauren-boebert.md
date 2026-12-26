@@ -1,11 +1,11 @@
 ---
 name: "Lauren Boebert"
 seoTitle: "Lauren Boebert Epstein Files — Refused to Back Down in Situation Room"
-seoDescription: "Colorado Rep signed Epstein discharge petition, then refused to withdraw in White House Situation Room meeting with AG Bondi and FBI director."
+seoDescription: "Former Colorado Rep. Lauren Boebert signed Epstein discharge petition, then refused to withdraw in White House Situation Room meeting with AG Bondi and FBI director."
 aliases: []
-role: "U.S. Representative (R-CO)"
+role: "Former U.S. Representative (R-CO), resigned December 21, 2026"
 category: "official"
-shortBio: "Republican congresswoman who signed the Epstein files discharge petition and refused to withdraw even after being brought into a White House Situation Room meeting with AG Bondi, Deputy AG Blanche, and FBI Director Patel."
+shortBio: "Former Republican congresswoman from Colorado who resigned her seat on December 21, 2026. She signed the Epstein files discharge petition and refused to withdraw even after being brought into a White House Situation Room meeting with AG Bondi, Deputy AG Blanche, and FBI Director Patel."
 notableConnections:
   - pam-bondi
   - thomas-massie
@@ -14,8 +14,8 @@ image: "/images/people/lauren-boebert.jpg"
 sources:
   - title: "Boebert Signs Discharge Petition — TIME"
     url: "https://time.com/7333573/epstein-files-discharge-petition-republicans-trump-massie-mace-boebert-greene/"
-  - title: "White House Situation Room Meeting — CNN"
-    url: "https://www.cnn.com/2025/11/12/politics/boebert-situation-room-epstein"
+  - title: "Top administration officials met with Boebert about House vote on release of Epstein files: Sources — ABC News / Good Morning America"
+    url: "https://www.goodmorningamerica.com/news/story/top-officials-met-boebert-house-vote-release-epstein-127458397"
   - title: "Four Republicans Who Defied Trump on Epstein — Washington Post"
     url: "https://www.washingtonpost.com/politics/2025/09/03/epstein-discharge-petition-republicans/"
 sensitive: false
@@ -35,7 +35,7 @@ The most significant moment in Boebert's role in the Epstein transparency fight 
 
 Boebert was brought into a meeting in the White House Situation Room. Present were Attorney General [Pam Bondi](/people/pam-bondi), Deputy AG Todd Blanche, and FBI Director Kash Patel. The meeting represented a last-ditch effort by the administration to prevent the petition from succeeding by convincing Boebert to remove her name.
 
-Boebert refused. The meeting, later reported by CNN, was cited by members of both parties as evidence of the extraordinary lengths the administration went to in attempting to block the Epstein Transparency Act. Using the Situation Room — a facility designed for national security deliberations — to pressure a member of Congress on a transparency bill drew particular scrutiny.
+Boebert refused. The meeting, later reported by ABC News, was cited by members of both parties as evidence of the extraordinary lengths the administration went to in attempting to block the Epstein Transparency Act. Using the Situation Room — a facility designed for national security deliberations — to pressure a member of Congress on a transparency bill drew particular scrutiny.
 
 ## Aftermath
 

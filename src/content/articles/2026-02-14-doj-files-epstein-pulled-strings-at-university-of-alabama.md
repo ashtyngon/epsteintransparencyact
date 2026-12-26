@@ -1,63 +1,48 @@
 ---
-title: "DOJ Files: Epstein Pulled Strings at University of Alabama"
+title: "University of Alabama Alum's Family Invited Epstein to 2013 Graduation"
 publishedAt: "2026-02-14T00:24:00.000Z"
 source: "CBS 42"
 sourceUrl: "https://www.cbs42.com/news/the-time-jeffrey-epstein-was-invited-to-graduation-at-the-university-of-alabama/"
 image: "/images/documents/flight-logs-cover.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "A University of Alabama administrator asked Jeffrey Epstein to help arrange a guest speaker, according to newly surfaced DOJ records expanding his known academic ties."
+summary: "Files show that the family of a University of Alabama student invited Jeffrey Epstein to graduation in 2013, and that Epstein helped arrange a guest speaker. Nothing in them points to misconduct by the family."
 people:
   - jeffrey-epstein
-  - leslie-wexner
-  - joi-ito
-  - lawrence-summers
-  - leon-botstein
-  - martin-nowak
-  - peter-mandelson
-  - seth-lloyd
 relatedArticles:
   - 2026-02-13-college-presidents-professors-named-in-epstein-files-fallout
   - 2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties
-  - 2026-02-13-congress-subpoenas-mandelson-over-epstein-ties-in-major-probe
+  - 2026-02-13-house-democrats-ask-mandelson-to-answer-questions
 tags:
   - court-documents
   - document-release
   - investigation
   - associates
 keyTakeaways:
-  - "DOJ records show a University of Alabama administrator asked Jeffrey Epstein to help arrange a guest speaker for the school."
-  - "The Alabama connection extends Epstein's documented academic influence beyond Ivy League schools like Harvard ($9.1M in donations) and MIT ($850,000 in donations)."
-  - "Epstein used university relationships to build legitimacy, offering introductions and connections to administrators in exchange for social credibility."
-  - "Congressional investigators have subpoenaed Les Wexner and Lord Peter Mandelson as part of expanding probes into Epstein's institutional network."
+  - "The father of a University of Alabama student was Epstein's psychologist, according to The Crimson White."
+  - "Epstein helped arrange a guest speaker for the student's program."
+  - "He was invited to the spring 2013 graduation but probably did not attend."
+  - "The student newspaper said the files do not point to misconduct by the family."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-A University of Alabama administrator asked Jeffrey Epstein to help arrange a guest speaker, according to Department of Justice records reported by CBS 42.<sup>[1](#ref-1)</sup>
+Jeffrey Epstein was invited to a University of Alabama graduation in 2013 and helped arrange a guest speaker there, according to Justice Department files reported by CBS 42 and the student newspaper, The Crimson White.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup>
 
-The DOJ files indicate Epstein was involved in the speaker arrangement, though details about when this occurred, who at the university was involved, and the identity of the speaker have not been disclosed.<sup>[1](#ref-1)</sup>
+The invitation came from a student's family. The student's father was Epstein's personal psychologist, The Crimson White reported.<sup>[2](#ref-2)</sup>
 
-Alabama is among the academic institutions whose Epstein connections have surfaced since the Epstein Transparency Act mandated the release of millions of pages of documents. [College presidents and professors at multiple universities](/news/2026-02-13-college-presidents-professors-named-in-epstein-files-fallout) have been named in the files.<sup>[2](#ref-2)</sup>
+## The Guest Speaker
 
-## Other Academic Connections
+The father asked Epstein whether he knew anyone willing to speak to his son's program, which covered restaurant, hotel and meetings management. Epstein arranged for at least one guest speaker to visit.<sup>[2](#ref-2)</sup>
 
-Epstein donated $9.1 million to **Harvard**, where, according to a 2020 internal review, he visited campus at least 40 times after his 2008 conviction and met with faculty including **Lawrence Summers** and **Martin Nowak**.<sup>[2](#ref-2)</sup> He donated $850,000 to **MIT**, where Media Lab director **Joi Ito** resigned in 2019 over his relationship with Epstein.<sup>[2](#ref-2)</sup> Professor **Seth Lloyd** at MIT received a $225,000 personal grant from Epstein.<sup>[2](#ref-2)</sup>
+## The Graduation
 
-The Alabama connection indicates Epstein's institutional contacts extended beyond the coastal universities where he was most active as a donor. At Bard College, president **Leon Botstein** appeared in Epstein's personal contacts, according to the New York Times.<sup>[2](#ref-2)</sup>
+Epstein was invited to the spring 2013 ceremony. He probably did not attend, because he said he received the invitation in June, a month after the event.<sup>[2](#ref-2)</sup>
 
-The University of Alabama has not publicly addressed the DOJ records.<sup>[1](#ref-1)</sup>
-
-## Congressional Investigation
-
-At **Ohio State University**, the connection runs through **Les Wexner**, Epstein's only confirmed financial client and the university's largest donor, whose name is on the Wexner Medical Center.<sup>[2](#ref-2)</sup>
-
-Congressional investigators have called multiple figures to testify about their Epstein relationships, including [billionaire Les Wexner](/news/2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties) and [Lord Mandelson](/news/2026-02-13-congress-subpoenas-mandelson-over-epstein-ties-in-major-probe).<sup>[3](#ref-3)</sup><sup>[4](#ref-4)</sup>
+All of this took place after Epstein's 2008 guilty plea in Florida. The newspaper said the files do not point to misconduct by the family, and that being named in them does not necessarily indicate wrongdoing.<sup>[2](#ref-2)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[CBS 42: The Time Jeffrey Epstein Was Invited to Graduation at the University of Alabama](https://www.cbs42.com/news/the-time-jeffrey-epstein-was-invited-to-graduation-at-the-university-of-alabama/)
-2. <span id="ref-2"></span>[College Presidents, Professors Named in Epstein Files Fallout](/news/2026-02-13-college-presidents-professors-named-in-epstein-files-fallout)
-3. <span id="ref-3"></span>[Congress Subpoenas Wexner Over Epstein Ties](/news/2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties)
-4. <span id="ref-4"></span>[Congress Subpoenas Mandelson Over Epstein Ties](/news/2026-02-13-congress-subpoenas-mandelson-over-epstein-ties-in-major-probe)
+2. <span id="ref-2"></span>[University of Alabama alum's family invited Jeffrey Epstein to graduation — The Crimson White](https://thecrimsonwhite.com/126511/news/university-of-alabama-alums-family-invited-jeffrey-epstein-to-graduation-possibly-visited-island/)

@@ -34,7 +34,7 @@ Norwegian police opened a corruption investigation into Rød-Larsen and Juul as 
 
 ## Documents
 
-Primary-source records that reference Terje Rød-Larsen. Inclusion in these documents is not, by itself, evidence of wrongdoing; the financial dealings are the subject of an ongoing Norwegian investigation, and Rød-Larsen has not been charged.
+Primary-source records that reference Terje Rød-Larsen. Inclusion in these documents is not, by itself, evidence of wrongdoing; the financial dealings are the subject of an ongoing Norwegian investigation, in which Rød-Larsen is formally a suspect; he has not been indicted and denies wrongdoing.
 
 - **[House Oversight Committee — additional Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)** — As reported by The New York Times, records made public in early 2026 showed that Rød-Larsen and his wife, Mona Juul, were left $10 million in Epstein's will, indicating a financial relationship more extensive than the donations and personal loan disclosed in 2020.
 - **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Rød-Larsen's documented financial ties to Epstein form part of the broader body of Epstein records released under the Epstein Files Transparency Act.

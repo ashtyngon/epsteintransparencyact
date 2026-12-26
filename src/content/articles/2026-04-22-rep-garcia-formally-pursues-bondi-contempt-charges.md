@@ -1,5 +1,5 @@
 ---
-title: "Rep. Garcia Formally Pursues Bondi Contempt Charges Over Skipped Epstein Deposition"
+title: "Rep. Garcia Pursues Bondi Contempt Charges Over Skipped Epstein Deposition"
 publishedAt: "2026-04-22T13:00:00.000Z"
 source: "The Hill"
 sourceUrl: "https://thehill.com/homenews/house/5829799-garcia-threatens-bondi-contempt/"
@@ -34,7 +34,7 @@ confidence: 0.95
 
 **Rep. Robert Garcia** (D-Calif.), the ranking Democrat on the House Oversight Committee, announced he would formally push for contempt of Congress charges against former Attorney General **Pam Bondi** after her refusal to appear at the committee's April 14 deposition on the Jeffrey Epstein files, according to The Hill and Newsweek.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup>
 
-Garcia's escalation comes after Bondi's legal team and the Department of Justice formally notified the committee that she would not appear, citing the argument that the subpoena issued to her in her official capacity as attorney general no longer applied after she was fired by **President Donald Trump** on April 2.
+Garcia's escalation comes after the Department of Justice notified the committee that she would not appear, citing the argument that the subpoena issued to her in her official capacity as attorney general no longer applied after she was fired by **President Donald Trump** on April 2.
 
 ## The Contempt Process and Penalties
 
@@ -62,7 +62,7 @@ If Comer declines to schedule a vote, Democrats could attempt to force the issue
 
 ## Context
 
-The contempt push is one of multiple pressure points building on the Trump DOJ over its handling of the Epstein matter. The DOJ Office of the Inspector General announced on April 23 it has opened a probe into the department's compliance with the Epstein Files Transparency Act. CNN published a major investigation on April 22 documenting victim allegations against other men that the FBI appears not to have pursued.
+The contempt push is one of multiple pressure points building on the Trump DOJ over its handling of the Epstein matter. The DOJ Office of the Inspector General announced on April 23 it has opened a probe into the department's compliance with the Epstein Files Transparency Act. CNN reported on April 22 on allegations by victims against other men. It said the files do not show how the FBI followed them up.
 
 ## References
 

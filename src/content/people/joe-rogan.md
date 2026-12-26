@@ -19,8 +19,8 @@ sources:
     url: "https://www.newsweek.com/joe-rogan-jeffrey-epstein-files-response-cheryl-hines-podcast-11501642"
   - title: "Joe Rogan Says He Refused to Meet With Jeffrey Epstein — Rolling Stone"
     url: "https://www.rollingstone.com/culture/culture-news/joe-rogan-jeffrey-epstein-files-1235515350/"
-  - title: "Joe Rogan Slams Trump's 'Gaslighting' on Epstein — The Daily Beast"
-    url: "https://www.thedailybeast.com/joe-rogan-slams-trump-gaslighting-on-epstein"
+  - title: "Joe Rogan slams Trump administration over Epstein investigation: 'Trying to gaslight' — ABC News / Good Morning America"
+    url: "https://www.goodmorningamerica.com/news/story/gaslight-joe-rogan-slams-trump-administrations-handling-epstein-124175021"
 sensitive: false
 ---
 
@@ -52,7 +52,7 @@ His comments were broadcast to millions of listeners during a period when the fi
 
 ## Earlier Criticism of Trump Administration
 
-In July 2025, Rogan delivered sustained criticism of the Trump administration's handling of the Epstein files on his July 17 episode. He called the FBI's sudden dismissal of trafficking evidence "the gaslightiest gaslighting shit I've ever heard in my life," referring to the bureau's reversal after months of the administration hyping the files. Rogan described the Epstein issue as "a line in the sand" — a test of whether the administration's anti-establishment rhetoric was real or performative.
+In July 2025, Rogan criticized the Trump administration's handling of the Epstein files. On his July 25 episode he called the issue "a line in the sand" and said of the administration, "they're trying to gaslight you on that," ABC News reported. On July 7, the Justice Department and FBI had announced that no further Epstein records would be released.
 
 Given Rogan's perceived influence on the 2024 presidential election and his enormous audience, his sustained criticism across multiple episodes through the summer of 2025 was seen as particularly damaging to the administration. His break with Trump over the Epstein files contributed to a broader fracture in the MAGA media ecosystem, alongside similar criticism from Tucker Carlson, Alex Jones, and Charlie Kirk.
 

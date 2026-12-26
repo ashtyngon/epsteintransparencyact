@@ -87,8 +87,7 @@ const total = people.length;
       let html;
       if (matches.length === 0) {
         html = `<div class="px-4 py-5">
-          <p class="text-sm text-text"><span class="font-semibold">No one named &ldquo;${esc(raw.trim())}&rdquo;</span> currently appears in our records of the Epstein files.</p>
-          <p class="text-xs text-text-muted mt-1">The list is updated daily as new documents are released.</p>
+          <p class="text-sm text-text font-semibold">No match for &ldquo;${esc(raw.trim())}&rdquo;</p>
           <div class="mt-3 flex flex-wrap gap-4 text-xs font-semibold">
             <a href="#directory" class="text-accent hover:text-primary" data-close-search>Browse all ${total} names &rarr;</a>
             <a href="/search/" class="text-accent hover:text-primary">Search news coverage &rarr;</a>

@@ -1,11 +1,11 @@
 ---
-title: "Prince Andrew Charged Taxpayers for Massages as Trade Envoy: Guardian"
+title: "Andrew Charged Taxpayers for Massages as Trade Envoy, Former Officials Say"
 publishedAt: "2026-02-23T10:44:05.000Z"
 source: "The Guardian (World)"
 sourceUrl: "https://www.theguardian.com/uk-news/2026/feb/23/former-prince-andrew-mountbatten-windsor-charged-massages-taxpayers-uk-trade-envoy"
 image: "/images/people/prince-andrew.jpg"
 imageCaption: "Prince Andrew"
-summary: "Former senior civil servants have reported that Andrew Mountbatten-Windsor charged British taxpayers for massage expenses and excessive travel costs during his"
+summary: "Former civil servants say Andrew Mountbatten-Windsor charged British taxpayers for massages and excessive travel costs while he was the UK's trade envoy, according to a BBC report relayed by The Guardian."
 people:
   - prince-andrew
   - jeffrey-epstein
@@ -15,36 +15,24 @@ tags:
   - political
   - associates
 keyTakeaways:
-  - "Former civil servants told The Guardian that Andrew Mountbatten-Windsor charged taxpayers for massage expenses during his trade envoy role."
-  - "A \"culture of deference\" in Whitehall allowed questionable expense claims to be approved without scrutiny, officials said."
-  - "The Guardian report did not disclose specific amounts or identify which civil servants raised concerns about the expenses."
+  - "Former civil servants told the BBC that Andrew Mountbatten-Windsor charged taxpayers for massages and excessive travel while he was trade envoy."
+  - "The Guardian could not verify the claims, and the BBC said it had not seen proof of the payments."
+  - "Andrew's lawyers declined to comment. There was no suggestion that the conduct was unlawful."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Former senior civil servants have reported that **Andrew Mountbatten-Windsor** charged British taxpayers for massage expenses and excessive travel costs during his tenure as the UK's trade envoy, according to The Guardian.<sup>[1](#ref-1)</sup>
+Former civil servants say Andrew Mountbatten-Windsor charged British taxpayers for massages and excessive travel costs while he was the UK's trade envoy, according to a BBC report relayed by The Guardian.<sup>[1](#ref-1)</sup>
 
-The former senior civil servants told The Guardian they were shocked upon seeing the expense claims submitted by Mountbatten-Windsor.<sup>[1](#ref-1)</sup> The officials described a culture of deference within **Whitehall** toward the former prince that allowed questionable expenses to be approved without proper scrutiny.<sup>[1](#ref-1)</sup>
+One former official said he had refused to pay for a massage but was overruled by senior staff, and others described costs approved without challenge.<sup>[1](#ref-1)</sup> The visit in question was to the Middle East in the early 2000s.<sup>[1](#ref-1)</sup>
 
-## Expense Claims and Approval Process
+The Guardian said it could not verify the claims, and the BBC said it had not seen proof of the payments.<sup>[1](#ref-1)</sup> The Guardian also said there was no suggestion that the behavior amounted to unlawful conduct. Andrew's lawyers declined to comment.<sup>[1](#ref-1)</sup>
 
-The Guardian's reporting indicates that massage costs were among the expenses charged to taxpayers during Mountbatten-Windsor's time serving as trade envoy for the United Kingdom.<sup>[1](#ref-1)</sup> Former civil servants characterized the travel expenses as excessive.<sup>[1](#ref-1)</sup>
+## Andrew's Role as Trade Envoy
 
-According to the former officials who spoke to The Guardian, the deferential treatment Mountbatten-Windsor received within government bureaucracy meant that expense claims that would have faced scrutiny if submitted by other officials were "waved through" without challenge.<sup>[1](#ref-1)</sup>
-
-The civil servants' accounts to The Guardian suggest that standard approval processes applied to other government officials' expenses were not applied equally to Mountbatten-Windsor's claims.<sup>[1](#ref-1)</sup> The culture of deference described by the former officials indicates that his status as a member of the royal family influenced how his expense submissions were reviewed within British government departments.<sup>[1](#ref-1)</sup>
-
-## Details Not Disclosed
-
-The Guardian's report does not specify the total amount of taxpayer money involved in the massage and travel expenses.<sup>[1](#ref-1)</sup> The report also does not identify the specific civil servants who raised concerns about the claims or provide the time period during which the expenses were charged.<sup>[1](#ref-1)</sup>
-
-The nature of the massage expenses—whether they were charged during official travel, the frequency of such claims, or the justification provided for them—was not detailed in The Guardian's reporting.<sup>[1](#ref-1)</sup> Similarly, what made the travel expenses "excessive" in the view of the former civil servants was not elaborated upon in the report.<sup>[1](#ref-1)</sup>
-
-Mountbatten-Windsor served as the UK's trade envoy, a position that involved promoting British business interests abroad and facilitating trade relationships.<sup>[1](#ref-1)</sup> [UK authorities have recently expanded their investigation into Mountbatten-Windsor's conduct](/news/2026-02-22-uk-mp-seeks-treason-probe-into-prince-andrew-over-epstein), including scrutiny of his activities during his time in public-facing roles.<sup>[1](#ref-1)</sup>
-
-The Guardian report indicates that multiple former senior civil servants were aware of the expense claims and the deferential treatment that allowed them to proceed through approval channels.<sup>[1](#ref-1)</sup>
+Andrew was the UK's special representative for trade and investment from 2001 to 2011.<sup>[1](#ref-1)</sup> Police are now [investigating claims about his time in that role](/news/2026-02-23-police-appeal-to-prince-andrew-s-former-guards-over-epstein-inquiry). Andrew Mountbatten-Windsor, formerly Prince Andrew, was arrested by Thames Valley Police in Norfolk on February 19, 2026, on suspicion of misconduct in public office. He was released and has not been charged. He denies wrongdoing.
 
 ## References
 

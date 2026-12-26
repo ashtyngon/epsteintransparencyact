@@ -1,56 +1,46 @@
 ---
-title: "Almost 7 in 10 say Epstein files show powerful people rarely held accountable: Poll - WRIC ABC 8News"
+title: "Almost 7 in 10 Americans Say Epstein Files Show Powerful People Are Rarely Held Accountable"
 publishedAt: "2026-02-18T17:28:55.000Z"
-source: "WRIC ABC 8News"
-sourceUrl: "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEg5bTlqVlFNX2ZjWkxOYnVCT1NwS3VmOVdzUDZhR2Q1OEhEaDQyU2N6SnJWZC1OOUloQkhteEpaMUNlUHNQNGNLWmVuN29MOW4xczdzdmxQMnhhRnAwZlZBUTJWNkt3bHhyMlFDVExQbzVyVkdhM0ExeGVLcS1yR05Vb1NNeS00eE5DbjVZWEJQOXQ1djZlMnBNVFJ3emoxTld3SDU2WWtvbk96OUHSAbMBQVVfeXFMUHFhWGNwbFZvMlhwMThhSk9XUnhPbndITjk2dHBKMmZQZkJsSURiYk9Hb2N6UDNNNVlTdTVBQnhhbU5OVmpfXzMycmVYLXRzMmZGRnhJYk1oTWdPVzdiaTNUQy1NRWp5VEpWNzIwN09fWGE0ZWk1RXQtT3duVnk1eVg3U0V3ak5kQWNLNmVQS1hXZlpTbFV6Rzg2ZGw3Y2VSTE9WWlhCWDBTMmMzVDQ0QVpELTg?oc=5"
+source: "Ipsos"
+sourceUrl: "https://www.ipsos.com/en-us/americans-say-epstein-files-lowered-their-trust-us-political-and-business-leaders"
 image: "/images/documents/flight-logs-page.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "A new poll found that nearly 70% of respondents believe the release of documents related to Jeffrey Epstein demonstrates that powerful individuals are rarely he"
+summary: "A Reuters/Ipsos poll from February 2026 found that 69% of Americans say the Epstein files show that powerful people in the U.S. are rarely held accountable."
 people:
   - jeffrey-epstein
-  - ghislaine-maxwell
-  - virginia-giuffre
-  - nancy-mace
 relatedArticles:
   - epstein-transparency-act-signed-into-law
-  - fbi-begins-epstein-records-review
 tags:
   []
 keyTakeaways:
-  - "Nearly 70% of poll respondents believe Epstein files show powerful people rarely face accountability, according to WRIC ABC 8News."
-  - "The poll reflects public skepticism amid ongoing document releases related to Epstein's criminal network and high-profile connections."
-  - "No individuals beyond Epstein and Ghislaine Maxwell have been criminally charged in the U.S. in connection with his trafficking operation."
-  - "The Epstein Transparency Act requires federal agencies to declassify and release government records within 180 days of enactment."
+  - "69% said the view that the files 'show that powerful people in the U.S. are rarely held accountable' described their views very or extremely well."
+  - "That included 81% of Democrats, 68% of independents and 58% of Republicans."
+  - "53% said the files lowered their trust in political and business leaders."
+  - "The poll of 1,117 adults ran from February 13 to 16, 2026. The margin of error is 3 percentage points."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Nearly 70% of poll respondents believe the release of documents related to Jeffrey Epstein demonstrates that powerful individuals are rarely held accountable, according to a survey reported by WRIC ABC 8News.<sup>[1](#ref-1)</sup>
+Almost 7 in 10 Americans say the Epstein files show that powerful people in the United States are rarely held accountable, according to a Reuters/Ipsos poll published on February 18, 2026.<sup>[1](#ref-1)</sup>
 
-The poll reflects widespread public skepticism about whether prominent figures named or referenced in Epstein-related documents will face consequences for their associations with the convicted sex offender.<sup>[1](#ref-1)</sup>
+## The Results
 
-The survey results come amid ongoing public scrutiny of unsealed court documents and records related to Epstein's criminal activities and his connections to figures in business, politics, and entertainment.<sup>[1](#ref-1)</sup>
+- 69% said that view described their own very or extremely well. That included 81% of Democrats, 68% of independents and 58% of Republicans.<sup>[1](#ref-1)</sup>
+- 53% said the files lowered their trust in the country's political and business leaders.<sup>[1](#ref-1)</sup>
+- 75% said it was definitely or probably true that the federal government was hiding information about alleged clients of Epstein.<sup>[1](#ref-1)</sup>
+- 21% said that "it's time for the country to move on from talking about the Epstein files" described their views very or extremely well.<sup>[1](#ref-1)</sup>
 
-## Limited Criminal Prosecutions
+Another 17% said the statement about accountability described their views somewhat well, and 11% said it did not reflect their thinking.<sup>[2](#ref-2)</sup>
 
-The public perception captured in the poll aligns with the limited scope of criminal prosecutions in the Epstein case.<sup>[1](#ref-1)</sup> Epstein died in federal custody in August 2019 while awaiting trial on sex trafficking charges.<sup>[1](#ref-1)</sup> His associate Ghislaine Maxwell was convicted in December 2021 on federal charges of sex trafficking and conspiracy and is currently serving a 20-year prison sentence.<sup>[1](#ref-1)</sup>
+## How the Poll Was Done
 
-No other individuals have been criminally charged in connection with Epstein's trafficking operation in the United States, despite hundreds of pages of unsealed court documents naming numerous high-profile individuals who had various degrees of association with Epstein.<sup>[1](#ref-1)</sup>
+Ipsos surveyed 1,117 adults online from February 13 to 16, 2026. The margin of error is plus or minus 3 percentage points.<sup>[1](#ref-1)</sup>
 
-Being named in the documents does not necessarily indicate wrongdoing or criminal activity.<sup>[1](#ref-1)</sup>
-
-## Document Releases and Transparency Demands
-
-Multiple batches of documents have been released in recent months.<sup>[1](#ref-1)</sup> A federal judge ordered the unsealing of hundreds of pages of court documents from a 2015 defamation lawsuit filed by Virginia Giuffre against Maxwell.<sup>[1](#ref-1)</sup>
-
-Federal agencies continue to implement the [Epstein Transparency Act](/news/epstein-transparency-act-signed-into-law), which requires the declassification and public release of government records related to Epstein within 180 days of the law's enactment.<sup>[1](#ref-1)</sup> The FBI has [begun its review process](/news/fbi-begins-epstein-records-review) under the new law.<sup>[1](#ref-1)</sup>
-
-Congressional representatives including Rep. Nancy Mace have publicly called for complete transparency regarding all Epstein-related records held by federal agencies.<sup>[1](#ref-1)</sup>
-
-Investigations continue in multiple jurisdictions, including recent probes launched by French prosecutors.<sup>[1](#ref-1)</sup>
+The poll followed the Justice Department's release of more than 3 million pages in late January.<sup>[1](#ref-1)</sup> Being named in the files is not evidence of wrongdoing.
 
 ## References
 
-1. <span id="ref-1"></span>[WRIC ABC 8News — "Almost 7 in 10 say Epstein files show powerful people rarely held accountable: Poll"](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEg5bTlqVlFNX2ZjWkxOYnVCT1NwS3VmOVdzUDZhR2Q1OEhEaDQyU2N6SnJWZC1OOUloQkhteEpaMUNlUHNQNGNLWmVuN29MOW4xczdzdmxQMnhhRnAwZlZBUTJWNkt3bHhyMlFDVExQbzVyVkdhM0ExeGVLcS1yR05Vb1NNeS00eE5DbjVZWEJQOXQ1djZlMnBNVFJ3emoxTld3SDU2WWtvbk96OUHSAbMBQVVfeXFMUHFhWGNwbFZvMlhwMThhSk9XUnhPbndITjk2dHBKMmZQZkJsSURiYk9Hb2N6UDNNNVlTdTVBQnhhbU5OVmpfXzMycmVYLXRzMmZGRnhJYk1oTWdPVzdiaTNUQy1NRWp5VEpWNzIwN09fWGE0ZWk1RXQtT3duVnk1eVg3U0V3ak5kQWNLNmVQS1hXZlpTbFV6Rzg2ZGw3Y2VSTE9WWlhCWDBTMmMzVDQ0QVpELTg?oc=5)
+1. <span id="ref-1"></span>[Americans say Epstein files lowered their trust in U.S. political and business leaders — Ipsos](https://www.ipsos.com/en-us/americans-say-epstein-files-lowered-their-trust-us-political-and-business-leaders)
+2. <span id="ref-2"></span>[Americans believe Epstein files show the powerful get a pass, Reuters/Ipsos poll finds — Reuters, via The Star](https://www.thestar.com.my/news/world/2026/02/18/americans-believe-epstein-files-show-the-powerful-get-a-pass-reutersipsos-poll-finds)

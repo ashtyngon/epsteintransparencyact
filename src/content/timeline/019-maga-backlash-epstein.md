@@ -1,54 +1,63 @@
 ---
-title: "MAGA media figures break with Trump over Epstein file suppression"
-date: 2025-07-17
+title: "Trump-aligned media figures criticize handling of Epstein files"
+date: 2025-07-07
+endDate: 2025-07-25
 era: transparency
 category: media
 significance: standard
-summary: "Joe Rogan, Tucker Carlson, Alex Jones, Charlie Kirk, and other prominent MAGA-aligned media figures publicly break with Trump over his attempts to suppress the Epstein files — a fracture in the right-wing media ecosystem that would help drive the discharge petition to success."
+summary: "After the Justice Department says there is no Epstein 'client list,' Alex Jones, Tucker Carlson, Andrew Schulz and Joe Rogan publicly criticize the administration's handling of the case. Charlie Kirk says he will trust the administration."
 people:
   - jeffrey-epstein
   - donald-trump
+  - pam-bondi
+  - kash-patel
+  - joe-rogan
+  - lauren-boebert
 relatedEvents:
   - 018-trump-calls-epstein-files-hoax
   - 013-discharge-petition-filed
 order: 19
 sources:
-  - title: "Joe Rogan Slams Trump's 'Gaslighting' on Epstein — The Daily Beast"
-    url: "https://www.thedailybeast.com/joe-rogan-slams-trumps-gaslighting-on-epstein-line-in-the-sand/"
   - title: "Trump Faces MAGA Backlash — NPR"
     url: "https://www.npr.org/2025/07/14/nx-s1-5467151/trump-epstein-files-doj-fbi-maga"
+  - title: "Joe Rogan slams Trump administration over Epstein investigation: 'Trying to gaslight' — ABC News"
+    url: "https://abcnews.com/Politics/gaslight-joe-rogan-slams-trump-administrations-handling-epstein/story?id=124175021"
+  - title: "Joe Rogan Slams Trump's 'Gaslighting' on Epstein — The Daily Beast"
+    url: "https://www.thedailybeast.com/joe-rogan-slams-trumps-gaslighting-on-epstein-line-in-the-sand/"
+  - title: "Alex Jones Cries After DOJ, FBI's Epstein Memo Finds No 'Client List' — Variety"
+    url: "https://variety.com/2025/digital/news/alex-jones-breaks-down-tears-doj-fbi-epstein-memo-client-list-1236449323/"
+  - title: "Who are the MAGA influencers calling for Pam Bondi's head over Epstein? — Al Jazeera"
+    url: "https://www.aljazeera.com/news/2025/7/17/who-are-the-maga-influencers-calling-for-pam-bondis-head-over-epstein"
+  - title: "Which House Republicans Helped Force a Vote — TIME"
+    url: "https://time.com/7333573/epstein-files-discharge-petition-republicans-trump-massie-mace-boebert-greene/"
 ---
 
-In the days following Trump's declaration that the Epstein files were "a big hoax" and his attacks on supporters demanding transparency as "weaklings," a wave of prominent MAGA-aligned media figures publicly broke with the president — a rare and sustained fracture in the right-wing media ecosystem.
-
-## Joe Rogan
-
-Podcast host Joe Rogan delivered the most widely circulated rebuke on his July 17 episode. Rogan's central argument was that the FBI's sudden dismissal of trafficking evidence — after the administration had spent months hyping the files — was transparently dishonest.
-
-"This is the gaslightiest gaslighting shit I've ever heard in my life," Rogan said of the FBI's reversal. "They told us for months there was a client list. Bondi said it was sitting on her desk. Now suddenly nothing exists? Come on."
-
-Rogan described the Epstein issue as "a line in the sand" — a test of whether the administration's anti-establishment rhetoric was real or performative. "If you can't even hold child sex traffickers accountable because some of them are your friends, what the fuck are we even doing here?"
-
-Given Rogan's audience of roughly 14 million per episode and his perceived influence on the 2024 election, his sustained criticism — which continued across multiple episodes through the summer — was seen as uniquely damaging.
-
-## Tucker Carlson
-
-Carlson devoted a segment of his show to dissecting the administration's reversal, comparing it to the kind of institutional cover-up he had spent years accusing Democrats of orchestrating. "The same people who told you every institution was corrupt are now asking you to trust the FBI's assessment that there's nothing to see here," Carlson said. "You can't have it both ways."
+On July 7, 2025, the Justice Department and FBI released a memo saying they had found no Epstein "client list" and would release no more records. Several media figures who had supported President Trump objected over the following weeks.
 
 ## Alex Jones
 
-Jones, one of Trump's earliest and most vocal supporters, accused the administration of protecting "the same elites we were supposed to be taking down." On his July 18 broadcast, Jones said: "I don't care if it's Trump, I don't care if it's Biden, I don't care if it's the Pope — you don't get to hide who was raping children."
+In a video on July 7, Jones said the Justice Department was "running cover for the CIA and Mossad" and called the memo "over the top sickening." He offered no evidence for the claim.
 
-## Charlie Kirk and Andrew Schulz
+## Tucker Carlson
 
-Charlie Kirk, founder of Turning Point USA, expressed open skepticism about the DOJ's claim that no client list existed: "We were told for months a list was coming. Now we're told it never existed. Someone is lying, and the American people know it." Comedian and podcast host Andrew Schulz was more blunt: "He's insulting our intelligence. We're not stupid."
+Carlson spoke at Turning Point USA's Student Action Summit in Florida on the weekend of July 11-13. "The fact that the U.S. government, the one that I voted for, refused to take my question seriously and instead said, 'Case closed. Shut up, conspiracy theorist,' was too much for me," he said. NPR noted that he did not criticize Trump directly.
+
+## Laura Loomer
+
+Activist Laura Loomer called for Attorney General Pam Bondi to be fired but said she still supported Trump.
+
+## Andrew Schulz
+
+Comedian Andrew Schulz, who had hosted Trump on his podcast during the 2024 campaign, said the administration's response was "insulting our intelligence."
+
+## Joe Rogan
+
+On an episode released July 25, Rogan called the issue "a line in the sand" and said the administration was "trying to gaslight you on that." Of statements FBI Director Kash Patel had made on his show in June, he asked: "Do you think we're babies?"
+
+## Charlie Kirk
+
+Kirk, the founder of Turning Point USA, did not break with the administration. "Honestly, I'm done talking about Epstein for the time being," he said on July 14, adding that he would "trust my friends in the administration."
 
 ## Lauren Boebert
 
-Rep. Lauren Boebert (R-CO), a Trump ally who would later sign the discharge petition, wrote on X: "The American people deserve and can handle the truth. Let's see the files." It was an early signal that the media backlash was translating into political action.
-
-## Why It Mattered
-
-Trump had maintained near-total loyalty from right-wing media through two impeachments, a criminal conviction, and the January 6th aftermath. The Epstein files represented the first issue where prominent figures in his own media ecosystem publicly challenged him — and sustained that challenge over months rather than backing down within days.
-
-The backlash created essential political cover for the four Republican House members — Thomas Massie, Nancy Mace, Lauren Boebert, and Marjorie Taylor Greene — to sign the discharge petition in September 2025. They could defy party leadership knowing that the grassroots right supported transparency, regardless of what the White House said.
+Rep. Lauren Boebert (R-CO) called for an independent investigation. "People are frustrated," she told NewsNation in July. She signed the discharge petition for the Epstein Files Transparency Act on September 2.

@@ -14,14 +14,12 @@ notableConnections:
 firstMentionedDate: 2025-07-01
 image: "/images/people/ro-khanna.jpg"
 sources:
-  - title: "Congressman Names 6 Men in Epstein Files — The Guardian"
-    url: "https://www.theguardian.com/us-news/2026/feb/10/epstein-files-names-congress"
-  - title: "Khanna Demands Names After Major Epstein Associate Steps Down — Reuters"
-    url: "https://www.reuters.com/world/us/khanna-demands-names-epstein-bin-sulayem-2026-02-13/"
+  - title: "Rep. Khanna names 6 men he says were redacted from Epstein files; DOJ says some had no Epstein ties — CBS News"
+    url: "https://www.cbsnews.com/news/massie-khanna-epstein-files-6-men/"
   - title: "Which House Republicans Helped Force a Vote on Epstein Files — TIME"
     url: "https://time.com/7333573/epstein-files-discharge-petition-republicans-trump-massie-mace-boebert-greene/"
-  - title: "Massie-Khanna Epstein Transparency Act — Congress.gov"
-    url: "https://www.congress.gov/bill/119th-congress/house-bill/epstein-transparency"
+  - title: "H.R. 4405, Epstein Files Transparency Act — Congress.gov"
+    url: "https://www.congress.gov/bill/119th-congress/house-bill/4405/text"
 sensitive: false
 ---
 

@@ -5,13 +5,11 @@ source: "New York Times"
 sourceUrl: "https://www.nytimes.com/2026/02/14/world/europe/france-epstein-files.html"
 image: "/images/people/jeffrey-epstein.jpg"
 imageCaption: "Jeffrey Epstein"
-summary: "French prosecutors opened an investigation into a diplomat with Epstein ties and are examining three new complaints linked to the released files."
+summary: "French prosecutors are examining three new cases linked to the Epstein files, including one about diplomat Fabrice Aidan. His lawyer says he rejects the accusations."
 people:
   - jeffrey-epstein
-  - pam-bondi
-  - peter-mandelson
 relatedArticles:
-  - 2026-02-13-congress-subpoenas-mandelson-over-epstein-ties-in-major-probe
+  - 2026-02-13-house-democrats-ask-mandelson-to-answer-questions
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed
   - 2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release
   - 2026-02-14-france-sets-up-special-team-to-review-epstein-files-for-french-nationals
@@ -21,33 +19,32 @@ tags:
   - associates
   - breaking
 keyTakeaways:
-  - "French prosecutors are examining three new complaints linked to the released Epstein files and revisiting an earlier investigation into a deceased Epstein associate."
-  - "France set up a specialized team to review the files for French nationals who had contact with Epstein."
-  - "The action follows broader European responses including UK police launching a national task force and a Dubai ports chief resigning."
+  - "The Paris prosecutor's office said on February 14, 2026 that it was looking into three new cases: a diplomat, a modelling agent and a musician."
+  - "Diplomat Fabrice Aidan 'rejects all of the accusations,' his lawyer said."
+  - "Prosecutors are also re-examining the case of Jean-Luc Brunel, who died in a Paris jail in 2022."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-French prosecutors are examining three new complaints linked to the recently released Epstein files, the Paris prosecutor's office said, according to the New York Times.<sup>[1](#ref-1)</sup> The office is also revisiting an earlier investigation into an Epstein associate who died in 2022.<sup>[1](#ref-1)</sup>
+French prosecutors are examining three new cases linked to the recently released Epstein files, the Paris prosecutor's office said on February 14, 2026.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup> The office is also re-examining the case of Jean-Luc Brunel, a former modelling agency executive and Epstein associate who died in a Paris jail in 2022 after being charged with raping minors.<sup>[2](#ref-2)</sup>
 
-The prosecutor's office did not identify the individuals named in the complaints or provide details about the allegations. French law restricts disclosure of information about ongoing investigations.<sup>[1](#ref-1)</sup>
+## The Three Cases
 
-The complaints stem from documents released under U.S. legislation passed last year. France [set up a specialized team last week](/news/2026-02-14-france-sets-up-special-team-to-review-epstein-files-for-french-nationals) to review the files for French nationals who had contact with Epstein.<sup>[2](#ref-2)</sup>
+- **Fabrice Aidan**, a French diplomat. The foreign ministry reported him to prosecutors. They are examining whether he gave Epstein "diplomatic information, services or his international networks."<sup>[3](#ref-3)</sup> His lawyer said he "rejects all of the accusations."<sup>[4](#ref-4)</sup>
+- **Daniel Siad**, a model recruiter. A Swedish woman filed a complaint accusing him of rape in France in 1990.<sup>[2](#ref-2)</sup> He has denied any wrongdoing.<sup>[3](#ref-3)</sup>
+- **Frédéric Chaslin**, a conductor. A complaint accuses him of sexual harassment in 2016.<sup>[2](#ref-2)</sup>
 
-## International Responses
+None of the three had been charged when prosecutors made the announcement.
 
-The French action follows other international responses to the document release. [Dubai's ports chief resigned](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed) after hundreds of emails were made public.<sup>[3](#ref-3)</sup> [UK police launched a national task force](/news/2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations) to investigate trafficking allegations.<sup>[4](#ref-4)</sup>
+## Special Team
 
-Congress subpoenaed British diplomat Peter Mandelson over his documented meetings with Epstein.<sup>[5](#ref-5)</sup>
-
-In the United States, Attorney General Pam Bondi has declined calls to release unredacted versions of the documents. The FBI released files with significant portions redacted, citing ongoing investigations and privacy concerns.<sup>[1](#ref-1)</sup>
+The prosecutor's office [set up a special team of magistrates](/news/2026-02-14-france-sets-up-special-team-to-review-epstein-files-for-french-nationals) to review the files for possible crimes involving French nationals.<sup>[2](#ref-2)</sup> Being mentioned in the files does not mean a person has committed an offence.
 
 ## References
 
 1. <span id="ref-1"></span>[France Epstein Files Investigation](https://www.nytimes.com/2026/02/14/world/europe/france-epstein-files.html)
-2. <span id="ref-2"></span>[France Sets Up Special Team to Review Epstein Files](/news/2026-02-14-france-sets-up-special-team-to-review-epstein-files-for-french-nationals)
-3. <span id="ref-3"></span>[Dubai Ports Chief Resigns After Secret Epstein Emails](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed)
-4. <span id="ref-4"></span>[UK Police Launch National Task Force for Epstein Allegations](/news/2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations)
-5. <span id="ref-5"></span>[Congress Subpoenas Mandelson Over Epstein Ties](/news/2026-02-13-congress-subpoenas-mandelson-over-epstein-ties-in-major-probe)
+2. <span id="ref-2"></span>[French prosecutors to set up special team to review Epstein files — The Guardian](https://www.theguardian.com/world/2026/feb/14/french-prosecutors-to-set-up-special-team-to-review-epstein-files)
+3. <span id="ref-3"></span>[French prosecutors widen Epstein probe with raid on Jack Lang’s former institute — Euronews](https://www.euronews.com/2026/02/16/french-prosecutors-widen-epstein-probe-with-raid-on-jack-langs-former-institute)
+4. <span id="ref-4"></span>[Epstein’s global reach: The countries that have launched investigations into paedophile’s connections so far — The Independent](https://www.independent.co.uk/news/world/europe/jeffrey-epstein-files-investigation-europe-b2916546.html)

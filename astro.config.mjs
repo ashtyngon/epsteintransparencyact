@@ -78,6 +78,7 @@ export default defineConfig({
   integrations: [
     markdoc({ allowHTML: true }),
     sitemap({
+      filter: (page) => !page.includes('/files/EFTA'),
       serialize(item) {
         const urlPath = new URL(item.url).pathname;
         if (lastmodMap[urlPath]) {

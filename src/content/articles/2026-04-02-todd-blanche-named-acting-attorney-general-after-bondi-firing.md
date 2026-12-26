@@ -5,7 +5,7 @@ source: "Axios"
 sourceUrl: "https://www.axios.com/2026/04/02/trump-todd-blanche-acting-attorney-general"
 image: "/images/people/pam-bondi.jpg"
 imageCaption: "Pam Bondi"
-summary: "Deputy AG Todd Blanche, Trump's former personal defense attorney, was elevated to acting attorney general after Pam Bondi was fired. Sources say he lobbied hard for the permanent role."
+summary: "President Trump named Deputy Attorney General Todd Blanche, his former defense lawyer, acting attorney general after removing Pam Bondi on 2 April 2026."
 people:
   - pam-bondi
   - donald-trump
@@ -27,43 +27,21 @@ articleType: news
 confidence: 0.95
 ---
 
-President **Donald Trump** named Deputy Attorney General **Todd Blanche** as acting attorney general on April 2 after firing **Pam Bondi** from the position, Axios reported, citing multiple administration sources.<sup>[1](#ref-1)</sup>
+President Trump named Deputy Attorney General **Todd Blanche** acting attorney general on 2 April 2026 after removing **Pam Bondi**.<sup>[1](#ref-1)</sup>
 
-Blanche, who served as Trump's personal defense attorney during the 2024 New York hush money trial before joining the Department of Justice as deputy AG, assumed the role immediately upon Bondi's departure.<sup>[1](#ref-1)</sup>
+Blanche was one of Trump's personal lawyers and defended him in the New York hush money trial in 2024. The Senate had confirmed him as deputy attorney general in 2025. Axios reported that he had been "lobbying hard" for the permanent job.<sup>[2](#ref-2)</sup>
 
-## Blanche's Path to the Top
+"Thank you to President Trump for the trust and the opportunity to serve as Acting Attorney General," Blanche wrote on X. He said Bondi had "led this Department with strength and conviction."<sup>[1](#ref-1)</sup>
 
-Blanche joined the DOJ in early 2025 after Trump's inauguration, transitioning from the role of private defense attorney to the second-highest position in the department. His elevation to acting AG marked an unusually rapid ascent through the federal law enforcement hierarchy.
+## Why Bondi was removed
 
-Sources told Axios that Blanche had been "lobbying hard" for the permanent attorney general role in conversations with White House officials and allies of the president in the weeks before Bondi's firing.<sup>[1](#ref-1)</sup>
+Sources told CBS News that Trump was dissatisfied with how aggressively she pursued his priorities, including prosecutions of his perceived political enemies. They said her early handling of the Epstein files had also become a political liability. Trump gave no reason in public. He called her "a Great American Patriot and a loyal friend."<sup>[1](#ref-1)</sup>
 
-The move placed Trump's former personal lawyer at the helm of the department overseeing ongoing investigations, including the handling of **Jeffrey Epstein**-related document releases under the Epstein Files Transparency Act.
+## The permanent job
 
-## Bondi's Departure
-
-Bondi's firing came amid weeks of tension between the White House and the attorney general's office over the pace and scope of Epstein file releases. Multiple outlets reported that Trump had grown dissatisfied with Bondi's handling of the matter, though the official White House statement cited only a desire for "new leadership."<sup>[2](#ref-2)</sup>
-
-Bondi had been scheduled to give a deposition related to the Epstein files before a congressional committee in the days following her dismissal. The timing of the firing drew immediate scrutiny from lawmakers in both parties.
-
-Al Jazeera reported that Trump told associates Bondi was "not tough enough" and had been "too slow" on multiple fronts, though the president did not specify which issues prompted the decision.<sup>[2](#ref-2)</sup>
-
-## Permanent Replacement
-
-While Blanche assumed the acting role, administration sources told Axios that EPA Administrator Lee Zeldin had emerged as the leading candidate for the permanent attorney general position.<sup>[1](#ref-1)</sup>
-
-Zeldin, a former Republican congressman from New York, was described by sources as someone Trump viewed as a "loyal fighter" who could manage the political complexities of the role. A formal nomination would require Senate confirmation.
-
-Other names reportedly under consideration included several current and former federal prosecutors with ties to Trump's legal orbit, though none had advanced as far as Zeldin in the vetting process.
-
-## Reaction
-
-Senate Judiciary Committee ranking member Dick Durbin (D-IL) said the appointment of Trump's former personal attorney as the nation's top law enforcement official raised "serious questions about the independence of the Justice Department."
-
-Republican allies of the president defended the move, saying Blanche was a qualified attorney who had already been confirmed by the Senate for the deputy AG position.
-
-Legal ethics experts said the appointment, while lawful under federal succession statutes, represented an unusual blurring of the line between personal legal representation and public service at the highest levels of government.<sup>[1](#ref-1)</sup>
+Sources told CBS News that EPA Administrator **Lee Zeldin** was the likely pick.<sup>[1](#ref-1)</sup>
 
 ## References
 
-1. <span id="ref-1"></span>[Axios — "Todd Blanche named acting attorney general after Bondi firing"](https://www.axios.com)
-2. <span id="ref-2"></span>[Al Jazeera — "Trump fires attorney general Pam Bondi"](https://www.aljazeera.com)
+1. <span id="ref-1"></span>[CBS News: Trump fires Pam Bondi as attorney general, installs Todd Blanche as acting AG](https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/)
+2. <span id="ref-2"></span>[Axios: Todd Blanche named acting attorney general](https://www.axios.com/2026/04/02/trump-todd-blanche-acting-attorney-general)

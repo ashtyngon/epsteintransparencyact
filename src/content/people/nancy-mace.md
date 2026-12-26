@@ -16,8 +16,6 @@ sources:
     url: "https://www.newsweek.com/epstein-files-nancy-mace-trump-discharge-petition-11038346"
   - title: "Which Republicans Helped Force Vote — TIME"
     url: "https://time.com/7333573/epstein-files-discharge-petition-republicans-trump-massie-mace-boebert-greene/"
-  - title: "Nancy Mace's Stand on Epstein Files — The Hill"
-    url: "https://thehill.com/homenews/house/epstein-files-nancy-mace-survivor"
 sensitive: false
 ---
 

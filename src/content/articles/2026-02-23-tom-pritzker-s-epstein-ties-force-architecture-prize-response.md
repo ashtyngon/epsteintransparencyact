@@ -6,7 +6,7 @@ sourceUrl: "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVc5TWxrN284Q3Z
 image: "/images/people/thomas-pritzker.jpg"
 imageCaption: "Thomas Pritzker"
 imageCredit: "Natacha Pisarenko/AP"
-summary: "The Pritzker Architecture Prize, one of the field's most prestigious awards, has responded after documents revealed that Tom Pritzker, the chairman of the"
+summary: "The Pritzker Architecture Prize issued a statement after documents revealed that Tom Pritzker, chairman of the Hyatt Foundation which administers the prize, had ties to Jeffrey Epstein, The New York Times reported."
 people:
   - thomas-pritzker
   - jeffrey-epstein
@@ -36,7 +36,7 @@ The revelation prompted the prize organization to address Pritzker's relationshi
 
 Tom Pritzker serves as executive chairman of the Hyatt Foundation, the organization that has presented the Pritzker Architecture Prize annually since 1979.<sup>[1](#ref-1)</sup> The prize, often compared to a Nobel Prize in architecture, carries significant prestige in the field and comes with a $100,000 award and a bronze medallion.
 
-The Pritzker family built their wealth primarily through the Hyatt hotel chain. Tom Pritzker is executive chairman of the Pritzker Organization, the family's private asset management firm.<sup>[1](#ref-1)</sup> The architecture prize represents one of the family's most visible philanthropic efforts, having recognized more than 50 architects since its founding.
+The Pritzker family built their wealth primarily through the Hyatt hotel chain. Tom Pritzker stepped down as executive chairman of Hyatt Hotels in February 2026 after the files showed he was in regular contact with Epstein.<sup>[2](#ref-2)</sup> The architecture prize represents one of the family's most visible philanthropic efforts, having recognized more than 50 architects since its founding.
 
 ## Epstein's Network Among Business Elite
 
@@ -44,7 +44,7 @@ Epstein cultivated relationships with numerous wealthy and influential individua
 
 Multiple organizations and institutions have faced questions about their principals' connections to Epstein or donations they accepted from him. Several universities, including MIT and Harvard, conducted reviews of their ties to Epstein after his 2019 arrest.<sup>[1](#ref-1)</sup>
 
-MIT Media Lab director Joi Ito resigned in September 2019 after reports detailed the lab's financial relationship with Epstein and efforts to conceal his donations.<sup>[1](#ref-1)</sup> [Other business leaders have resigned](/news/2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties) or faced scrutiny as Epstein-related documents continue to emerge.
+MIT Media Lab director Joi Ito resigned in September 2019 after reports detailed the lab's financial relationship with Epstein and efforts to conceal his donations.<sup>[1](#ref-1)</sup> Read more about [Pritzker's resignation from Hyatt](/news/2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties). He has not been charged with a crime.
 
 ## Architecture Prize Administration
 
@@ -55,3 +55,4 @@ Epstein died by suicide in August 2019 while awaiting trial on federal sex traff
 ## References
 
 1. <span id="ref-1"></span>[The New York Times — "Architecture Prize Responds After Tom Pritzker's Epstein Ties Surface"](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVc5TWxrN284Q3Z2WlRkZk9WY2F2RHFmT0psaDR0X08xejdqaXNwdmN0MndqbzlvZmgzd2k3aXAzUXViVkRnREZuc0NfQ0ZZY0Z1aVVWeUtCczVoLVNxRmY4QWxRWjRINDJJYkNWY0dERXdPOVVDVmxGOS1abVVSNkZRdE1qR1dDZ3lGVGplYXk?oc=5)
+2. <span id="ref-2"></span>[NBC Chicago — "Pritzker says Clinton was 'mistaken' mentioning him during Epstein deposition"](https://www.nbcchicago.com/news/local/chicago-politics/pritzker-says-clinton-was-mistaken-mentioning-him-during-epstein-deposition/3902799/)

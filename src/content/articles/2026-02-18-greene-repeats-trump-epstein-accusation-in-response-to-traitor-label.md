@@ -3,48 +3,47 @@ title: "Greene Repeats Trump Epstein Accusation in Response to 'Traitor' Label"
 publishedAt: "2026-02-18T14:55:32.000Z"
 source: "The Hill"
 sourceUrl: "https://thehill.com/homenews/state-watch/5743252-marjorie-taylor-greene-trump-feud/"
-summary: "Former Rep. Marjorie Taylor Greene responded to President Donald Trump calling her a \"traitor\" by stating she is \"not in his cult\" and repeating her accusation "
+summary: "Former Rep. Marjorie Taylor Greene answered President Donald Trump's 'traitor' label by saying she is 'not in his cult' and repeated her claim that he wants to cover up the Epstein files."
 image: "/images/articles/2026-02-18-greene-repeats-trump-epstein-accusation-in-response-to-traitor-label.jpg"
 people:
   - marjorie-taylor-greene
   - donald-trump
   - jeffrey-epstein
-  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation
   - 2026-02-17-greene-faces-death-threats-over-trump-epstein-files-dispute
 tags:
   - political
 keyTakeaways:
-  - "Marjorie Taylor Greene called Trump's \"traitor\" label \"a badge of honor,\" stating she is \"not in his cult."
-  - "Greene repeated her accusation that Trump is withholding information about Jeffrey Epstein on Tuesday."
-  - "The exchange marks an escalation in Greene's public break with Trump over Epstein document transparency."
+  - "Greene called Trump's 'traitor' label 'a badge of honor because I'm not in his cult.'"
+  - "She again accused Trump of wanting to cover up the Epstein files."
+  - "Trump had used the label the day before while speaking to reporters on Air Force One."
+  - "Greene resigned from the House at the start of 2026."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Former Rep. Marjorie Taylor Greene responded Tuesday to President Donald Trump calling her a "traitor" by saying she is "not in his cult" and repeating her accusation that Trump is withholding information about late sex offender Jeffrey Epstein.<sup>[1](#ref-1)</sup>
 
-"Him calling me that has become a badge of honor because I'm not in his cult, I refused to bow," Greene told reporters, according to The Hill.<sup>[1](#ref-1)</sup>
+Former Rep. Marjorie Taylor Greene responded on Tuesday, February 17, to President Donald Trump calling her a "traitor." She again accused him of trying to hide information about Jeffrey Epstein.<sup>[1](#ref-1)</sup>
 
-The Georgia Republican has accused Trump of attempting to conceal Epstein-related records.<sup>[1](#ref-1)</sup> Greene previously [called Trump's handling of the Epstein files a "political miscalculation"](/news/2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation) and [faced death threats over the dispute](/news/2026-02-17-greene-faces-death-threats-over-trump-epstein-files-dispute).
+"Him calling me that has become a badge of honor because I'm not in his cult, I refused to bow to his demands to cover up the Epstein files to protect his friends," Greene wrote on X.<sup>[2](#ref-2)</sup>
 
-## Greene's Break with Trump
+Trump had told reporters on Air Force One on Monday: "Well, we have a lot of people that want to take Marjorie 'Traitor' Greene's place."<sup>[2](#ref-2)</sup>
 
-Greene, who formerly served as one of Trump's most vocal congressional supporters, has broken publicly with the president over Epstein document releases. Her Tuesday statement came after Trump publicly labeled her a traitor.<sup>[1](#ref-1)</sup>
+## Greene's Break With Trump
 
-The confrontation between Greene and Trump centers on federal records related to Epstein's criminal activities and network of associates. Greene has demanded full transparency on documents held by federal agencies including the FBI, CIA, and Department of Justice.
+Greene, a Georgia Republican, resigned from the House at the start of the year. A special election to replace her was set for March 10. Trump endorsed Clay Fuller, a district attorney.<sup>[2](#ref-2)</sup>
 
-The Epstein Transparency Act, signed into law in January 2026, requires federal agencies to review and release Epstein-related records. Multiple lawmakers have criticized the administration's compliance with the law, citing heavy redactions and incomplete document releases.
+Greene had earlier [called Trump's handling of the files a "political miscalculation"](/news/2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation/) and [spoke of death threats](/news/2026-02-17-greene-faces-death-threats-over-trump-epstein-files-dispute/). Trump has denied wrongdoing in connection with Epstein.
 
-Epstein died in federal custody in August 2019 while awaiting trial on federal sex trafficking charges. His associate Ghislaine Maxwell was convicted in December 2021 on charges of sex trafficking minors.
+## The Law
 
-Greene's willingness to publicly challenge Trump on the Epstein files issue represents a departure from her previous position as one of his strongest allies in Congress. The former representative has not provided specific evidence to support her claim that Trump is actively hiding information.
-
-Trump has not responded publicly to Greene's Tuesday statement.
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[3](#ref-3)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[The Hill — "Greene on Trump 'traitor' label: 'I'm not in his cult'"](https://thehill.com/homenews/state-watch/5743252-marjorie-taylor-greene-trump-feud/)
+2. <span id="ref-2"></span>[The Hill via Yahoo News — "Greene on Trump 'traitor' label: 'I'm not in his cult'"](https://www.yahoo.com/news/articles/greene-trump-traitor-label-m-145532147.html)
+3. <span id="ref-3"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

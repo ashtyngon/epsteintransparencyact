@@ -4,9 +4,9 @@ seoTitle: "Howard Lutnick Epstein Files — Commerce Secretary's Documented Cont
 seoDescription: "Commerce Secretary Howard Lutnick's name surfaced in Epstein files released under the Transparency Act. GOP senators view his contacts as a political liability."
 aliases:
   - "Secretary Lutnick"
-role: "U.S. Commerce Secretary; CEO of Cantor Fitzgerald"
+role: "U.S. Commerce Secretary; former chairman and CEO of Cantor Fitzgerald"
 category: "named-in-documents"
-shortBio: "Commerce Secretary and CEO of Cantor Fitzgerald whose name surfaced in Epstein files released under the Transparency Act. Republican senators have privately expressed concern that his documented contacts with the convicted sex offender could damage the party ahead of the 2026 midterms."
+shortBio: "Commerce Secretary and former CEO of Cantor Fitzgerald whose name surfaced in Epstein files released under the Transparency Act. Republican senators have privately expressed concern that his documented contacts with the convicted sex offender could damage the party ahead of the 2026 midterms."
 notableConnections:
   - jeffrey-epstein
   - donald-trump
@@ -33,7 +33,7 @@ The senatorial concerns add to broader Republican tensions over the administrati
 
 ## Broader Pattern
 
-Lutnick's situation follows a pattern of high-profile departures triggered by the Epstein file releases. [Goldman Sachs' top lawyer resigned](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files) after being named in documents. A [Dubai ports chief stepped down](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed) after hundreds of emails surfaced. [Casey Wasserman sold his talent agency](/news/2026-02-14-casey-wasserman-sells-talent-agency-after-epstein-files-expose-maxwell-emails) following exposure of communications with [Ghislaine Maxwell](/people/ghislaine-maxwell).
+Lutnick's situation follows a pattern of high-profile departures triggered by the Epstein file releases. [Goldman Sachs' top lawyer resigned](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files) after being named in documents. A [Dubai ports chief stepped down](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed) after hundreds of emails surfaced. [Casey Wasserman said he would sell his talent agency](/news/2026-02-14-casey-wasserman-to-sell-agency-remains-la28-chair) following exposure of communications with [Ghislaine Maxwell](/people/ghislaine-maxwell).
 
 Lutnick oversees trade policy, business regulation, and economic strategy as Commerce Secretary. His role gives him significant influence over the Trump administration's economic decisions.
 

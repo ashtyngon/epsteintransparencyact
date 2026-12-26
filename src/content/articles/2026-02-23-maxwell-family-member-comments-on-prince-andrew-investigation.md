@@ -1,55 +1,44 @@
 ---
-title: "Maxwell Family Member Comments on Prince Andrew Investigation"
+title: "Ian Maxwell Criticizes Royal Family Over Treatment of Andrew"
 publishedAt: "2026-02-23T10:02:14.000Z"
 source: "Inquisitr News"
 sourceUrl: "https://news.google.com/rss/articles/CBMiugFBVV95cUxQenNEcFZua3VCLW43ZGVZUktGMEJ3c0Z1bTAyUEh0aWYxWjI1dkVROU5kcGlNVlJGT2stdUhLV1FxUGVMR1BUa0M4WVJUb0drVnJDNFgzcFpmVHByclAyT1o0anhMVk5KTWhBQ2xsdGpVbDRtRjFEU3JoTmFEOU0xUm9ydXlTX0pxWlNqOFNhUFJuVUZWYWdPNHhibWtrMmhpVnE4b0lPZWx5Zm1lTlp2SjVfMUlMcVFDRVE?oc=5"
 image: "/images/people/prince-andrew.jpg"
 imageCaption: "Prince Andrew"
-summary: "Ian Maxwell, brother of convicted sex trafficker Ghislaine Maxwell, has publicly criticized the British royal family following the arrest of Prince Andrew on"
+summary: "Ian Maxwell, a brother of convicted sex trafficker Ghislaine Maxwell, has criticized the British royal family over its treatment of Andrew Mountbatten-Windsor, formerly Prince Andrew."
 people:
   - ghislaine-maxwell
   - prince-andrew
   - jeffrey-epstein
 relatedArticles:
-  - 2026-02-19-prince-andrew-arrested-in-london-over-epstein-documents
+  - 2026-02-19-us-lawmakers-react-to-andrew-arrest
 tags:
   - associates
   - political
 keyTakeaways:
-  - "Ian Maxwell, brother of Ghislaine Maxwell, publicly criticized the British royal family over Prince Andrew's recent arrest related to the Epstein case."
-  - "Maxwell's comments, reported by Inquisitr News, represent a defense of Prince Andrew from a member of the family at the center of the Epstein scandal."
-  - "The remarks come as Prince Andrew faces charges related to document sharing in the Epstein investigation, with UK authorities expanding their probe."
-  - "Ghislaine Maxwell is serving 20 years in federal prison for sex trafficking crimes committed alongside Jeffrey Epstein."
+  - "Ian Maxwell, a brother of Ghislaine Maxwell, criticized the royal family's treatment of Andrew Mountbatten-Windsor after his arrest."
+  - "He told The Telegraph that Andrew was 'completely isolated' and lacked a supportive family."
+  - "Andrew was arrested on February 19, 2026, on suspicion of misconduct in public office. He has not been charged and denies wrongdoing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-Ian Maxwell, brother of convicted sex trafficker Ghislaine Maxwell, has publicly criticized the British royal family following [Prince Andrew's arrest](/news/2026-02-19-prince-andrew-arrested-in-london-over-epstein-documents) on charges related to the Jeffrey Epstein case, according to Inquisitr News.<sup>[1](#ref-1)</sup>
+Ian Maxwell, a brother of convicted sex trafficker Ghislaine Maxwell, has criticized the British royal family over its treatment of Andrew Mountbatten-Windsor, formerly Prince Andrew.<sup>[1](#ref-1)</sup>
 
-Maxwell told reporters that Prince Andrew "doesn't even" deserve the treatment he has received, according to Inquisitr News.<sup>[1](#ref-1)</sup> The incomplete quote suggests Maxwell was making a broader statement about the Duke of York's treatment by authorities or the royal family itself.
+"There he is, kicked out of his home, completely isolated and unlike Ghislaine, he doesn't even have a supportive family; even his daughters are at sixes and sevens about what to do," he told The Telegraph.<sup>[2](#ref-2)</sup>
 
-## Maxwell Family Connection to Prince Andrew
+## The Arrest
 
-Ghislaine Maxwell maintained a longtime friendship with Prince Andrew that spanned decades.<sup>[1](#ref-1)</sup> She is currently serving a 20-year federal prison sentence for sex trafficking and conspiracy charges related to her work with Jeffrey Epstein.<sup>[1](#ref-1)</sup>
+Andrew Mountbatten-Windsor, formerly Prince Andrew, was arrested by Thames Valley Police in Norfolk on February 19, 2026, on suspicion of misconduct in public office. He was released and has not been charged. He denies wrongdoing. He is accused of sharing confidential information with Jeffrey Epstein while he was a UK trade envoy.<sup>[2](#ref-2)</sup> Read more about [the arrest](/news/2026-02-19-us-lawmakers-react-to-andrew-arrest).
 
-Prince Andrew was arrested in London on document-sharing charges related to the Epstein investigation. UK authorities have expanded their investigation into the Duke of York's ties to Epstein, including questioning his protection officers about his activities.
+## Ghislaine Maxwell
 
-Ian Maxwell's public defense of Prince Andrew marks a rare comment from the Maxwell family since Ghislaine's conviction. The family has largely avoided public statements about the Epstein case and its impact on prominent figures who associated with the convicted sex offender.
-
-## Ongoing Investigations
-
-Prince Andrew's arrest represents an escalation in accountability for Epstein associates. UK police have launched multiple probes into the Duke's relationship with Epstein, including investigations into whether trafficking occurred on British soil.
-
-The arrest has drawn international attention to how different governments are handling investigations into Epstein's network of powerful associates. Multiple countries have opened probes into individuals named in recently released documents related to the Epstein case.
-
-Ghislaine Maxwell was convicted in December 2021 on five counts related to recruiting and grooming underage girls for sexual abuse by Epstein.<sup>[1](#ref-1)</sup> She was sentenced to 20 years in prison in June 2022 and is currently incarcerated at a federal facility in Florida.<sup>[1](#ref-1)</sup>
-
-The Maxwell family's connection to Prince Andrew dates back decades and has been documented through photographs and public appearances. Ian Maxwell's criticism of the royal family's handling of Prince Andrew's case marks the first public comment from a Maxwell family member defending someone implicated in the Epstein scandal.
-
-UK authorities continue to investigate Prince Andrew's relationship with Epstein and whether he violated British law. The Duke has denied wrongdoing but faces mounting legal pressure as investigators review newly released documents from U.S. law enforcement files.
+Ghislaine Maxwell was convicted in December 2021 of sex trafficking a minor and other charges. She was sentenced to 20 years in June 2022. She was moved from a Florida prison to a minimum-security prison camp in Texas in 2025.<sup>[3](#ref-3)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[Inquisitr News — "Ghislaine Maxwell's Brother Criticizes Royal Family Over Prince Andrew's Arrest: 'He Doesn't Even…'"](https://news.google.com/rss/articles/CBMiugFBVV95cUxQenNEcFZua3VCLW43ZGVZUktGMEJ3c0Z1bTAyUEh0aWYxWjI1dkVROU5kcGlNVlJGT2stdUhLV1FxUGVMR1BUa0M4WVJUb0drVnJDNFgzcFpmVHByclAyT1o0anhMVk5KTWhBQ2xsdGpVbDRtRjFEU3JoTmFEOU0xUm9ydXlTX0pxWlNqOFNhUFJuVUZWYWdPNHhibWtrMmhpVnE4b0lPZWx5Zm1lTlp2SjVfMUlMcVFDRVE?oc=5)
+2. <span id="ref-2"></span>[Yahoo News — "Ghislaine Maxwell's brother slams royals for treatment of Andrew Mountbatten-Windsor"](https://www.yahoo.com/news/articles/ghislaine-maxwells-brother-slams-royals-033815330.html)
+3. <span id="ref-3"></span>[LiveNOW from FOX — "Ghislaine Maxwell's appeal rejected by Supreme Court"](https://www.livenowfox.com/news/ghislaine-maxwells-appeal-rejected-supreme-court)

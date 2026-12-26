@@ -1,11 +1,11 @@
 ---
-title: "Epstein Transparency Act is the Law. Congress must force release of all files now! - front.moveon.org"
+title: "Epstein Files Transparency Act is the Law. Congress must force release of all files now! - front.moveon.org"
 publishedAt: "2026-02-18T17:46:10.000Z"
 source: "front.moveon.org"
 sourceUrl: "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHhJcG9vZDNQa2xmajBoeTB0anBjUVNwRXFVRUhuVm83VHdPZVhrWk5qai1TR0RSb0xTSDJ2YURNRnJiRVBpTUdXVENjNktYZmlNZ25mMlVEZFJIaGVOZzVOZDRKLV9FMzZZNGJfbUptTi1Xa2ZfYlExQU96amlpY0JpOXY3ajdmbV9UMWFDS096TFAwNW9yaVlLTGxBc3pGSmItMnhvT1Zmcm9FS3pLSUtEZ1M?oc=5"
 image: "/images/documents/flight-logs-page.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "A MoveOn.org petition calling for the immediate release of all Epstein-related files has circulated following the enactment of the Epstein Transparency Act."
+summary: "A MoveOn.org petition calls on Congress to force the release of all Epstein files under the Epstein Files Transparency Act."
 people:
   - jeffrey-epstein
   - nancy-mace
@@ -13,51 +13,43 @@ people:
   - ghislaine-maxwell
 relatedArticles:
   - epstein-transparency-act-signed-into-law
-  - fbi-begins-epstein-records-review
   - 2026-02-18-rep-mace-demands-cia-release-epstein-documents
   - 2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony
-  - court-releases-new-batch-of-documents
 tags:
   - transparency-act
   - political
 keyTakeaways:
-  - "A MoveOn.org petition demands Congress force immediate release of all Epstein-related files under the Transparency Act."
-  - "The petition circulates after the Epstein Transparency Act became law, establishing federal disclosure requirements."
-  - "Rep. Nancy Mace and other lawmakers have pressed agencies including the CIA to release withheld documents."
-  - "Leslie Wexner testified before Congress claiming Epstein deceived him about the financier's activities."
+  - "A MoveOn.org petition calls on Congress to force the release of all Epstein files."
+  - "The Epstein Files Transparency Act was signed on November 19, 2025."
+  - "Rep. Nancy Mace asked the CIA on February 17, 2026 for any records on Epstein and Ghislaine Maxwell."
+  - "Leslie Wexner told the House Oversight Committee on February 18, 2026 that Epstein conned him."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-A MoveOn.org petition calling for the immediate release of all Epstein-related files has circulated following enactment of the Epstein Transparency Act.<sup>[1](#ref-1)</sup> The petition demands Congress force disclosure of documents now that the legislation has become law.<sup>[1](#ref-1)</sup>
 
-The Epstein Transparency Act was [signed into law](/news/epstein-transparency-act-signed-into-law) in December 2024, establishing a framework for release of government records related to Jeffrey Epstein.<sup>[2](#ref-2)</sup> The law requires federal agencies to review and disclose documents concerning Epstein's activities and associates, subject to specific exemptions for national security and ongoing investigations.<sup>[2](#ref-2)</sup>
+A MoveOn.org petition calls on Congress to force the release of all files related to Jeffrey Epstein.<sup>[1](#ref-1)</sup>
 
-The [FBI began its review process](/news/fbi-begins-epstein-records-review) in accordance with the law's requirements.<sup>[3](#ref-3)</sup> MoveOn.org hosts the campaign on its front page, where users can add support to the call for accelerated disclosure.<sup>[1](#ref-1)</sup>
+## The Law
 
-## Congressional Pressure for Release
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[2](#ref-2)</sup>
 
-Rep. Nancy Mace has been among lawmakers pressing agencies for disclosure, specifically [demanding CIA release](/news/2026-02-18-rep-mace-demands-cia-release-epstein-documents) of Epstein-related documents in recent weeks.<sup>[4](#ref-4)</sup> The South Carolina Republican has argued the public deserves access to information about Epstein's connections and activities.<sup>[4](#ref-4)</sup>
+The Justice Department said it has released nearly 3.5 million pages in total. It said material it held back falls into set categories.<sup>[2](#ref-2)</sup> Sponsors of the law [say the department withheld records the law requires it to publish](/news/2026-02-18-doj-accused-of-flouting-epstein-transparency-act/).<sup>[3](#ref-3)</sup>
 
-Congress has conducted hearings with individuals connected to Epstein's financial operations.<sup>[5](#ref-5)</sup> Billionaire Leslie Wexner, Epstein's former client and employer, [testified before Congress](/news/2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony) claiming he was deceived by Epstein about the financier's activities.<sup>[5](#ref-5)</sup>
+## Pressure From Congress
 
-The petition represents grassroots pressure on lawmakers to use oversight authority to expedite the disclosure process mandated by the law.<sup>[1](#ref-1)</sup> 
+Rep. Nancy Mace (R-S.C.) [asked the CIA on February 17](/news/2026-02-18-rep-mace-demands-cia-release-epstein-documents/) to search for and disclose any records on Epstein and Ghislaine Maxwell.<sup>[4](#ref-4)</sup>
 
-## Document Release Status
+Leslie Wexner, whose money Epstein managed, [testified to the House Oversight Committee on February 18](/news/2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony/). He said Epstein conned him and that he knew nothing of the crimes.<sup>[5](#ref-5)</sup>
 
-Federal agencies possess numerous records related to Epstein, who died in federal custody in August 2019 while awaiting trial on sex trafficking charges. His longtime associate Ghislaine Maxwell was convicted in December 2021 on charges of recruiting and grooming underage girls for Epstein to abuse.
-
-[Court-ordered document releases](/news/court-releases-new-batch-of-documents) have made public some materials from civil litigation, including depositions and witness statements.<sup>[6](#ref-6)</sup> However, many government records held by federal agencies including the FBI, CIA, and Department of Justice remain classified or withheld from public view.
-
-Federal agencies have not announced a specific date for comprehensive release of Epstein-related records. Congress can conduct hearings, issue subpoenas, and apply pressure on agencies to comply with disclosure requirements established in the Transparency Act.
+Epstein died in a federal jail in Manhattan on August 10, 2019, while awaiting trial on sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[front.moveon.org — "Epstein Transparency Act is the Law. Congress must force release of all files now!"](https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHhJcG9vZDNQa2xmajBoeTB0anBjUVNwRXFVRUhuVm83VHdPZVhrWk5qai1TR0RSb0xTSDJ2YURNRnJiRVBpTUdXVENjNktYZmlNZ25mMlVEZFJIaGVOZzVOZDRKLV9FMzZZNGJfbUptTi1Xa2ZfYlExQU96amlpY0JpOXY3ajdmbV9UMWFDS096TFAwNW9yaVlLTGxBc3pGSmItMnhvT1Zmcm9FS3pLSUtEZ1M?oc=5)
-2. <span id="ref-2"></span>[epsteintransparencyact.com — "Epstein Transparency Act Signed Into Law"](/news/epstein-transparency-act-signed-into-law)
-3. <span id="ref-3"></span>[epsteintransparencyact.com — "FBI Begins Review of Epstein-Related Records Under New Law"](/news/fbi-begins-epstein-records-review)
-4. <span id="ref-4"></span>[epsteintransparencyact.com — "Rep. Mace Demands CIA Release Epstein Documents"](/news/2026-02-18-rep-mace-demands-cia-release-epstein-documents)
-5. <span id="ref-5"></span>[epsteintransparencyact.com — "Wexner Tells Congress He Was Duped by Epstein in Testimony"](/news/2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony)
-6. <span id="ref-6"></span>[epsteintransparencyact.com — "Court Releases New Batch of Epstein-Related Documents"](/news/court-releases-new-batch-of-documents)
+2. <span id="ref-2"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)
+3. <span id="ref-3"></span>[The Hill via AOL — "DOJ accused of flouting law in Epstein name dump"](https://www.aol.com/articles/doj-accused-flouting-law-epstein-225741769.html)
+4. <span id="ref-4"></span>[Rep. Nancy Mace — "Rep. Nancy Mace Demands CIA Disclosure On Jeffrey Epstein, Ghislaine Maxwell Connections"](https://mace.house.gov/media/press-releases/rep-nancy-mace-demands-cia-disclosure-jeffrey-epstein-ghislaine-maxwell)
+5. <span id="ref-5"></span>[CBS News — "Les Wexner, longtime Epstein benefactor, tells Congress he was 'duped by a world-class con man'"](https://www.cbsnews.com/news/les-wexner-jeffrey-epstein-house-testimony/)

@@ -1,12 +1,12 @@
 ---
-title: "Bill Gates' Epstein Files Confession Called 'Most Humiliating': Slate"
+title: "Bill Gates' Confession About Affairs Called 'Most Humiliating': Slate"
 publishedAt: "2026-02-26T13:59:00.000Z"
 source: "Slate"
 sourceUrl: "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDdaMWJjdnc0azdkQ3c1aE5lQS00MmhwOWNlZ21UNFd1MlhYR1JTYk9BTlZOd2pHV3FZV1prTVlVQ05weG5DZVRxYkItZ1NEMWlIcFk0RjFETms0M3pUZWFXS0EwX0JEeEdJTC1mT0x5ZWp1aW1MeUItd0tYcjBZNjZZN0xobVJuc0FBWWpn?oc=5"
 image: "/images/people/bill-gates.jpg"
 imageCaption: "Bill Gates"
 imageCredit: "Wikimedia Commons"
-summary: "Bill Gates acknowledged in a recent interview that he hoped Jeffrey Epstein could help him secure a Nobel Peace Prize, according to a report by Slate. The"
+summary: "Bill Gates told Gates Foundation staff in February 2026 that he had affairs with two Russian women, and he denied taking part in anything illegal with Jeffrey Epstein, according to a recording obtained by The Wall Street Journal and described by Slate."
 people:
   - bill-gates
   - jeffrey-epstein
@@ -16,43 +16,30 @@ tags:
   - associates
   - document-release
 keyTakeaways:
-  - "Bill Gates told ABC News he hoped Jeffrey Epstein could help him win a Nobel Peace Prize, Slate reported."
-  - "Slate characterized the admission as potentially the 'most humiliating' detail from the Epstein files, though not the most serious."
-  - "Melinda French Gates previously stated her discomfort with Gates' Epstein relationship contributed to their 2021 divorce."
-  - "Gates met with Epstein multiple times after Epstein's 2008 conviction on state charges of soliciting a minor."
+  - "Bill Gates told Gates Foundation staff that he had affairs with two Russian women, according to a recording described by Slate."
+  - "He denied doing or seeing anything illicit in connection with Jeffrey Epstein."
+  - "Slate called the confession 'hardly the worst thing' from the files but possibly 'the most humiliating.'"
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-**Bill Gates** acknowledged he hoped **Jeffrey Epstein** could help him secure a **Nobel Peace Prize**, according to Slate.<sup>[1](#ref-1)</sup>
+Bill Gates told Gates Foundation staff in February 2026 that he had affairs with two Russian women, and he denied taking part in anything illegal with Jeffrey Epstein, according to a recording obtained by The Wall Street Journal and described by Slate.<sup>[1](#ref-1)</sup>
 
-The admission came during an interview with ABC News, in which Gates discussed his past relationship with the convicted sex offender, Slate reported.<sup>[1](#ref-1)</sup> Gates said he believed Epstein's connections could assist him in winning the prestigious award, according to the report.<sup>[1](#ref-1)</sup>
+"I did nothing illicit. I saw nothing illicit," Gates said.<sup>[1](#ref-1)</sup> He said one of the women was a bridge player and the other a nuclear physicist.<sup>[1](#ref-1)</sup>
 
-Slate characterized the revelation as potentially "the most humiliating" detail to emerge from the Epstein files, while noting it is "hardly the worst thing" contained in the broader document release.<sup>[1](#ref-1)</sup>
+Slate writer Heather Schwedel wrote that the confession was "hardly the worst thing" from the Epstein files but "may be the most humiliating."<sup>[1](#ref-1)</sup>
 
-## Gates Met With Epstein After Conviction
+## Why Gates Spoke
 
-Gates has previously acknowledged meeting with Epstein multiple times after Epstein's 2008 conviction on state charges of soliciting a minor.<sup>[1](#ref-1)</sup> The Microsoft co-founder has faced ongoing scrutiny over the nature and extent of his interactions with Epstein.
+Gates was answering questions about his relationship with Epstein after the Justice Department released emails that mentioned him.<sup>[1](#ref-1)</sup> He said his former wife, Melinda French Gates, "was always kind of skeptical about the Epstein thing."<sup>[1](#ref-1)</sup>
 
-The Nobel Peace Prize is awarded annually by the Norwegian Nobel Committee in Oslo to individuals or organizations that have made significant contributions to peace. Past recipients include Martin Luther King Jr., Nelson Mandela, and Mother Teresa. The prize includes a medal, diploma, and monetary award.
+Gates has not been charged with a crime.
 
-Gates' former wife, **Melinda French Gates**, has previously stated that her discomfort with her then-husband's relationship with Epstein was a factor in their 2021 divorce.<sup>[1](#ref-1)</sup> The couple announced their separation after 27 years of marriage, with the Epstein connection emerging as one of several reported points of tension.
+## Background
 
-## Ongoing Document Releases
-
-Epstein cultivated relationships with numerous prominent figures in business, politics, academia, and philanthropy before his 2019 arrest on federal sex trafficking charges.<sup>[1](#ref-1)</sup> He died in federal custody in August 2019 in what was ruled a suicide.
-
-The ongoing release of documents related to Epstein's activities has continued to reveal details about his interactions with high-profile individuals. Gates is among several wealthy and influential figures whose associations with Epstein have drawn public attention and criticism.
-
-The **Epstein Transparency Act** requires federal agencies to release records related to Epstein's case.<sup>[1](#ref-1)</sup> The law has prompted the disclosure of millions of pages of previously sealed documents, including emails, flight logs, and investigative materials.
-
-Gates' acknowledgment that he saw Epstein as a potential avenue to a Nobel Prize adds another dimension to questions about why prominent individuals maintained contact with Epstein after his criminal conviction became public.
-
-The ABC News interview in which Gates made the statement represents one of his most extensive public discussions of his relationship with Epstein.<sup>[1](#ref-1)</sup> Gates has previously expressed regret about the association, calling the meetings with Epstein "a huge mistake" in past interviews, according to Slate.<sup>[1](#ref-1)</sup>
-
-The revelation comes as scrutiny of Epstein's network of contacts continues. [Multiple prominent figures have resigned](/news/2026-02-17-full-list-of-politicians-royals-named-in-epstein-files-released) or faced professional consequences after being named in released Epstein files.
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence. Being named in the files is not evidence of wrongdoing.
 
 ## References
 

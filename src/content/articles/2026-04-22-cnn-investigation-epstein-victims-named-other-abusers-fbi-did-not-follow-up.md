@@ -85,6 +85,6 @@ The investigation was published the day before the DOJ Office of the Inspector G
 
 6. <span id="ref-6"></span>[CNN Business — "Billionaire Leon Black made a $158 million payment to Jeffrey Epstein. Senators want to know why"](https://www.cnn.com/2023/07/25/business/leon-black-jeffrey-epstein-senate-investigation)
 
-7. <span id="ref-7"></span>[U.S. Senate Committee on Finance — "Continuing Epstein Investigation, Wyden Questions Leon Black over New Revelations in Epstein Files, Appearance of 'Hush Money' Payments and Surveillance of Women" (March 23, 2026)](https://www.finance.senate.gov/continuing-epstein-investigation-wyden-questions-leon-black-over-new-revelations-in-epstein-files-appearance-of-hush-money-payments-and-surveillance-of-women)
+7. <span id="ref-7"></span>[U.S. Senate Committee on Finance — "Continuing Epstein Investigation, Wyden Questions Leon Black over New Revelations in Epstein Files, Appearance of 'Hush Money' Payments and Surveillance of Women" (March 23, 2026)](https://www.finance.senate.gov/ranking-members-news/continuing-epstein-investigation-wyden-questions-leon-black-over-new-revelations-in-epstein-files-appearance-of-hush-money-payments-and-surveillance-of-women/)
 
 8. <span id="ref-8"></span>[CNN Politics — "Justice Department watchdog to investigate handling of Epstein files"](https://www.cnn.com/2026/04/23/politics/jeffrey-epstein-justice-department-inspector-general)

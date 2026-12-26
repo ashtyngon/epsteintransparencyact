@@ -26,14 +26,14 @@ keyTakeaways:
   - "Acting AG Todd Blanche testified before a Senate Appropriations subcommittee on May 19, 2026."
   - "Asked by Sen. Chris Van Hollen, Blanche committed that the DOJ would not recommend a pardon for Ghislaine Maxwell."
   - "The commitment does not bind President Trump, who alone holds the constitutional pardon power."
-  - "Blanche conducted a 2025 proffer interview with Maxwell; she was later moved to lower-security confinement in Texas."
+  - "Blanche interviewed Maxwell in July 2025; she was later moved to lower-security confinement in Texas."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.92
 ---
 
-Acting Attorney General **Todd Blanche** told a Senate panel on May 19, 2026 that the Justice Department will not recommend a pardon for **Ghislaine Maxwell**, the only person besides **Jeffrey Epstein** to be convicted in the United States in connection with Epstein's trafficking operation.<sup>[1](#ref-1)</sup>
+Acting Attorney General **Todd Blanche** told a Senate panel on May 19, 2026 that the Justice Department will not recommend a pardon for **Ghislaine Maxwell**, who was convicted in 2021 of helping **Jeffrey Epstein** abuse underage girls.<sup>[1](#ref-1)</sup>
 
 The commitment came during a Senate Appropriations subcommittee hearing on the Justice Department's budget. **Sen. Chris Van Hollen**, Democrat of Maryland, pressed Blanche to promise that the department would not advise the White House to grant Maxwell clemency. "Yes, I can commit to that, of course," Blanche replied.<sup>[1](#ref-1)</sup>
 
@@ -43,7 +43,7 @@ Blanche's pledge carries an important limit: it binds only the Justice Departmen
 
 That distinction has kept the question of a Maxwell pardon alive even as Blanche has tried to close the door on it. Trump has said he is "allowed" to pardon Maxwell but has indicated it is not something he is currently considering; in November 2025 the White House said it was "not something he's talking about or even thinking about at this moment in time."<sup>[4](#ref-4)</sup> House Republicans have been openly divided over whether Maxwell should receive leniency in exchange for cooperation, and the issue has hung over the administration since Maxwell began talking to federal officials.
 
-Blanche himself conducted a proffer interview with Maxwell while she was incarcerated at a federal facility in Florida in 2025. Maxwell was later transferred to lower-security confinement in Texas — a move that drew criticism from survivors and lawmakers who saw it as a reward for her cooperation. Maxwell is serving a 20-year sentence after her 2021 conviction on five federal counts; the Supreme Court declined to hear her appeal in October 2025.<sup>[1](#ref-1)</sup>
+Blanche himself interviewed Maxwell over two days in July 2025 at the U.S. attorney's office in Tallahassee, Florida. Maxwell was later transferred to lower-security confinement in Texas — a move that drew criticism from survivors and lawmakers who saw it as a reward for her cooperation. Maxwell is serving a 20-year sentence after her 2021 conviction on five federal counts; the Supreme Court declined to hear her appeal in October 2025.<sup>[1](#ref-1)</sup>
 
 ## Epstein Looms Over the Budget Hearing
 

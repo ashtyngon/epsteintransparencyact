@@ -4,7 +4,7 @@ publishedAt: 2026-02-18T13:43:00.000-05:00
 updatedAt: ''
 source: CBS News
 sourceUrl: https://www.cbsnews.com/news/les-wexner-jeffrey-epstein-house-testimony/
-summary: Les Wexner, the billionaire retail tycoon and longtime financial benefactor of Jeffrey Epstein, testified before the House Oversight Committee on Wednesday, tel
+summary: "Les Wexner told the House Oversight Committee that Jeffrey Epstein was a con man who stole from him, and that he knew nothing of Epstein's crimes."
 image: /images/articles/5123509553_2194653512_c.jpg
 imageCaption: Les Wexner at the Columbus Academy's Celebration of Leadership on October 27, 2010.
 imageCredit: Flickr/columbusacademy
@@ -18,7 +18,7 @@ people:
 relatedArticles:
   - 2026-02-17-rep-mace-demands-full-epstein-files-transparency-pushes-judicial-term-limits
   - 2026-02-17-new-mexico-launches-first-full-investigation-into-epstein-s-zorro-ranch
-  - 2026-02-16-trump-gop-candidate-s-family-bought-epstein-s-abuse-ranch-for-13-4m
+  - 2026-02-16-huffines-family-bought-epstein-new-mexico-ranch
   - 2026-02-16-un-experts-call-for-investigation-into-epstein-files-warn-of-crimes-against-huma
 tags:
   - testimony
@@ -31,10 +31,9 @@ reviewedBy: ''
 reviewedAt: ''
 ---
 
-**Les Wexner**, the billionaire retail tycoon and longtime financial benefactor of Jeffrey Epstein, testified before the House Oversight Committee on Wednesday, telling members he was "duped by a world-class con man," according to a [statement released](https://assets1.cbsnewsstatic.com/hub/cms/prod_cms_alt/file/2026/02/18/f4bef550-dcde-4d79-97fa-9805df890875/statement_of_leslie_h._wexner.pdf) ahead of his deposition.<sup>[1](#ref-1)</sup><sup>[4](#ref-4)</sup> The closed-door deposition marked a significant step in Congress's investigation into Epstein's network of financial and social connections.
+**Les Wexner**, the billionaire retail tycoon and longtime financial benefactor of Jeffrey Epstein, testified before the House Oversight Committee on Wednesday, telling members he was "duped by a world-class con man," according to a [statement released](https://assets1.cbsnewsstatic.com/hub/cms/prod_cms_alt/file/2026/02/18/f4bef550-dcde-4d79-97fa-9805df890875/statement_of_leslie_h._wexner.pdf) ahead of his deposition.<sup>[1](#ref-1)</sup><sup>[4](#ref-4)</sup> The deposition took place behind closed doors in Ohio.
 
-Wexner, whose wealth helped fuel Epstein's fortune, described himself in his statement to Democratic members of the committee as "an ethical man, philanthropist and community builder."<sup>[4](#ref-4)</sup> Members of the House Oversight Committee deposed the retail billionaire as part of the panel's ongoing investigation into Epstein.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup> Here's what he said about specific aspects of his relationship with the disgraced pedophile. 
-
+Wexner described himself in his statement to Democratic members of the committee as "an ethical man, philanthropist and community builder."<sup>[4](#ref-4)</sup> Members of the House Oversight Committee deposed the retail billionaire as part of the panel's ongoing investigation into Epstein.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup> His statement addressed several parts of the relationship. 
 
 ###### On Trusting Epstein and the Deception
 
@@ -62,38 +61,37 @@ Wexner, whose wealth helped fuel Epstein's fortune, described himself in his sta
 
 - "Before going any further, though, I want to acknowledge the survivors of Epstein’s terrible crimes and the devastation that each of them has endured as a result. The pain he inflicted upon them is unfathomable to me."
 
-
-The testimony comes amid renewed scrutiny of Wexner's business and personal relationship with Epstein, which became public after [Wexner's name was unredacted in recently released Epstein files](/news/wexner-s-name-unredacted-in-epstein-files-osu-ties-scrutinized).
+The testimony comes amid renewed scrutiny of Wexner's business and personal relationship with Epstein, which became public after [Wexner's name was unredacted in recently released Epstein files](/news/2026-02-17-wexner-s-name-unredacted-in-epstein-files-osu-ties-scrutinized/).
 
 ## Congressional Investigation Expands
 
 The House Oversight Committee set the deposition for Wednesday morning, with House Democrats scheduled to speak publicly afterward.<sup>[4](#ref-4)</sup> The committee has been investigating Epstein's network following the passage of legislation mandating greater transparency around government records related to the case.
 
-**Rep. Nancy Mace** separately called on the CIA to turn over documents related to Epstein and Ghislaine Maxwell, according to reports Wednesday.<sup>[7](#ref-7)</sup> Mace has been a vocal advocate for full disclosure of Epstein-related files, previously [demanding full transparency and pushing for judicial term limits](/news/2026-02-17-rep-mace-demands-full-epstein-files-transparency-pushes-judicial-term-limits).
+**Rep. Nancy Mace** separately called on the CIA to turn over documents related to Epstein and Ghislaine Maxwell, in a letter dated February 17.<sup>[7](#ref-7)</sup> Mace has been a vocal advocate for full disclosure of Epstein-related files, previously [demanding full transparency and pushing for judicial term limits](/news/2026-02-17-rep-mace-demands-full-epstein-files-transparency-pushes-judicial-term-limits/).
 
-The timing of Wexner's testimony coincides with international investigations into Epstein's activities. Paris prosecutors opened two Epstein-linked probes Wednesday and called on victims to come forward.<sup>[3](#ref-3)</sup> **Prosecutor Laurence Beccuau** called on victims who may have never spoken up before to file formal complaints or make witness accounts to feed French and foreign investigations.<sup>[3](#ref-3)</sup>
+The timing of Wexner's testimony coincides with international investigations into Epstein's activities. Paris prosecutors opened two Epstein-linked probes Wednesday and called on victims to come forward.<sup>[3](#ref-3)</sup> **Prosecutor Laure Beccuau** called on victims who may have never spoken up before to file formal complaints or make witness accounts to feed French and foreign investigations.<sup>[3](#ref-3)</sup>
 
 ## Property Developments
 
-In Texas, former state Senator **Don Huffines**, whose family purchased one of Epstein's former properties, announced plans to convert the New Mexico ranch into a Christian retreat.<sup>[6](#ref-6)</sup> Huffines, who is running for Texas comptroller, told former Rep. Matt Gaetz on his One America News Network show Tuesday that he plans on turning the property into a Christian retreat.<sup>[6](#ref-6)</sup>
+Former Texas state Senator **Don Huffines**, whose family purchased one of Epstein's former properties, announced plans to convert the New Mexico ranch into a Christian retreat.<sup>[6](#ref-6)</sup> Huffines, who is running for Texas comptroller, told former Rep. Matt Gaetz on his One America News Network show Tuesday that he plans on turning the property into a Christian retreat.<sup>[6](#ref-6)</sup>
 
-The property, known as Zorro Ranch, was [the subject of New Mexico's first full investigation](/news/2026-02-17-new-mexico-launches-first-full-investigation-into-epstein-s-zorro-ranch) into Epstein's activities there. [Huffines's family purchased the ranch for $13.4 million](/news/2026-02-16-trump-gop-candidate-s-family-bought-epstein-s-abuse-ranch-for-13-4m), according to previous reports.
+The property, known as Zorro Ranch, was [the subject of a New Mexico legislative inquiry](/news/2026-02-17-new-mexico-launches-first-full-investigation-into-epstein-s-zorro-ranch/) into Epstein's activities there. [Huffines's family purchased the ranch for $13.4 million](/news/2026-02-16-huffines-family-bought-epstein-new-mexico-ranch/), according to previous reports.
 
 ## Wexner's Financial Ties to Epstein
 
-Wexner's business relationship with Epstein has been documented in multiple court filings and financial records. The retail magnate granted Epstein power of attorney over his financial affairs during their decades-long association, which ended in 2007. The nature and extent of their financial relationship has been a focus of congressional investigators examining how Epstein built his wealth and maintained his lifestyle.
+Wexner's business relationship with Epstein has been documented in multiple court filings and financial records. The retail magnate granted Epstein power of attorney over his financial affairs during their decades-long association, which ended in 2007.
 
-In his statement, Wexner also disputed the widely reported claim that he gifted Epstein his Manhattan townhouse at 9 East 71st Street, stating: "Contrary to rumor, I did not give Epstein the New York townhouse; he purchased it from me for what I was told was the appraised value. After we moved out, I never set foot in that house again." Public property records show the 1998 transfer from a [Wexner](/people/leslie-wexner)-linked entity recorded no sale price; the property was valued at approximately $77 million at the time.
+In his statement, Wexner also disputed the widely reported claim that he gifted Epstein his Manhattan townhouse at 9 East 71st Street, stating: "Contrary to rumor, I did not give Epstein the New York townhouse; he purchased it from me for what I was told was the appraised value. After we moved out, I never set foot in that house again."
 
-The House Oversight Committee's investigation represents one of several ongoing inquiries into Epstein's network. The deposition followed months of pressure from lawmakers seeking answers about how Epstein operated and who enabled his activities.
+The House Oversight Committee's investigation represents one of several ongoing inquiries into Epstein's network. Wexner has not been charged with a crime. A legal representative said a federal prosecutor told Wexner's lawyers he was seen as a source of information and "not a target in any respect."<sup>[1](#ref-1)</sup>
 
 ## International Implications
 
-The French investigation announced Wednesday by Prosecutor Beccuau represents an expansion of international scrutiny into Epstein's activities beyond U.S. borders.<sup>[3](#ref-3)</sup> The prosecutor specifically encouraged victims to come forward to support both French and foreign investigations.<sup>[3](#ref-3)</sup>
+Beccuau encouraged victims to come forward to support both French and foreign investigations.<sup>[3](#ref-3)</sup>
 
-The dual investigations opened in Paris follow patterns of international cooperation on Epstein-related cases. [UN experts previously called for investigation into Epstein files and warned of potential crimes against humanity](/news/2026-02-16-un-experts-call-for-investigation-into-epstein-files-warn-of-crimes-against-huma), indicating the global scope of potential criminal activity.
+[UN experts previously called for investigation into Epstein files and warned of potential crimes against humanity](/news/2026-02-16-un-experts-call-for-investigation-into-epstein-files-warn-of-crimes-against-huma/).
 
-The House Oversight Committee has not announced when it will release findings from Wexner's deposition or whether additional witnesses will be called. Democratic members of the committee were scheduled to speak publicly following the closed-door testimony.<sup>[4](#ref-4)</sup>
+The House Oversight Committee has not announced when it will release findings from Wexner's deposition or whether additional witnesses will be called.
 
 ## References
 

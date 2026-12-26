@@ -12,7 +12,6 @@ people:
   - peter-mandelson
   - jeffrey-epstein
 relatedArticles:
-  - 2026-04-17-epstein-curse-threatens-starmer-premiership
   - 2026-04-16-starmer-under-fire-as-mandelson-failed-security-vetting-for-ambassador-role
   - 2026-04-20-starmer-tells-commons-foreign-office-deliberately-withheld-mandelson-vetting
 tags:
@@ -22,7 +21,7 @@ tags:
   - elections
   - international
 keyTakeaways:
-  - "In the May 6, 2026 local elections, Labour lost more than 1,100 of the council seats it was defending."
+  - "In the May 7, 2026 local elections, Labour lost more than 1,100 of the council seats it was defending."
   - "Reform UK gained more than 1,400 seats; the Greens and Liberal Democrats also gained, while Conservatives lost over 500."
   - "Some Labour MPs called on Keir Starmer to resign; he refused, calling the results 'really tough.'"
   - "The vote followed months of damage from Starmer's appointment of Epstein associate Peter Mandelson as ambassador to Washington."
@@ -30,7 +29,7 @@ articleType: news
 confidence: 0.9
 ---
 
-British Prime Minister **Keir Starmer** suffered a punishing defeat in local elections held on May 6, 2026, with his Labour Party shedding more than 1,100 of the council seats it had been defending in a vote widely interpreted as a referendum on a premiership weakened, in part, by the fallout from the **Jeffrey Epstein** scandal.<sup>[1](#ref-1)</sup>
+British Prime Minister **Keir Starmer** suffered a punishing defeat in local elections held on May 7, 2026, with his Labour Party shedding more than 1,100 of the council seats it had been defending in a vote widely interpreted as a referendum on a premiership weakened, in part, by the fallout from the **Jeffrey Epstein** scandal.<sup>[1](#ref-1)</sup>
 
 Across roughly 5,000 seats in 136 council contests, Labour won just over 1,000 — well short of what it held going in. The right-wing populist Reform UK party gained more than 1,400 seats, the Green Party gained more than 300, and the Liberal Democrats more than 150, while the Conservatives lost over 500.<sup>[1](#ref-1)</sup>
 
@@ -50,16 +49,17 @@ Starmer refused to step down. "Let me be clear, these are really tough results, 
 
 The elections were not fought on the Epstein scandal alone — economic discontent and a broader collapse in support for the two main parties drove much of the result. But the contest unfolded against a backdrop of months of damage tied to the case. Starmer had been "further hurt by his disastrous decision to appoint **Peter Mandelson**, a scandal-tarnished friend of Jeffrey Epstein, as Britain's ambassador to Washington," and faced "backlash over his appointment of an ambassador with ties to Jeffrey Epstein," according to reporting on the vote.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup>
 
-Mandelson was dismissed in 2025 as Epstein files were released, and Starmer later told the Commons that the Foreign Office had withheld the security-vetting concerns that should have blocked the appointment. The prime minister had survived an earlier crisis over the matter in February, when some of his own lawmakers urged him to quit.
+Mandelson was dismissed on September 11, 2025, after his emails to Epstein were published, and Starmer later told the Commons that the Foreign Office had withheld the security-vetting concerns that should have blocked the appointment. The prime minister had survived an earlier crisis over the matter in February, when some of his own lawmakers urged him to quit.
 
 ## What Comes Next
 
 Starmer's refusal to resign does not end the threat to his leadership. Before the vote, analysts and Labour figures had pointed to a poor result as a potential trigger for a challenge from a higher-profile rival such as Health Secretary **Wes Streeting**, former Deputy Prime Minister **Angela Rayner**, or Greater Manchester Mayor **Andy Burnham**. Farage had predicted that a strong Reform showing would leave Starmer "gone by the middle of summer."<sup>[2](#ref-2)</sup>
 
-For now, the prime minister has absorbed the loss and stayed in place — but the Epstein-Mandelson affair that helped erode his standing remains an open wound for his government.
+Starmer announced his resignation on June 22, 2026.<sup>[3](#ref-3)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[NPR / OPB — "Keir Starmer's party lost big in U.K. local elections. Here's what comes next"](https://www.opb.org/article/2026/05/10/keir-starmer-s-party-lost-big-in-u-k-local-elections-heres-what-comes-next/)
 
 2. <span id="ref-2"></span>[PBS NewsHour — "Local elections could hasten exit of embattled British Prime Minister Starmer"](https://www.pbs.org/newshour/world/local-elections-could-hasten-exit-of-embattled-british-prime-minister-starmer)
+3. <span id="ref-3"></span>[NBC News: Keir Starmer resigns as prime minister](https://www.nbcnews.com/world/united-kingdom/keir-starmer-resigns-prime-minister-andy-burnham-labour-party-britain-rcna257534)

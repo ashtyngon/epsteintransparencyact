@@ -12,7 +12,6 @@ people:
   - pam-bondi
   - jeffrey-epstein
   - robert-garcia
-  - james-comer
   - donald-trump
   - todd-blanche
   - nancy-mace
@@ -45,7 +44,7 @@ The committee had secured a bipartisan subpoena for Bondi in March, after a moti
 
 ## A Date Announced "45 Minutes" Later
 
-The contempt filing appeared to break the logjam almost immediately. Republicans on the committee announced that Bondi would appear before the panel on May 29 — an announcement that landed, by the Democrats' count, less than an hour after they filed their resolution.
+Republicans on the committee announced that Bondi would appear before the panel on May 29, less than an hour after Democrats filed their resolution.
 
 "Well look at this… 45 minutes after we file contempt charges against Pam Bondi for defying her subpoena to testify, @GOPoversight finally announces a date for her appearance," Oversight Democrats wrote.<sup>[1](#ref-1)</sup>
 

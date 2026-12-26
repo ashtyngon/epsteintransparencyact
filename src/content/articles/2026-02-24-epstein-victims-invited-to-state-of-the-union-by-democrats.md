@@ -5,11 +5,10 @@ source: "New York Times"
 sourceUrl: "https://www.nytimes.com/2026/02/24/us/politics/state-of-the-union-guest-list.html"
 image: "/images/people/jeffrey-epstein.jpg"
 imageCaption: "Jeffrey Epstein"
-summary: "Democratic members of Congress have invited survivors of Jeffrey Epstein's abuse to attend President Donald Trump's State of the Union address on Tuesday"
+summary: "Democrats invited survivors of Jeffrey Epstein's abuse to President Donald Trump's State of the Union address on February 24, 2026, The New York Times reported."
 people:
   - jeffrey-epstein
   - donald-trump
-  - nancy-mace
   - ghislaine-maxwell
   - robert-garcia
 relatedArticles:
@@ -20,49 +19,41 @@ tags:
   - survivors
   - political
 keyTakeaways:
-  - "Democratic lawmakers invited Jeffrey Epstein abuse survivors to attend President Trump's State of the Union address on Tuesday evening."
-  - "The guest list also includes Erika Kirk, identified by The New York Times as a victim of Trump's immigration enforcement policies."
-  - "U.S. Olympic hockey team members were invited by Democratic lawmakers to the address in the House chamber."
-  - "The specific identities of the Epstein survivors and which members extended the invitations were not disclosed."
-  - "Each member of Congress receives tickets to distribute to guests for the annual State of the Union address."
+  - "Democrats invited Epstein survivors to the February 24, 2026, State of the Union address."
+  - "Guests included Haley Robson, Annie Farmer, Lisa Phillips and Dani Bensky."
+  - "Erika Kirk, the widow of Charlie Kirk, was a guest of President Donald Trump."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-Democratic members of Congress have invited survivors of Jeffrey Epstein's abuse to attend President Donald Trump's State of the Union address on Tuesday evening, according to The New York Times.<sup>[1](#ref-1)</sup>
+Democrats invited survivors of Jeffrey Epstein's abuse to President Donald Trump's State of the Union address on February 24, 2026, The New York Times reported.<sup>[1](#ref-1)</sup>
 
-The invitations represent an effort by Democratic lawmakers to spotlight issues including Epstein's crimes and the administration's immigration policies during the annual presidential address to a joint session of Congress.<sup>[1](#ref-1)</sup> Each member of Congress receives a limited number of tickets to distribute to guests for the State of the Union, which takes place in the House chamber.
+## Democrats' Guests
 
-## Epstein Survivors Among Invited Guests
+- Rep. Ro Khanna of California invited Haley Robson, who has said Epstein began abusing her when she was 16.<sup>[2](#ref-2)</sup>
 
-The Times reported that Epstein victims are among those invited by Democratic lawmakers to attend the address.<sup>[1](#ref-1)</sup> The specific identities of the survivors and which members extended the invitations were not disclosed in the report.
+- Rep. Jamie Raskin of Maryland invited Sky and Amanda Roberts, the brother and sister-in-law of the late Virginia Giuffre.<sup>[2](#ref-2)</sup>
 
-The invitations come as Congress continues to press for transparency regarding Epstein's connections to prominent figures in government and business. Rep. Nancy Mace (R-S.C.) recently stated that released Epstein files reveal a ["much bigger" criminal network](/news/2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network) than previously understood, while Rep. Robert Garcia (D-Calif.) has alleged that [the Department of Justice withheld FBI interviews](/news/2026-02-24-rep-garcia-doj-withheld-fbi-interviews-with-trump-accuser-in-epstein-files) with a Trump accuser in materials released under the Epstein Transparency Act.
+- Rep. Robert Garcia of California invited Annie Farmer.<sup>[2](#ref-2)</sup>
 
-Jeffrey Epstein died in federal custody in August 2019 while awaiting trial on federal sex trafficking charges. His longtime associate Ghislaine Maxwell was convicted in December 2021 on federal charges of sex trafficking minors and is currently serving a 20-year prison sentence. Epstein previously pleaded guilty in 2008 to state charges of soliciting a minor under a controversial non-prosecution agreement that allowed him to avoid federal charges at that time.
+- Rep. Maxine Dexter of Oregon, who did not plan to attend, invited Lisa Phillips.<sup>[2](#ref-2)</sup>
 
-## Immigration Policy Victim Also Invited
+- Senate Minority Leader Chuck Schumer invited Dani Bensky.<sup>[2](#ref-2)</sup>
 
-The Times also reported that Democratic lawmakers invited Erika Kirk to the address.<sup>[1](#ref-1)</sup> Kirk is identified in the Times report as a victim of Trump's aggressive immigration enforcement policies, though specific details about her case were not provided in the article. The inclusion of Kirk on the guest list signals Democratic opposition to the administration's immigration crackdown.
+- Rep. Melanie Stansbury of New Mexico invited state Rep. Andrea Romero, who has launched a state investigation of Epstein's Zorro Ranch.<sup>[2](#ref-2)</sup>
 
-## Olympic Athletes on Guest List
+## Trump's Guests
 
-Members of the U.S. Olympic hockey team were also invited by Democratic lawmakers to attend the address.<sup>[1](#ref-1)</sup> The specific hockey players invited and which lawmakers extended the invitations were not specified in the report.
+Trump's own guests included Erika Kirk, the widow of Turning Point USA founder Charlie Kirk, and the parents of Sarah Beckstrom, a National Guard member who was shot and killed in Washington.<sup>[3](#ref-3)</sup> The guest list also included U.S. Olympic hockey players, The Times reported.<sup>[1](#ref-1)</sup>
 
-The inclusion of Olympic athletes on State of the Union guest lists follows a longstanding tradition of inviting sports figures and other prominent Americans to the annual address. Athletes who have represented the United States in international competition are frequently honored at such events.
+## The Epstein Files
 
-## Congressional Guest Lists as Political Messaging
-
-Members of both parties routinely use State of the Union guest lists to draw attention to policy priorities and political positions. Guests are typically seated in the gallery above the House floor and are often acknowledged during the president's remarks or in media coverage surrounding the event.
-
-The practice allows lawmakers to personalize policy debates by featuring individuals directly affected by government actions or inaction. Previous State of the Union addresses have included crime victims, military service members, small business owners, and individuals impacted by various policy decisions.<sup>[1](#ref-1)</sup>
-
-The choice to invite Epstein survivors indicates Democratic lawmakers' intention to maintain focus on the case and outstanding questions about Epstein's network of associates. The FBI began its review of Epstein-related records following passage of the Epstein Transparency Act, which Trump signed into law requiring federal agencies to declassify and release documents related to the case.
-
-The State of the Union address provides a high-profile platform for lawmakers to demonstrate their legislative priorities through their selection of guests. The annual event draws significant media attention, making guest invitations a visible form of political messaging. Democratic lawmakers' selection of Epstein survivors for Tuesday's address places the ongoing questions about the case and its broader implications in the national spotlight during one of the year's most-watched political events.
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[New York Times — "Guest List for State of the Union Includes Epstein Victims, Erika Kirk and U.S. Olympic Hockey Players"](https://www.nytimes.com/2026/02/24/us/politics/state-of-the-union-guest-list.html)
+2. <span id="ref-2"></span>[Newsweek — "Full List of Epstein Survivors Attending Trump's SOTU—and Who Invited Them"](https://www.newsweek.com/full-list-of-epstein-survivors-attending-trumps-sotuand-who-invited-them-11570277)
+3. <span id="ref-3"></span>[FOX 7 Austin — "State of the Union guests: Trump invites Erika Kirk, parents of slain National Guard member"](https://www.fox7austin.com/news/state-union-guests-trump-invites-erika-kirk-parents-slain-national-guard-member)

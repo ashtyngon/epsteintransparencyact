@@ -1,11 +1,11 @@
 ---
-title: "Telegraph Reports Epstein Hidden Storage Units Across US"
+title: "Telegraph: Epstein Kept Files and Computers in Storage Units Across the U.S."
 publishedAt: "2026-02-22T22:29:00.000Z"
 source: "The Telegraph"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1B0RExZcWUtX19YV0NqLWFRTU1RSUV4TVRFNkF6Q2o5YVZZcFVzTUtYc3hqOExMUGZVekVEU0RPWnZqV1N3TVFjeHFnOEZIZERrRjZ4a0JvTGFnTUZCZkQxRFpadEdMYnFQUGZQaklONVg0bWsybVJ1R0NmY05zd2lzTzJlU3JWVjdQQVRDV1hRem9scXhMZGZFaXhqLUpuSDZNOXJQMHd2Nms?oc=5"
 image: "/images/documents/black-book-p2.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "Jeffrey Epstein maintained secret storage units across the United States containing unreleased evidence, according to a report by The Telegraph. The storage"
+summary: "Jeffrey Epstein rented at least six storage units and paid private detectives to move computers and files out of his Florida home, The Telegraph reported."
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
@@ -14,43 +14,38 @@ tags:
   - document-release
   - breaking
 keyTakeaways:
-  - "The Telegraph reported that Jeffrey Epstein maintained secret storage units containing files across multiple U.S. locations."
-  - "The newspaper described the units as containing unreleased evidence, though specific locations and contents were not disclosed."
-  - "The disclosure adds to evidence scattered across Epstein's Manhattan mansion, private island, and New Mexico ranch."
+  - "The Telegraph reported that Jeffrey Epstein rented at least six storage units in the United States."
+  - "Private detectives moved computers and other items out of his Palm Beach home before a police search in October 2005, the newspaper reported."
+  - "Search warrants reviewed by The Telegraph suggest that authorities never searched the units."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-**Jeffrey Epstein** maintained secret storage units containing files across the United States, **The Telegraph** reported.<sup>[1](#ref-1)</sup>
 
-The newspaper described the facilities as holding materials that have not been made public, located at multiple sites across the country.<sup>[1](#ref-1)</sup> The Telegraph characterized the units as "secret" in its report.<sup>[1](#ref-1)</sup>
+**Jeffrey Epstein** kept files, computers and photographs in at least six rented storage units across the United States, **The Telegraph** reported.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup>
 
-The Telegraph did not disclose the specific locations of the storage units, how many facilities Epstein maintained, or what types of files they contained.<sup>[1](#ref-1)</sup>
+Epstein paid private detectives to move items out of his Palm Beach home before a police search in October 2005, the newspaper reported. The items were kept in a storage unit in Palm Beach for several years.<sup>[2](#ref-2)</sup>
 
-## Evidence from Known Epstein Properties
+## What Was in the Unit
 
-Federal prosecutors previously seized extensive materials from Epstein's known properties during their investigation.<sup>[1](#ref-1)</sup> The FBI documented thousands of photographs, videos, and documents during searches of his Manhattan mansion, his private island in the U.S. Virgin Islands, and his New Mexico ranch.<sup>[1](#ref-1)</sup>
+An inventory of the Palm Beach unit listed three computers, 29 address books, video tapes, nude photographs and a three-page list of masseuses in Florida, according to The Telegraph.<sup>[2](#ref-2)</sup>
 
-Epstein died by suicide in his Manhattan jail cell in August 2019 while awaiting trial on federal sex trafficking charges. His longtime associate **Ghislaine Maxwell** was convicted in December 2021 on five counts related to recruiting and grooming underage girls for Epstein to abuse.
+Michael Reiter, the former Palm Beach police chief, later said Epstein's house "had been cleaned up" before the search.<sup>[2](#ref-2)</sup>
 
-The existence of additional storage facilities indicates Epstein distributed materials across multiple locations beyond his primary residences. Federal authorities have not publicly stated whether they were aware of these storage units before The Telegraph's report.<sup>[1](#ref-1)</sup>
+## Were the Units Searched?
 
-## Document Release Efforts
+Search warrants reviewed by The Telegraph suggest that U.S. authorities never searched the units. The FBI later recovered copies of two of the computer hard drives. It is not known whether anything else in the Palm Beach unit was found.<sup>[2](#ref-2)</sup>
 
-The **Epstein Transparency Act**, signed into law in January 2026, requires the release of FBI, Justice Department, and other federal agency records related to Epstein's criminal activities and associates. The FBI began its formal review of Epstein-related records shortly after the law took effect.
+Credit card records show payments to storage companies until 2019, the year Epstein died, LBC reported. The FBI has said it found no evidence that Epstein kept compromising material on well-known people.<sup>[3](#ref-3)</sup>
 
-The agency has not provided a timeline for when it will complete document releases under the statute. Multiple jurisdictions continue to investigate individuals and institutions connected to Epstein's criminal network.
+## Background
 
-## Investigation Context
-
-Federal searches of Epstein's properties occurred following his July 2019 arrest on sex trafficking charges. Prosecutors alleged Epstein operated a years-long scheme to sexually abuse dozens of underage girls at his residences in Manhattan and Palm Beach, Florida.
-
-The materials seized during those searches formed part of the evidence used in the prosecution of Maxwell, who was sentenced to 20 years in federal prison. Prosecutors presented testimony from multiple victims and documentary evidence showing Maxwell's role in facilitating Epstein's abuse.
-
-The Telegraph's report did not indicate whether law enforcement agencies have accessed the storage facilities or whether the contents remain sealed.<sup>[1](#ref-1)</sup>
+Epstein died in a federal jail in Manhattan on August 10, 2019, while awaiting trial on sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[The Telegraph — "Exclusive: Epstein hid secret files in storage units across US"](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1B0RExZcWUtX19YV0NqLWFRTU1RSUV4TVRFNkF6Q2o5YVZZcFVzTUtYc3hqOExMUGZVekVEU0RPWnZqV1N3TVFjeHFnOEZIZERrRjZ4a0JvTGFnTUZCZkQxRFpadEdMYnFQUGZQaklONVg0bWsybVJ1R0NmY05zd2lzTzJlU3JWVjdQQVRDV1hRem9scXhMZGZFaXhqLUpuSDZNOXJQMHd2Nms?oc=5)
+2. <span id="ref-2"></span>[The Telegraph via Yahoo News — "Revealed: The contents of Epstein's secret storage locker"](https://www.yahoo.com/news/articles/revealed-contents-epstein-secret-storage-060000866.html)
+3. <span id="ref-3"></span>[LBC — "Jeffrey Epstein 'hid secret files' in storage lockers across US"](https://www.lbc.co.uk/article/epstein-storage-lockers-us-5HjdTNt_2/)

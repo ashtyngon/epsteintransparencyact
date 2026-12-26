@@ -12,8 +12,6 @@ notableConnections:
   - peter-mandelson
 firstMentionedDate: 2026-01-30
 sources:
-  - title: "Mandelson Tried to Get Epstein Associate Access to Downing Street Under Gordon Brown — The Times"
-    url: "https://www.thetimes.com/uk/politics/article/mandelson-epstein-goddaughter-downing-street-gordon-brown"
   - title: "Mandelson tried to get Epstein's 'goddaughter' access to 10 Downing Street — Al Jazeera"
     url: "https://www.aljazeera.com/news/2026/4/2/mandelson-tried-to-get-epsteins-goddaughter-access-to-10-downing-street"
   - title: "Britain's former PM turned PI: why is Gordon Brown delving so deep into the Epstein files? — The Irish Times"

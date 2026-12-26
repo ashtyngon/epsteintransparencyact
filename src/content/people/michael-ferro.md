@@ -1,7 +1,7 @@
 ---
 name: "Michael Ferro"
 seoTitle: "Michael Ferro Epstein — Tribune Media Mogul Connection"
-seoDescription: "Chicago Tribune and Sun-Times chairman Michael Ferro canceled a last-minute Epstein meeting. Emails revealed in February 2026 Epstein files."
+seoDescription: "Former Chicago Tribune and Sun-Times chairman Michael Ferro canceled a last-minute Epstein meeting. Emails revealed in February 2026 Epstein files."
 aliases:
   - "Michael W. Ferro Jr."
 role: "Media executive, former chairman of the Chicago Tribune and Chicago Sun-Times"
@@ -12,10 +12,8 @@ notableConnections:
 firstMentionedDate: 2026-02-13
 image: "/images/people/michael-ferro.jpg"
 sources:
-  - title: "Media Mogul Michael Ferro Canceled Last-Minute Epstein Meeting, Emails Reveal — Chicago Tribune"
-    url: "https://www.chicagotribune.com/2026/02/13/michael-ferro-epstein-emails/"
-  - title: "Epstein Files Feature Names Across Media, Finance, and Politics — Axios"
-    url: "https://www.axios.com/2026/02/13/epstein-files-media-names-ferro"
+  - title: "Former Tribune and Sun-Times Chair Michael Ferro canceled Epstein meeting at last minute, emails show — Chicago Tribune"
+    url: "https://www.chicagotribune.com/2026/02/13/michael-ferro-epstein-files/"
 sensitive: false
 ---
 
@@ -25,7 +23,7 @@ Michael Ferro is a Chicago-based media executive and investor who held leadershi
 
 Emails released under the Epstein Transparency Act showed Ferro in correspondence related to a planned meeting with [Jeffrey Epstein](/people/jeffrey-epstein). According to the Chicago Tribune's reporting on the documents, Ferro canceled the meeting with Epstein "at the last minute." The correspondence adds Ferro to the list of prominent media figures whose proximity to Epstein — however tangential — is now documented in public records.
 
-The released emails did not detail the purpose of the planned meeting, when it was scheduled, who arranged it, or why Ferro canceled. The fact that a meeting was planned at all indicates Ferro was within the orbit of individuals who facilitated introductions to Epstein, a pattern documented extensively across multiple industries in the released files.
+The Tribune reported that the meeting was set for April 15, 2019, at Epstein's home in Palm Beach.
 
 ## Significance
 
@@ -36,8 +34,6 @@ Ferro's appearance in the files came during the same week that brought other med
 ## Context
 
 The Ferro revelation was reported alongside a wave of disclosures affecting executives across finance, politics, and academia. The January 30, 2026 DOJ release contained approximately 3 million pages of documents, triggering resignations at Goldman Sachs, DP World, and multiple universities. Deputy Attorney General Todd Blanche accused some congressional members of naming "completely random people" with no actual Epstein ties during floor speeches, highlighting the difficulty of distinguishing meaningful connections from incidental mentions in a dataset of this scale.
-
-Ferro has not publicly commented on the email correspondence or the nature of the planned meeting with Epstein.
 
 ## Documents
 

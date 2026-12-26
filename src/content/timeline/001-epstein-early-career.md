@@ -4,7 +4,7 @@ date: 1976-01-01
 era: origins
 category: biography
 significance: standard
-summary: "Jeffrey Epstein is hired at Bear Stearns through a Dalton School connection, rises to limited partner, then leaves under unclear circumstances to establish a secretive financial empire managing money for billionaire Les Wexner."
+summary: "Jeffrey Epstein leaves a teaching job at the Dalton School for Bear Stearns in 1976. He becomes a partner in 1980, leaves by 1981, sets up his own firm and goes on to manage the money of retail billionaire Leslie Wexner."
 people:
   - jeffrey-epstein
   - leslie-wexner
@@ -12,30 +12,30 @@ order: 1
 sources:
   - title: "Jeffrey Epstein: International Moneyman of Mystery — New York Magazine"
     url: "https://nymag.com/nymetro/news/people/n_7912/"
-  - title: "How Jeffrey Epstein Made His Money — NYT"
-    url: "https://www.nytimes.com/2019/07/25/business/jeffrey-epstein-wealth.html"
+  - title: "Did Bill Barr's Father 'Mentor' Jeffrey Epstein and Write a 'Bizarre' Novel? — Snopes"
+    url: "https://www.snopes.com/fact-check/bill-barr-jeffrey-epstein-book/"
+  - title: "Jeffrey Epstein's prep-school students remember their 'flamboyantly' dressed teacher — Yahoo Finance"
+    url: "https://finance.yahoo.com/news/jeffrey-epstein-dalton-school-math-teacher-yearbook-photos-125122535.html"
+  - title: "A Review of the Federal Government's Mishandling of the Jeffrey Epstein and Ghislaine Maxwell Criminal Investigations (PDF) — House Oversight Committee majority"
+    url: "https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf"
+  - title: "Ohio billionaire Les Wexner issues statement ahead of deposition in Jeffrey Epstein investigation — Yahoo News"
+    url: "https://www.yahoo.com/news/articles/ohio-billionaire-les-wexner-issues-164508594.html"
 ---
 
 ## Bear Stearns
 
-From 1973 to 1975, Jeffrey Epstein worked as a math and physics teacher at the Dalton School, an elite private school on Manhattan's Upper East Side. The headmaster at the time was Donald Barr, father of future U.S. Attorney General William Barr. Epstein was hired despite lacking a college degree. A parent of one of his students facilitated an introduction to Bear Stearns, and in 1976, chairman Alan C. "Ace" Greenberg brought Epstein on board.
+Jeffrey Epstein taught math and physics at the Dalton School, a private school on Manhattan's Upper East Side, from September 1974 until 1976. He did not have a college degree. Donald Barr, the father of future U.S. Attorney General William Barr, was headmaster until the summer of 1974. Accounts differ on whether Barr had any part in hiring him.
 
-At Bear Stearns, Epstein worked as an options trader in the Special Products Division, advising wealthy clients on tax strategy and financial planning. He rose quickly through the ranks, making limited partner by 1980. His tenure ended in 1981. Reports indicate he was asked to leave following a policy violation, though the precise nature of the infraction has never been publicly confirmed by the firm.
+According to a 2002 New York Magazine profile, the father of one of his students suggested that he call Alan "Ace" Greenberg, then a senior partner at Bear Stearns. Epstein joined the firm in 1976 as a junior assistant to a floor trader at the American Stock Exchange. He later worked in its special products division, where he advised wealthy clients on the tax effects of their investments. He became a partner in 1980 and had left the firm by 1981.
 
 ## J. Epstein & Co.
 
-After departing Bear Stearns, Epstein founded his own firm, J. Epstein & Co., around 1982. The operation was remarkably opaque. In a 2002 profile by Landon Thomas Jr. in New York Magazine, Epstein claimed his firm required a minimum account balance of $1 billion, placing him in an extraordinarily narrow niche of financial management. No client list was ever publicly confirmed beyond one name: Leslie Wexner.
-
-Epstein later registered the Financial Trust Company in the U.S. Virgin Islands, further obscuring the structure and scope of his financial dealings. Tax benefits available in the territory provided additional incentive for the arrangement. Despite years of scrutiny, investigators and journalists have never been able to fully map the sources of Epstein's wealth.
+Epstein set up his own firm, J. Epstein & Co., in 1982. The New York Magazine profile said he took only clients with $1 billion or more. The firm was later reincorporated in St. Thomas, in the U.S. Virgin Islands, as the Financial Trust Company.
 
 ## The Wexner Connection
 
-Around 1986 or 1987, Epstein was introduced to Les Wexner, the billionaire founder of The Limited (parent company of Victoria's Secret, Bath & Body Works, and other retail brands). The introduction came through Robert Meister, vice chairman of the Aon Corporation.
+Leslie Wexner, the founder of The Limited, has said he was introduced to Epstein by Robert Meister, then vice chairman of the insurance company Aon. In a February 2026 statement he placed the meeting in the mid-to-late 1980s. By about 1987 Epstein was managing his finances.
 
-The relationship quickly became unusually close. By 1991, Wexner had granted Epstein sweeping power of attorney, authorizing him to sign tax returns, manage finances, hire and fire employees, borrow money, and buy and sell real estate on Wexner's behalf. In 1989, Wexner purchased the townhouse at 9 East 71st Street in Manhattan for approximately $13.2 million. In 1998, the property was transferred to Epstein for $0, according to property records. The 21,000-square-foot mansion would later become a central location in the criminal case against Epstein.
+In 1991 Wexner gave Epstein a power of attorney. It allowed him to sign checks, hire staff, borrow money, and buy and sell property for Wexner. Wexner had bought the townhouse at 9 East 71st Street in Manhattan for about $13 million in 1989. New York Magazine reported that he turned it over to Epstein in 1995. Federal agents searched the house in July 2019.
 
-## The Financial Mystery
-
-The fundamental question of how Epstein accumulated a fortune estimated in the hundreds of millions of dollars has never been satisfactorily answered. His claimed business model -- managing money exclusively for billionaires -- was never independently verified. No former employees have publicly described the firm's day-to-day investment operations. No major trading activity under his name has been identified in market records.
-
-Some financial analysts have speculated that Epstein's wealth derived primarily from his relationship with Wexner, either through management fees or through other arrangements that have not been disclosed. Wexner stated in 2019 that Epstein had misappropriated "vast sums" of his money, though he did not specify amounts or timelines. The full financial picture remains one of the most unresolved aspects of the Epstein case.
+Wexner testified to the House Oversight Committee on February 18, 2026, that Epstein had stolen from him. He said that he had been conned, that he cut ties with Epstein nearly 20 years earlier, and that he knew nothing of Epstein's crimes. He has not been charged with any crime.

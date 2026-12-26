@@ -8,7 +8,6 @@ imageCaption: "Nancy Mace"
 summary: "Rep. Nancy Mace accused the DOJ of hiding names in the Epstein files, saying 'they're missing names' after the agency declared its document release complete."
 people:
   - nancy-mace
-  - ghislaine-maxwell
   - jeffrey-epstein
   - marjorie-taylor-greene
   - pam-bondi
@@ -27,9 +26,9 @@ tags:
   - political
   - breaking
 keyTakeaways:
-  - Rep. Nancy Mace accused the DOJ of excluding names from Epstein files after receiving a letter declaring the release complete.
-  - Mace stated "They're missing names" in response to the Justice Department's announcement of completing document production.
-  - The criticism adds to growing Republican frustration with the Trump DOJ's handling of Epstein file redactions and transparency.
+  - "Rep. Nancy Mace said names were missing from the list the Justice Department sent to Congress on February 14, 2026."
+  - "The department says it withheld records only on grounds of privilege and not for embarrassment or political sensitivity."
+  - "Mace was one of four House Republicans who signed the petition that forced a vote on the law."
 status: published
 aiGenerated: true
 articleType: news
@@ -42,15 +41,15 @@ Rep. **Nancy Mace** accused the Department of Justice of excluding names from th
 
 ## The DOJ Letter
 
-The Department of Justice on Feb. 15 sent Congress a list of "politically exposed persons" drawn from the millions of files released in connection with its investigations into convicted sex offender **Jeffrey Epstein**. The letter included the names of more than 300 prominent figures who appear in the files, regardless of context, and did not specify the degree to which individuals were linked to or in contact with Epstein.<sup>[2](#ref-2)</sup>
+The Department of Justice on Feb. 14 sent Congress a list of "politically exposed persons" drawn from the millions of files released in connection with its investigations into convicted sex offender **Jeffrey Epstein**. The letter included the names of more than 300 prominent figures who appear in the files, regardless of context, and did not specify the degree to which individuals were linked to or in contact with Epstein.<sup>[2](#ref-2)</sup>
 
 The department cited work product privilege, deliberative process privilege and attorney-client privilege as justifications for its redactions.<sup>[1](#ref-1)</sup>
 
 ## What Mace Cited
 
-Mace, one of four Republicans who signed the initial discharge petition that brought the Epstein Files Transparency Act to the House floor, challenged the DOJ's legal basis for withholding material. She argued that federal agencies "have already waived privileges with the information they've already disclosed redacted and unredacted" and that if there is no active investigation or prosecution, the DOJ cannot continue to cite those privileges.<sup>[1](#ref-1)</sup>
+Mace, one of four Republicans who signed the initial discharge petition that brought the law to the House floor, challenged the DOJ's legal basis for withholding material. She argued that federal agencies "have already waived privileges with the information they've already disclosed redacted and unredacted" and that if there is no active investigation or prosecution, the DOJ cannot continue to cite those privileges.<sup>[1](#ref-1)</sup>
 
-In a pointed disclosure, Mace said she had identified an internal FBI email from March 17, 2025, in which agents requested "clear and specific guidance" on redacting photographs depicting "former U.S. Presidents, Secretary of State, and other celebrities" from the Epstein files.<sup>[1](#ref-1)</sup>
+Mace said she had identified an internal FBI email from March 17, 2025, in which agents requested "clear and specific guidance" on redacting photographs depicting "former U.S. Presidents, Secretary of State, and other celebrities" from the Epstein files.<sup>[1](#ref-1)</sup>
 
 During a Feb. 12 appearance on "Piers Morgan Uncensored," Mace said: "You would be shocked, Piers, at some of the names that I have seen that came across the DOJ in emails that the DOJ is protecting. We're talking about famous people, rich people, people in power, prime ministers, former prime ministers, former presidents, et cetera, media personalities."<sup>[6](#ref-6)</sup>
 
@@ -58,22 +57,22 @@ Mace also [demanded the DOJ explain](/news/2026-02-16-rep-mace-demands-unredacte
 
 ## Bipartisan Criticism
 
-Mace's accusations added to a growing bipartisan backlash against the DOJ's handling of the files. Rep. **Thomas Massie** has [repeatedly challenged](/news/2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions/) Attorney General **Pam Bondi** over redactions and [declared publicly](/news/2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts/) that he was "not suicidal" as pressure mounted.<sup>[2](#ref-2)</sup><sup>[3](#ref-3)</sup> Rep. **Marjorie Taylor Greene** [called the administration's approach](/news/2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation/) a "political miscalculation."<sup>[4](#ref-4)</sup>
+Rep. **Thomas Massie** has [repeatedly challenged](/news/2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions/) Attorney General **Pam Bondi** over redactions and [declared publicly](/news/2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts/) that he was "not suicidal" as pressure mounted.<sup>[2](#ref-2)</sup><sup>[3](#ref-3)</sup> Former Rep. **Marjorie Taylor Greene** [called the administration's approach](/news/2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation/) a "political miscalculation."<sup>[4](#ref-4)</sup>
 
 Rep. **Ro Khanna**, a co-author of the transparency law, said the DOJ was "purposefully muddying the waters on who was a predator and who was mentioned in an email" by releasing the broad 300-name list without context.<sup>[5](#ref-5)</sup>
 
 ## Transparency Act Implementation
 
-Congress passed the Epstein Transparency Act requiring federal agencies to review and release documents related to Epstein's criminal activities and associations. The FBI began its review after the law took effect, and the DOJ released its first batch of files on Jan. 30.
+Congress passed the Epstein Files Transparency Act requiring federal agencies to review and release documents related to Epstein's criminal activities and associations. The FBI began its review after the law took effect, and the DOJ released its first batch of files on Dec. 19, 2025. The largest batch followed on Jan. 30, 2026.
 
-Multiple document batches have been released, naming hundreds of individuals who had contact with Epstein. Courts have also released separate batches of Epstein-related materials. The department has come under sustained criticism from Epstein victims and members of Congress over inconsistent redactions of names and details in the millions of released pages.<sup>[2](#ref-2)</sup>
+The department has come under sustained criticism from Epstein victims and members of Congress over inconsistent redactions of names and details in the millions of released pages.<sup>[2](#ref-2)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[Mace slams DOJ over letter about completing Epstein files release: 'They're missing names' - The Hill](https://thehill.com/homenews/house/5739802-mace-criticizes-doj-redactions/)
 2. <span id="ref-2"></span>[Justice Department lists hundreds of prominent people named in Epstein files in letter to Congress - CNN](https://www.cnn.com/2026/02/15/politics/doj-epstein-files-prominent-people)
-3. <span id="ref-3"></span>[Massie Declares 'Not Suicidal' as Epstein Files Pressure Mounts](/news/2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts/)
-4. <span id="ref-4"></span>[Greene Blasts Trump's Epstein File Handling](/news/2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation/)
+3. <span id="ref-3"></span>[Massie Declares 'I Am Not Suicidal' as Epstein Files Pressure Mounts](/news/2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts/)
+4. <span id="ref-4"></span>[Greene Blasts Trump's Epstein File Handling as 'Political Miscalculation'](/news/2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation/)
 5. <span id="ref-5"></span>[Khanna Demands Names After Major Epstein Associate Steps Down](/news/2026-02-13-khanna-demands-names-after-major-epstein-associate-steps-down/)
 6. <span id="ref-6"></span>[Nancy Mace on unredacted names in Epstein files: 'You would be shocked' - The Hill](https://thehill.com/homenews/house/5735449-mace-shocked-epstein-files-names/)
-7. <span id="ref-7"></span>[Rep. Mace Demands Unredacted Epstein Co-Conspirator Files](/news/2026-02-16-rep-mace-demands-unredacted-epstein-co-conspirator-files/)
+7. <span id="ref-7"></span>[Rep. Mace Demands Unredacted Memo on Potential Epstein Co-Conspirators](/news/2026-02-16-rep-mace-demands-unredacted-epstein-co-conspirator-files/)

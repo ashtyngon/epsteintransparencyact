@@ -1,11 +1,11 @@
 ---
-title: "Alexander Acosta serves as Trump's Labor Secretary despite Epstein plea deal"
+title: "Alexander Acosta serves as Trump's Labor Secretary until Epstein case forces him out"
 date: 2017-04-28
 endDate: 2019-07-19
 era: exposure
 category: other
 significance: standard
-summary: "Alexander Acosta, the U.S. Attorney who brokered Epstein's secret plea deal, serves as Trump's Secretary of Labor from 2017 until resigning in July 2019 under intense scrutiny following Epstein's federal arrest."
+summary: "Alexander Acosta, whose office signed Epstein's 2007 non-prosecution agreement, serves as Secretary of Labor from April 2017. He announces his resignation on July 12, 2019, six days after Epstein's federal arrest."
 people:
   - jeffrey-epstein
   - donald-trump
@@ -16,26 +16,26 @@ relatedEvents:
   - 008-miami-herald-perversion-of-justice
 order: 24
 sources:
-  - title: "Acosta Resigns Amid Epstein Controversy — NPR"
-    url: "https://www.npr.org/2019/07/12/739881163/alexander-acosta-steps-down-as-labor-secretary-amid-epstein-controversy"
-  - title: "Trump Announces Acosta Resignation — Reuters"
-    url: "https://www.reuters.com/article/us-people-jeffrey-epstein-acosta-idUSKCN1UE1V3"
+  - title: "Roll Call Vote on Confirmation of R. Alexander Acosta, April 27, 2017 — U.S. Senate"
+    url: "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00116.htm"
+  - title: "Alex Acosta sworn in as U.S. labor secretary — PBS News"
+    url: "https://www.pbs.org/newshour/politics/alex-acosta-sworn-u-s-labor-secretary"
+  - title: "Executive summary of report on the Epstein investigation, November 2020 — DOJ Office of Professional Responsibility"
+    url: "https://www.justice.gov/opr/page/file/1336471/dl"
+  - title: "Acosta resigns amid questions about handling of Epstein case — CBS News"
+    url: "https://www.cbsnews.com/news/acosta-resigns-us-labor-secretary-announced-resignation-amid-questions-jeffrey-epstein-plea-deal-today-2019-07-12/"
+  - title: "Alex Acosta resigns amid furor over Epstein plea deal — CNN"
+    url: "https://www.cnn.com/2019/07/12/politics/alex-acosta-donald-trump-labor-secretary"
 ---
 
-In April 2017, Alexander Acosta was confirmed as President Trump's Secretary of Labor despite his role in negotiating the controversial Epstein plea deal a decade earlier. His confirmation hearing included questions about the deal, but Acosta defended his actions, claiming that without the NPA, Epstein might have faced no consequences at all.
+The Senate confirmed Alexander Acosta as Secretary of Labor by a vote of 60-38 on April 27, 2017. He was sworn in the next day. As U.S. Attorney in Miami, he had overseen the 2007 non-prosecution agreement with Jeffrey Epstein. According to a later Justice Department review, he was "questioned only briefly" about the case at his March 2017 confirmation hearing.
 
 ## Growing Scrutiny
 
-The appointment drew relatively little public attention initially. But the Miami Herald's "Perversion of Justice" series in November 2018 reignited scrutiny of the deal and placed Acosta's role front and center. The investigation detailed how 36 identified underage victims were denied justice and how co-conspirators received blanket immunity.
+In November 2018, the Miami Herald's "Perversion of Justice" series drew new attention to the agreement and to Acosta's role. In February 2019, a federal judge ruled that prosecutors had violated victims' rights by not telling them about it.
 
-As public pressure mounted, congressional Democrats called for Acosta's resignation. Senate Minority Leader Chuck Schumer demanded he step down, calling the plea deal "one of the worst, most disturbing things I've seen in all my years."
+## Resignation
 
-## Epstein's Arrest and Acosta's Resignation
+Epstein was arrested on July 6, 2019 on federal sex trafficking charges brought in New York. On July 10, Acosta defended the agreement at a press conference that lasted nearly an hour. He said Epstein might have avoided jail if federal prosecutors had not stepped in. He offered no apology to the victims.
 
-When Jeffrey Epstein was arrested on July 6, 2019, on new federal sex trafficking charges brought by the Southern District of New York, Acosta's position became untenable. The arrest demonstrated that federal prosecutors believed there was ample evidence for the charges Acosta's office had declined to bring a decade earlier.
-
-On July 12, Acosta held a press conference attempting to defend the 2008 deal, but his explanations were widely seen as inadequate. On July 19, 2019, Trump announced that Acosta had resigned, praising him as he departed.
-
-## Significance
-
-Acosta's trajectory — from the prosecutor who let Epstein off with a minimal sentence to a cabinet secretary forced out by the consequences of that decision — became a symbol of institutional failure in the Epstein case. The episode demonstrated how decisions made to protect powerful interests could have cascading consequences years later, and how the failures of the justice system were intertwined with the highest levels of political power.
+On July 12, Acosta announced his resignation while standing beside President Trump outside the White House. "Cabinet positions are temporary trusts," he said. He said it would be "selfish" to stay and keep the attention on the Epstein case. Trump called him a "great labor secretary" and said the decision was Acosta's. The resignation took effect a week later. Deputy Secretary Patrick Pizzella became acting secretary.

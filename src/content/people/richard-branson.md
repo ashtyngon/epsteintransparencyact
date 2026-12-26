@@ -14,8 +14,6 @@ image: "/images/people/richard-branson.jpg"
 sources:
   - title: "Epstein Used Nobel Prize Access to Lure Elite Network, Files Show — The Independent"
     url: "https://www.independent.co.uk/news/world/americas/jeffrey-epstein-steve-bannon-norway-donald-trump-larry-summers-b2920430.html"
-  - title: "Richard Branson's Comments on Jeffrey Epstein — The Guardian"
-    url: "https://www.theguardian.com/us-news/2019/aug/14/richard-branson-jeffrey-epstein-necker-island"
   - title: "Epstein Flight Logs and Island Visitors — Court Records"
     url: "https://www.documentcloud.org/documents/6250471-Epstein-Flight-Logs.html"
   - title: "How Jeffrey Epstein used the glamour of the Nobel Peace Prize to entice his network — The Philadelphia Inquirer (Washington Post)"

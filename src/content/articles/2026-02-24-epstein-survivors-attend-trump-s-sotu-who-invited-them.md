@@ -5,17 +5,11 @@ source: "Newsweek"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjhtSzlTZXduQlZYOGRiY0hJSGNoeThTSmxLWFpzb3VRdkZwcDc3eWMydFVzWkI0MzNjNWJza21heTlLR3BzaFdzSmRlMVFlZV9DV3I4M1c1eFBIUzc1TmhlQnRRdFg5S2UydGtwTWowN2FULUVMSmUteGhRdnRmOTM4YjBvbXFERjFEZWlsY2VpbTlxckg4aVhYbzE5a2pmMTV2TkpUcWZyUQ?oc=5"
 image: "/images/people/donald-trump.jpg"
 imageCaption: "Donald Trump"
-summary: "Several survivors of Jeffrey Epstein's abuse will attend President Donald Trump's State of the Union address on Tuesday as guests of Republican members of"
+summary: "At least half a dozen Democrats invited survivors of Jeffrey Epstein's abuse, their relatives or others connected to the case to President Donald Trump's State of the Union address on February 24, 2026, according to Newsweek."
 people:
   - jeffrey-epstein
   - donald-trump
-  - nancy-mace
-  - ghislaine-maxwell
-  - marjorie-taylor-greene
   - virginia-giuffre
-  - prince-andrew
-  - juliette-bryant
-  - michael-jackson
 relatedArticles:
   - 2026-02-15-epstein-survivor-juliette-bryant-thought-i-was-going-to-die
 tags:
@@ -23,39 +17,42 @@ tags:
   - survivors
   - political
 keyTakeaways:
-  - "Rep. Nancy Mace (R-S.C.) invited Juliette Bryant, Rep. Marjorie Taylor Greene (R-Ga.) invited Virginia Giuffre, and Sen. Marsha Blackburn (R-Tenn.) invited Danielle Bensky to Trump's State of the Union."
-  - "Mace stated Bryant was trafficked by Epstein and Maxwell across state lines and international borders."
-  - "Giuffre reached a civil settlement with Prince Andrew in February 2022 over trafficking allegations."
-  - "The invitations come as Congress examines implementation of the Epstein Transparency Act signed in 2025."
+  - "Democrats including Reps. Ro Khanna, Jamie Raskin, Robert Garcia and Maxine Dexter invited Epstein survivors or their relatives to the February 24, 2026, State of the Union."
+  - "Guests included Haley Robson, Annie Farmer, Lisa Phillips, Dani Bensky, and Sky and Amanda Roberts, relatives of the late Virginia Giuffre."
+  - "Survivors want the Justice Department to release about 3 million more pages."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-Three survivors of Jeffrey Epstein's trafficking network attended President Donald Trump's State of the Union address on Tuesday as guests of Republican members of Congress, according to Newsweek.<sup>[1](#ref-1)</sup>
+At least half a dozen Democrats invited survivors of Jeffrey Epstein's abuse, their relatives or others connected to the case to President Donald Trump's State of the Union address on February 24, 2026, according to Newsweek.<sup>[1](#ref-1)</sup>
 
-Rep. Nancy Mace (R-S.C.) brought Juliette Bryant, a New Zealand-born model who has described being trafficked by Epstein and Ghislaine Maxwell.<sup>[1](#ref-1)</sup> Mace stated on social media that Bryant "was trafficked by Jeffrey Epstein and Ghislaine Maxwell across state lines and international borders."<sup>[1](#ref-1)</sup>
+## The Guests
 
-Rep. Marjorie Taylor Greene (R-Ga.) confirmed she invited Virginia Giuffre, who has spoken publicly about Epstein's trafficking operation.<sup>[1](#ref-1)</sup> Giuffre has alleged she was trafficked to multiple high-profile individuals, including Prince Andrew, with whom she reached a settlement in 2022.<sup>[1](#ref-1)</sup>
+- Rep. Ro Khanna of California invited Haley Robson, who has said Epstein began abusing her when she was 16.<sup>[1](#ref-1)</sup>
 
-Sen. Marsha Blackburn (R-Tenn.) hosted Danielle Bensky, another survivor who has spoken about Epstein's network.<sup>[1](#ref-1)</sup> Blackburn wrote on social media that Bensky "was victimized by convicted sex trafficker Jeffrey Epstein."<sup>[1](#ref-1)</sup>
+- Rep. Jamie Raskin of Maryland invited Sky and Amanda Roberts, the brother and sister-in-law of the late Virginia Giuffre.<sup>[1](#ref-1)</sup>
 
-## Republicans Highlight Epstein Case at SOTU
+- Rep. Robert Garcia of California invited Annie Farmer.<sup>[1](#ref-1)</sup>
 
-The Epstein Transparency Act, signed into law in 2025, requires federal agencies to declassify and release documents related to Epstein's case.<sup>[1](#ref-1)</sup> Congress has been examining the law's implementation.
+- Rep. Maxine Dexter of Oregon, who did not plan to attend, invited Lisa Phillips.<sup>[1](#ref-1)</sup>
 
-Greene has called for the release of the full client list associated with Epstein and has questioned the circumstances surrounding his death in federal custody in August 2019.<sup>[1](#ref-1)</sup>
+- Senate Minority Leader Chuck Schumer invited Dani Bensky.<sup>[1](#ref-1)</sup>
 
-Mace posted on social media that Bryant's presence would serve as a reminder of the "horrific abuse" survivors endured.<sup>[1](#ref-1)</sup> She added that the survivors' attendance "sends a powerful message that we will not forget them or stop fighting for justice."<sup>[1](#ref-1)</sup>
+- Rep. Melanie Stansbury of New Mexico invited state Rep. Andrea Romero, who has launched a state investigation of Epstein's Zorro Ranch.<sup>[1](#ref-1)</sup>
 
-Giuffre settled a civil lawsuit against Prince Andrew in February 2022, with the prince paying an undisclosed sum while not admitting wrongdoing.<sup>[1](#ref-1)</sup> Giuffre has also provided testimony in multiple legal proceedings related to Epstein's trafficking network.<sup>[1](#ref-1)</sup>
+## What the Hosts Said
 
-[Juliette Bryant detailed her experiences with Epstein](/news/2026-02-15-epstein-survivor-juliette-bryant-thought-i-was-going-to-die) in interviews with media outlets following Epstein's arrest in 2019.<sup>[1](#ref-1)</sup> She has described being recruited as a young model and subsequently trafficked internationally.<sup>[1](#ref-1)</sup>
+Khanna, who wrote the law that forced the release of the files with Rep. Thomas Massie (R-Ky.), said: "Haley's courageous fight is proof that this isn't about politics, it's about exposing America's two-tiered system of justice."<sup>[1](#ref-1)</sup>
 
-Members of Congress invite guests to State of the Union addresses to highlight policy priorities and social issues.<sup>[1](#ref-1)</sup>
+Phillips said: "I sit in this seat not for myself, but for the girls who were never given a voice — and for the accountability they deserve."<sup>[1](#ref-1)</sup>
 
-Epstein died in his Manhattan jail cell on August 10, 2019, while awaiting trial on federal sex trafficking charges.<sup>[1](#ref-1)</sup> His former associate, Ghislaine Maxwell, was convicted in December 2021 on federal charges of sex trafficking and conspiracy and is serving a 20-year prison sentence.<sup>[1](#ref-1)</sup>
+## The Epstein Files
+
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. The Justice Department has said that was its final release under the law. Survivors want about 3 million more pages made public.<sup>[1](#ref-1)</sup>
+
+Trump has denied wrongdoing related to Epstein and has not been charged with any crime connected to him.<sup>[1](#ref-1)</sup>
 
 ## References
 

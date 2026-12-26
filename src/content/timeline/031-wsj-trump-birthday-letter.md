@@ -1,16 +1,15 @@
 ---
-title: "WSJ reveals Trump's alleged 2003 Epstein birthday letter; Trump sues for $10 billion"
+title: "WSJ reports on a 2003 Epstein birthday letter bearing Trump's name; Trump sues"
 date: 2025-07-17
 era: transparency
 category: media
 significance: standard
-summary: "As Trump pivots to calling the Epstein case a 'hoax,' the Wall Street Journal reports that a 2003 album for Epstein's 50th birthday contained a lewd letter bearing Trump's name and signature inside the outline of a naked woman. Trump denies writing it and sues the Journal for $10 billion."
+summary: "The Wall Street Journal reports that a 2003 album for Epstein's 50th birthday contained a letter bearing Trump's name inside the outline of a naked woman. Trump denies writing it and sues for $10 billion. A judge dismisses the suit in April 2026 and again, permanently, on October 31, 2026. Trump appeals."
 people:
   - donald-trump
   - jeffrey-epstein
 relatedArticles:
   - 2026-04-13-judge-dismisses-trump-10-billion-lawsuit-against-wsj-over-epstein
-  - 2026-05-28-trump-refiles-10-billion-lawsuit-wsj-epstein-letter
 relatedEvents:
   - 018-trump-calls-epstein-files-hoax
   - 032-house-oversight-birthday-book
@@ -20,18 +19,32 @@ sources:
     url: "https://abcnews.com/US/wsj-moves-dismiss-trumps-10b-lawsuit-alleged-letter/story?id=125830250"
   - title: "Trump refiles $10 billion lawsuit over Wall Street Journal report on Epstein birthday letter — CNN Politics"
     url: "https://www.cnn.com/2026/05/28/politics/trump-refiles-lawsuit-wall-street-journal-epstein"
+  - title: "Trump sues Murdoch, Wall Street Journal over Epstein birthday letter story, seeking $10 billion in damages — AP via Fortune"
+    url: "https://fortune.com/2025/07/19/trump-sues-murdoch-wall-street-journal-jeffrey-epstein-birthday-letter/"
+  - title: "Trump lawsuit against Wall Street Journal over Epstein birthday letter dismissed with prejudice — CBS News"
+    url: "https://www.cbsnews.com/news/trump-lawsuit-wall-street-journal-epstein-birthday-letter-dismissed/"
+  - title: "Trump loses legal battle over Epstein-linked Wall Street Journal case — Al Jazeera"
+    url: "https://www.aljazeera.com/news/2026/10/31/trump-loses-legal-battle-over-epstein-linked-wall-street-journal-case"
+  - title: "Trump Appeals Judge's Dismissal of $10 Billion Wall Street Journal Defamation Suit — TheWrap"
+    url: "https://www.thewrap.com/industry-news/public-policy-legal/trump-appeals-dismissal-wall-street-journal-defamation-suit/"
 ---
 
-On July 17, 2025 — in the same window that President Trump was reversing his campaign promise and branding the Epstein case a "hoax" — the Wall Street Journal published a report that put his own name at the center of the controversy.
+On July 17, 2025, the Wall Street Journal reported that an album made for Jeffrey Epstein's 50th birthday in 2003 contained a letter bearing Donald Trump's name.
 
-## The Letter
+## The letter
 
-The Journal reported that a leather-bound album assembled for Jeffrey Epstein's 50th birthday in 2003 contained a letter bearing Donald Trump's name. According to the report, the typed note was framed by the hand-drawn outline of a naked woman and closed with the line, "Happy Birthday — and may every day be another wonderful secret." Trump's signature, the Journal said, appeared below the figure's waist. The album had been compiled by Ghislaine Maxwell from contributions by Epstein's associates.
+According to the Journal, the letter had typed text inside a hand-drawn outline of a naked woman. It ended: "Happy Birthday — and may every day be another wonderful secret." The Journal said Trump's signature appeared at the bottom of the drawing. Ghislaine Maxwell had collected the letters for the album.
 
-## Trump's Denial and Lawsuit
+## Trump's denial and lawsuit
 
-Trump immediately and categorically denied writing or drawing the letter, calling the story "fake" and the drawing "not the way I talk." Within a day he filed a defamation suit seeking $10 billion in damages against the Journal, its publisher Dow Jones, parent company News Corp, and Rupert Murdoch personally, alleging the paper had published a fabrication with actual malice.
+Trump denied writing the letter and said it was fake. "These are not my words, not the way I talk. Also, I don't draw pictures," he wrote on social media.
 
-## The Litigation
+On July 18, 2025, he filed a defamation suit in federal court in Miami seeking at least $10 billion. The defendants were Rupert Murdoch, News Corp and its chief executive Robert Thomson, Dow Jones, and the two reporters who wrote the story.
 
-The lawsuit became a running subplot of the broader scandal. In April 2026, a federal judge dismissed the suit, ruling that Trump had failed to plausibly allege the Journal acted with "actual malice" — the constitutional standard for defaming a public figure. Trump refiled the $10 billion claim on May 28, 2026, after the disputed letter had been made public by the House Oversight Committee, which had obtained the birthday album directly from Epstein's estate. The fight over a single page of a 2003 birthday book underscored how directly the files implicated the president who controlled their release.
+On September 8, 2025, the House Oversight Committee released the album, which Epstein's estate had provided under subpoena. It contained a letter matching the Journal's description. The White House said that Trump did not draw the picture or sign the letter.
+
+## How the case went
+
+In April 2026, U.S. District Judge Darrin Gayles dismissed the suit. He ruled that Trump had not plausibly alleged "actual malice," the legal standard that public figures must meet in defamation cases. He allowed Trump to file again, and Trump did so in late May 2026.
+
+On October 31, 2026, Judge Gayles dismissed the amended suit with prejudice, which means it cannot be filed again in that court. He again found that Trump had not met the actual malice standard. Days later, Trump filed a notice of appeal to the U.S. Court of Appeals for the Eleventh Circuit.

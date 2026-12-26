@@ -22,16 +22,16 @@ tags:
   - associates
   - political
 keyTakeaways:
-  - "Steve Bannon sent Jeffrey Epstein a message in June 2019 stating 'Will take down Francis,' referring to Pope Francis, according to DOJ files."
-  - "The communication occurred one month before Epstein's arrest on federal sex trafficking charges in July 2019."
-  - "The documents do not detail what actions Bannon planned, whether Epstein responded, or what role Epstein might have played."
+  - "Files show Steve Bannon wrote to Jeffrey Epstein in June 2019: 'Will take down Francis,' an apparent reference to Pope Francis."
+  - "The message was sent about a month before Epstein's arrest on federal sex trafficking charges."
+  - "Bannon also wrote that Epstein was 'exec producer' of a possible film of a book about the Vatican. It is unclear how serious that was."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-**Steve Bannon** messaged **Jeffrey Epstein** in June 2019 stating "Will take down [Pope] Francis," according to Department of Justice files released under the Epstein Transparency Act, as reported by The Independent.<sup>[1](#ref-1)</sup> In the same exchange, Bannon wrote: "The Clintons, Xi, Francis, EU -- come on, brother."<sup>[2](#ref-2)</sup>
+**Steve Bannon** messaged **Jeffrey Epstein** in June 2019 stating "Will take down [Pope] Francis," according to Department of Justice files released under the Epstein Files Transparency Act, as reported by The Independent.<sup>[1](#ref-1)</sup> In the same exchange, Bannon wrote: "The Clintons, Xi, Francis, EU — come on, brother."<sup>[2](#ref-2)</sup>
 
 The communication took place roughly one month before Epstein's July 2019 arrest on federal sex trafficking charges in New York. CNN, which also reviewed the messages, reported that the exchange came years after Epstein's 2008 conviction for child sex offenses in Florida.<sup>[2](#ref-2)</sup>
 
@@ -41,7 +41,7 @@ In the released files, Bannon referenced "In the Closet of the Vatican," a 2019 
 
 It is unclear how serious the proposal was. In the exchange, Epstein did not respond to the offer and instead asked Bannon about filming **Noam Chomsky**, according to CNN.<sup>[2](#ref-2)</sup>
 
-In a separate email in the DOJ files, Bannon sent Epstein an article about the Vatican's condemnation of populist nationalism. Epstein allegedly replied: "great, they forgot to mention lucifer himself."<sup>[2](#ref-2)</sup>
+In a separate email in the DOJ files, Bannon sent Epstein an article about the Vatican's condemnation of populist nationalism. Epstein replied: "great, they forgot to mention lucifer himself."<sup>[2](#ref-2)</sup>
 
 Additional messages between the two showed discussions about efforts to influence international geopolitics, including shaping European coalitions, increasing pressure on China and forging business ties in the Middle East.<sup>[2](#ref-2)</sup>
 
@@ -72,5 +72,5 @@ Epstein was arrested in July 2019 on charges of sex trafficking minors. He died 
 1. <span id="ref-1"></span>[Steve Bannon Pope Francis Epstein Files - The Independent](https://www.independent.co.uk/news/world/americas/us-politics/steve-bannon-pope-francis-epstein-files-b2920599.html)
 2. <span id="ref-2"></span>[Steve Bannon courted Epstein in his efforts to 'take down' Pope Francis - CNN](https://www.cnn.com/2026/02/14/world/bannon-epstein-take-down-pope-francis-latam-intl)
 3. <span id="ref-3"></span>[Steve Bannon pushed hard for the release of the Epstein files. Then he was in them - CNN](https://www.cnn.com/2026/02/20/politics/steve-bannon-jeffrey-epstein-files-maga)
-4. <span id="ref-4"></span>[Trump DOJ Accused Over Epstein File Redactions](/news/2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions/)
-5. <span id="ref-5"></span>[Bondi Grilled on Epstein Files](/news/2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release/)
+4. <span id="ref-4"></span>[Trump DOJ Accused of Epstein Cover-Up Over File Redactions](/news/2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions/)
+5. <span id="ref-5"></span>[Bondi Grilled on Epstein Files: Why AG Resists Full Document Release](/news/2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release/)

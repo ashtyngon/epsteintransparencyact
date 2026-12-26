@@ -1,16 +1,17 @@
 ---
-title: "U.K. Papers Call for Prince Andrew Epstein Inquiry"
+title: "U.K. Front Pages Report Calls for Former Prince Andrew Inquiry"
 publishedAt: "2026-02-22T00:07:11.000Z"
 source: "BBC News"
 sourceUrl: "https://www.bbc.com/news/articles/cx28ldj544jo?at_medium=RSS&at_campaign=rss"
 image: "/images/people/prince-andrew.jpg"
 imageCaption: "Prince Andrew"
-summary: "Several British newspapers reported on calls for an investigation into Prince Andrew's connections to Jeffrey Epstein in their Sunday editions, according to a"
+summary: "Sunday newspapers in Britain reported calls for inquiries into the former Prince Andrew's links with Jeffrey Epstein, according to a BBC News review of the front pages."
 people:
   - prince-andrew
   - jeffrey-epstein
   - virginia-giuffre
   - ghislaine-maxwell
+  - gordon-brown
 relatedArticles:
   - 2026-02-22-police-widen-prince-andrew-investigation-after-epstein-files-arrest
   - 2026-02-20-scotland-yard-expands-andrew-probe-questions-protection-officers-on-epstein-link
@@ -20,37 +21,41 @@ relatedArticles:
 tags:
   []
 keyTakeaways:
-  - "Multiple British newspapers called for a Prince Andrew investigation into Epstein ties in Sunday editions, according to BBC News."
-  - "The calls came after Andrew's arrest by Metropolitan Police earlier this month in the ongoing Epstein case."
-  - "Scotland Yard expanded its probe last week to question protection officers who accompanied Andrew on Epstein-related visits."
+  - "British Sunday newspapers reported calls for inquiries into Andrew Mountbatten-Windsor's links with Jeffrey Epstein, BBC News said."
+  - "Former Prime Minister Gordon Brown and former royal protection chief Dai Davies were among those who called for inquiries."
+  - "Mountbatten-Windsor was arrested on February 19, 2026 and released without charge. He has always denied wrongdoing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.7
 ---
 
-Multiple British newspapers called for an investigation into Prince Andrew's connections to Jeffrey Epstein in their Sunday editions, according to a BBC News review of the day's front pages.<sup>[1](#ref-1)</sup>
 
-The BBC's roundup of Sunday newspaper coverage noted that several publications featured stories demanding a probe into the Duke of York's ties to the convicted sex offender.<sup>[1](#ref-1)</sup> The Sunday coverage also highlighted the fourth anniversary of Russia's invasion of Ukraine, with papers featuring stories about Ukrainian defenses against Russian drone attacks.<sup>[1](#ref-1)</sup>
+British Sunday newspapers put calls for inquiries into Andrew Mountbatten-Windsor, the former Prince Andrew, on their front pages, according to a BBC News review.<sup>[1](#ref-1)</sup>
 
-The newspaper calls followed [Prince Andrew's arrest](/news/2026-02-22-police-widen-prince-andrew-investigation-after-epstein-files-arrest) by Metropolitan Police earlier this month in connection with the ongoing Epstein investigation.<sup>[2](#ref-2)</sup> 
+The Sunday Telegraph reported that former Prime Minister **Gordon Brown** wants police to look into [whether Mountbatten-Windsor used taxpayer-funded jets and Royal Air Force bases to meet Jeffrey Epstein](/news/2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings/).<sup>[1](#ref-1)</sup>
 
-[Scotland Yard announced last week](/news/2026-02-20-scotland-yard-expands-andrew-probe-questions-protection-officers-on-epstein-link) that it had expanded its investigation to include questioning protection officers who accompanied Andrew during visits connected to Epstein.<sup>[3](#ref-3)</sup>
+The Sunday Mirror and the Sunday People reported a call for an inquiry from Dai Davies, the former head of royal protection.<sup>[1](#ref-1)</sup>
 
-Following Andrew's arrest, King Charles III publicly distanced himself from his brother, with Buckingham Palace announcing that Andrew would no longer use royal titles or carry out royal duties.<sup>[4](#ref-4)</sup> The U.K. government has also considered removing Andrew from the line of succession to the throne.<sup>[5](#ref-5)</sup>
+The Observer reported that the King approved giving police access to files and records at Buckingham Palace.<sup>[1](#ref-1)</sup> The Sunday Times reported on emails that suggest Metropolitan Police officers were [told to provide security at a dinner at Epstein's New York home](/news/2026-02-22-met-police-guarding-andrew-told-to-protect-epstein-home-emails-show/) in 2010.<sup>[1](#ref-1)</sup>
 
-The Metropolitan Police had previously declined to investigate Andrew in 2021, stating there was insufficient evidence to pursue criminal charges at that time. The force reopened its investigation following the release of thousands of pages of previously sealed court documents related to Epstein's criminal case.<sup>[3](#ref-3)</sup>
+Mountbatten-Windsor has always denied wrongdoing in relation to his friendship with Epstein.<sup>[1](#ref-1)</sup>
 
-Andrew has faced years of scrutiny over his friendship with Epstein, which included multiple visits to the financier's properties. Court documents have detailed allegations against Andrew, including testimony from Virginia Giuffre, who alleged she was trafficked to Andrew when she was 17 years old. Andrew has denied the allegations.<sup>[6](#ref-6)</sup>
+## The Arrest
 
-Jeffrey Epstein died in a Manhattan jail cell in August 2019 while awaiting trial on federal sex trafficking charges. His longtime associate Ghislaine Maxwell was convicted in December 2021 on charges of recruiting and grooming underage girls for Epstein to abuse and is currently serving a 20-year prison sentence.<sup>[7](#ref-7)</sup>
+Andrew Mountbatten-Windsor, the former Prince Andrew, was arrested on February 19, 2026 by Thames Valley Police in Norfolk on suspicion of misconduct in public office. He was released the same day. He has not been charged and has denied wrongdoing in connection with Epstein.<sup>[2](#ref-2)</sup>
+
+The Metropolitan Police is separately [contacting officers who protected him](/news/2026-02-20-scotland-yard-expands-andrew-probe-questions-protection-officers-on-epstein-link/).<sup>[3](#ref-3)</sup> King Charles removed his remaining royal titles in October 2025, before the arrest.<sup>[4](#ref-4)</sup>
+
+## Background
+
+Virginia Giuffre alleged that she was trafficked to him when she was 17. He denied it and settled her lawsuit in 2022 without admitting liability.
+
+Epstein died in a federal jail in Manhattan on August 10, 2019, while awaiting trial on sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year prison sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[BBC News — "The Papers: Andrew 'inquiry' calls and hiding from 'Putin's killer drones'"](https://www.bbc.com/news/articles/cx28ldj544jo?at_medium=RSS&at_campaign=rss)
-2. <span id="ref-2"></span>[Police Widen Prince Andrew Investigation After Epstein Files Arrest](/news/2026-02-22-police-widen-prince-andrew-investigation-after-epstein-files-arrest)
-3. <span id="ref-3"></span>[Scotland Yard Expands Andrew Probe: Questions Protection Officers on Epstein Links](/news/2026-02-20-scotland-yard-expands-andrew-probe-questions-protection-officers-on-epstein-link)
-4. <span id="ref-4"></span>[King Charles Distances Himself From Prince Andrew Over Epstein Ties](/news/2026-02-21-king-charles-distances-himself-from-prince-andrew-over-epstein-ties)
-5. <span id="ref-5"></span>[U.K. Considers Removing Andrew From Royal Succession After Arrest](/news/2026-02-21-u-k-considers-removing-andrew-from-royal-succession-after-arrest)
-6. <span id="ref-6"></span>[Prince Andrew's BBC Claims Unravel as New Epstein Emails Surface](/news/2026-02-13-prince-andrew-s-bbc-claims-unravel-as-new-epstein-emails-surface)
-7. <span id="ref-7"></span>[Ghislaine Maxwell Fights Release of 90,000 Epstein Files](/news/2026-02-21-ghislaine-maxwell-fights-release-of-90-000-epstein-files)
+2. <span id="ref-2"></span>[NBC News — "Epstein files fallout: Tracking the resignations, firings and investigations"](https://www.nbcnews.com/politics/justice-department/epstein-files-fallout-resignations-firings-investigations-rcna259702)
+3. <span id="ref-3"></span>[The Guardian — "Police to question Andrew's former protection officers over his Epstein links"](https://www.theguardian.com/uk-news/2026/feb/20/police-quiz-former-prince-andrew-protection-officers-over-epstein-links)
+4. <span id="ref-4"></span>[Courthouse News — "Ex-Prince Andrew arrested on suspicion of sharing sensitive documents with Epstein"](https://www.courthousenews.com/ex-prince-andrew-arrested-on-suspicion-of-sharing-sensitive-documents-with-epstein/)

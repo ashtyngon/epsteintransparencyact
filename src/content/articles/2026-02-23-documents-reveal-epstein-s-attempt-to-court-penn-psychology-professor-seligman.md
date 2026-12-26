@@ -6,7 +6,7 @@ sourceUrl: "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRkRfRno0bDVaNF9
 image: "/images/people/martin-seligman.jpg"
 imageCaption: "Martin Seligman"
 imageCredit: "Wikimedia Commons"
-summary: "A newly released batch of documents reveals Jeffrey Epstein's persistent efforts to cultivate a relationship with Martin Seligman, a prominent psychologist at"
+summary: "Released emails show Jeffrey Epstein tried to build a relationship with Penn psychologist Martin Seligman. Seligman says Epstein never funded his work, and he has not been accused of wrongdoing."
 people:
   - jeffrey-epstein
   - martin-seligman
@@ -15,40 +15,33 @@ tags:
   - associates
   - document-release
 keyTakeaways:
-  - "Newly released documents show Jeffrey Epstein attempted to cultivate a relationship with Penn psychologist Martin Seligman."
-  - "Seligman founded the field of positive psychology and has held faculty positions at the University of Pennsylvania for decades."
-  - "The documents add to evidence of Epstein's systematic outreach to academics at prestigious universities including Harvard and MIT."
-  - "Penn has not issued a public statement specifically addressing the newly disclosed documents about Seligman."
+  - "Emails show that Jeffrey Epstein tried to bring Penn psychologist Martin Seligman into a series of academic meetings in 2009 and 2010."
+  - "Seligman said he met Epstein in 2004 and attended a two-day seminar at his New Mexico ranch in 2006 or 2007."
+  - "Seligman said Epstein never funded his research. He has not been accused of wrongdoing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Newly released documents reveal Jeffrey Epstein's attempts to cultivate a relationship with Martin Seligman, a prominent psychologist at the University of Pennsylvania, according to The Daily Pennsylvanian.<sup>[1](#ref-1)</sup>
 
-The documents show how the convicted sex offender sought to court Seligman, who is widely recognized as the founder of positive psychology.<sup>[1](#ref-1)</sup> Seligman has held faculty positions at Penn for decades and serves as director of the university's Positive Psychology Center.<sup>[1](#ref-1)</sup>
+Released documents show that Jeffrey Epstein tried to build a relationship with Martin Seligman, a psychology professor at the University of Pennsylvania, according to The Daily Pennsylvanian.<sup>[1](#ref-1)</sup><sup>[2](#ref-2)</sup>
 
-## Seligman's Academic Profile
+Seligman has not been accused of any wrongdoing in connection with Epstein or his crimes. A university spokesperson declined to comment.<sup>[2](#ref-2)</sup>
 
-Seligman's research on learned helplessness, resilience, and well-being has influenced fields ranging from clinical psychology to education and military training. His work established positive psychology as a distinct discipline focused on human flourishing and optimal functioning rather than solely treating mental illness.
+## What the Emails Show
 
-The newly disclosed materials add to growing evidence documenting Epstein's systematic approach to building relationships with scientists and academics across multiple universities, according to The Daily Pennsylvanian.<sup>[1](#ref-1)</sup>
+After his release from jail in Florida in 2009, Epstein tried to organize a series of academic meetings. In a 2009 email he called Seligman a "core participant."<sup>[2](#ref-2)</sup> It is unclear whether the meetings took place.<sup>[2](#ref-2)</sup>
 
-Epstein died in federal custody in August 2019 while awaiting trial on sex trafficking charges. Prior to his arrest, he had donated millions of dollars to various academic institutions and maintained ties with researchers at Harvard, MIT, and other prominent universities.
+In June 2011, Epstein's assistant tried twice to arrange a call with Seligman. Both times Seligman said he was unavailable and asked Epstein to email him instead.<sup>[2](#ref-2)</sup>
 
-## Pattern of Academic Outreach
+## Seligman's Account
 
-The documents obtained by The Daily Pennsylvanian provide insight into the methods Epstein used to approach Seligman.<sup>[1](#ref-1)</sup> The disclosure represents part of an ongoing release process that has revealed the extent of Epstein's network across elite academic, scientific, and social circles.
+Seligman, who leads Penn's Positive Psychology Center, told the newspaper that he met Epstein at a "Billionaire's Dinner" in 2004. He said he attended a two-day seminar on evolution at Epstein's New Mexico ranch in 2006 or 2007.<sup>[2](#ref-2)</sup>
 
-Epstein's connections to academic institutions have faced scrutiny since his 2019 arrest. Multiple universities, including Harvard and MIT, have conducted internal reviews of their financial relationships with Epstein and issued public statements distancing themselves from the financier.
-
-The broader academic community has grappled with questions about due diligence in accepting funding from wealthy donors and the ethical implications of associating with individuals later revealed to have criminal backgrounds. Several universities have implemented stricter vetting procedures for major donors in the wake of the Epstein scandal.
-
-Penn has not issued a public statement specifically addressing the newly disclosed documents about Seligman, according to The Daily Pennsylvanian.<sup>[1](#ref-1)</sup>
-
-The disclosure adds to the public record of Epstein's cultivation of relationships with prominent academics across multiple disciplines, a pattern that has emerged from various document releases and investigative reports since his 2019 arrest.<sup>[1](#ref-1)</sup>
+In a 2011 email, Epstein implied that he had helped pay for Seligman's research. Seligman denied it. "Jeffrey Epstein never funded my research or the Positive Psychology Center directly or indirectly," he wrote.<sup>[2](#ref-2)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[The Daily Pennsylvanian — "Documents show how Jeffrey Epstein tried to court renowned Penn psychology professor Martin Seligman"](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRkRfRno0bDVaNF9CUGd6RzlZVVVKZXNNZjlxMnhpT3RvT2VoOUd2ajk0dTdNWGc4WGRtZ2hHd3hvV1VMc1pUNjZmSFZncl9UbDI1My1VZlVGSGN2UU9lRU1USmFYZjdpYk9sU3poUTFydTI5dUgtYU83U0QzazJ5WkFwV1hQSldURGJWZ2tVQ1hlRjNXcmRXQUhRUQ?oc=5)
+2. <span id="ref-2"></span>[The Daily Pennsylvanian — "Documents show how Jeffrey Epstein tried to court renowned Penn Psychology professor Martin Seligman"](https://www.thedp.com/article/2026/02/penn-professor-epstein-research-seligman-psychology-trump)

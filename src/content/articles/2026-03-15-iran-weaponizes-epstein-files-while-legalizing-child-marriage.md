@@ -5,7 +5,7 @@ source: "WION"
 sourceUrl: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMEljYWJkZXNEeVFrMmhWeTlxR09wdC1ZakptZzFfR21oNWdOcmxNd09YOFNEeG5LVC1fRkE3TFFoSlFOVTFuU1ZkR1VxcldrZVEwRUtCWW1VdldnRFIxNHNLS3FLQmhuV09uN1F0eHZlS0ljeGQxbHRPZ2xZQkFtMXRfNU9YMHo5cWNUYXhWSldzWFhpZGhTdDBZcHRPZHZVZWtycVBPUDJaWEYtZ1gzOEI3Q0xPUGxNUUpIel9mWlh0ekp6V3l4LTAtVERqNG1VS25rQWZiNnVNRnlmSkFlQ1Nn?oc=5"
 image: "/images/documents/flight-logs-page.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "Iran's state media has begun promoting newly released U.S. government documents related to Jeffrey Epstein as evidence of Western moral corruption, even as the"
+summary: "Iran's state media has promoted the Epstein files as proof of Western moral corruption while Iranian law allows girls to marry at 13, WION reported."
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
@@ -31,19 +31,19 @@ WION characterized Iran's approach as "propaganda of hypocrisy," pointing to the
 
 Under Iranian law, girls can be legally married at age 13, WION reported.<sup>[1](#ref-1)</sup> The outlet noted this legal reality while documenting Iran's state media focus on the recently released FBI and Justice Department documents related to Epstein's network of associates.<sup>[1](#ref-1)</sup>
 
-The FBI and Justice Department have released multiple batches of Epstein-related documents in recent weeks under the [Epstein Transparency Act](/news/epstein-transparency-act-signed-into-law), which was signed into law earlier this year.<sup>[1](#ref-1)</sup> The releases have included photographs, flight logs, and investigative materials related to Epstein's connections with prominent individuals across business, politics, and academia.
+The FBI and Justice Department have released multiple batches of Epstein-related documents in recent weeks under the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law), which President Trump signed on 19 November 2025.<sup>[1](#ref-1)</sup> The releases have included photographs, flight logs, and investigative materials related to Epstein's connections with prominent individuals across business, politics, and academia.
 
 ## International Response to Document Releases
 
 Media outlets worldwide have reported on the contents of newly public materials. Iranian state media's focus on the documents represents part of a broader pattern of international attention to the file releases, according to WION.<sup>[1](#ref-1)</sup>
 
-The Epstein Transparency Act requires federal agencies to review and release documents related to Epstein's crimes and associations, with certain exceptions for national security and ongoing investigations.<sup>[1](#ref-1)</sup>
+The act requires the Justice Department to publish its unclassified records on Epstein, with exceptions that include victims' privacy, active investigations and classified information.<sup>[1](#ref-1)</sup>
 
-Jeffrey Epstein died in federal custody in August 2019 while awaiting trial on federal sex trafficking charges. His associate, Ghislaine Maxwell, was convicted in 2021 on federal charges of sex trafficking minors and is currently serving a 20-year prison sentence.
+Jeffrey Epstein died in federal custody in August 2019 while awaiting trial on federal sex trafficking charges. His associate, Ghislaine Maxwell, was convicted in 2021 on federal charges including sex trafficking of a minor and is serving a 20-year prison sentence.
 
 WION's reporting highlighted what it described as a disconnect between Iran's international messaging around the Epstein files and the country's domestic policies on child marriage.<sup>[1](#ref-1)</sup> The outlet suggested Iran's state media campaigns serve primarily as tools for geopolitical messaging.<sup>[1](#ref-1)</sup>
 
-Additional document releases are expected in coming months as federal agencies continue their review processes under the transparency law's requirements.
+
 
 ## References
 

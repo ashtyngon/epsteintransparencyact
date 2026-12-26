@@ -1,11 +1,11 @@
 ---
 name: "Leon Botstein"
-seoTitle: "Leon Botstein Epstein Connection — Bard College President"
-seoDescription: "Leon Botstein, Bard College president since 1975, appeared in Jeffrey Epstein's personal contacts, extending scrutiny beyond Ivy League schools."
+seoTitle: "Leon Botstein Epstein Connection — Former Bard College President"
+seoDescription: "Leon Botstein led Bard College from 1975 to 2026. He announced his retirement after a review said he minimized his relationship with Jeffrey Epstein."
 aliases: []
-role: "President of Bard College, Conductor"
+role: "Conductor; former President of Bard College (1975–2026)"
 category: "named-in-documents"
-shortBio: "President of Bard College since 1975 and music director of the American Symphony Orchestra. Appeared in Jeffrey Epstein's personal contacts, extending scrutiny beyond Ivy League institutions to smaller liberal arts colleges."
+shortBio: "President of Bard College from 1975 to June 2026 and music director of the American Symphony Orchestra. He announced his retirement on May 1, 2026, after a law firm's review said he had minimized his relationship with Epstein. The review did not find that he acted illegally."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2019-08-01
@@ -15,12 +15,14 @@ sources:
     url: "https://thehill.com/homenews/education/5736016-epstein-files-ohio-state-harvard-bard-yale/"
   - title: "Jeffrey Epstein's Contacts and Connections — New York Times"
     url: "https://www.nytimes.com/2019/07/22/us/politics/jeffrey-epstein-contact.html"
-  - title: "DOJ Files: Epstein Pulled Strings at University of Alabama — WVTM"
-    url: "https://www.wvtm13.com/article/epstein-university-of-alabama/63738492"
+  - title: "Bard College president to retire after revelations of his ties to Epstein — CBS News / AP"
+    url: "https://www.cbsnews.com/news/bard-college-president-to-retire-after-revelations-of-his-jeffrey-epstein-ties/"
+  - title: "Bard president to retire after report examines Epstein ties — WAMC"
+    url: "https://www.wamc.org/news/2026-05-01/reports-bard-college-president-resigns"
 sensitive: false
 ---
 
-Leon Botstein has served as president of Bard College, a private liberal arts college in Annandale-on-Hudson, New York, since 1975 — making him one of the longest-serving college presidents in the United States. He is also the music director and principal conductor of the American Symphony Orchestra, a position he has held since 1992. Botstein became a figure in the Epstein story when his name appeared in [Jeffrey Epstein](/people/jeffrey-epstein)'s personal contacts.
+Leon Botstein was president of Bard College, a private liberal arts college in Annandale-on-Hudson, New York, from 1975 until his retirement at the end of June 2026. He is also the music director and principal conductor of the American Symphony Orchestra, a position he has held since 1992. Botstein became a figure in the Epstein story when his name appeared in [Jeffrey Epstein](/people/jeffrey-epstein)'s personal contacts.
 
 ## Background
 
@@ -32,11 +34,11 @@ Botstein holds a PhD in history from Harvard University and has authored several
 
 Botstein's name appeared in Epstein's personal contacts, a document that contained approximately 1,500 names and was obtained by the FBI during a 2005 search. His inclusion in Epstein's contacts extended the scope of scrutiny beyond elite research universities like Harvard and MIT to smaller liberal arts institutions.
 
-The nature and depth of any relationship between Botstein and Epstein has not been publicly detailed. Unlike the Harvard and MIT connections — where specific dollar amounts, campus visits, and research programs tied to Epstein have been documented — the Botstein connection, as publicly known, is limited to his presence in Epstein's contact records.
+Emails in the files released by the Justice Department show that Botstein visited Epstein's island in 2012 and that Epstein toured the Bard campus with him in 2013, [WAMC reported](https://www.wamc.org/new-york-news/2026-02-19/bard-board-hires-law-firm-to-review-college-presidents-ties-to-epstein). Botstein has said his contacts with Epstein were solely about fundraising for the college.
 
 ## Context in the Academic Fallout
 
-Botstein's name surfaced alongside a broader wave of revelations about Epstein's penetration of academic institutions. Harvard accepted $9.1 million from Epstein and allowed him to visit campus at least 40 times after his 2008 conviction. MIT received $850,000 in donations that led to the resignation of Media Lab director Joi Ito. Bard College has not been reported to have received donations from Epstein.
+Botstein's name surfaced alongside a broader wave of revelations about Epstein's penetration of academic institutions. Harvard accepted $9.1 million from Epstein and allowed him to visit campus at least 40 times after his 2008 conviction. MIT received $850,000 in donations that led to the resignation of Media Lab director Joi Ito.
 
 The inclusion of a liberal arts college president in Epstein's contacts illustrates the breadth of Epstein's efforts to cultivate relationships across the full spectrum of American higher education — not just the wealthiest research institutions but also smaller colleges with cultural prestige and intellectual influence.
 
@@ -44,7 +46,7 @@ The inclusion of a liberal arts college president in Epstein's contacts illustra
 
 Bard College opened an independent review of Botstein's connections to Jeffrey Epstein following the release of Department of Justice emails in early 2026 that showed a closer relationship between Botstein and Epstein than had been previously known publicly. The emails went beyond Botstein's mere presence in Epstein's contacts, revealing a more substantive personal connection.
 
-The independent review was announced by the college as a formal inquiry into the scope and nature of the relationship. Bard did not specify a timeline for the review's completion or the scope of its mandate at the time of the announcement.
+The board hired the law firm WilmerHale in February 2026. The firm said it did not find that Botstein acted illegally, but that he "minimized and was not fully accurate in describing his relationship with Epstein," according to a summary quoted by CBS News. On May 1, 2026, Botstein announced that he would retire at the end of June and stay on the faculty. He was not accused of any involvement in Epstein's abuse.
 
 ## Documents
 

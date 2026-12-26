@@ -5,7 +5,7 @@ seoDescription: "U.S. Senate Democratic Leader Chuck Schumer received campaign d
 aliases:
   - "Charles Schumer"
   - "Charles E. Schumer"
-role: "U.S. Senate Minority Leader (D-NY)"
+role: "U.S. Senate Minority Leader (D-NY); elected majority leader for the Congress that begins in January 2027"
 image: "/images/people/chuck-schumer.jpg"
 category: "official"
 shortBio: "U.S. Senate Democratic Leader from New York whose documented link to Jeffrey Epstein is a set of small campaign contributions Epstein made in the 1990s, which Schumer said in 2019 he would donate to anti-trafficking groups. In 2026 he introduced victim-focused legislation named for Epstein accuser Virginia Giuffre."

@@ -8,13 +8,13 @@ aliases:
 role: "U.S. Representative (D-MD)"
 image: "/images/people/jamie-raskin.jpg"
 category: "official"
-shortBio: "Democratic congressman from Maryland who co-authored a letter to the Department of Justice demanding five concrete steps toward transparency in the Epstein case, including full release of investigative records and accountability for prosecutorial decisions. Raskin has been a vocal advocate for government accountability and public disclosure in matters of institutional failure."
+shortBio: "Democratic congressman from Maryland who co-authored a letter to the Department of Justice in March 2026 demanding five steps on the Epstein files, including fully unredacted access for members of Congress and an end to the monitoring of their searches. Raskin has been a vocal advocate for government accountability and public disclosure in matters of institutional failure."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30
 sources:
-  - title: "House Democrats Demand DOJ Take Five Steps on Epstein Transparency — The Guardian"
-    url: "https://www.theguardian.com/us-news/2023/jun/15/democrats-demand-doj-epstein-transparency"
+  - title: "Judiciary, Oversight Democrats Demand DOJ Take 5 Steps Toward Epstein File Transparency — Office of Rep. Pramila Jayapal"
+    url: "https://jayapal.house.gov/2026/03/23/judiciary-oversight-democrats-demand-doj-take-5-steps-toward-epstein-file-transparency/"
   - title: "Raskin accuses Justice Department of 'spying' on lawmakers reviewing Epstein files — PBS NewsHour"
     url: "https://www.pbs.org/newshour/politics/raskin-accuses-justice-department-of-spying-on-lawmakers-reviewing-epstein-files"
 status: published

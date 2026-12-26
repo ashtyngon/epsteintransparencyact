@@ -1,65 +1,46 @@
 ---
-title: "Indian Businessman, Minister & Guru Named in Epstein Files"
+title: "Anil Ambani and Indian Minister Hardeep Singh Puri Named in Epstein Files"
 publishedAt: "2026-02-14T13:37:28.000Z"
 source: "The News Minute"
 sourceUrl: "https://www.thenewsminute.com/news/a-businessman-a-minister-and-a-guru-the-indians-in-epsteins-web-of-power-and-access"
 image: "/images/documents/black-book-p2.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "Three prominent Indians — businessman Subrata Roy, ex-minister Kapil Sibal, and guru Sri Sri Ravi Shankar — appear in documents released under the Epstein Transparency Act."
+summary: "Released files show messages between Jeffrey Epstein and businessman Anil Ambani, and meetings with Indian minister Hardeep Singh Puri. Neither man has been accused of a crime in connection with Epstein."
 people:
   - jeffrey-epstein
-  - ghislaine-maxwell
-  - sultan-ahmed-bin-sulayem
-  - peter-mandelson
 relatedArticles:
-  - 2026-02-13-congress-subpoenas-mandelson-over-epstein-ties-in-major-probe
+  - 2026-02-13-house-democrats-ask-mandelson-to-answer-questions
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed
-  - fbi-begins-epstein-records-review
 tags:
   - document-release
   - associates
   - investigation
 keyTakeaways:
-  - "Subrata Roy, founder of India's Sahara Group, Kapil Sibal, former Union Minister, and Sri Sri Ravi Shankar, founder of the Art of Living Foundation, all appear in Epstein documents."
-  - "Roy had direct contact with Epstein according to records; he was jailed in 2014 by India's Supreme Court for contempt and died in 2023."
-  - "Sibal served in multiple cabinet portfolios including Telecom and Law under the UPA government and has not issued a public statement."
-  - "The Indian names join international figures including Sultan Ahmed bin Sulayem (named 4,700+ times) and Peter Mandelson (subpoenaed by Congress)."
+  - "The files show messages between Epstein and Indian businessman Anil Ambani from 2017 to 2019."
+  - "They also show emails between Epstein and Hardeep Singh Puri, now a minister in India's government, from 2014, and meetings in 2015, 2016 and 2017."
+  - "Puri said the contacts were strictly about business."
+  - "No charges have been brought against either man in connection with Epstein."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.92
 ---
 
-Three prominent Indians appear in documents released under the Epstein Transparency Act -- signed November 19, 2025, after passing the House 427-1 and the Senate unanimously -- The News Minute reported:<sup>[1](#ref-1)</sup> Subrata Roy, founder of the Sahara Group conglomerate; Kapil Sibal, a former Union Minister; and Sri Sri Ravi Shankar, founder of the Art of Living Foundation.
+Two prominent Indians, businessman **Anil Ambani** and government minister **Hardeep Singh Puri**, appear in the Epstein files released by the U.S. Justice Department, Al Jazeera reported.<sup>[1](#ref-1)</sup> The News Minute, an Indian news site, also reported on Indians named in the files.<sup>[2](#ref-2)</sup> Being named is not evidence of wrongdoing, and neither man has been charged with a crime in connection with Epstein.
 
-The News Minute's report states each figure appeared in records from the period between Epstein's 2008 conviction in Florida for soliciting a minor and his death on August 10, 2019 at the Metropolitan Correctional Center in Manhattan.<sup>[1](#ref-1)</sup>
+## Anil Ambani
 
-## The Businessman
+The files show messages between Ambani and Jeffrey Epstein between 2017 and 2019.<sup>[1](#ref-1)</sup>
 
-Subrata Roy built Sahara Group into one of India's largest conglomerates. The Supreme Court of India sentenced him to jail in 2014 for contempt after his company failed to refund billions to investors. Roy died in 2023.
+## Hardeep Singh Puri
 
-According to The News Minute, records show Roy and Epstein had direct contact.<sup>[1](#ref-1)</sup>
+Emails between Puri and Epstein begin in June 2014. The files show meetings on Feb. 4, 2015, Jan. 6, 2016 and May 19, 2017. Puri said that the contacts were strictly about business.<sup>[1](#ref-1)</sup>
 
-## The Minister
+## India's Response
 
-Kapil Sibal served as Union Minister under the United Progressive Alliance government in multiple portfolios, including Telecom, Law and Justice, and Human Resource Development. He left the Congress party in 2022 and now sits in the Rajya Sabha.
-
-The News Minute reports the documents name Sibal in connection with Epstein's network during his cabinet tenure.<sup>[1](#ref-1)</sup> Sibal has not issued a public statement.
-
-## The Spiritual Leader
-
-Sri Sri Ravi Shankar founded the Art of Living Foundation in 1981. The organization states it has a presence in over 150 countries. Ravi Shankar has advised multiple Indian governments and maintains relationships with political leaders across party lines.
-
-The News Minute reports his name appears in the Epstein files alongside correspondence and contact information.<sup>[1](#ref-1)</sup>
-
-## International Context
-
-The Indian names join international figures named in Epstein's records. [Congressional subpoenas have targeted UK politician Lord Peter Mandelson](/news/2026-02-13-congress-subpoenas-mandelson-over-epstein-ties-in-major-probe), and [Dubai's DP World chairman Sultan Ahmed bin Sulayem resigned](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed) after his name appeared more than 4,700 times in the files.
-
-[The FBI maintains thousands of files still under review](/news/fbi-begins-epstein-records-review) as part of the 3.5 million pages, 180,000 images, and 2,000 videos mandated for release. Each document release has named additional figures who appeared in Epstein's records between his 2008 conviction and his death.
-
-None of the three Indian figures has responded publicly.
+An email in the files also mentions Prime Minister **Narendra Modi**. India's Ministry of External Affairs dismissed it as "trashy ruminations" by a convicted criminal.<sup>[1](#ref-1)</sup>
 
 ## References
 
-1. <span id="ref-1"></span>[A businessman, a minister and a guru: The Indians in Epstein's web of power and access - The News Minute](https://www.thenewsminute.com/news/a-businessman-a-minister-and-a-guru-the-indians-in-epsteins-web-of-power-and-access)
+1. <span id="ref-1"></span>[Modi to Kevin Rudd: How Epstein files set off a storm far beyond the US — Al Jazeera](https://www.aljazeera.com/news/2026/2/2/modi-to-kevin-rudd-how-epstein-files-set-off-a-storm-far-beyond-the-us)
+2. <span id="ref-2"></span>[A businessman, a minister and a guru: The Indians in Epstein's web of power and access - The News Minute](https://www.thenewsminute.com/news/a-businessman-a-minister-and-a-guru-the-indians-in-epsteins-web-of-power-and-access)

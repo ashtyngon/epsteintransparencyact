@@ -4,6 +4,23 @@
 # Deleted articles — force 404 via redirect to non-existent page
 /news/2026-02-22-maxwell-challenges-epstein-files-law-as-unconstitutional/ /404 404
 
+# Stories whose old address said something false
+/news/2026-02-13-congress-subpoenas-mandelson-over-epstein-ties-in-major-probe/  /news/2026-02-13-house-democrats-ask-mandelson-to-answer-questions/  301
+/news/2026-02-16-rep-khanna-epstein-s-network-knew-enough-to-know-better/  /news/2026-02-16-ezra-klein-many-of-them-knew-enough/  301
+/news/2026-02-16-trump-gop-candidate-s-family-bought-epstein-s-abuse-ranch-for-13-4m/  /news/2026-02-16-huffines-family-bought-epstein-new-mexico-ranch/  301
+/news/2026-02-19-new-mexico-ag-opens-criminal-probe-into-bodies-buried-at-epstein-ranch/  /news/2026-02-19-new-mexico-ag-reopens-criminal-investigation-of-ranch/  301
+/news/2026-02-19-prince-andrew-arrested-in-london-over-epstein-documents/  /news/2026-02-19-us-lawmakers-react-to-andrew-arrest/  301
+/news/2026-02-19-prince-andrew-arrested-on-document-sharing-charges-in-epstein-case/  /news/2026-02-19-andrew-arrested-on-suspicion-of-misconduct/  301
+/news/2026-02-23-peter-mandelson-faces-misconduct-charge-in-epstein-investigation/  /news/2026-02-23-peter-mandelson-arrested-on-suspicion-of-misconduct/  301
+/news/2026-02-24-ex-us-ambassador-arrested-in-uk-on-epstein-misconduct-charges/  /news/2026-02-24-former-uk-ambassador-to-us-arrested-on-suspicion/  301
+/news/2026-02-24-peter-mandelson-arrested-on-misconduct-charges-in-epstein-inquiry/  /news/2026-02-24-peter-mandelson-arrested-over-epstein-links/  301
+/news/2026-02-14-olympic-chief-casey-wasserman-exits-after-maxwell-email-revelations/  /news/2026-02-14-casey-wasserman-to-sell-agency-remains-la28-chair/  301
+/news/2026-03-16-politico-epstein-secretly-funded-peter-attia-s-rise/  /news/2026-03-16-politico-peter-attia-sought-epstein-help/  301
+/news/2026-03-04-house-panel-subpoenas-bill-gates-kathryn-ruemmler-in-epstein-probe/  /news/2026-03-04-house-panel-asks-bill-gates-kathryn-ruemmler-to-testify/  301
+/news/2026-02-22-sarah-ferguson-enters-rehab-over-prince-andrew-s-epstein-ties/  /news/2026-02-22-sarah-ferguson-stayed-at-swiss-clinic/  301
+/news/2026-02-13-ag-bondi-caught-spying-on-democrats-epstein-files-searches/  /news/2026-02-13-bondi-photographed-with-record-of-lawmaker-searches/  301
+/news/2026-02-20-raskin-jayapal-honor-late-epstein-survivor-giuffre-at-state-of-the-union/  /news/2026-02-20-raskin-subramanyam-to-bring-giuffre-family-to-state-of-the-union/  301
+
 # Directory consolidated to the homepage (people-first IA)
 # Exact-match only — profile pages at /people/{slug}/ are NOT affected.
 /names    /  301

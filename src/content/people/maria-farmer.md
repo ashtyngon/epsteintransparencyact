@@ -13,9 +13,17 @@ notableConnections:
   - leslie-wexner
 firstMentionedDate: 2019-07-10
 sources:
-  - title: "Maria Farmer Says She Reported Epstein and Maxwell to FBI in 1996 — CBS News"
-    url: "https://www.cbsnews.com/news/jeffrey-epstein-accuser-maria-farmer-fbi-report-1996/"
+  - title: "Epstein victims say they feel validated by the Justice Department records release — NBC News"
+    url: "https://www.nbcnews.com/news/us-news/epstein-survivors-justice-department-records-release-rcna250186"
+  - title: "What Is—and Isn't—in the Newly Released Epstein Files — TIME"
+    url: "https://time.com/7342045/epstein-files-release-trump-bill-clinton-maria-farmer-1996-redactions/"
   - title: "The First Accuser: How Maria Farmer Tried to Stop Epstein — New York Times"
     url: "https://www.nytimes.com/2019/11/04/nyregion/epstein-abuse-women.html"
 status: published
 ---
+
+Maria Farmer is an artist who reported [Jeffrey Epstein](/people/jeffrey-epstein) to the FBI in 1996, almost ten years before his first arrest. She says Epstein and [Ghislaine Maxwell](/people/ghislaine-maxwell) sexually assaulted her that summer.
+
+An FBI document dated September 3, 1996 records her complaint. It says Epstein stole photos she had taken of her two younger sisters for her artwork, and that she believed he had sold them. It also says he threatened to burn her house down if she told anyone. Farmer has said the FBI ignored the complaint, NBC News reported.
+
+The Justice Department released the document on December 19, 2025, with the name of the complainant redacted. Farmer's lawyer confirmed that the complaint was hers. "Thank you for believing me. I feel redeemed," Farmer said in a statement. She said she was also shedding tears of sorrow "for all the other victims that the FBI failed."

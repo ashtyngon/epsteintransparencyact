@@ -1,15 +1,14 @@
 ---
-title: "Guardian: Epstein Files Reveal Sydney Connections, Secret FBI Trip"
+title: "Guardian: Epstein Files Show Secret FBI Trip to Sydney in 2011"
 publishedAt: "2026-03-06T14:03:00.000Z"
 source: "The Guardian"
 sourceUrl: "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYy1YQjAwNzFuWVRhcmc0WXdKT2ZaU2tsUXpaWDM5VzZJSWtUN1Fzdll0MG9fNmRWT0dzOERFd2lidGQtdENSbVlUN0V1MjE0ZXU4MGNqSllyR18xRUY1dVJxS0V5dG5nLVdDLUNhUHNnOWM2V2pIa0YxREIya1R6NnZBT2U3anBYaUwzQVROTXNlRVc0T0pRSEMyQndkZEpf?oc=5"
 image: "/images/documents/black-book-p2.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "FBI Made Secret Trip to Australia During Epstein Investigation, Files Reveal Newly released documents show FBI agents traveled to Australia in connection with"
+summary: "FBI agents investigating Jeffrey Epstein secretly traveled to Sydney, Australia, in 2011 to interview a woman thought to be Virginia Giuffre, The Guardian reported."
 people:
   - jeffrey-epstein
   - virginia-giuffre
-  - michael-jackson
 tags:
   - court-documents
   - document-release
@@ -24,27 +23,23 @@ articleType: news
 confidence: 0.95
 ---
 
-# FBI Made Secret Trip to Australia During Epstein Investigation, Files Reveal
+FBI agents investigating Jeffrey Epstein secretly traveled to Sydney, Australia, in 2011 to interview a woman thought to be Virginia Giuffre, The Guardian reported.<sup>[1](#ref-1)</sup>
 
-Newly released documents show FBI agents traveled to Australia in connection with the investigation into Jeffrey Epstein and Virginia Giuffre, according to files reported by The Guardian.<sup>[1](#ref-1)</sup> The trip occurred while authorities were examining allegations against the convicted sex offender and his network of associates.
+The Australian Federal Police helped arrange the interview, according to files released by the U.S. Justice Department. The woman's name is redacted.<sup>[1](#ref-1)</sup>
 
-The files also shed light on Epstein's connections to women in Sydney, Australia, though specific details about these relationships were not disclosed in the reporting.<sup>[1](#ref-1)</sup>
+During the visit, the FBI obtained a copy of the photo that shows Andrew, then a prince, with Giuffre and Ghislaine Maxwell.<sup>[1](#ref-1)</sup>
 
-## Giuffre's Collaborator Speaks Out
+The files also include emails in which Epstein gave women in Sydney advice about their résumés and job applications.<sup>[1](#ref-1)</sup>
 
-Sharon Churcher, who worked with Virginia Giuffre as what she described as an "invisible ghostwriter," said Giuffre was determined to publicly identify all individuals involved in Epstein's operations.<sup>[2](#ref-2)</sup> 
+## Giuffre's Memoir
 
-"She wanted to name all of them. They deserve to be named," Churcher said of Giuffre's intentions.<sup>[2](#ref-2)</sup>
+Giuffre died by suicide in April 2025. Her memoir, "Nobody's Girl," was published after her death.<sup>[2](#ref-2)</sup>
 
-Churcher's comments provide insight into Giuffre's motivations as one of the most prominent survivors to come forward with allegations against Epstein and his associates. Giuffre has been a central figure in the investigation, providing testimony and cooperating with authorities examining the scope of Epstein's trafficking operation.
+Her co-writer, Amy Wallace, told The Guardian that Giuffre wanted to name all the men she accused. "They deserve to be named," Wallace said.<sup>[2](#ref-2)</sup>
 
-## Investigation Expanded Internationally
+## Background
 
-The FBI's trip to Australia indicates the investigation extended beyond U.S. borders as agents worked to corroborate allegations and gather evidence. Epstein maintained international connections and traveled extensively, with flight logs and other documents showing trips to multiple countries.
-
-The Sydney connections referenced in the newly released files add another geographic dimension to the ongoing examination of Epstein's network and activities. Australian authorities have not publicly disclosed whether they conducted parallel investigations or provided assistance to U.S. law enforcement.
-
-The timing and specific purpose of the FBI trip were not detailed in the available documents. Federal investigators conducted extensive work on the Epstein case both before and after his 2019 arrest on federal sex trafficking charges.
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence.
 
 ## References
 

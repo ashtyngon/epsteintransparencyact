@@ -14,10 +14,6 @@ notableConnections:
   - pam-bondi
 firstMentionedDate: 2025-03-01
 sources:
-  - title: "House Oversight Committee Subpoenas AG Bondi Over Epstein Files — CBS News"
-    url: "https://www.cbsnews.com/news/house-oversight-committee-subpoena-attorney-general-pam-bondi-epstein-files/"
-  - title: "Comer Commits to Epstein Survivor Hearings — The Hill"
-    url: "https://thehill.com/regulation/court-battles/epstein-files-comer-oversight-hearings/"
   - title: "Comer subpoenas Bondi to testify before House Oversight Committee on Epstein files — CBS News"
     url: "https://www.cbsnews.com/news/epstein-files-pam-bondi-subpoena-house-oversight-committee/"
   - title: "Bondi defends handling of Epstein case files in House testimony — NBC New York"

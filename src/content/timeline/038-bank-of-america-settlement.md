@@ -4,10 +4,10 @@ date: 2026-03-27
 era: transparency
 category: civil-litigation
 significance: standard
-summary: "Bank of America agrees to pay $72.5 million to settle claims that it ignored some $170 million in suspicious Epstein-linked transactions — the third major bank to settle with his victims, bringing the banks' combined payouts to roughly $437 million even as no new criminal charges follow."
+summary: "Bank of America agrees to pay $72.5 million to settle a class action alleging that it ignored suspicious transactions linked to Epstein. It is the third bank to settle with his victims, after JPMorgan Chase ($290 million) and Deutsche Bank ($75 million), for a total of $437.5 million. The bank denies the claims. A judge gives final approval on August 27, 2026."
 people:
   - jeffrey-epstein
-  - jes-staley
+  - leon-black
 relatedArticles:
   - 2026-03-27-bank-of-america-settles-epstein-lawsuit-for-72-5-million
   - 2026-03-17-bank-of-america-settles-with-epstein-victims-in-landmark-deal
@@ -18,20 +18,30 @@ order: 38
 sources:
   - title: "Bank of America agrees to pay $72.5 million to Epstein survivors — NBC News"
     url: "https://www.nbcnews.com/news/us-news/bank-america-agrees-pay-72-million-epstein-survivors-rcna265607"
-  - title: "Deutsche Bank, JPMorgan, and now Bank of America: How banks enabled Epstein — PBS"
-    url: "https://www.pbs.org"
+  - title: "Judge approves Bank of America's $72 million settlement with Epstein accusers — ABC News"
+    url: "https://abcnews.com/US/judge-final-approval-bank-americas-72-million-settlement/story?id=136002279"
+  - title: "Preliminary Approval for Bank of America's $72.5M Settlement With Epstein Accusers — Reuters via Claims Journal"
+    url: "https://www.claimsjournal.com/news/national/2026/04/02/336678.htm"
+  - title: "Lawyers search for Epstein survivors for Bank of America $72.5m settlement — Al Jazeera"
+    url: "https://www.aljazeera.com/news/2026/4/3/lawyers-search-for-epstein-survivors-for-bank-of-america-72-5m-settlement"
 ---
 
-On March 27, 2026, Bank of America agreed to pay $72.5 million to settle a lawsuit brought on behalf of Jeffrey Epstein's survivors. The suit alleged that the bank had processed roughly $170 million in transactions tied to Epstein's trafficking operation while failing to file the suspicious-activity reports required under federal anti-money-laundering law.
+On March 27, 2026, court filings showed that Bank of America had agreed to pay $72.5 million to settle a class-action lawsuit brought on behalf of women who were abused by Jeffrey Epstein. A federal judge gave final approval on August 27, 2026. The bank did not admit liability.
 
-## The Allegations
+## The allegations
 
-Plaintiffs argued that Bank of America had ample reason to scrutinize Epstein's accounts — his 2008 conviction, the structured payments to young women, the well-documented red flags — yet kept providing full banking services that helped sustain the operation. The bank did not admit wrongdoing, saying it settled to avoid the cost and distraction of prolonged litigation. U.S. District Judge Jed Rakoff granted preliminary approval, with a final fairness hearing set for August 27, 2026. The settlement class covers at least 60 women victimized between June 2008 and July 2019.
+A woman using the pseudonym Jane Doe filed the suit in October 2025. She alleged that Bank of America ignored suspicious transactions linked to Epstein, did not file suspicious activity reports on time, and benefited from his sex trafficking.
 
-## The Third Bank
+The transactions included payments to Epstein from the Bank of America account of Leon Black, the former chief executive of Apollo Global Management. The plaintiffs said $170 million of them were described as payments for tax and estate planning advice. Black was not a defendant. He denies wrongdoing and says he did not know about Epstein's crimes.
 
-Bank of America became the third major financial institution to settle Epstein-related litigation, following JPMorgan Chase's $290 million settlement and Deutsche Bank's $75 million settlement, both in 2023. Together the three banks agreed to pay survivors roughly $437 million.
+Bank of America said it "did not facilitate sex trafficking crimes" and that the settlement "allows us to put this matter behind us and provides further closure for the plaintiffs."
 
-## The Enduring Contrast
+## The settlement
 
-The bank settlements demonstrated that the institutions surrounding Epstein could be held financially accountable through civil litigation. They also threw the criminal side into sharper relief. As lawmakers repeatedly noted through 2026, banks paid out hundreds of millions while the Justice Department, even after releasing millions of pages, indicted no new individuals — a gap between corporate liability and criminal accountability that defined the post-Transparency-Act period.
+U.S. District Judge Jed Rakoff gave preliminary approval on April 2, 2026 and final approval on August 27, 2026. The settlement covers women who were sexually abused or trafficked by Epstein, or by people connected to him, between June 30, 2008 and July 6, 2019. The plaintiffs' lawyers estimated that 60 to 75 women could be eligible.
+
+## The three bank settlements
+
+Bank of America was the third bank to settle with Epstein's victims. In 2023, JPMorgan Chase settled for $290 million and Deutsche Bank for $75 million. The three settlements add up to $437.5 million. That total does not include the $75 million that JPMorgan paid to the U.S. Virgin Islands in a separate case.
+
+Judge Rakoff dismissed a similar lawsuit against Bank of New York Mellon in January 2026. The plaintiffs' lawyers appealed.

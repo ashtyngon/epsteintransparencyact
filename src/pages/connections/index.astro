@@ -1,33 +1,32 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import PersonCard from '../../components/PersonCard.astro';
 import { getCollection } from 'astro:content';
 import { buildGlobalGraph } from '../../utils/connections';
+import emailLinks from '../../data/email-links.json';
+import { documentLink } from '../../utils/files';
 import { connectionsPageJsonLd } from '../../utils/json-ld';
 import {
   CATEGORY_ORDER,
   categoryLabel,
-  categoryLabelPlural,
   categoryColorHex,
 } from '../../utils/categories';
 
 const people = await getCollection('people');
-const articles = await getCollection('articles', (a) => a.data.status === 'published');
-const { nodes, edges } = buildGlobalGraph(people, articles, {
-  excludeHubs: true,
-  dropIsolated: true,
-});
+const { nodes, edges } = buildGlobalGraph(people);
+const personName = new Map(people.map((p) => [p.id, p.data.name]));
+const pairs = (emailLinks as unknown as [string, string, number, string[]][]).filter(
+  ([a, b]) => personName.has(a) && personName.has(b),
+);
 
-const categories = CATEGORY_ORDER.filter((cat) => people.some((p) => p.data.category === cat));
-const totalCount = people.length;
+const categories = CATEGORY_ORDER.filter((cat) => nodes.some((n) => n.category === cat));
 
-const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slug: p.id })));
+const jsonLd = connectionsPageJsonLd(nodes.map((n) => ({ name: n.name, slug: n.id })));
 ---
 
 <BaseLayout
   title="The Epstein Network — Map of Connections"
-  description={`An interactive map of the documented and co-reported connections between the ${totalCount} people named in the Epstein files. Explore who is linked to whom across DOJ documents and news coverage.`}
+  description={`${nodes.length} people named in the Epstein files who appear on the same emails, with the number of emails and links to the released documents.`}
   jsonLd={jsonLd}
 >
   <!-- Header -->
@@ -39,16 +38,8 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
       <h1 class="text-3xl md:text-[2.5rem] font-serif font-bold leading-[1.1] mb-3">
         The Epstein Network
       </h1>
-      <p class="text-base text-white/60 leading-relaxed max-w-2xl mb-2">
-        How the {totalCount} people named in the files connect — {nodes.length} of them share
-        {edges.length} documented links drawn from co-reporting and the files themselves.
-        <span class="text-white/80">Hover a name to trace its connections; click to open a profile.</span>
-        Jeffrey Epstein and Ghislaine Maxwell are omitted because they connect to nearly everyone;
-        people with no shared link are listed in the full roster below.
-      </p>
-      <p class="text-xs text-white/30 leading-relaxed max-w-2xl">
-        Links reflect that two people were named together in coverage or documents — not a verified
-        personal relationship, and not any implication of guilt or wrongdoing.
+      <p class="text-base text-white/80 leading-relaxed max-w-2xl">
+        {nodes.length} people who appear on the same emails, {pairs.length} pairs. Emails with only Jeffrey Epstein are left out.
       </p>
     </div>
   </header>
@@ -78,7 +69,7 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
       class="graph-stage relative w-full h-[clamp(460px,74vh,820px)] overflow-hidden rounded-sm"
       role="img"
       data-graph-version={`${nodes.length}x${edges.length}`}
-      aria-label={`Network graph of ${nodes.length} people named in the Epstein files. A full browsable list follows below.`}
+      aria-label={`Network graph of ${nodes.length} people named in the Epstein files. The same pairs are listed in the table below.`}
     >
       <div id="graph-loading" class="absolute inset-0 flex items-center justify-center text-sm text-white/40 font-mono">
         Loading network&hellip;
@@ -118,43 +109,33 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
         </button>
       </div>
     </div>
-    <p class="mt-2 text-xs text-text-muted font-mono">
-      Hover a node to trace its links &middot; drag a node to pull it free &middot; scroll to zoom &middot; click to open a profile
-    </p>
     <noscript>
-      <p class="mt-2 text-sm text-text-muted">
-        The interactive map requires JavaScript. The complete list of people and their connections is
-        available below and on each profile page.
-      </p>
+      <p class="mt-2 text-sm text-text-muted">The map needs JavaScript. The table below lists the same pairs.</p>
     </noscript>
 
-    <!-- Canonical browsable roster (always rendered; the no-JS fallback) -->
-    <div class="mt-12">
-      <h2 class="text-sm font-semibold uppercase tracking-wider text-primary mb-6 border-b-2 border-primary pb-2">
-        Everyone in the Network
-      </h2>
-      {categories.map((cat) => {
-        const categoryPeople = people
-          .filter((p) => p.data.category === cat)
-          .sort((a, b) => a.data.name.localeCompare(b.data.name));
-        return categoryPeople.length > 0 ? (
-          <section class="mb-10 cat-section" data-cat={cat}>
-            <div class="flex items-center justify-between mb-4">
-              <h3 class="text-sm font-semibold uppercase tracking-wider text-primary flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-full inline-block" style={`background:${categoryColorHex[cat]}`}></span>
-                {categoryLabelPlural[cat] || cat}
-              </h3>
-              <span class="text-xs text-text-muted font-mono">{categoryPeople.length}</span>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {categoryPeople.map((person) => (
-                <PersonCard person={person} />
+    <table class="mt-10 w-full max-w-4xl text-sm">
+      <thead>
+        <tr class="text-left text-text-muted">
+          <th scope="col" colspan="2" class="font-normal pb-2">On the same emails</th>
+          <th scope="col" class="font-normal pb-2 pr-3">Emails</th>
+          <th scope="col" class="font-normal pb-2">Documents</th>
+        </tr>
+      </thead>
+      <tbody>
+        {pairs.map(([a, b, count, docs]) => (
+          <tr class="border-t border-border align-top">
+            <td class="py-2 pr-3"><a href={`/people/${a}/`} class="text-accent hover:text-primary">{personName.get(a)}</a></td>
+            <td class="py-2 pr-3"><a href={`/people/${b}/`} class="text-accent hover:text-primary">{personName.get(b)}</a></td>
+            <td class="py-2 pr-3">{count}</td>
+            <td class="py-2">
+              {docs.map((id) => (
+                <a href={documentLink(id).href} class="inline-block mr-3 text-accent hover:text-primary underline">{documentLink(id).label}</a>
               ))}
-            </div>
-          </section>
-        ) : null;
-      })}
-    </div>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
   </div>
 </BaseLayout>
 
@@ -172,12 +153,9 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
   const DIM_NODE = '#222c44';     // receding node when out of the hovered ego-network (dark stage)
   const ROTATE_SPEED = 0.05;      // radians per second — calm, ambient spin
   const IDLE_MS = 2200;           // resume rotation this long after an interaction
-  // At rest only the strongest co-mention ties are drawn (a clean skeleton);
-  // hovering a node reveals ALL of its links. This keeps 700 edges from
-  // stacking into a white blob in the dense centre.
-  const REST_MIN_WEIGHT = 6;
+  const REST_MIN_WEIGHT = 1;
   const restEdge = (w: number) =>
-    `rgba(150,172,225,${Math.min(0.18, 0.06 + w * 0.008).toFixed(3)})`;
+    `rgba(150,172,225,${Math.min(0.75, 0.28 + w * 0.01).toFixed(3)})`;
 
   // "#rrggbb" -> "rgba(r,g,b,a)" so highlighted edges can take a translucent tint.
   function rgba(hex: string, a: number): string {
@@ -253,7 +231,6 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
         size: Math.max(0.5, Math.min(1.6, 0.4 + e.weight * 0.05)),
         color: restEdge(e.weight),
         weight: e.weight,
-        manual: e.manual,
       });
     }
 
@@ -265,9 +242,9 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
       labelFont: "'Inter', system-ui, sans-serif",
       labelSize: 12,
       labelWeight: '600',
-      labelDensity: 0.85,
-      labelGridCellSize: 80,
-      labelRenderedSizeThreshold: 13,
+      labelDensity: 1.4,
+      labelGridCellSize: 60,
+      labelRenderedSizeThreshold: 8,
       defaultDrawNodeLabel: drawNodeLabel,
       defaultDrawNodeHover: drawNodeHover,
       zIndex: true,
@@ -301,11 +278,11 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
     let dragging = false;
     // Resting view is a clean constellation; the strong-tie skeleton is shown
     // only while a category filter is active (far fewer edges, stays legible).
-    let showRestEdges = false;
+    let showRestEdges = true;
 
     // ── rotation state ──────────────────────────────────────────────
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let rotateOn = !reduceMotion;
+    let rotateOn = false;
     let lastInteraction = 0;
     let onScreen = true;
     let lastT = 0;
@@ -371,7 +348,7 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
       } else if (!showRestEdges) {
         // resting state: a clean constellation — edges ignite only on hover
         res.hidden = true;
-      } else if (((d.weight as number) || 0) < REST_MIN_WEIGHT && !(d.manual as boolean)) {
+      } else if (((d.weight as number) || 0) < REST_MIN_WEIGHT) {
         res.hidden = true;
       }
       return res;
@@ -399,7 +376,7 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
       const cat = categoryLabel[a.category] || a.category;
       ttMeta.innerHTML =
         `<span style="display:inline-block;width:7px;height:7px;border-radius:9999px;background:${a.color}"></span>` +
-        `<span>${cat} · ${deg} connection${deg === 1 ? '' : 's'}</span>`;
+        `<span>${cat}, ${deg} ${deg === 1 ? 'person' : 'people'}</span>`;
       tooltip.classList.remove('hidden');
       positionTooltip(node);
     }
@@ -502,7 +479,7 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
       setHover(null);
       tooltip?.classList.add('hidden');
       activeCat = 'all';
-      showRestEdges = false;
+      showRestEdges = true;
       syncFilterButtons();
       sections.forEach((s) => (s.style.display = ''));
       camera.animate({ x: 0.5, y: 0.5, ratio: FIT_RATIO, angle: 0 }, { duration: 500 });
@@ -528,7 +505,6 @@ const jsonLd = connectionsPageJsonLd(people.map((p) => ({ name: p.data.name, slu
     buttons.forEach((btn) => {
       btn.addEventListener('click', () => {
         activeCat = btn.dataset.cat || 'all';
-        showRestEdges = activeCat !== 'all';
         bump();
         syncFilterButtons();
         sections.forEach((s) => {

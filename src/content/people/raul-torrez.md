@@ -11,8 +11,6 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30
 sources:
-  - title: "New Mexico AG Torrez Pursues State-Level Epstein Investigation at Zorro Ranch — Albuquerque Journal"
-    url: "https://www.abqjournal.com/news/new-mexico-ag-torrez-epstein-zorro-ranch-investigation.html"
   - title: "New Mexico attorney general reopens investigation into Epstein's Zorro Ranch — Santa Fe New Mexican"
     url: "https://www.santafenewmexican.com/news/local_news/new-mexico-attorney-general-reopens-investigation-into-epsteins-zorro-ranch/article_8de923e3-77ed-4478-97e5-f19468d1f4f4.html"
   - title: "Jeffrey Epstein's former Zorro Ranch searched after revelations in FBI files, New Mexico prosecutors say — CBS News"

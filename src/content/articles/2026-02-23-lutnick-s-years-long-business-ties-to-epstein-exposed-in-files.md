@@ -5,7 +5,7 @@ source: "Mother Jones"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0JDbERjc05xQ0RlR2QwbmI3TzN4VUNJakJ0bEl6NGJySzNnSFhHR1ZuN3RacDNsWHVpV19CM1VRbnJtamo0Zm5fZElaRUgtdFZYN0NFanFtbU1VZFBzcnZDanhnakhvd0lNTFVsRWM1OHk2ek1ZelpYejZkM0V3dThhX040U0lNWVEwR0tEdzFXQ01fVk9uUEljQWpLQVZaMVVpOUdyOTBpdw?oc=5"
 image: "/images/people/howard-lutnick.jpg"
 imageCaption: "Howard Lutnick"
-summary: "Howard Lutnick, the Commerce Secretary, maintained a business relationship with Jeffrey Epstein that lasted years and involved Epstein's financial interest in"
+summary: "Commerce Secretary Howard Lutnick had a business tie to Jeffrey Epstein that lasted for years through a digital advertising company, AdFin Solutions, according to documents reviewed by Mother Jones."
 people:
   - jeffrey-epstein
   - howard-lutnick
@@ -18,39 +18,36 @@ tags:
   - investigation
   - associates
 keyTakeaways:
-  - "Commerce Secretary Howard Lutnick maintained years-long business ties with Jeffrey Epstein, newly released documents show."
-  - "Epstein held a financial stake in BGC Partners, the brokerage firm Lutnick founded, according to Mother Jones."
-  - "The disclosure adds to mounting scrutiny of Lutnick's Epstein connections since his Cabinet confirmation."
+  - "Lutnick's firm, Cantor Fitzgerald, and Jeffrey Epstein both invested in AdFin Solutions, a digital advertising company, according to Mother Jones."
+  - "Epstein's investment through Southern Trust began in April 2013 and reached $875,000 by March 2017."
+  - "A Commerce Department spokesperson said Lutnick had 'limited interactions' with Epstein and has never been accused of wrongdoing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Howard Lutnick, the Commerce Secretary, maintained a years-long business relationship with Jeffrey Epstein that included Epstein holding a financial stake in a Lutnick-founded company, according to newly released documents.<sup>[1](#ref-1)</sup>
+Commerce Secretary Howard Lutnick had a business tie to Jeffrey Epstein that lasted for years through a digital advertising company, AdFin Solutions, according to documents reviewed by Mother Jones.<sup>[1](#ref-1)</sup>
 
-The files show Epstein held an ownership interest in BGC Partners, a brokerage firm Lutnick founded, Mother Jones reported.<sup>[1](#ref-1)</sup> The documents were released under the Epstein Transparency Act, which requires federal agencies to declassify records related to Epstein's activities and associations.<sup>[1](#ref-1)</sup>
+At the end of 2012, Lutnick signed for a company controlled by his firm, Cantor Fitzgerald, that invested in AdFin.<sup>[1](#ref-1)</sup> Epstein invested through his company Southern Trust. He put in $500,000 in April 2013 and $125,000 that July, and his total reached $875,000 by March 2017, Mother Jones reported.<sup>[1](#ref-1)</sup>
 
-The disclosure provides new details about the financial ties between Lutnick and the convicted sex offender.<sup>[1](#ref-1)</sup> The exact terms of Epstein's investment and the dates of the business relationship were not specified in the reporting.<sup>[1](#ref-1)</sup>
+Cantor lent AdFin $2 million at the end of 2013 and later took control of the company.<sup>[1](#ref-1)</sup> Emails from May 28, 2018, show Epstein discussing AdFin with a correspondent identified as "HWL."<sup>[1](#ref-1)</sup> AdFin shut down in October 2019.<sup>[1](#ref-1)</sup>
 
-## Lutnick's Financial Ties Under Scrutiny
+## Lutnick's Response
 
-Lutnick serves as Commerce Secretary in the Trump administration while remaining chairman and CEO of Cantor Fitzgerald, the financial services firm where he has worked since 1983.<sup>[1](#ref-1)</sup> BGC Partners spun off from Cantor Fitzgerald as a separate interdealer brokerage handling trades between financial institutions.<sup>[1](#ref-1)</sup>
+A Commerce Department spokesperson told Mother Jones that Lutnick had "limited interactions" with Epstein and has "never been accused of wrongdoing."<sup>[1](#ref-1)</sup>
 
-The revelation comes amid [ongoing political fallout over Lutnick's Epstein connections](/news/2026-02-15-commerce-secretary-lutnick-s-epstein-ties-become-gop-liability), which became a liability for Republican lawmakers after the document releases.<sup>[1](#ref-1)</sup> Haverford College, where Lutnick is a major donor, has faced [pressure to remove his name from campus buildings](/news/2026-02-19-haverford-college-faces-calls-to-strip-lutnick-library-name-over-epstein-ties) due to the Epstein ties.<sup>[1](#ref-1)</sup>
+The report followed [criticism of Lutnick over his Epstein ties](/news/2026-02-15-commerce-secretary-lutnick-s-epstein-ties-become-gop-liability), including his 2012 visit to Epstein's island. Haverford College, where Lutnick is a major donor, has faced [calls to remove his name from its library](/news/2026-02-19-haverford-college-faces-calls-to-strip-lutnick-library-name-over-epstein-ties).
 
-BGC Partners operates in the institutional brokerage space, facilitating electronic and voice-based trading for banks, hedge funds, and other financial entities.<sup>[1](#ref-1)</sup> Epstein's stake in the firm represents another example of his investments in mainstream financial companies during his career.<sup>[1](#ref-1)</sup>
+## Later Testimony
 
-## Document Release Context
+Lutnick later appeared voluntarily before the House Oversight Committee, which released a transcript of his interview.<sup>[2](#ref-2)</sup>
 
-The documents emerged as part of the systematic release of Epstein-related materials following passage of the Epstein Transparency Act.<sup>[1](#ref-1)</sup> The law requires the FBI, Department of Justice, and other federal agencies to review and release records related to Epstein's criminal activities and business dealings.<sup>[1](#ref-1)</sup>
+## Background
 
-Federal agencies have released thousands of pages of documents in multiple batches since the law took effect.<sup>[1](#ref-1)</sup> The files include emails, financial records, flight logs, and other materials seized during investigations of Epstein and his associate Ghislaine Maxwell.<sup>[1](#ref-1)</sup>
-
-The releases have revealed previously undisclosed connections between Epstein and figures across business, academia, politics, and other sectors.<sup>[1](#ref-1)</sup> Multiple executives, officials, and public figures have resigned or faced investigations after being named in the documents.<sup>[1](#ref-1)</sup>
-
-Epstein died in federal custody in August 2019 while awaiting trial on sex trafficking charges.<sup>[1](#ref-1)</sup> He had previously been convicted in 2008 for soliciting a minor under a controversial plea agreement.<sup>[1](#ref-1)</sup> Maxwell is serving a 20-year federal prison sentence after her 2021 conviction on sex trafficking charges.<sup>[1](#ref-1)</sup>
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[Mother Jones — "New Details From Epstein Files Reveal Lutnick Had Years-Long Business Tie with Sex Offender"](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0JDbERjc05xQ0RlR2QwbmI3TzN4VUNJakJ0bEl6NGJySzNnSFhHR1ZuN3RacDNsWHVpV19CM1VRbnJtamo0Zm5fZElaRUgtdFZYN0NFanFtbU1VZFBzcnZDanhnakhvd0lNTFVsRWM1OHk2ek1ZelpYejZkM0V3dThhX040U0lNWVEwR0tEdzFXQ01fVk9uUEljQWpLQVZaMVVpOUdyOTBpdw?oc=5)
+2. <span id="ref-2"></span>[House Oversight Committee — "Oversight Committee Releases Waitt and Lutnick Transcripts"](https://oversight.house.gov/release/oversight-committee-releases-waitt-and-lutnick-transcripts/)

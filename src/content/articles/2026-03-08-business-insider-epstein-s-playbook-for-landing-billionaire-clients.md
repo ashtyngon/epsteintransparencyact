@@ -1,11 +1,11 @@
 ---
-title: "Business Insider: Epstein's Playbook for Landing Billionaire Clients"
+title: "Business Insider: How Epstein Tried to Win Mortimer Zuckerman as a Client"
 publishedAt: "2026-03-08T09:00:00.000Z"
 source: "Business Insider"
 sourceUrl: "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUFQNEZaeEVYYm5nelhZU2IxcjlZSl9WMTBRMmdyUktiN1RxcHY1SzNhS3ZTYmxUVGJvbHBfRXh1VUktYVRYZjBfRG5wMnN3VmtNZmx3dWZkQThUaEFraGFCQnVQQmNia3Z6OE9xVVZ0V3ItRG1KWEE5THBUNzVaR2x1dHAwd1JRWGhUOGwwR2kwUF9scWhZUmRST3otbWI0OHo4RUxFb3E4WmFZZk82ZW93?oc=5"
 image: "/images/people/jeffrey-epstein.jpg"
 imageCaption: "Jeffrey Epstein"
-summary: "Jeffrey Epstein used a combination of urgency, pressure, and persistence to secure Leslie Wexner, the billionaire founder of L Brands, as a client, according"
+summary: "Jeffrey Epstein spent about two years trying to win billionaire Mortimer Zuckerman as a client, using urgency, pressure and persistence, Business Insider reported from the released files."
 people:
   - jeffrey-epstein
   - leslie-wexner
@@ -15,52 +15,33 @@ tags:
   - investigation
   - associates
 keyTakeaways:
-  - "Business Insider reported Jeffrey Epstein used urgency, pressure, and persistence to secure billionaire Leslie Wexner as a client."
-  - "Wexner granted Epstein sweeping power of attorney over his finances, an arrangement that became the foundation of Epstein's wealth."
-  - "Wexner severed ties with Epstein after learning of his criminal activities and stepped down from L Brands in 2020."
-  - "Epstein's business tactics allowed him to gain control over vast financial assets despite a thin track record in wealth management."
+  - "Jeffrey Epstein spent about two years trying to win billionaire Mortimer Zuckerman as a client, Business Insider reported."
+  - "A December 2013 draft contract proposed a fee of $21 million for 10 months of work."
+  - "The deal was never completed. Zuckerman has not been accused of a crime."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Jeffrey Epstein used urgency, pressure, and persistence to secure Leslie Wexner, the billionaire founder of L Brands, as a client, according to Business Insider.<sup>[1](#ref-1)</sup>
+Jeffrey Epstein spent about two years trying to win billionaire Mortimer Zuckerman as a client, using urgency, pressure and persistence, Business Insider reported from the released files.<sup>[1](#ref-1)</sup>
 
-The report describes tactics Epstein employed when pursuing high-net-worth individuals, focusing on his relationship with Wexner, who became his most significant financial client.<sup>[1](#ref-1)</sup>
+Zuckerman is the former chief executive of Boston Properties and the owner of U.S. News & World Report.<sup>[1](#ref-1)</sup>
 
-## Power of Attorney Arrangement
+A draft contract dated December 17, 2013, shows Epstein proposed a fee of $21 million for 10 months of estate planning work.<sup>[1](#ref-1)</sup> He told Zuckerman that his finances needed "surgical intervention" and that "hundreds of millions of dollars" were at risk if he waited.<sup>[1](#ref-1)</sup>
 
-Wexner granted Epstein sweeping power of attorney over his finances, giving the financier control over vast sums of money.<sup>[1](#ref-1)</sup> This relationship became the foundation of Epstein's wealth and influence in elite circles.
+The deal was never completed.<sup>[1](#ref-1)</sup> In a later email to Zuckerman's nephews, Epstein asked for money he said Zuckerman had promised.<sup>[1](#ref-1)</sup>
 
-The power of attorney allowed Epstein to manage Wexner's financial affairs, including control over properties, investments, and business decisions. The arrangement has been referenced in court documents from Epstein-related cases as central to understanding how Epstein amassed his fortune.
+Business Insider reported no sign that Zuckerman knew of Epstein's sex trafficking. He has not been accused of a crime.
 
-[Wexner testified before Congress](/news/2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony) that he was misled by Epstein and severed ties after learning of his crimes.<sup>[2](#ref-2)</sup>
+## Epstein's Main Clients
 
-## Epstein's Client Acquisition Strategy
-
-The tactics of urgency, pressure, and persistence appear to have been part of a broader strategy Epstein employed in business dealings.<sup>[1](#ref-1)</sup> These methods allowed him to gain the confidence of one of America's wealthiest individuals.
-
-Epstein presented himself as an exclusive money manager who only accepted clients with assets above a certain threshold. Investigators later questioned whether he managed funds for anyone other than Wexner, as few clients were ever publicly identified.
-
-The financial relationship between Wexner and Epstein lasted for years and involved numerous high-value transactions. Epstein's role extended beyond typical wealth management functions.
-
-## Wexner's Response
-
-Wexner has stated in legal proceedings and public statements that he severed ties with Epstein after learning of his criminal activities. The billionaire has described himself as being misled by Epstein.
-
-Wexner stepped down as CEO of L Brands in 2020 amid scrutiny of his relationship with Epstein and questions from shareholders. He has faced inquiries from congressional investigators about the scope and nature of his financial arrangement with Epstein.
+Leslie Wexner and Leon Black were the two largest sources of Epstein's $630 million fortune, according to Business Insider.<sup>[1](#ref-1)</sup> [Wexner told Congress](/news/2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony) that Epstein deceived him.
 
 ## Background
 
-Jeffrey Epstein died in federal custody in August 2019 while awaiting trial on federal sex trafficking charges. His death was ruled a suicide by the New York City medical examiner.
-
-Epstein was convicted in 2008 on state charges of soliciting a minor in Florida. He served 13 months in a work-release program under a controversial plea deal.
-
-The Epstein Transparency Act, signed into law in 2026, requires federal agencies to review and release documents related to Epstein's activities and associates. The law has prompted document releases that continue to shed light on Epstein's network and business practices.
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[Business Insider — "Urgency, pressure, persistence: Jeffrey Epstein's playbook for landing a billionaire client"](https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUFQNEZaeEVYYm5nelhZU2IxcjlZSl9WMTBRMmdyUktiN1RxcHY1SzNhS3ZTYmxUVGJvbHBfRXh1VUktYVRYZjBfRG5wMnN3VmtNZmx3dWZkQThUaEFraGFCQnVQQmNia3Z6OE9xVVZ0V3ItRG1KWEE5THBUNzVaR2x1dHAwd1JRWGhUOGwwR2kwUF9scWhZUmRST3otbWI0OHo4RUxFb3E4WmFZZk82ZW93?oc=5)
-
-2. <span id="ref-2"></span>[Epstein Transparency Act — "Wexner Tells Congress He Was Duped by Epstein in Testimony"](/news/2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony)

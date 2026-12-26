@@ -1,11 +1,11 @@
 ---
-title: "Les Wexner's Attorney Advised Him During Epstein Deposition: Video"
+title: "Les Wexner's Attorney Told Him to Keep Answers Short During Epstein Deposition: Video"
 publishedAt: "2026-02-23T15:57:00.000Z"
 source: "The Columbus Dispatch"
 sourceUrl: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcnhaSDVYWFYzWUhCRUZZalBVRjlTS19jUVJhTVNXOVBobUV2MzhXMTZveEdqd3JJTE4zR2NrMGpHd3c2Wm5HQkhIZWhRQ1dkOFNQRmlIcEo5bUN5dnhISk85MUw4Rm82Y0ZaLVJZZ1B2YzBTcmNfZnVQWmNteTFOY1FhU2Q4Mm9pR2dOWjYtdmthNXRRSG9FVVNneHNPU2xoVElfbTZ3VWNTVzA4Mm1WSDZfeHVtaWFlV0lZUS03T1Q3TDhoOWl1R1FHUzc2Mms3YkdTeFVyNko5VTE4ek9jbmpScGhMV3VT?oc=5"
 image: "/images/people/leslie-wexner.jpg"
 imageCaption: "Leslie Wexner"
-summary: "A newly surfaced video from a 2009 deposition shows Les Wexner, the billionaire founder of Victoria's Secret parent company L Brands, conferring with his"
+summary: "Video of Les Wexner's congressional deposition shows his lawyer, Michael Levy, telling him to keep his answers short."
 people:
   - leslie-wexner
   - jeffrey-epstein
@@ -16,42 +16,33 @@ tags:
   - testimony
   - associates
 keyTakeaways:
-  - "Video from Les Wexner's 2009 deposition shows him conferring with his attorney about his relationship with Jeffrey Epstein, The Columbus Dispatch reported."
-  - "The deposition occurred in a civil case following Epstein's 2008 guilty plea to soliciting a minor in Florida."
-  - "Epstein managed Wexner's personal finances and held power of attorney over his business affairs during the 1980s and 1990s."
-  - "The video provides sworn testimony from Wexner during the period when Epstein's criminal conduct first faced legal consequences."
+  - "Video of Les Wexner's February 18, 2026, House Oversight Committee deposition shows his lawyer telling him to keep his answers short."
+  - "Attorney Michael Levy told Wexner he would 'kill' him if he answered with more than five words. WOSU reported that Levy appeared to be joking."
+  - "Wexner said Epstein conned him, and he denied knowing about or taking part in Epstein's crimes."
+  - "The committee released the video on February 19, 2026."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-A newly surfaced video from a 2009 deposition shows Les Wexner, the billionaire founder of Victoria's Secret parent company L Brands, conferring with his attorney during testimony about his relationship with Jeffrey Epstein, The Columbus Dispatch reported.<sup>[1](#ref-1)</sup>
+Video of Les Wexner's congressional deposition shows his lawyer, Michael Levy, telling him to keep his answers short.<sup>[1](#ref-1)</sup> The House Oversight Committee questioned Wexner, the billionaire founder of Victoria's Secret parent company L Brands, at his New Albany, Ohio, mansion on February 18, 2026, and released the video the next day.<sup>[2](#ref-2)</sup>
 
-The video footage captures moments from Wexner's deposition in a civil case related to Epstein.<sup>[1](#ref-1)</sup> The deposition took place in 2009, years before Epstein's 2019 arrest on federal sex trafficking charges.<sup>[1](#ref-1)</sup>
+Late in the session, Levy said to him: "I'll f***ing kill you if you answer another question with more than five words, okay?" WOSU reported that Levy appeared to be joking and that Wexner chuckled before he went on answering questions.<sup>[2](#ref-2)</sup>
 
-The footage shows exchanges between Wexner and his legal counsel during questioning about his business and personal ties to Epstein, who served as Wexner's financial manager for years.<sup>[1](#ref-1)</sup> The specific content of the attorney-client communications captured in the video has not been disclosed in the reporting.<sup>[1](#ref-1)</sup>
+## What Wexner Said
 
-## Wexner's Financial Relationship With Epstein
+Republican committee staff and five Democratic representatives questioned Wexner for roughly five hours.<sup>[2](#ref-2)</sup> [Congress had subpoenaed him](/news/2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties) over his relationship with Jeffrey Epstein, who managed his family's finances.
 
-Epstein managed Wexner's personal finances and held power of attorney over his business affairs during the 1980s and 1990s, giving him control over significant assets belonging to the Ohio billionaire.<sup>[1](#ref-1)</sup> The extent of this financial authority has drawn scrutiny from investigators and journalists examining Epstein's network.
+Wexner called Epstein a "con man" and said the two were not friends.<sup>[2](#ref-2)</sup> He denied knowing about Epstein's crimes, and he denied allegations from some of Epstein's victims that he took part in the abuse.<sup>[2](#ref-2)</sup> Asked whether he had seen anything that could have tipped him off, he said: "Absolutely not."<sup>[2](#ref-2)</sup>
 
-Wexner has publicly stated he was unaware of Epstein's sex trafficking operation and severed ties with him after learning of his conduct. [Congress subpoenaed Wexner in February 2026](/news/2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties) to testify about the relationship.<sup>[1](#ref-1)</sup>
+Wexner often said he could not remember details, including how long after meeting Epstein he hired him.<sup>[2](#ref-2)</sup> He has not been charged with a crime.
 
-## Context of the 2009 Deposition
+## Background
 
-The 2009 civil deposition occurred in the aftermath of Epstein's 2008 plea deal, when he pleaded guilty to state charges in Florida related to soliciting a minor. Epstein served 13 months in a county jail under a controversial plea agreement that allowed him to continue working during the day.
-
-During this period, multiple civil lawsuits were filed by victims seeking damages. Various individuals connected to Epstein were deposed as part of discovery in these cases. Depositions are sworn testimony taken outside of court, where attorneys question witnesses under oath to gather evidence for trial.<sup>[1](#ref-1)</sup>
-
-The release of deposition footage and documents from this era has accelerated in recent years as courts have unsealed records related to Epstein's criminal enterprise. Video recordings of depositions, when available, provide additional context beyond written transcripts by capturing witness demeanor and interactions with counsel.
-
-## Recent Document Releases
-
-Wexner's testimony has drawn attention given his wealth, prominence in American business, and the extensive financial relationship he maintained with Epstein. The Columbus Dispatch's publication of this video adds to documentary evidence being made available to the public regarding Epstein's relationships with powerful figures in business, politics, and society.<sup>[1](#ref-1)</sup>
-
-The 2009 deposition footage documents Wexner's sworn testimony about the relationship during the period when Epstein's criminal conduct was beginning to face legal consequences, before the full scope of his sex trafficking operation became public.
+Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence.
 
 ## References
 
 1. <span id="ref-1"></span>[The Columbus Dispatch — "What did Les Wexner's attorney tell him during Epstein deposition? See the video"](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcnhaSDVYWFYzWUhCRUZZalBVRjlTS19jUVJhTVNXOVBobUV2MzhXMTZveEdqd3JJTE4zR2NrMGpHd3c2Wm5HQkhIZWhRQ1dkOFNQRmlIcEo5bUN5dnhISk85MUw4Rm82Y0ZaLVJZZ1B2YzBTcmNfZnVQWmNteTFOY1FhU2Q4Mm9pR2dOWjYtdmthNXRRSG9FVVNneHNPU2xoVElfbTZ3VWNTVzA4Mm1WSDZfeHVtaWFlV0lZUS03T1Q3TDhoOWl1R1FHUzc2Mms3YkdTeFVyNko5VTE4ek9jbmpScGhMV3VT?oc=5)
+2. <span id="ref-2"></span>[WOSU — "U.S. House Oversight Committee releases video of Les Wexner's deposition concerning Epstein"](https://www.wosu.org/politics-government/2026-02-19/u-s-house-oversight-committee-releases-video-of-les-wexners-deposition-concerning-epstein)

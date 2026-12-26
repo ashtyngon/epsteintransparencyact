@@ -2,10 +2,10 @@
 title: "Epstein Files Controversies May Block Blanche From Permanent AG Role"
 publishedAt: "2026-04-04T14:00:00.000Z"
 source: "NewsNation"
-sourceUrl: "https://www.newsnationnow.com/politics/blanche-epstein-ag-confirmation"
+sourceUrl: "https://www.newsnationnow.com/politics/epstein-files-blanche-attorney-general-permanently-source/"
 image: "/images/documents/flight-logs-cover.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "Todd Blanche's prior prison meeting with Ghislaine Maxwell and his statements about moving past Epstein files may jeopardize his chances for permanent attorney general confirmation."
+summary: "Todd Blanche's 2025 interview of Ghislaine Maxwell and his statements about moving past Epstein files may jeopardize his chances for permanent attorney general confirmation."
 people:
   - ghislaine-maxwell
   - jeffrey-epstein
@@ -16,55 +16,34 @@ tags:
   - political
   - investigation
 keyTakeaways:
-  - Blanche met with Ghislaine Maxwell in prison in July 2025 and did not challenge her documented lies
-  - Maxwell was moved to a minimum-security facility after the prison meeting
-  - Blanche's statements about moving past Epstein files have drawn bipartisan criticism
-  - EPA Administrator Lee Zeldin has emerged as a leading alternative for permanent AG
+  - "Todd Blanche interviewed Ghislaine Maxwell over two days in July 2025 in Tallahassee, Florida."
+  - "Maxwell was moved to a minimum-security prison camp in Texas the following week."
+  - "Blanche said the Epstein files 'should not be a part of anything going forward.'"
+  - "The Senate must confirm a permanent attorney general."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-Acting Attorney General **Todd Blanche** faces mounting obstacles to securing the permanent attorney general position, with his handling of **Jeffrey Epstein**-related matters emerging as a central vulnerability, NewsNation reported.<sup>[1](#ref-1)</sup>
+Acting Attorney General **Todd Blanche**'s role in the Epstein case could make it harder for him to win the job permanently, NewsNation reported in April 2026.<sup>[1](#ref-1)</sup>
 
-Blanche's July 2025 meeting with convicted sex trafficker **Ghislaine Maxwell** at a federal prison has drawn sustained scrutiny from lawmakers and advocacy groups. During that meeting, Blanche did not challenge Maxwell on her documented false statements about her role in Epstein's criminal enterprise, according to reports.<sup>[1](#ref-1)</sup>
+Blanche interviewed **Ghislaine Maxwell** over two days in July 2025, when he was deputy attorney general. They met at the U.S. attorney's office in Tallahassee, Florida.<sup>[2](#ref-2)</sup> Sources told ABC News that she received limited immunity for the interview. She told Blanche there was no client list and no blackmail scheme.<sup>[3](#ref-3)</sup>
 
-## Prison Meeting Fallout
+The Bureau of Prisons confirmed on 1 August 2025 that Maxwell had been moved from a federal prison in Florida to a prison camp in Bryan, Texas. It did not explain why.<sup>[4](#ref-4)</sup>
 
-Maxwell was convicted in December 2021 on five federal charges, including sex trafficking of a minor. She is serving a 20-year sentence.
+Blanche also said in April that the Epstein files "should not be a part of anything going forward."<sup>[5](#ref-5)</sup>
 
-Following Blanche's prison visit, Maxwell was transferred from a low-security federal facility to a minimum-security prison, CNN reported.<sup>[2](#ref-2)</sup> The transfer raised questions among lawmakers about whether the meeting influenced her custody conditions.
+## The permanent job
 
-DOJ officials have not publicly explained the rationale for Maxwell's facility transfer. Bureau of Prisons spokespeople declined to comment on individual inmate placement decisions when contacted by reporters.
-
-Congressional Democrats have called for a full accounting of the circumstances surrounding both the meeting and the subsequent transfer. Republican members of the House Oversight Committee have also expressed interest in reviewing communications between Blanche's office and the Bureau of Prisons.
-
-## 'Move On' Statements Compound Problem
-
-Blanche's public declaration that the DOJ should "move on" from Epstein files added another complication to his potential confirmation prospects. The statement contradicted the bipartisan consensus in Congress that significant Epstein-related documents remain unreleased.
-
-Senators from both parties have indicated that any confirmation hearing for a permanent attorney general would include extensive questioning about Epstein file releases and DOJ transparency. Blanche's stated position that the matter is closed could put him at odds with key votes needed for confirmation.
-
-NewsNation reported that White House aides have privately acknowledged Blanche's Epstein-related controversies present a confirmation challenge.<sup>[1](#ref-1)</sup> Several Republican senators who supported the Epstein Transparency Act have not committed to supporting Blanche for the permanent role.
-
-## Zeldin as Alternative
-
-EPA Administrator **Lee Zeldin**, a former New York congressman, has emerged as a leading candidate to replace Bondi permanently, according to multiple reports.<sup>[1](#ref-1)</sup> Zeldin's name has circulated among White House advisers as an alternative who would face fewer confirmation hurdles related to the Epstein matter.
-
-Zeldin served in the U.S. House from 2015 to 2023 and ran unsuccessfully for governor of New York in 2022. He has not been publicly linked to any Epstein-related controversies.
-
-The White House has not formally announced a nominee for permanent attorney general. Press Secretary Karoline Leavitt said the president would make an announcement "when he's ready" and declined to comment on specific candidates.
-
-## Confirmation Dynamics
-
-A permanent attorney general nomination requires Senate confirmation by a simple majority. The current 53-47 Republican majority in the Senate leaves limited room for defections.
-
-Senators who have publicly advocated for full Epstein file releases — including several Republicans — could pose difficulties for any nominee perceived as resistant to transparency. Blanche's combination of the Maxwell meeting and his public statements about moving past the files has created what one Senate aide described as a "two-front problem."
-
-The Senate Judiciary Committee, which would hold confirmation hearings, includes members who have been outspoken about Epstein-related accountability. Committee leaders have not commented on potential timeline for any nomination.
+The Senate must confirm an attorney general. Sources told CBS News that EPA Administrator **Lee Zeldin** was the likely pick.<sup>[6](#ref-6)</sup> President Trump nominated Blanche in June 2026, and the Senate confirmed him 50-49 on August 8, 2026.<sup>[7](#ref-7)</sup>
 
 ## References
 
-1. <span id="ref-1"></span>[Blanche's Epstein controversies may derail AG confirmation - NewsNation](https://www.newsnationnow.com/politics/blanche-epstein-ag-confirmation)
-2. <span id="ref-2"></span>[Maxwell moved to minimum-security prison after DOJ visit - CNN](https://www.cnn.com/2026/04/03/politics/maxwell-prison-transfer-blanche)
+1. <span id="ref-1"></span>[NewsNation: Blanche's Epstein controversies may derail AG confirmation](https://www.newsnationnow.com/politics/epstein-files-blanche-attorney-general-permanently-source/)
+2. <span id="ref-2"></span>[CNN: Top DOJ official says he will meet with Ghislaine Maxwell again Friday](https://www.cnn.com/2025/07/24/politics/todd-blanche-ghislaine-maxwell-meeting)
+3. <span id="ref-3"></span>[ABC News: From Trump's criminal defense lawyer to acting AG, who is Todd Blanche?](https://abcnews.com/Politics/trumps-criminal-defense-lawyer-acting-ag-todd-blanche/story?id=131662076)
+4. <span id="ref-4"></span>[PBS News / AP: Ghislaine Maxwell transferred to minimum-security prison camp in Texas](https://www.pbs.org/newshour/nation/ghislaine-maxwell-transferred-to-minimum-security-prison-camp-in-texas)
+5. <span id="ref-5"></span>[Daily Caller: Jesse Watters asks Todd Blanche if he thinks Bondi mishandled Epstein files](https://dailycaller.com/2026/04/02/jesse-watters-todd-blanche-bondi-handled-epstein-files-poorly/)
+6. <span id="ref-6"></span>[CBS News: Trump fires Pam Bondi as attorney general, installs Todd Blanche as acting AG](https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/)
+7. <span id="ref-7"></span>[CNBC: Senate Republicans narrowly confirm Todd Blanche as attorney general](https://www.cnbc.com/2026/08/08/senate-republicans-narrowly-confirm-todd-blanche-as-attorney-general.html)

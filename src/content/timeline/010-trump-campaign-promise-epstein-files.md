@@ -1,10 +1,10 @@
 ---
-title: "Trump pledges to release Epstein files if elected"
-date: 2024-06-14
+title: "Trump says he would release Epstein files if elected"
+date: 2024-06-02
 era: aftermath
 category: other
 significance: standard
-summary: "During his 2024 presidential campaign, Donald Trump repeatedly promises to release Epstein-related files if returned to office — a pledge that resonated across the political spectrum and would later haunt his administration."
+summary: "Asked in a Fox News interview whether he would declassify the Epstein files, presidential candidate Donald Trump says \"I guess I would\" and adds a warning about \"phony stuff.\" In September 2024 he tells podcaster Lex Fridman he would be inclined to release them."
 people:
   - jeffrey-epstein
   - donald-trump
@@ -14,30 +14,30 @@ relatedEvents:
   - 018-trump-calls-epstein-files-hoax
 order: 10
 sources:
-  - title: "Trump Comments on Epstein Files — Fox News"
-    url: "https://www.foxnews.com/politics/trump-epstein-files-release"
-  - title: "Trump on Lex Fridman Podcast — YouTube"
-    url: "https://www.youtube.com/watch?v=pLq0I3gAoaU"
+  - title: "How Fox News massaged a Trump interview — Semafor"
+    url: "https://www.semafor.com/article/06/09/2024/how-fox-news-massaged-a-trump-interview"
+  - title: "House Democrats demand answers from Fox News on edits to Trump's Epstein comments — Yahoo News"
+    url: "https://www.yahoo.com/news/house-democrats-demand-answers-fox-214915790.html"
+  - title: "Transcript for Donald Trump Interview, Lex Fridman Podcast #442 — Lex Fridman"
+    url: "https://lexfridman.com/donald-trump-transcript/"
+  - title: "MAGA Podcaster Hits Vance With His Own Epstein Comments in Public Callout — Yahoo News"
+    url: "https://www.yahoo.com/news/maga-podcaster-hits-vance-own-082813350.html"
+  - title: "A timeline of the Jeffrey Epstein investigation and the fight to make the government's files public — PBS News"
+    url: "https://www.pbs.org/newshour/politics/a-timeline-of-the-jeffrey-epstein-investigation-and-the-fight-to-make-the-governments-files-public"
 ---
 
-Throughout his 2024 presidential campaign, Donald Trump made the release of Epstein-related files a recurring pledge — one that tapped into deep bipartisan frustration with government secrecy around the case.
+During his 2024 presidential campaign, Donald Trump said in at least two interviews that he would be willing to release the government's files on Jeffrey Epstein.
 
-## The Promises
+## The Fox News Interview
 
-The commitment first emerged in June 2024 on Fox & Friends, when Trump told hosts he would "take a look" at releasing Epstein-related files and would do so "for the public."
+On June 2, 2024, "Fox & Friends Weekend" aired an interview in which Trump was asked whether he would declassify the Epstein files. The broadcast showed him saying "Yeah, yeah, I would." His answer had continued: "I guess I would. I think that less so because, you don't know, you don't want to affect people's lives if it's phony stuff in there, because it's a lot of phony stuff with that whole world. But I think I would." Fox News said the full answer aired the next day.
 
-In September 2024, the pledge became more explicit during Trump's appearance on the Lex Fridman podcast. When Fridman asked directly whether he would release the files, Trump said: "Yeah, I would. I guess I would. I think that less so because of the — you know, I'm not involved — but I do, I think it's a good thing."
+## The Lex Fridman Podcast
 
-The hedge — "I guess I would" — was largely overlooked in the viral clip. The headline was that Trump had committed.
+In September 2024, Fridman asked Trump about the list of people who had gone to Epstein's island. "Yeah, I'd certainly take a look at it," Trump said. He added: "I'd be inclined to do the Epstein. I'd have no problem with it."
 
-Vice presidential candidate JD Vance went further in October 2024 on the Theo Von podcast, bundling the Epstein files with other transparency promises: "We should release the Epstein files, we should release the JFK files. People have a right to know what their government is hiding."
-
-## Why It Resonated
-
-The promise cut across partisan lines. Transparency advocates, survivors' groups, and media organizations had spent years calling for the release of sealed court records, grand jury materials, and federal investigative files. The Biden DOJ's refusal to release files had frustrated both left and right. Trump's pledge positioned him as the candidate willing to break through institutional resistance.
+His running mate, JD Vance, said on comedian Theo Von's podcast in October 2024: "Seriously, we need to release the Epstein list, that is an important thing."
 
 ## What Happened Next
 
-After taking office, the administration initially seemed enthusiastic. AG Pam Bondi said in February 2025 that a client list was "sitting on my desk." In May, she claimed there were "tens of thousands of videos." But after Bondi briefed Trump that his name appeared in the files, the tone changed completely — culminating in Trump calling the entire case "a big hoax" in July 2025.
-
-The gap between the campaign promise and the administration's eventual obstruction became one of the defining political stories of 2025, driving the bipartisan discharge petition that forced the Transparency Act to a vote.
+In February 2025, Attorney General Pam Bondi suggested in a Fox News interview that an Epstein "client list" was on her desk. On July 7, 2025, the Justice Department said that no such list existed and that it would not release more files. Later that month Trump called the matter a "hoax." He signed the Epstein Files Transparency Act on November 19, 2025.

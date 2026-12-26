@@ -1,18 +1,23 @@
 ---
-title: "AG Bondi grilled on Epstein at House Judiciary hearing"
+title: "AG Bondi questioned on Epstein files at House Judiciary hearing"
 date: 2026-02-11
 era: transparency
 category: investigation
 significance: standard
-summary: "Attorney General Pam Bondi faces intense bipartisan questioning at a House Judiciary Committee hearing over the DOJ's handling of the Epstein files, zero co-conspirator indictments, the Maxwell prison transfer, and leaked survivor identities."
+summary: "Attorney General Pam Bondi testifies before the House Judiciary Committee. Democrats and Republican Rep. Thomas Massie press her on redactions, the exposure of survivors' names, the lack of new indictments and Ghislaine Maxwell's prison transfer."
 people:
   - pam-bondi
   - ghislaine-maxwell
   - jeffrey-epstein
   - thomas-massie
+  - jamie-raskin
+  - pramila-jayapal
+  - leslie-wexner
 relatedEvents:
   - 017-maxwell-prison-transfer-fpc-bryan
   - 016-doj-first-file-release
+  - 054-doj-january-30-release
+  - 057-oversight-subpoenas-bondi
   - 037-trump-fires-bondi
 order: 25
 sources:
@@ -22,36 +27,32 @@ sources:
     url: "https://www.aljazeera.com/news/2026/2/11/us-lawmakers-slam-pam-bondi-over-administrations-handling-of-epstein-files"
   - title: "Bondi Says Maxwell 'Will Hopefully Die in Prison' — ABC News"
     url: "https://abcnews.com/Politics/bondi-ghislaine-maxwell-die-prison/story?id=130077267"
+  - title: "Bondi faces heated questions on handling of Epstein files at House hearing — CBS News"
+    url: "https://www.cbsnews.com/live-updates/pam-bondi-hearing-epstein-files-justice-department-congress/"
+  - title: "Pam Bondi exchanges jabs with lawmakers over Epstein in House hearing — CNN"
+    url: "https://www.cnn.com/politics/live-news/pam-bondi-house-hearing-02-11-26"
+  - title: "Billionaire Les Wexner is being deposed in the Epstein files probe — PBS News"
+    url: "https://www.pbs.org/newshour/politics/billionaire-les-wexner-is-being-deposed-in-the-epstein-files-probe-heres-what-documents-show-about-their-relationship"
 ---
 
-On February 11, 2026, Attorney General Pam Bondi testified before the House Judiciary Committee in one of the most contentious oversight hearings in recent memory. The Epstein files dominated the proceedings, with lawmakers from both parties pressing Bondi on the administration's record.
+On February 11, 2026, Attorney General Pam Bondi testified before the House Judiciary Committee. Much of the hearing concerned the Justice Department's handling of the Epstein files.
 
-## "You Have Not Held a Single Man Accountable"
+## Indictments
 
-Rep. Ted Lieu laid out the core failure: "There are over 1,000 sex trafficking victims in this case. You have been Attorney General for over a year. And in that time, you have not held a single man accountable. Not one."
+Rep. Jerry Nadler (D-NY) asked how many of Epstein's co-conspirators had been indicted. Bondi did not give a number and said there were pending investigations. Rep. Ted Lieu (D-CA) told her: "As we sit here today, there are over 1,000 sex-trafficking victims and you have not held a single man accountable. Shame on you."
 
-Rep. Jerry Nadler was more specific: "How many Epstein co-conspirators have you indicted, Attorney General Bondi?" The answer was zero.
+## Redactions and Exposed Names
 
-## "A Massive Cover-Up"
+Rep. Jamie Raskin (D-MD) told Bondi: "You're running a massive Epstein cover-up right out of the Department of Justice." He said the department had been ordered to release 6 million documents and had turned over 3 million.
 
-Rep. Jamie Raskin accused Bondi of "running a massive Epstein cover-up right out of the Department of Justice." He cited the pattern: heavily redacted document releases that obscured the names of powerful figures, combined with the leak of survivor identities — the exact opposite of what the law intended.
+Rep. Thomas Massie (R-KY), who led the Epstein Files Transparency Act with Rep. Ro Khanna, criticized the release of survivors' names, which he called "literally the worst thing you could do to the survivors." He also asked who had redacted Les Wexner's name in an FBI document listing potential co-conspirators. Bondi said the name was restored within 40 minutes of Massie raising it and that it appeared thousands of times elsewhere in the release. She said Massie had "Trump derangement syndrome." Wexner has not been charged. His lawyers say prosecutors told them he was neither a co-conspirator nor a target.
 
-Even Rep. Thomas Massie — the Republican who co-authored the Transparency Act — turned on the DOJ, accusing Bondi's department of "over-redacting documents while simultaneously leaking survivor identities. You're protecting the perpetrators and exposing the victims. That's the opposite of justice."
+Rep. Chip Roy (R-TX) also asked about the redactions. Bondi said the department "did the best we could."
 
 ## The Maxwell Transfer
 
-When pressed on Maxwell's transfer to the minimum-security prison camp in Texas, Bondi claimed she "learned after the fact" and could not say who ordered it. When asked if she would reverse the transfer, Bondi instead offered: "Ghislaine Maxwell will hopefully die in prison."
-
-Rep. Raskin responded: "That's not a policy. That's a wish. And it doesn't answer the question of who moved a convicted sex trafficker to a facility with no fences."
+Rep. Deborah Ross (D-NC) asked why Ghislaine Maxwell had been moved to a minimum-security prison camp. Bondi said she "learned after the fact" and that the question was one for the Bureau of Prisons. She said Maxwell "will hopefully die in prison."
 
 ## Survivors in the Room
 
-In one of the hearing's most striking moments, survivors present in the gallery raised their hands when asked if any had been invited to meet with the Attorney General or the DOJ. None had. When Democrats asked Bondi to apologize to the survivors for the leaked identities, she refused, calling the request "theatrics."
-
-## The Bondi Paradox
-
-The hearing crystallized what critics called the "Bondi paradox." As Florida Attorney General from 2011 to 2019, she championed anti-trafficking efforts and declared Florida a "zero-tolerance state" — while never pursuing the most prominent sex-trafficking case in Florida history, involving a convicted offender living openly in Palm Beach. As U.S. Attorney General, she oversaw a process that released heavily redacted files, indicted zero co-conspirators, moved the case's most prominent convicted participant to minimum security, and leaked the identities of the people the law was supposed to protect.
-
-## Aftermath
-
-The DOJ maintained it had released 3.5 million pages of documents. Lawmakers including Khanna and Massie contended this represented "at best, half the documents" and that critical intelligence and law enforcement files had been withheld entirely. Democrats promised subpoenas if they gained the House majority in the midterms.
+In her opening statement, Bondi said she was "deeply sorry" for what victims had been through. Rep. Pramila Jayapal (D-WA) asked the survivors present to raise their hands if they had not been able to meet with the Justice Department. All of them did. Jayapal then asked Bondi to turn and apologize to them for the exposure of their information. Bondi declined, said she would not "get in the gutter" and accused Democrats of "theatrics."

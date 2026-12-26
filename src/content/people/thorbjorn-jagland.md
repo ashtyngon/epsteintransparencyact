@@ -1,7 +1,7 @@
 ---
 name: "Thorbjorn Jagland"
-seoTitle: "Thorbjorn Jagland Epstein — Nobel Committee Chairman"
-seoDescription: "Nobel Peace Prize Committee chairman Thorbjorn Jagland had 'mutually beneficial ties' with Epstein. Received gifts, promised influence."
+seoTitle: "Thorbjorn Jagland Epstein — Former Nobel Committee Chairman"
+seoDescription: "Former Nobel Peace Prize Committee chairman Thorbjorn Jagland had 'mutually beneficial ties' with Epstein. Received gifts, promised influence."
 aliases:
   - "Thorbjørn Jagland"
 role: "Former Norwegian Prime Minister, former Nobel Committee chairman, former Council of Europe Secretary General"
@@ -43,7 +43,7 @@ The contacts between Epstein and Jagland occurred after Epstein's 2008 convictio
 
 ## Criminal Charges
 
-On Feb. 11, 2026, Norwegian police charged Jagland with gross corruption. Investigators stated they were examining "whether gifts, travel and loans were received in connection with his position," according to Norwegian authorities. The charges stem from Jagland's documented relationship with Epstein, which included Epstein providing gifts and travel to Jagland while Jagland was serving as Nobel Committee chairman.
+On Feb. 11, 2026, Norwegian police named Jagland a formal suspect in a gross corruption investigation. He has not been indicted. Investigators stated they were examining "whether gifts, travel and loans were received in connection with his position," according to Norwegian authorities. The charges stem from Jagland's documented relationship with Epstein, which included Epstein providing gifts and travel to Jagland while Jagland was serving as Nobel Committee chairman.
 
 Newly released emails added further detail to the relationship. In one exchange, Jagland emailed Epstein directly, asking to stay at Epstein's Paris apartment. In another, Epstein suggested that Russian Foreign Minister Sergei Lavrov should contact Jagland — indicating Epstein sought to use Jagland as an intermediary in Russian diplomatic outreach.
 
@@ -53,7 +53,7 @@ Jagland's naming in the Epstein files placed him among the most prominent Europe
 
 ## Documents
 
-Primary-source records that reference Thorbjorn Jagland. Inclusion in these documents is not, by itself, evidence of wrongdoing; Norwegian police charged Jagland with gross corruption in February 2026, and the matter remains under investigation.
+Primary-source records that reference Thorbjorn Jagland. Inclusion in these documents is not, by itself, evidence of wrongdoing; Jagland has been a formal suspect in a Norwegian gross corruption investigation since February 2026 and has not been indicted.
 
 - **[House Oversight Committee — Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — Jagland appears in Epstein's email correspondence among the records made public in the 2025–2026 disclosures. As reported by The New York Times, the emails describe "mutually beneficial ties" in which Jagland "promised influence" while Epstein "had gifts to give"; in one exchange Jagland asked to stay at Epstein's Paris apartment, and in another Epstein suggested Russian Foreign Minister Sergei Lavrov contact Jagland.
 - **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Documents concerning Epstein's use of the Nobel connection to reference Jagland in outreach to other figures form part of the broader body of Epstein records released under the Epstein Files Transparency Act.

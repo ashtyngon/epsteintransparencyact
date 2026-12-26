@@ -1,57 +1,52 @@
 ---
-title: "Prince Andrew Linked to Three New Epstein Victims"
+title: "Released Epstein Files Mention Andrew in Accounts Involving Three More Women"
 publishedAt: "2026-02-23T16:34:59.000Z"
 source: "Reality Tea"
 sourceUrl: "https://news.google.com/rss/articles/CBMikgFBVV95cUxORmFpZ0RuT0ZRYkNhcUlCLTh3TDM5RjRKY25UdF9wM09iaXgzTDZVaDhoNUpoQlJCUEtkMl9qLUFnTGkydlN5dGNUdTlEX2VJRFhsMXlQYlBOdk1fM1JVWTY4UU44UlJ2bk5NXzdQMFRHdGNQZ1VMeUNkYk5nZFdpOEJxMGdid0N0dm5VR3NkcHAwd9IBlwFBVV95cUxQNlJScTdncWNaUXhsTlNZbER5cFZxWUhYYzFtdDdJaFNhMWl5MjEtVnJlYzdGME9hNTV5NzRGSS1IS3pnMXNEOGJETndONHVuNGNnbkpsQXo0M01vY2FLcTM5djZqMUFydlBFcHpTTzNFeFBLck0tLVVGX0V1cGF1dEZtcWxVcWFORlBxMTBhY1FJUUtYS1Mw?oc=5"
 image: "/images/people/prince-andrew.jpg"
 imageCaption: "Prince Andrew"
-summary: "Prince Andrew faces new allegations connecting him to three additional women who say they were sexually abused by Jeffrey Epstein, according to attorneys"
+summary: "Files released by the U.S. Justice Department mention Andrew Mountbatten-Windsor in connection with more women in Jeffrey Epstein's circle, and a lawyer for Epstein's victims has asked British police to investigate, Reality Tea reported."
 people:
   - prince-andrew
   - jeffrey-epstein
   - virginia-giuffre
   - ghislaine-maxwell
-  - michael-jackson
 relatedArticles:
   - 2026-02-23-police-appeal-to-prince-andrew-s-former-guards-over-epstein-inquiry
-  - 2026-02-19-prince-andrew-arrested-in-london-over-epstein-documents
+  - 2026-02-19-us-lawmakers-react-to-andrew-arrest
 tags:
   - victims
   - survivors
   - breaking
 keyTakeaways:
-  - "Three additional women have accused Prince Andrew of sexual abuse connected to Jeffrey Epstein, according to attorneys for the accusers."
-  - "Andrew settled a 2022 civil lawsuit with Virginia Giuffre, who alleged Epstein and Ghislaine Maxwell trafficked her to him at age 17."
-  - "The Metropolitan Police recently appealed to Andrew's former royal protection officers for information relevant to their Epstein investigation."
-  - "Andrew was stripped of military titles and royal patronages by Queen Elizabeth II in early 2022, shortly before settling the Giuffre lawsuit."
+  - "Files released by the U.S. Justice Department mention Andrew Mountbatten-Windsor in connection with more women in Jeffrey Epstein's circle."
+  - "Lawyer Gloria Allred, who represents Epstein victims, has asked the Metropolitan Police to reopen its investigation of Andrew."
+  - "Andrew denies wrongdoing. He has not been charged with any crime."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.85
 ---
 
-Three additional women have accused **Prince Andrew** of sexual abuse connected to **Jeffrey Epstein**, according to attorneys representing the accusers, Reality Tea reported.<sup>[1](#ref-1)</sup>
+Files released by the U.S. Justice Department mention Andrew Mountbatten-Windsor in connection with more women in Jeffrey Epstein's circle, and a lawyer for Epstein's victims has asked British police to investigate, Reality Tea reported.<sup>[1](#ref-1)</sup>
 
-The lawyers disclosed that three more women have come forward with claims involving the Duke of York.<sup>[1](#ref-1)</sup> The attorneys did not publicly identify the women or provide specific details about the alleged encounters.<sup>[1](#ref-1)</sup> No formal legal action has been filed at this time.<sup>[1](#ref-1)</sup>
+Being mentioned in the files is not evidence of a crime. Andrew denies wrongdoing over his links to Epstein.
 
-Andrew has denied all allegations of sexual misconduct related to Epstein. In 2022, he settled a civil lawsuit brought by **Virginia Giuffre**, who alleged that Epstein and **Ghislaine Maxwell** trafficked her to Andrew when she was 17.<sup>[1](#ref-1)</sup> The settlement included no admission of liability.<sup>[1](#ref-1)</sup>
+## What the Documents Say
 
-## Royal Ties to Convicted Sex Offender
+In one document, a woman told a New York prosecutor in 2020 that Ghislaine Maxwell tried to get her to have sex with Andrew.<sup>[1](#ref-1)</sup> In a 2010 email, Epstein arranged a dinner for Andrew with a 26-year-old Russian woman.<sup>[1](#ref-1)</sup>
 
-Andrew's connections to Epstein date back decades. The prince was photographed with Epstein on multiple occasions, including after Epstein's 2008 conviction on state charges of soliciting a minor in Florida.<sup>[1](#ref-1)</sup> Andrew maintained the friendship even after Epstein became a registered sex offender.<sup>[1](#ref-1)</sup>
+In a third document, dated December 2020, a woman told the FBI that she massaged Andrew at Epstein's New York home and that he then massaged her back, shoulders, waist and hands. She said everyone was clothed.<sup>[2](#ref-2)</sup> Her name is redacted.
 
-The **Metropolitan Police** [recently appealed](/news/2026-02-23-police-appeal-to-prince-andrew-s-former-guards-over-epstein-inquiry) to former royal protection officers who guarded Andrew to come forward with information relevant to their investigation into individuals connected to Epstein.<sup>[1](#ref-1)</sup> In February 2026, [British authorities arrested Andrew](/news/2026-02-19-prince-andrew-arrested-in-london-over-epstein-documents) in connection with the Epstein investigation.<sup>[1](#ref-1)</sup>
+## Calls for an Investigation
 
-Andrew stepped back from royal duties in 2019 following a BBC interview in which he addressed his friendship with Epstein.<sup>[1](#ref-1)</sup> He was stripped of his military titles and royal patronages by **Queen Elizabeth II** in early 2022, shortly before the Giuffre lawsuit was settled.<sup>[1](#ref-1)</sup>
+Gloria Allred, a U.S. lawyer who represents more than two dozen of Epstein's victims, said the Metropolitan Police should reopen its investigation of Andrew.<sup>[1](#ref-1)</sup>
 
-## Maxwell Conviction
+Andrew Mountbatten-Windsor, formerly Prince Andrew, was arrested by Thames Valley Police in Norfolk on February 19, 2026, on suspicion of misconduct in public office. He was released and has not been charged. He denies wrongdoing. That arrest concerns claims that he shared confidential information with Epstein as a UK trade envoy, not sexual misconduct.<sup>[2](#ref-2)</sup>
 
-Maxwell, Epstein's longtime associate, was convicted in December 2021 of sex trafficking minors for Epstein and is serving a 20-year federal prison sentence.<sup>[1](#ref-1)</sup> During her trial, multiple victims testified about being abused by Epstein and trafficked to his associates.<sup>[1](#ref-1)</sup> Andrew was not charged with any crimes.<sup>[1](#ref-1)</sup>
-
-Epstein died by suicide in a Manhattan jail cell in August 2019 while awaiting trial on federal sex trafficking charges.<sup>[1](#ref-1)</sup> He had been arrested on charges that he sexually exploited and abused dozens of minor girls at his residences in New York and Florida.<sup>[1](#ref-1)</sup>
-
-Andrew has not publicly responded to the new allegations.<sup>[1](#ref-1)</sup>
+Virginia Giuffre said Epstein trafficked her to Andrew when she was 17. Andrew denied it and settled her lawsuit in 2022 without admitting liability.
 
 ## References
 
 1. <span id="ref-1"></span>[Reality Tea — "Ex-Prince Andrew Accused of Being Linked to Three More Jeffrey Epstein Victims"](https://news.google.com/rss/articles/CBMikgFBVV95cUxORmFpZ0RuT0ZRYkNhcUlCLTh3TDM5RjRKY25UdF9wM09iaXgzTDZVaDhoNUpoQlJCUEtkMl9qLUFnTGkydlN5dGNUdTlEX2VJRFhsMXlQYlBOdk1fM1JVWTY4UU44UlJ2bk5NXzdQMFRHdGNQZ1VMeUNkYk5nZFdpOEJxMGdid0N0dm5VR3NkcHAwd9IBlwFBVV95cUxQNlJScTdncWNaUXhsTlNZbER5cFZxWUhYYzFtdDdJaFNhMWl5MjEtVnJlYzdGME9hNTV5NzRGSS1IS3pnMXNEOGJETndONHVuNGNnbkpsQXo0M01vY2FLcTM5djZqMUFydlBFcHpTTzNFeFBLck0tLVVGX0V1cGF1dEZtcWxVcWFORlBxMTBhY1FJUUtYS1Mw?oc=5)
+2. <span id="ref-2"></span>[BreakingNews.ie — "Woman told FBI Andrew Mountbatten-Windsor massaged her – Epstein files"](https://www.breakingnews.ie/world/woman-told-fbi-andrew-mountbatten-windsor-massaged-her-epstein-files-1872610.html)

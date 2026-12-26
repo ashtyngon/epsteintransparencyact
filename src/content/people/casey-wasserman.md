@@ -1,11 +1,11 @@
 ---
 name: "Casey Wasserman"
-seoTitle: "Casey Wasserman Epstein Files — LA Olympics Chief Resigns"
-seoDescription: "LA 2028 Olympics chairman quit and sold agency after 2003 'flirtatious' Maxwell emails surfaced. Chappell Roan, Abby Wambach cut ties."
+seoTitle: "Casey Wasserman Epstein Files — LA28 Chairman Selling His Agency"
+seoDescription: "LA 2028 Olympics chairman Casey Wasserman said in February 2026 he would sell his talent agency after 2003 emails with Ghislaine Maxwell surfaced. He remains LA28 chairman."
 aliases: []
-role: "Entertainment executive, LA 2028 Olympics organizing committee chairman"
+role: "Entertainment executive; LA 2028 Olympics organizing committee chairman; announced in February 2026 that he would step down as CEO of his talent agency"
 category: "named-in-documents"
-shortBio: "Los Angeles entertainment executive and grandson of MCA founder Lew Wasserman. Chaired the LA 2028 Olympic and Paralympic Games organizing committee until resigning in February 2026 after emails with convicted sex trafficker Ghislaine Maxwell, dated 2003, surfaced in DOJ document releases. Subsequently announced the sale of Wasserman Media Group."
+shortBio: "Los Angeles entertainment executive and grandson of MCA founder Lew Wasserman. Emails he exchanged with Ghislaine Maxwell in 2003 surfaced in DOJ document releases. On February 13, 2026 he announced that he would step down as CEO of his talent agency and sell his stake. He remains chairman of the LA 2028 Olympic and Paralympic Games organizing committee and has said he will not resign from it."
 notableConnections:
   - jeffrey-epstein
   - ghislaine-maxwell
@@ -43,11 +43,9 @@ The New York Times reported that the emails showed "flirtatious exchanges" betwe
 
 The exposure of the Maxwell emails triggered a rapid professional collapse. Clients including pop star Chappell Roan and soccer player Abby Wambach cut ties with Wasserman Media Group after the correspondence became public. The agency, which represented artists including Coldplay, Ed Sheeran, and Kendrick Lamar, faced a devastating client exodus.
 
-Wasserman resigned from his position as chairman of the LA28 Olympic organizing committee. He subsequently announced the sale of Wasserman Media Group, telling staff he had "become a distraction" due to "past personal mistakes." The International Olympic Committee did not publicly comment on his departure.
+On February 13, 2026 Wasserman announced that he would step down as CEO of his agency and sell his stake, telling staff he had "become a distraction" due to "past personal mistakes." The LA28 board reviewed the matter and kept him as chairman of the organizing committee. In June 2026 he said he would not resign, after Los Angeles Mayor Karen Bass urged him to.
 
 ## Context
-
-Wasserman's fall was among the highest-profile corporate casualties of the Epstein document releases. His case was notable because the entertainment industry had largely escaped the initial waves of resignations that struck finance and logistics — Goldman Sachs general counsel Kathryn Ruemmler resigned over "Uncle Jeffrey" emails, and DP World chairman Sultan Ahmed bin Sulayem was forced out after appearing more than 4,700 times in the files. Wasserman's exit extended the accountability wave into sports and entertainment.
 
 The agency has not disclosed the full extent of client departures or provided a timeline for the sale. Wasserman has not publicly addressed the specific content of the Maxwell emails beyond his general statement to staff.
 
@@ -70,7 +68,7 @@ These passages come from the Epstein records released by the **U.S. Department o
   </div>
   <div class="ev-notes">
     <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> 2003 Maxwell emails</b><p>The correspondence whose exposure triggered Wasserman's resignation as LA28 chairman and the sale of his agency. The New York Times described the emails as "flirtatious exchanges"; this profile notes their specific content has not been publicly detailed beyond that characterization. The emails predate Epstein's 2008 guilty plea, and Wasserman has not been accused of any crime.</p></div>
+    <div class="ev-note"><b><span class="ev-badge">1</span> 2003 Maxwell emails</b><p>The correspondence whose exposure led to the sale of his agency. The New York Times described the emails as "flirtatious exchanges"; this profile notes their specific content has not been publicly detailed beyond that characterization. The emails predate Epstein's 2008 guilty plea, and Wasserman has not been accused of any crime.</p></div>
     <div class="ev-note"><b><span class="ev-badge">2</span> "Wasserman, Casey &amp; Laura" — contact book</b><p>Wasserman's appearance in Epstein's released contact book, as cited in this profile. Inclusion is not evidence of wrongdoing.</p></div>
   </div>
 </div>

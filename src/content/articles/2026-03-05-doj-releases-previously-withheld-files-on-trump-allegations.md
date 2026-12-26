@@ -5,13 +5,12 @@ source: "NPR"
 sourceUrl: "https://www.npr.org/2026/03/05/nx-s1-5737562/justice-department-missing-epstein-files-trump"
 image: "/images/people/donald-trump.jpg"
 imageCaption: "Donald Trump"
-summary: "The Department of Justice published over 1,000 new pages of Epstein files including 16 previously withheld pages containing three FBI interview summaries from a woman alleging Trump sexually abused her as a minor."
+summary: "The Justice Department on March 5, 2026, published files it had withheld about a woman who told the FBI that Donald Trump sexually abused her when she was a minor, NPR reported."
 people:
   - donald-trump
   - jeffrey-epstein
   - pam-bondi
   - ghislaine-maxwell
-  - alexander-acosta
 relatedArticles:
   []
 tags:
@@ -19,57 +18,38 @@ tags:
   - investigation
   - breaking
 keyTakeaways:
-  - "DOJ published 1,000+ new pages including 16 previously withheld pages with three 2019 FBI interview summaries alleging Trump sexually abused a minor through Epstein."
-  - "The department said the documents were 'incorrectly deemed duplicative' during earlier releases."
-  - "About 50,000 previously removed files were restored, though NPR found 37 pages still missing."
-  - "The release also included what appears to be the complete 2006 case file on the Epstein-Maxwell investigation."
+  - "On March 5, 2026, the Justice Department published 16 pages covering three FBI interview summaries with a woman who accused Donald Trump of sexually abusing her as a minor."
+  - "The claim has not been verified. Trump denies wrongdoing, and the White House called the accusations 'completely baseless.'"
+  - "The department said 15 documents had been 'incorrectly coded as duplicative.'"
+  - "NPR found that 37 pages were still missing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-The Department of Justice published more than 1,000 new pages of **Jeffrey Epstein**-related files on March 5, including 16 previously withheld pages containing three FBI interview summaries from a woman who alleged that **Donald Trump** sexually abused her as a minor in the 1980s through an Epstein connection, NPR reported.<sup>[1](#ref-1)</sup>
+The Justice Department on March 5, 2026, published files it had withheld about a woman who told the FBI that Donald Trump sexually abused her when she was a minor, NPR reported.<sup>[1](#ref-1)</sup>
 
-The department said the documents had been "incorrectly deemed duplicative" during earlier rounds of disclosure under the Epstein Files Transparency Act and should have been included in previous releases.<sup>[1](#ref-1)</sup>
+The 16 pages cover three more FBI interview summaries from 2019. The woman said the abuse happened in the 1980s and that Epstein introduced her to Trump.<sup>[1](#ref-1)</sup>
 
-The release also restored approximately 50,000 files that had been previously removed from the public-facing database, according to reporting by the Washington Post.<sup>[2](#ref-2)</sup> The scope of the restoration raised questions among journalists and lawmakers about the thoroughness of the department's document review processes.
+The claim has not been verified. Trump has repeatedly denied any wrongdoing related to Epstein. White House press secretary Karoline Leavitt called the claims "completely baseless accusations, backed by zero credible evidence."<sup>[1](#ref-1)</sup>
 
-## The Withheld Interview Summaries
+## Why the Files Were Missing
 
-The 16 pages at the center of the disclosure contained three separate 2019 FBI interview summaries with a woman whose identity was redacted in the released documents.<sup>[1](#ref-1)</sup> The interviews were conducted as part of the bureau's investigation into Epstein's sex trafficking network following his July 2019 arrest on federal charges in New York.
+The department said 15 documents had been "incorrectly coded as duplicative."<sup>[1](#ref-1)</sup> It also published five prosecution memos from the Southern District of Florida.<sup>[1](#ref-1)</sup>
 
-NPR reported that the woman alleged sexual abuse by Trump when she was a minor, describing encounters she said were facilitated through Epstein during the 1980s.<sup>[1](#ref-1)</sup> The allegations have not been substantiated through criminal charges or civil proceedings.
+NPR had found 53 pages missing from the public files. It said 37 were still missing after the release, including interview notes, a law enforcement report and license records.<sup>[1](#ref-1)</sup>
 
-The department's characterization of the documents as "incorrectly deemed duplicative" drew scrutiny from congressional investigators who questioned how interview summaries containing presidential allegations could be mistakenly classified as duplicates of existing material.<sup>[1](#ref-1)</sup>
+## Other New Files
 
-## Missing Pages
+The department published more than 1,000 new pages that day. They include what appears to be the complete case file from the investigation of Epstein and Ghislaine Maxwell that began in 2006.<sup>[1](#ref-1)</sup>
 
-NPR reporter **Roger Sollenberger** found that 37 pages remained missing from the released files, including notes and internal communications that appeared in document logs but were not included in the production.<sup>[1](#ref-1)</sup> The missing materials included what the logs described as internal FBI correspondence related to the investigation.
+One day earlier, the House Oversight Committee [voted to subpoena Attorney General Pam Bondi](/news/2026-03-05-bipartisan-vote-forces-attorney-general-to-testify-on-epstein-files) about the handling of the files.<sup>[1](#ref-1)</sup>
 
-Al Jazeera reported that the gaps in the release fueled criticism from transparency advocates and some members of Congress who have argued that the Justice Department has not fully complied with the disclosure requirements of the Epstein Files Transparency Act.<sup>[3](#ref-3)</sup>
+## Background
 
-Attorney General **Pam Bondi** has faced bipartisan congressional pressure over the pace and completeness of the Epstein file releases. The House Oversight Committee issued a subpoena in March requiring Bondi to provide sworn testimony on the department's handling of the disclosures.
-
-## The 2006 Case File
-
-Among the newly released materials was what appeared to be the complete 2006 case file on the original Epstein-**Ghislaine Maxwell** investigation conducted by the FBI's Miami field office and the Palm Beach County State Attorney's office.<sup>[4](#ref-4)</sup>
-
-PBS reported that the case file included investigative reports, witness statements, and internal assessments from the period before Epstein negotiated the controversial 2007 non-prosecution agreement with federal prosecutors in the Southern District of Florida.<sup>[4](#ref-4)</sup>
-
-The 2006 case file is significant because it documents the early stages of law enforcement awareness of Epstein's activities and the decisions that led to his receiving what critics have called an unusually lenient plea deal. The non-prosecution agreement, negotiated by then-U.S. Attorney Alexander Acosta, allowed Epstein to plead guilty to state charges and serve 13 months in a county jail with work-release privileges.
-
-## Congressional Response
-
-The release prompted immediate reactions from lawmakers in both parties. Democratic members of the House Oversight Committee cited the previously withheld Trump-related documents as evidence that the department's review process required independent oversight.
-
-Republican members focused on the scope of the restoration — the 50,000 files returned to the database — as a sign that the department was complying with its obligations under the transparency law, though they acknowledged that the initial removal of those files was troubling.<sup>[2](#ref-2)</sup>
-
-The White House did not issue a statement regarding the allegations contained in the newly released FBI interview summaries.
+President Donald Trump signed the [Epstein Files Transparency Act](/news/epstein-transparency-act-signed-into-law) on November 19, 2025. The Justice Department released about 3 million pages on January 30, 2026. Epstein pleaded guilty in Florida state court on June 30, 2008, to charges that included soliciting a minor for prostitution. He died in a Manhattan jail on August 10, 2019, while awaiting trial on federal sex trafficking charges. Ghislaine Maxwell was convicted in December 2021 and is serving a 20-year sentence.
 
 ## References
 
-1. <span id="ref-1"></span>[NPR — "DOJ Releases Previously Withheld Epstein Files Containing Trump Allegations"](https://www.npr.org)
-2. <span id="ref-2"></span>[Washington Post — "Justice Department Restores 50,000 Epstein Files to Public Database"](https://www.washingtonpost.com)
-3. <span id="ref-3"></span>[Al Jazeera — "Gaps Remain in DOJ Epstein File Releases Despite New Disclosures"](https://www.aljazeera.com)
-4. <span id="ref-4"></span>[PBS NewsHour — "Complete 2006 Epstein-Maxwell Case File Appears in Latest DOJ Release"](https://www.pbs.org/newshour)
+1. <span id="ref-1"></span>[NPR — "Justice Department publishes some missing Epstein files related to Trump"](https://www.npr.org/2026/03/05/nx-s1-5737562/justice-department-missing-epstein-files-trump)

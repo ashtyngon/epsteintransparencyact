@@ -20,8 +20,6 @@ sources:
     url: "https://www.miamiherald.com/news/local/article220097825.html"
   - title: "Epstein's Inner Circle: The Women Who Allegedly Helped Him — NBC News"
     url: "https://www.nbcnews.com/news/us-news/jeffrey-epstein-s-inner-circle-women-who-allegedly-helped-him-n1035081"
-  - title: "Sealed Documents in Epstein Case Reveal Names — Associated Press"
-    url: "https://apnews.com/article/jeffrey-epstein-documents-unsealed-names-e6bfb2c9b0b3c8b4a8f7e6d5c4b3a2f1"
 ---
 
 Sarah Kellen served as [Jeffrey Epstein](/people/jeffrey-epstein)'s personal assistant and was identified by federal prosecutors as one of four potential co-conspirators in the 2008 non-prosecution agreement. She received immunity under that deal, which was negotiated by then-U.S. Attorney Alexander Acosta.

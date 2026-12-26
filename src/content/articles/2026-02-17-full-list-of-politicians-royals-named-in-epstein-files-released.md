@@ -1,26 +1,18 @@
 ---
-title: "Twelve Prominent Figures Resign After Being Named in Epstein Files"
+title: "Newsweek Lists Leaders Who Left Posts Over Epstein Ties"
 publishedAt: "2026-02-17T02:46:00.000Z"
 source: "Newsweek"
-sourceUrl: "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWTJuWEwzdzBEb2d4Tm1ENzdybjBCMFhhZFlqR0N5VkZzZXJ2UENiM2J3aEprVUpqN21RR21LNGZma2lMSkE4NHVxa2E2aUFHZWllYjhZcDBiYkVlOTA3Vnp0eVg2T3hkdC1SaXY5SG00S2xORExPeFkzTXNPVlFDcnpuZElMZXNRakctTndLbmxwUjhxOGlMTWxMX044WGNmdEtHTEdn?oc=5"
+sourceUrl: "https://www.newsweek.com/full-list-of-politicians-royals-and-executives-out-over-epstein-files-11532444"
 image: "/images/documents/black-book-p2.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "At least a dozen prominent figures across business, politics, and international institutions have resigned or left their positions after being named in Justice Department files documenting Jeffrey Epstein's network"
+summary: "Newsweek compiled a list of people in business, politics and academia who resigned, retired or were removed over ties to Jeffrey Epstein. Being on the list is not evidence of a crime."
 people:
   - jeffrey-epstein
-  - casey-wasserman
-  - ghislaine-maxwell
   - kathryn-ruemmler
   - peter-mandelson
-  - prince-andrew
-  - thorbjorn-jagland
-  - pam-bondi
-  - thomas-massie
-  - nancy-mace
   - thomas-pritzker
-  - sarah-ferguson
 relatedArticles:
-  - 2026-02-14-olympic-chief-casey-wasserman-exits-after-maxwell-email-revelations
+  - 2026-02-14-casey-wasserman-to-sell-agency-remains-la28-chair
   - 2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed
   - 2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files
@@ -29,49 +21,44 @@ tags:
   - associates
   - breaking
 keyTakeaways:
-  - "At least 12 prominent figures have resigned or left positions after being named in Justice Department's Epstein files release."
-  - "Departures include Olympic organizing chairman Casey Wasserman, Hyatt chairman Tom Pritzker, and Goldman Sachs general counsel Kathryn Ruemmler."
-  - "UK diplomat Peter Mandelson withdrew as ambassador-designate after Congress subpoenaed him over Epstein correspondence."
-  - "Sarah Ferguson will close six business entities after files showed Epstein provided her with financial assistance."
-  - "Documents reveal hundreds of emails between Epstein and executives years after his 2008 conviction for soliciting a minor."
+  - "Newsweek listed people who left posts over Epstein ties since 2019. Several left after the January 30, 2026 file release."
+  - "They include Thomas Pritzker of Hyatt, Sultan Ahmed bin Sulayem of DP World and Kathryn Ruemmler of Goldman Sachs."
+  - "Peter Mandelson was dismissed as UK ambassador to the United States on September 11, 2025."
+  - "Appearing in the files is not evidence of wrongdoing."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-At least 12 prominent figures across business, politics, and international institutions have left their positions after being named in Justice Department files documenting Jeffrey Epstein's network, according to Newsweek.<sup>[1](#ref-1)</sup> The departures span continents and industries, from Olympic sports leadership to private equity to European diplomatic posts.
+Newsweek compiled a list in February 2026 of people who resigned, retired or were removed from posts over ties to Jeffrey Epstein. The list covers departures since 2019. Newsweek noted that appearing in the files does not indicate criminal wrongdoing.<sup>[1](#ref-1)</sup>
 
-Casey Wasserman, chairman of the 2028 Los Angeles Olympics organizing committee, announced his exit from the sports marketing firm he founded after emails showed [his communications with Ghislaine Maxwell](/news/2026-02-14-olympic-chief-casey-wasserman-exits-after-maxwell-email-revelations).<sup>[2](#ref-2)</sup> Los Angeles Mayor Karen Bass called for Wasserman to step down from his Olympic leadership role as well.
+## Business and Law
 
-Tom Pritzker, chairman of Hyatt Hotels and heir to the Pritzker fortune, [resigned from his position](/news/2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties) after his name appeared in the released documents.<sup>[3](#ref-3)</sup> Pritzker stated he exercised "terrible judgment" in maintaining contact with Epstein.
+- **Thomas Pritzker** [retired as executive chairman of Hyatt Hotels](/news/2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties) on February 16, 2026. He said he had shown "terrible judgment" in keeping contact with Epstein.<sup>[2](#ref-2)</sup>
+- **Sultan Ahmed bin Sulayem** [was replaced as chairman and chief executive of DP World](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed), the Dubai ports company, on February 13, 2026.<sup>[1](#ref-1)</sup><sup>[3](#ref-3)</sup>
+- **Kathryn Ruemmler**, the top lawyer at Goldman Sachs, [announced her resignation](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files) in February 2026, effective four months later.<sup>[1](#ref-1)</sup>
+- **Brad Karp** stepped down as chairman of the law firm Paul Weiss in February 2026.<sup>[2](#ref-2)</sup>
+- **Jes Staley** left as chief executive of Barclays in November 2021.<sup>[1](#ref-1)</sup>
 
-## Corporate and Legal Departures
+## Politics and Diplomacy
 
-Kam Ghafarian, chief executive of Dubai Ports World, [left his position](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed) after DOJ files showed hundreds of emails between him and Epstein.<sup>[4](#ref-4)</sup> The correspondence included discussions about business ventures and social gatherings, according to the documents.
+- **Peter Mandelson** was dismissed as UK ambassador to the United States in September 2025.<sup>[1](#ref-1)</sup>
+- **Morgan McSweeney**, chief of staff to Prime Minister Keir Starmer, resigned on February 8, 2026. He took responsibility for advising Starmer to appoint Mandelson.<sup>[1](#ref-1)</sup>
+- **Mona Juul**, Norway's ambassador to Jordan and Iraq, resigned in February 2026.<sup>[1](#ref-1)</sup>
+- **Jack Lang** resigned as head of the Arab World Institute in Paris in February 2026. He denies wrongdoing.<sup>[4](#ref-4)</sup>
 
-Kathryn Ruemmler, general counsel at Goldman Sachs and former White House counsel under President Obama, resigned after documents showed she maintained contact with Epstein years after his 2008 conviction for soliciting a minor.<sup>[5](#ref-5)</sup> Ruemmler had previously acknowledged meeting with Epstein in 2014 for career advice.
+## Academia
 
-A senior partner at Clifford Chance, one of the world's largest law firms, left the firm after emails showed communications with Epstein about legal matters and social events, according to reporting. The firm declined to comment.<sup>[1](#ref-1)</sup>
+- **Larry Summers** resigned from the board of OpenAI in November 2025 and went on leave from teaching at Harvard.<sup>[1](#ref-1)</sup>
+- **David Gelernter** was relieved of teaching duties at Yale in February 2026.<sup>[1](#ref-1)</sup>
+- **Joi Ito** resigned as director of the MIT Media Lab in September 2019.<sup>[1](#ref-1)</sup>
 
-Peter Mandelson withdrew as UK ambassador-designate to the United States after Congress issued a subpoena requiring testimony about his contacts with Epstein. Documents showed the former Labour minister corresponded with Epstein about political access and introductions in Britain, according to the released files.<sup>[1](#ref-1)</sup>
-
-Sarah Ferguson, Duchess of York and ex-wife of Prince Andrew, announced she would close six of her business entities after files showed Epstein provided her with financial assistance, according to UK business registry filings.<sup>[1](#ref-1)</sup>
-
-Thorbjørn Jagland, former secretary general of the Council of Europe and chair of the Norwegian Nobel Committee, resigned from remaining advisory positions after emails showed he accepted gifts from Epstein and facilitated introductions to Nobel Prize ceremonies and laureates, according to the documents.<sup>[1](#ref-1)</sup>
-
-## Academic and Media Sectors
-
-Columbia University removed multiple staff members who facilitated a dental school admission connected to Epstein. The university conducted an internal review but did not identify the removed personnel by name.
-
-A media executive and a technology sector CEO also left their positions after being named in the files, according to Newsweek's compilation. Their departures bring the total documented departures to at least 12 across six countries.<sup>[1](#ref-1)</sup>
-
-Attorney General Pam Bondi stated the department released all files required under the Epstein Transparency Act, though Rep. Thomas Massie and Rep. Nancy Mace continue pressing for additional documents. An independent analysis found the Justice Department released approximately 2% of Epstein-related files in its possession.
+Correction: an earlier version of this story gave the wrong name for the former head of DP World and wrongly said that Mandelson had been subpoenaed.
 
 ## References
 
-1. <span id="ref-1"></span>[Full list of politicians, royals named in Epstein files released](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWTJuWEwzdzBEb2d4Tm1ENzdybjBCMFhhZFlqR0N5VkZzZXJ2UENiM2J3aEprVUpqN21RR21LNGZma2lMSkE4NHVxa2E2aUFHZWllYjhZcDBiYkVlOTA3Vnp0eVg2T3hkdC1SaXY5SG00S2xORExPeFkzTXNPVlFDcnpuZElMZXNRakctTndLbmxwUjhxOGlMTWxMX044WGNmdEtHTEdn?oc=5) - Newsweek
-2. <span id="ref-2"></span>[Olympic chief Casey Wasserman exits after Maxwell email revelations](/news/2026-02-14-olympic-chief-casey-wasserman-exits-after-maxwell-email-revelations)
-3. <span id="ref-3"></span>[Hyatt billionaire Thomas Pritzker resigns over Epstein ties](/news/2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties)
-4. <span id="ref-4"></span>[Dubai ports chief resigns after hundreds of secret Epstein emails exposed](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed)
-5. <span id="ref-5"></span>[Goldman Sachs top lawyer resigns after named in Epstein files](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files)
+1. <span id="ref-1"></span>[Tom Pritzker Leaves Hyatt: List of Politicians and Executives Out Over Epstein Files — Newsweek](https://www.newsweek.com/full-list-of-politicians-royals-and-executives-out-over-epstein-files-11532444)
+2. <span id="ref-2"></span>[Thomas Pritzker steps down from Hyatt board, saying he deeply regrets association with Epstein — PBS News](https://www.pbs.org/newshour/nation/thomas-pritzker-steps-down-from-hyatt-board-saying-he-deeply-regrets-association-with-epstein)
+3. <span id="ref-3"></span>[Powerful Dubai tycoon replaced after DOJ reveals sexually explicit emails with Epstein — CNN](https://www.cnn.com/2026/02/13/business/epstein-files-bin-sulayem-friendship-intl)
+4. <span id="ref-4"></span>[Epstein’s global reach: The countries that have launched investigations into paedophile’s connections so far — The Independent](https://www.independent.co.uk/news/world/europe/jeffrey-epstein-files-investigation-europe-b2916546.html)

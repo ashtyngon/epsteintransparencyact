@@ -4,24 +4,34 @@ date: 2018-11-28
 era: exposure
 category: media
 significance: major
-summary: "Reporter Julie K. Brown's groundbreaking investigation for the Miami Herald reignites public scrutiny of Epstein's 2008 plea deal and reveals the scope of his abuse network, leading directly to his 2019 federal arrest."
+summary: "Reporter Julie K. Brown's series in the Miami Herald describes how Epstein avoided federal charges in 2008 and identifies about 80 women who say he abused them. Federal prosecutors in New York open a new investigation the following week."
 people:
   - jeffrey-epstein
+  - julie-k-brown
+  - alexander-acosta
 relatedEvents:
   - 003-plea-deal
   - 004-federal-arrest
 order: 8
 sources:
   - title: "Perversion of Justice — Miami Herald"
-    url: "https://www.miamiherald.com/topics/jeffrey-epstein"
-  - title: "How a Miami Herald Reporter Broke the Epstein Story — NPR"
-    url: "https://www.npr.org/2019/07/09/739894578"
+    url: "https://www.miamiherald.com/news/local/article220097825.html"
+  - title: "Perversion of Justice — Online Journalism Awards"
+    url: "https://awards.journalists.org/entries/perversion-of-justice/"
+  - title: "Everyone Heard About Jeffrey Epstein's Enablers. Few Listened To His Victims — NPR via Georgia Public Broadcasting"
+    url: "https://www.gpb.org/news/2021/07/21/everyone-heard-about-jeffrey-epsteins-enablers-few-listened-his-victims"
+  - title: "Labor Secretary Accused Of Giving Billionaire Alleged Pedophile 'Deal Of A Lifetime' — CBS Miami"
+    url: "https://www.cbsnews.com/miami/news/labor-secretary-accused-of-giving-billionaire-alleged-pedophile-deal-of-a-lifetime/"
+  - title: "Executive summary of report on the 2006-2008 Epstein investigation, November 2020 (PDF) — DOJ Office of Professional Responsibility"
+    url: "https://www.justice.gov/opr/page/file/1336471/download"
+  - title: "A timeline of the Jeffrey Epstein investigation and the fight to make the government's files public — PBS News"
+    url: "https://www.pbs.org/newshour/politics/a-timeline-of-the-jeffrey-epstein-investigation-and-the-fight-to-make-the-governments-files-public"
 ---
 
-In November 2018, investigative reporter Julie K. Brown published a landmark series titled "Perversion of Justice" in the Miami Herald. The multi-part investigation detailed how Jeffrey Epstein had avoided federal charges in 2008 through a secret plea deal brokered by then-U.S. Attorney Alexander Acosta, and how dozens of victims were denied justice.
+On November 28, 2018, the Miami Herald published "Perversion of Justice," a series by reporter Julie K. Brown. It described how Jeffrey Epstein avoided federal charges through a 2007 agreement with Alexander Acosta, then the U.S. Attorney in Miami, and how his victims were not told about it. Acosta was Secretary of Labor when the series ran.
 
-Brown tracked down roughly 80 women who said they were molested or sexually abused by Epstein as teenagers. The series documented how the original federal investigation had identified 36 underage victims, yet Epstein was allowed to plead guilty to minor state charges and serve just 13 months in a county jail with work release.
+Brown identified about 80 women who said Epstein molested or sexually abused them. Eight spoke to the Herald, four of them on the record and on video. The series reported that the federal investigation had identified 36 underage victims.
 
-The investigation had an immediate and lasting impact. It prompted the FBI to reopen its inquiry, led to bipartisan calls for accountability, and ultimately resulted in new federal charges against Epstein in July 2019. It also spurred scrutiny of Alexander Acosta, who was then serving as Secretary of Labor in the Trump administration. Acosta resigned from the cabinet position in July 2019 as pressure mounted.
+On December 6, 2018, the FBI and the U.S. Attorney's Office in Manhattan began a new investigation of Epstein. By February 2019 the Justice Department's Office of Professional Responsibility had opened a review of the 2007 agreement, after a request from Senator Ben Sasse. Epstein was arrested on July 6, 2019. Acosta submitted his resignation on July 12.
 
-The series is widely credited as the single most important piece of journalism in the Epstein case, transforming what had been a largely forgotten story into a front-page national reckoning. Brown later expanded her reporting into the book "Perversion of Justice: The Jeffrey Epstein Story."
+Brown expanded her reporting into a book, "Perversion of Justice: The Jeffrey Epstein Story," published in 2021.

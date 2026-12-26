@@ -4,33 +4,37 @@ date: 2025-09-02
 era: transparency
 category: legislation
 significance: standard
-summary: "Rep. Thomas Massie files a discharge petition to bypass the House Judiciary Committee and force a floor vote on the Epstein Transparency Act, launching a rare bipartisan procedural push."
+summary: "Rep. Thomas Massie files a discharge petition to force a House floor vote on the Epstein Files Transparency Act without the approval of House leaders. It gets 134 signatures on the first day and needs 218."
 people:
   - jeffrey-epstein
   - ro-khanna
+  - thomas-massie
 relatedEvents:
   - 012-massie-khanna-bill-introduced
+  - 020-four-republicans-sign-discharge-petition
   - 014-discharge-petition-218-signatures
 order: 13
 sources:
-  - title: "Massie Files Discharge Petition — The Hill"
-    url: "https://thehill.com/homenews/house/massie-discharge-petition-epstein"
-  - title: "Rare Discharge Petition for Epstein Bill — Politico"
-    url: "https://www.politico.com/news/2025/09/discharge-petition-epstein"
+  - title: "Discharge Petition No. 9, 119th Congress — Clerk of the U.S. House"
+    url: "https://clerk.house.gov/DischargePetition/2025090209"
+  - title: "H.Res. 581, as introduced — GovInfo"
+    url: "https://www.govinfo.gov/content/pkg/BILLS-119hres581ih/html/BILLS-119hres581ih.htm"
+  - title: "The Discharge Rule in the House: Recent Use in Historical Context — Congressional Research Service via EveryCRSReport"
+    url: "https://www.everycrsreport.com/reports/97-856.html"
+  - title: "Discharge Procedure in the House — Congressional Research Service via EveryCRSReport"
+    url: "https://www.everycrsreport.com/reports/R45920.html"
 ---
 
-On September 2, 2025 — the first day Congress returned from summer recess — Rep. Thomas Massie (R-KY) filed a discharge petition on the House floor to force a vote on the Epstein Files Transparency Act (H.R. 4405). The bill, co-authored by Massie and Rep. Ro Khanna (D-CA), had stalled after the House Judiciary Committee, chaired by Rep. Jim Jordan, declined to schedule a markup.
+On September 2, 2025, Rep. Thomas Massie (R-KY) filed Discharge Petition No. 9 in the House. Its purpose was to force a floor vote on the Epstein Files Transparency Act, which he and Rep. Ro Khanna (D-CA) had introduced in July.
 
-## A Rare Procedural Gambit
+## How It Worked
 
-A discharge petition is one of the most difficult procedural tools available to rank-and-file members of Congress. It requires the signatures of an absolute majority of the House — 218 out of 435 members — to bypass committee leadership and bring a bill directly to the floor for a vote. Since the modern discharge petition rule was adopted in 1931, more than 600 petitions have been filed. Fewer than 30 have ever obtained the required signatures. Notable successes include the Civil Rights Act of 1964 and the Bipartisan Campaign Reform Act of 2002 (McCain-Feingold). The overwhelming majority of discharge petitions fail, making Massie's effort a significant long shot by historical standards.
+A discharge petition takes a measure away from a committee if a majority of the House, 218 members, signs it. Massie's petition did not target the bill (H.R. 4405) in the Judiciary Committee. It asked to discharge the Rules Committee from H.Res. 581, a resolution he had introduced on July 15. The resolution set the terms for a floor vote and contained the text of the Act.
 
-## Why It Was Necessary
+Few such petitions succeed. According to the Congressional Research Service, members filed 563 discharge petitions from 1931 to 2002, and 47 got the required signatures. The rate has risen since then. Four reached 218 signatures in 2025, including this one.
 
-Massie argued that the Judiciary Committee's refusal to advance H.R. 4405 was blocking the will of the majority of House members and the broader public. Despite strong bipartisan co-sponsorship, committee leadership had given no indication that the bill would receive a hearing or a vote. Massie framed the discharge petition as the only remaining path to force transparency on the Epstein case, given institutional resistance from within Congress itself.
+## The Signatures
 
-## Immediate Momentum
+House records show that 134 members signed on September 2 and 80 more on September 3. Three others had signed by September 10, which left the petition one short. Four Republicans signed, all on the first day: Massie, Nancy Mace, Lauren Boebert and Marjorie Taylor Greene.
 
-The petition attracted bipartisan support from the moment it was filed. Within the first week, dozens of Republicans and Democrats signed on, driven by constituent pressure, sustained media coverage, and the political salience of the Epstein issue. Advocacy groups and survivors' organizations launched public campaigns urging members of Congress to add their names. Daily signature counts made national headlines, turning what is typically an obscure parliamentary procedure into one of the most closely watched legislative battles in recent congressional history.
-
-The momentum would prove decisive. On November 12, 2025, the petition reached the 218-signature threshold, forcing the bill to the House floor — a rare procedural victory detailed in the following timeline entry.
+The 218th signature came on November 12, 2025. The House and Senate passed the bill on November 18, and it was signed into law the next day.

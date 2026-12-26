@@ -4,13 +4,12 @@ date: 2025-09-08
 era: transparency
 category: document-release
 significance: major
-summary: "Under pressure from Democrats, the House Oversight Committee publishes records turned over by Epstein's estate — including the 2003 'birthday book' with the letter attributed to Trump, Epstein's will, his address book, and the 2007 non-prosecution agreement — moving the most explosive material into public view."
+summary: "The House Oversight Committee publishes records that Epstein's estate provided under subpoena. They include the 2003 'birthday book' with a letter bearing Trump's name, Epstein's will, pages from his address book, and the 2007 non-prosecution agreement. The White House says Trump did not write or sign the letter."
 people:
   - jeffrey-epstein
   - donald-trump
   - ghislaine-maxwell
 relatedArticles:
-  - 2026-05-28-trump-refiles-10-billion-lawsuit-wsj-epstein-letter
   - 2026-02-17-full-list-of-politicians-royals-named-in-epstein-files-released
 relatedEvents:
   - 031-wsj-trump-birthday-letter
@@ -25,16 +24,22 @@ sources:
     url: "https://www.cnbc.com/2025/09/08/trump-epstein-birthday-book-oversight.html"
 ---
 
-On September 8, 2025, the House Oversight Committee released a trove of records that Jeffrey Epstein's estate had turned over to investigators. The release came after Ranking Member Robert Garcia and committee Democrats pressed the estate to comply, and it put some of the case's most sensitive material directly before the public for the first time.
+On September 8, 2025, the House Oversight Committee released records from the estate of Jeffrey Epstein. The committee had subpoenaed the estate as part of its investigation. Earlier that day, Democrats on the committee had posted one page of the records, the letter bearing Donald Trump's name.
 
-## What Was Released
+## What was released
 
-The documents included Epstein's 2003 50th-birthday album — the "birthday book" of letters and notes from his associates — along with his last will and testament, pages from his address book, and a copy of the 2007 non-prosecution agreement that Alexander Acosta's office had negotiated. The estate produced the materials in response to the committee's demands.
+The records included the album made for Epstein's 50th birthday in 2003, known as the "birthday book." It has 238 pages of letters, photos and mementos, and Ghislaine Maxwell compiled it. The committee also released Epstein's will, pages from his address book, and the 2007 non-prosecution agreement between Epstein and the U.S. Attorney's Office for the Southern District of Florida.
 
-## The Trump Letter Made Public
+The estate's lawyers said they had redacted the names and faces of women and minors in the album so that no potential victim could be identified. They also said they were "not aware of the existence" of a client list.
 
-The most scrutinized item was the page bearing Donald Trump's name that the Wall Street Journal had described in July. The released version showed a typed message — "a pal is a wonderful thing. Happy Birthday — and may every day be another wonderful secret" — set inside what appeared to be a hand-drawn outline of a woman's torso, with a signature reading "Donald" below. White House press secretary Karoline Leavitt insisted "President Trump did not draw this picture, and he did not sign it." The president maintained his denial and his defamation suit against the Journal.
+## The letter bearing Trump's name
 
-## The Partisan Fight
+The Wall Street Journal had described this letter in July 2025. The page shows typed text inside a drawing of a woman's body. It includes the lines "A pal is a wonderful thing" and "Happy Birthday — and may every day be another wonderful secret." A signature reading "Donald" is below the text.
 
-The release deepened the partisan trench warfare around the case. Oversight Chairman James Comer accused Democrats of "cherry-picking documents and politicizing information received from the Epstein estate," while Democrats argued they were finally forcing into the open material the administration would have preferred to keep buried. The episode also demonstrated that Congress — not just the DOJ — could be a vehicle for disclosure, foreshadowing the leverage the discharge petition would soon apply and the rolling federal releases that began that December.
+White House press secretary Karoline Leavitt wrote on X that "it's very clear President Trump did not draw this picture, and he did not sign it." Trump has denied writing the letter.
+
+## The reaction
+
+The committee's Republican chairman, James Comer, accused Democrats of "cherry-picking documents and politicizing information received from the Epstein Estate." He said Trump "is not accused of any wrongdoing."
+
+The estate said it would continue to give the committee documents on a rolling basis.

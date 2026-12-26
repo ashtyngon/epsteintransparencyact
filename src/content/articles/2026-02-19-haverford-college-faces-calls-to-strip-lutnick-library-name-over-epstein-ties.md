@@ -5,7 +5,7 @@ source: "Axios"
 sourceUrl: "https://www.axios.com/2026/02/19/howard-lutnick-haverford-college-epstein-files"
 image: "/images/people/howard-lutnick.jpg"
 imageCaption: "Howard Lutnick"
-summary: "Students and alumni at Haverford College are calling for the removal of Commerce Secretary Howard Lutnick's name from the school's library following revelations"
+summary: "Students and alumni at Haverford College want Commerce Secretary Howard Lutnick's name removed from the library because of his contacts with Jeffrey Epstein."
 people:
   - howard-lutnick
   - jeffrey-epstein
@@ -37,11 +37,11 @@ However, recently released Justice Department documents indicate that Lutnick an
 
 Haverford College President Wendy Raymond wrote a message to faculty, students and alumni on Wednesday addressing the controversy.<sup>[1](#ref-1)</sup> Raymond wrote that a growing number of community members have expressed their dismay over the revelations.<sup>[1](#ref-1)</sup>
 
-The controversy has placed renewed scrutiny on [Lutnick's relationship with Epstein](/news/2026-02-15-commerce-secretary-lutnick-s-epstein-ties-become-gop-liability), which has already drawn attention since his appointment as Commerce Secretary.<sup>[1](#ref-1)</sup>
+The controversy has placed renewed scrutiny on [Lutnick's relationship with Epstein](/news/2026-02-15-commerce-secretary-lutnick-s-epstein-ties-become-gop-liability/), which has already drawn attention since his appointment as Commerce Secretary.<sup>[1](#ref-1)</sup>
 
 ## Lutnick's Role at Haverford
 
-As Haverford's largest single donor, Lutnick has had the college library named in his honor.<sup>[1](#ref-1)</sup> The 1983 graduate's connection to the suburban Philadelphia institution now faces public pressure from students and alumni who want his name removed from campus facilities following the Justice Department document disclosures.<sup>[1](#ref-1)</sup>
+As Haverford's largest single donor, Lutnick has had the college library named in his honor.<sup>[1](#ref-1)</sup> Being named in the files is not evidence of a crime.
 
 The 2012 meeting at Epstein's private Caribbean island involved both Lutnick and members of his family, according to the Justice Department documents released as part of ongoing Epstein case disclosures.<sup>[1](#ref-1)</sup>
 

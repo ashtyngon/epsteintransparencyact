@@ -36,7 +36,7 @@ articleType: news
 confidence: 0.9
 ---
 
-**Rep. Thomas Massie**, the Kentucky Republican who co-led the legislative push that forced the release of the Epstein files, says that after losing his primary he intends to spend his final months in Congress reading additional redacted names from those files aloud on the House floor.<sup>[1](#ref-1)</sup>
+**Rep. Thomas Massie**, the Kentucky Republican who co-led the legislative push that forced the release of the Epstein files, says that after losing his primary he intends to spend his final months in Congress reading additional names from those files aloud on the House floor.<sup>[1](#ref-1)</sup>
 
 Massie lost the May 19, 2026 Republican primary in Kentucky's 4th Congressional District to **Ed Gallrein**, a challenger backed by **President Donald Trump**, in what Newsweek described as the most expensive House primary election in U.S. history. Trump had targeted Massie after the congressman repeatedly broke with him — most prominently by advancing legislation to force the public release of the government's Epstein records. Massie's term runs through January 2027.<sup>[1](#ref-1)</sup>
 
@@ -56,7 +56,7 @@ His Democratic co-author, **Rep. Ro Khanna** of California, has argued that the 
 
 ## What Is and Is Not Established
 
-What is established is that Massie, freed from reelection concerns by his primary defeat, has publicly committed to reading additional redacted names on the floor before he leaves Congress, and that he has done so before. What is not established is which names he will read, when, or on what evidentiary basis — and being named on the House floor is not an accusation that has been tested in court. Massie's previous floor naming of Black, Staley, and Wexner has not resulted in charges against any of them. The Speech or Debate Clause protects the speaker; it does not establish the truth of what is said.
+What is established is that Massie, freed from reelection concerns by his primary defeat, has publicly committed to reading additional names on the floor before he leaves Congress, and that he has done so before. What is not established is which names he will read, when, or on what evidentiary basis — and being named on the House floor is not an accusation that has been tested in court. Massie's previous floor naming of Black, Staley, and Wexner has not resulted in charges against any of them. The Speech or Debate Clause protects the speaker; it does not establish the truth of what is said.
 
 ## Documents
 

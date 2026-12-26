@@ -6,7 +6,7 @@ sourceUrl: "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLTRLNXJnNXJ4dnZ
 image: "/images/people/richard-kahn.jpg"
 imageCaption: "Richard Kahn"
 imageCredit: "Wikimedia Commons"
-summary: "Richard Kahn, Jeffrey Epstein's former accountant, testified before the House Oversight Committee this week, claiming he observed no warning signs during his"
+summary: "Richard Kahn, Jeffrey Epstein's former accountant, told the House Oversight Committee that he saw no warning signs of abuse while managing Epstein's finances."
 people:
   - jeffrey-epstein
   - richard-kahn
@@ -22,14 +22,14 @@ keyTakeaways:
   - "Kahn's testimony comes as Congress examines how Epstein maintained his financial empire while committing crimes against minors for decades."
   - "Epstein pleaded guilty in 2008 to state charges of soliciting a minor, served 13 months, then continued business operations until his 2019 arrest."
   - "Federal prosecutors arrested Epstein again in July 2019 on sex trafficking charges; he died by suicide in jail while awaiting trial."
-  - "The Epstein Transparency Act, signed into law earlier this year, requires federal agencies to review and release documents related to Epstein's network."
+  - "The Epstein Files Transparency Act, signed on 19 November 2025, requires the Justice Department to publish its unclassified records on Epstein."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-**Richard Kahn**, Jeffrey Epstein's former accountant, testified before the House Oversight Committee this week, claiming he observed no warning signs during his years managing the finances of the convicted sex offender, according to Reality Tea.<sup>[1](#ref-1)</sup> Kahn's testimony comes as federal investigators continue examining Epstein's financial network and the individuals who facilitated his operations.
+**Richard Kahn**, Jeffrey Epstein's former accountant, testified before the House Oversight Committee this week, saying he observed no warning signs during his years managing the finances of the convicted sex offender, according to Reality Tea.<sup>[1](#ref-1)</sup> Kahn's testimony comes as federal investigators continue examining Epstein's financial network and the individuals who facilitated his operations.
 
 During his appearance before the committee, Kahn stated he saw no "red flags" while working for Epstein, whose wealth and business dealings have remained under scrutiny since his 2019 arrest on federal sex trafficking charges, according to Reality Tea.<sup>[1](#ref-1)</sup>
 
@@ -49,9 +49,9 @@ The circumstances surrounding Epstein's wealth and the sources of his income hav
 
 ## Congressional Document Requests
 
-The Epstein Transparency Act, [signed into law](/news/epstein-transparency-act-signed-into-law) earlier this year, requires federal agencies to review and release documents related to Epstein and his associates. Financial records could provide crucial evidence about payments to victims, property transactions, and the movement of funds that facilitated abuse.
+The Epstein Files Transparency Act, [signed into law](/news/epstein-transparency-act-signed-into-law) on 19 November 2025, requires the Justice Department to publish its unclassified records on Epstein. Financial records could provide crucial evidence about payments to victims, property transactions, and the movement of funds that facilitated abuse.
 
-Kahn's role in managing Epstein's finances makes his testimony relevant to understanding how the financier's operations functioned and whether professionals in his orbit had knowledge of criminal activity. The House Oversight Committee has not yet announced whether additional witnesses from Epstein's professional network will be called to testify.
+Kahn's role in managing Epstein's finances makes his testimony relevant to understanding how the financier's operations functioned and whether professionals in his orbit had knowledge of criminal activity. Darren Indyke, the lawyer who is the estate's other co-executor, was due to testify on 19 March. Kahn has not been charged with a crime.
 
 ## References
 

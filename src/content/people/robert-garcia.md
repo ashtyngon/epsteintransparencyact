@@ -13,8 +13,8 @@ notableConnections:
   - alexander-acosta
 firstMentionedDate: 2026-01-30
 sources:
-  - title: "House Oversight Democrats Push for Full Epstein File Release — The Hill"
-    url: "https://thehill.com/homenews/house/epstein-files-oversight-garcia-transparency/"
+  - title: "Ranking Member Robert Garcia Releases Epstein Investigation Roadmap — House Oversight Democrats"
+    url: "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-releases-epstein-investigation-roadmap-white-house-cover-up-and-road-to-justice-revealed"
   - title: "Epstein files scandal 'infinitely worse than Watergate' as Bondi could face blame, Rep. Garcia says — The Mirror US"
     url: "https://www.themirror.com/news/us-news/epstein-files-scandal-infinitely-worse-1738219"
   - title: "Top Dem puts Pam Bondi on notice over 'enormous liability' — Raw Story"

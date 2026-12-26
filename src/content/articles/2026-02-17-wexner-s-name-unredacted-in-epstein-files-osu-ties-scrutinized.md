@@ -1,10 +1,10 @@
 ---
-title: "Wexner's Name Unredacted in Epstein Files: OSU Ties Scrutinized"
+title: "Wexner's Name Unredacted in Epstein Files; Ohio State Ties Questioned"
 publishedAt: 2026-02-17T08:00:00.000-05:00
 updatedAt: ''
 source: The Guardian (US)
 sourceUrl: https://www.theguardian.com/us-news/2026/feb/17/les-wexner-jeffrey-epstein
-summary: Les Wexner, the billionaire founder of Victoria's Secret and The Limited, sent Jeffrey Epstein a note for his 50th birthday in 2003.
+summary: "Les Wexner's name was unredacted in the Epstein files, and some Ohio lawmakers want it removed from Ohio State University buildings. Wexner denies any knowledge of Epstein's crimes."
 image: "/images/articles/2026-02-17-wexner-s-name-unredacted-in-epstein-files-osu-ties-scrutinized.jpg"
 imageCaption: A man who appears to be Les Wexner (center) with his arms around Jeffrey Epstein (left) and an unidentified person at a gathering. This photo was featured alongside Wexner's handwritten note in a 2003 book celebrating Epstein's 50th birthday.
 imageCredit: U. S. House Committee on Oversight and Government Reform
@@ -13,8 +13,6 @@ articleType: feature
 people:
   - jeffrey-epstein
   - leslie-wexner
-  - pam-bondi
-  - thomas-pritzker
 relatedArticles:
   - 2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties
   - 2026-02-14-ohio-politicians-received-campaign-funds-from-wexner
@@ -24,52 +22,39 @@ tags:
   - document-release
   - transparency-act
 keyTakeaways:
-  - Les Wexner's name appeared unredacted in recently released federal files related to Jeffrey Epstein.
-  - Documents show Wexner allegedly sent Epstein a 2003 birthday note featuring a hand-drawn image of a woman's breasts.
-  - "Wexner's name and portrait remain displayed at Ohio State University, which received over status: 00 million in donations from him."
-  - Congress subpoenaed Wexner this month to testify about his relationship with Epstein spanning 1985 through 2019.
+  - "Les Wexner's name was unredacted in the Epstein files in February 2026."
+  - "Wexner says he cut ties with Epstein in 2007, knew nothing of his crimes, and that Epstein stole from him. He has never been charged."
+  - "Wexner and his Limited Brands Foundation have given hundreds of millions of dollars to Ohio State University, The Guardian reported."
+  - "He was deposed by the House Oversight Committee in Ohio on February 18, 2026."
 aiGenerated: true
 confidence: 0.95
 reviewedBy: ''
 reviewedAt: ''
 ---
 
-**Les Wexner's** name appeared unredacted this week in federal files related to Jeffrey Epstein, drawing attention to the billionaire's documented contacts with the convicted sex offender and his [prominent role at **Ohio State University**](https://trustees.osu.edu/people/leslie-wexner), according to The Guardian.<sup>[1](#ref-1)</sup>
+Les Wexner's name was unredacted in the Epstein files in February 2026, and his ties to Jeffrey Epstein and Ohio State University are under new scrutiny, The Guardian reported.<sup>[1](#ref-1)</sup>
 
-Wexner's portrait hangs at Ohio State University's Wexner Medical Center. His name appears on buildings and programs across the institution following decades of philanthropic donations. The university has not announced any review of these naming rights following the document release.<sup>[1](#ref-1)</sup>
+An internal FBI document from August 2019 listed Wexner as a possible co-conspirator. He has never been charged, and his lawyer says a prosecutor told him in 2019 that he was neither a co-conspirator nor a target.<sup>[2](#ref-2)</sup> Wexner says he cut ties with Epstein in 2007 and that Epstein stole millions of dollars from him.<sup>[1](#ref-1)</sup>
 
-![Photo of Wexner from the Ohio State University Board of Trustees](https://trustees.osu.edu/sites/default/files/styles/square_large/public/media/image/2018/11/wexner_les.jpg)
+## Links to Epstein
 
-Documents show Wexner allegedly sent Epstein a note for his 50th birthday in 2003 that included a hand-drawn image, according to The Guardian.<sup>[1](#ref-1)</sup> Wexner founded Victoria's Secret and built his fortune as a retail executive.
+Wexner, the founder of the company that owned Victoria's Secret, gave Epstein power of attorney in 1991.<sup>[1](#ref-1)</sup> In June 2008, days before Epstein pleaded guilty in Florida, Wexner wrote to him: "All I can say is I feel sorry."<sup>[1](#ref-1)</sup>
 
-## Congressional and Political Scrutiny
+A note for Epstein's 50th birthday in 2003, said to be from Wexner, included a drawing of a woman's breasts.<sup>[1](#ref-1)</sup>
 
-Congress [subpoenaed Wexner](/news/2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties) earlier this month to testify about his contacts with Epstein.<sup>[2](#ref-2)</sup> The subpoena covers the period from 1985 through Epstein's death in 2019.
+Epstein owned at least two properties in New Albany, Ohio, the town that Wexner helped to develop. The artist Maria Farmer says Epstein and Ghislaine Maxwell sexually assaulted her there in 1996. Her lawyer said she had no interactions with Wexner in New Albany during that time. Wexner's spokesperson said he never met her and knew nothing about her before the news coverage.<sup>[1](#ref-1)</sup>
 
-[Ohio politicians received campaign funds from Wexner](/news/2026-02-14-ohio-politicians-received-campaign-funds-from-wexner) across multiple election cycles, according to state campaign finance records.<sup>[3](#ref-3)</sup> The contributions went to gubernatorial campaigns, state legislative races, and local officials in central Ohio.
+## Ohio State University
 
-The unredacted documents emerged as part of a wider release of Epstein-related files. [Attorney General Bondi listed 300 names](/news/2026-02-15-ag-bondi-lists-300-names-in-epstein-files-release) from the files, though lawmakers have accused the Justice Department of incomplete disclosure.<sup>[4](#ref-4)</sup>
+Wexner's name is on the university's medical center, arts center and football complex. He and his Limited Brands Foundation have given the university hundreds of millions of dollars.<sup>[1](#ref-1)</sup>
 
-## New Albany Reference
+Several state representatives planned to call for his name to be removed. The university says removing a name is a "serious step that will only occur under exceptional and narrow circumstances."<sup>[1](#ref-1)</sup>
 
-Wexner built New Albany, Ohio, as a planned community outside Columbus in the 1990s. The Guardian report raised questions about the community's connection to Epstein's activities, though details remain limited in the publicly released documents.<sup>[1](#ref-1)</sup>
+## Deposition
 
-Wexner has not been charged with any crime related to Epstein. His attorneys have previously stated he had no knowledge of Epstein's alleged abuse.
-
-## Broader Document Release
-
-The Wexner documents form part of thousands of pages released by the Justice Department under the Epstein Transparency Act. Trump called for ending the Epstein investigation earlier this month, drawing criticism from members of Congress.<sup>[5](#ref-5)</sup>
-
-Representative Massie said he lost confidence in Attorney General Bondi over the handling of file redactions. Representative Mace accused the DOJ of withholding names in the released documents.
-
-The files have prompted consequences for other prominent figures. Goldman Sachs' top lawyer resigned after being named in the files. Hyatt heir Tom Pritzker stepped down after contact with Epstein was documented.
-
-Ohio State University received more than $100 million in donations from Wexner and his wife Abigail over three decades, according to reporting. The institution has not commented on whether the unredacted documents will prompt any review of Wexner's presence on campus.<sup>[1](#ref-1)</sup>
+The House Oversight Committee [subpoenaed Wexner](/news/2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties) in January 2026. He was deposed in Ohio on February 18, 2026.
 
 ## References
 
-1. <span id="ref-1"></span>[Wexner's name unredacted in Epstein files: OSU ties scrutinized](https://www.theguardian.com/us-news/2026/feb/17/les-wexner-jeffrey-epstein) - The Guardian
-2. <span id="ref-2"></span>[Congress subpoenas Wexner, billionaire to testify on Epstein ties](/news/2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties)
-3. <span id="ref-3"></span>[Ohio politicians received campaign funds from Wexner](/news/2026-02-14-ohio-politicians-received-campaign-funds-from-wexner)
-4. <span id="ref-4"></span>[AG Bondi lists 300 names in Epstein files release](/news/2026-02-15-ag-bondi-lists-300-names-in-epstein-files-release)
-5. <span id="ref-5"></span>[Trump calls for end to Epstein investigation](/news/2026-02-13-trump-calls-for-end-to-epstein-investigation)
+1. <span id="ref-1"></span>[Questions swirl over Ohio billionaire Les Wexner’s ties to Jeffrey Epstein — The Guardian](https://www.theguardian.com/us-news/2026/feb/17/les-wexner-jeffrey-epstein)
+2. <span id="ref-2"></span>[Les Wexner's Congressional deposition about Jeffrey Epstein moved to Ohio from D.C. — WOSU](https://www.wosu.org/politics-government/2026-02-12/les-wexners-congressional-deposition-about-jeffrey-epstein-moved-to-ohio-from-d-c)

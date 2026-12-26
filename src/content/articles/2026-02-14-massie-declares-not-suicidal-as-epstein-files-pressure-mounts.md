@@ -5,7 +5,7 @@ source: "Mediaite"
 sourceUrl: "https://www.mediaite.com/online/thomas-massie-posts-grim-tweet-saying-hes-not-suicidal-amid-trump-epstein-files-fracas/"
 image: "/images/people/thomas-massie.jpg"
 imageCaption: "Thomas Massie"
-summary: "Rep. Thomas Massie publicly warned he has no health issues and is 'not suicidal' after his push for unredacted Epstein files led to the ouster of DP World's CEO and threatened powerful figures worldwide."
+summary: "Rep. Thomas Massie posted on X that he is 'not suicidal' and said that he had upset billionaires by pushing for the release of the Epstein files."
 people:
   - thomas-massie
   - ro-khanna
@@ -26,18 +26,17 @@ tags:
   - investigation
   - breaking
 keyTakeaways:
-  - "Rep. Thomas Massie posted a detailed public statement on X declaring he is 'not suicidal,' citing threats from 'billionaires who obviously aren't of high moral character.'"
-  - "The warning came days after Massie and Rep. Ro Khanna identified at least six redacted names in the Epstein files of men 'likely incriminated' by the documents."
-  - "DP World CEO Sultan Ahmed bin Sulayem resigned after Massie confirmed he was the recipient of Epstein's 'I loved the torture video' email — his name appeared 4,700+ times in the files."
-  - "Massie accused AG Pam Bondi of a cover-up after she told him there was nothing left to release beyond child exploitation material, contradicting the redacted names he found."
-  - "Former Rep. Marjorie Taylor Greene and Rep. Nancy Mace made similar 'not suicidal' declarations, reflecting a pattern of safety concerns among lawmakers pushing for transparency."
+  - "Rep. Thomas Massie wrote on X on February 13, 2026 that he is 'not suicidal' and that he had 'upset a lot of billionaires.'"
+  - "Massie and Rep. Ro Khanna had said days earlier that six men's names were wrongly redacted in the Epstein files. The Justice Department said four of them had no ties to Epstein."
+  - "Massie accused Attorney General Pam Bondi's department of a cover-up."
+  - "Former Rep. Marjorie Taylor Greene and Rep. Nancy Mace have made similar statements."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-**Rep. Thomas Massie** (R-KY), co-author of the Epstein Transparency Act, posted a public statement on X on February 13 declaring that he is "not suicidal," according to Mediaite.<sup>[1](#ref-1)</sup>
+**Rep. Thomas Massie** (R-KY), co-author of the Epstein Files Transparency Act, posted a public statement on X on February 13 declaring that he is "not suicidal," according to Mediaite.<sup>[1](#ref-1)</sup>
 
 "I am not suicidal. I eat healthy food," Massie wrote. "The brakes on my car and truck are in good shape. I practice good trigger discipline and never point a gun at anyone, including myself. There are no deep pools of water on my farm and I'm a pretty good swimmer."<sup>[1](#ref-1)</sup>
 
@@ -45,11 +44,9 @@ He added: "It's true that my political career is on the line, my political life,
 
 ## Context
 
-The statement followed Massie and **Rep. Ro Khanna's** (D-CA) [review of unredacted versions of the Epstein files](/news/2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act) at the Department of Justice earlier this week. They announced that at least **six men's names** had been redacted from public releases -- men who, Massie said, are "likely incriminated by their inclusion in these files."<sup>[1](#ref-1)</sup>
+The statement followed Massie and **Rep. Ro Khanna's** (D-CA) [review of unredacted versions of the Epstein files](/news/2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act) at the Department of Justice earlier this week. They said that **six men's names** had been wrongly redacted.<sup>[1](#ref-1)</sup> The Justice Department said that four of the men had nothing to do with Epstein.
 
-Following the disclosure, **Sultan Ahmed bin Sulayem**, CEO and chairman of the Dubai-based shipping company **DP World**, [resigned](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed) after Massie confirmed he was the recipient of an April 24, 2009 email from Epstein that read: "where are you? are you ok I loved the torture video." Bin Sulayem's name appeared more than **4,700 times** across the released files, and his correspondence with Epstein included discussions of masseuses, sexual encounters, escort services, and pornography, according to the documents.
-
-Canada's second-largest pension fund, **La Caisse de depot**, paused over **$5 billion** in investments with DP World. Britain's development finance arm halted new deals involving the company's African port operations.
+Following the disclosure, **Sultan Ahmed bin Sulayem**, CEO and chairman of the Dubai-based shipping company **DP World**, [was replaced](/news/2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed) after Massie confirmed he was the recipient of an April 24, 2009 email from Epstein that read: "where are you? are you ok I loved the torture video." Bin Sulayem's name appeared more than **4,700 times** across the released files. He has not been charged with any crime.
 
 ## Massie's Accusation
 
@@ -59,7 +56,7 @@ Massie said his concerns grew after an exchange with **Attorney General Pam Bond
 
 He subsequently stated he would use his Congressional Speech or Debate Clause immunity to [read redacted names into the public record](/news/2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act) on the House floor. Khanna did so, reading six names from the House floor.
 
-Bondi was questioned during Congressional testimony about the redactions. Trump called for ending the investigation, stating the matter had been "investigated enough."
+Bondi was questioned during Congressional testimony about the redactions. Trump said on Feb. 3 that the country should move on.
 
 ## Similar Statements by Other Lawmakers
 
@@ -73,9 +70,9 @@ Greene had previously written: "If something happens to me, I ask you all to fin
 
 **President Trump** has stated he will support a primary challenger against Massie in Kentucky, and Massie acknowledged it "would be a whole lot easier politically to get reelected" if he dropped the Epstein issue, according to Mediaite.<sup>[1](#ref-1)</sup>
 
-Massie told reporters the Epstein files are "bigger than Watergate" and that meeting with survivors of Epstein's alleged trafficking network convinced him to continue pursuing full transparency.<sup>[1](#ref-1)</sup>
+Massie told reporters the Epstein files are "bigger than Watergate" and that meeting with survivors of Epstein's abuse convinced him to continue pursuing full transparency.<sup>[1](#ref-1)</sup>
 
-The Epstein Transparency Act, which Massie co-authored with Khanna, passed the House **427 to 1** and the Senate unanimously before being signed into law on **November 19, 2025**. The DOJ has released documents with extensive redactions that the FBI has defended as legally necessary. Massie has stated his review of unredacted files contradicts the DOJ's justifications for those redactions.
+The Epstein Files Transparency Act, which Massie co-authored with Khanna, passed the House **427 to 1** and the Senate unanimously before being signed into law on **November 19, 2025**.
 
 "It was not a hoax, I cannot be bullied, I am not done," Massie wrote on X, "and this is why those in power are doing everything in their power to defeat me."<sup>[1](#ref-1)</sup>
 

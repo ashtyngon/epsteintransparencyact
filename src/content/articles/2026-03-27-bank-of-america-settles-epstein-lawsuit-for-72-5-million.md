@@ -5,10 +5,9 @@ source: "NBC News"
 sourceUrl: "https://www.nbcnews.com/news/us-news/bank-america-agrees-pay-72-million-epstein-survivors-rcna265607"
 image: "/images/documents/flight-logs-cover.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "Bank of America agreed to pay $72.5 million to settle a lawsuit accusing it of ignoring $170 million in suspicious transactions linked to Jeffrey Epstein's sex trafficking operation."
+summary: "Bank of America agreed to pay $72.5 million to settle a lawsuit by Epstein survivors. It did not admit wrongdoing. A judge later gave final approval."
 people:
   - jeffrey-epstein
-  - jes-staley
 relatedArticles:
   []
 tags:
@@ -16,44 +15,33 @@ tags:
   - court-documents
   - breaking
 keyTakeaways:
-  - "Bank of America agreed to pay $72.5 million to settle a lawsuit alleging it ignored suspicious Epstein-related transactions."
-  - "The lawsuit accused the bank of failing to flag $170 million in suspicious transactions linked to Epstein's trafficking operation."
-  - "Judge Jed Rakoff gave preliminary approval, with a final hearing scheduled for August 27."
-  - "The settlement is the third major bank deal: JPMorgan paid $290 million in June 2023 and Deutsche Bank paid $75 million in May 2023."
+  - "Bank of America agreed to pay $72.5 million to settle a lawsuit by Epstein survivors."
+  - "The bank did not admit liability and says it did not facilitate sex trafficking."
+  - "The settlement covers women abused between 30 June 2008 and 6 July 2019. Their lawyers say there are at least 60."
+  - "JPMorgan paid $290 million and Deutsche Bank $75 million in similar settlements in 2023."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-**Bank of America** has agreed to pay $72.5 million to settle a lawsuit accusing the financial institution of ignoring $170 million in suspicious transactions linked to **Jeffrey Epstein**'s sex trafficking operation, according to NBC News.<sup>[1](#ref-1)</sup>
+Bank of America agreed on 27 March 2026 to pay $72.5 million to settle a lawsuit by survivors of Jeffrey Epstein's abuse. The survivors allege that the bank enabled and profited from his crimes.<sup>[1](#ref-1)</sup>
 
-The settlement was announced on March 27 and is subject to approval by Judge **Jed Rakoff** of the U.S. District Court for the Southern District of New York. A final fairness hearing is scheduled for August 27.<sup>[1](#ref-1)</sup>
+The bank did not admit liability. It said it "did not facilitate sex trafficking crimes" and that the settlement "allows us to put this matter behind us and provides further closure for the plaintiffs."<sup>[1](#ref-1)</sup>
 
-## Allegations of Willful Blindness
+## The allegations
 
-The lawsuit, filed on behalf of Epstein survivors, alleged that Bank of America processed approximately $170 million in transactions tied to Epstein's trafficking network while failing to file suspicious activity reports as required by federal anti-money laundering laws.<sup>[2](#ref-2)</sup>
+The plaintiffs said the bank failed to monitor accounts properly and did not file timely reports on questionable transactions. They pointed to $170 million that **Leon Black** sent Epstein from his Bank of America account, described as payment for "tax and estate planning advice." Black is not a defendant. He has denied wrongdoing and any knowledge of Epstein's crimes.<sup>[1](#ref-1)</sup>
 
-Plaintiffs argued that the bank had ample reason to scrutinize Epstein's accounts, given his 2008 conviction for soliciting a minor and the extensive media coverage of his criminal activities. Despite those red flags, the lawsuit alleged, Bank of America continued to provide Epstein with full banking services, enabling payments to victims and the operation of shell companies used to facilitate trafficking.<sup>[2](#ref-2)</sup>
+## Who is covered
 
-Bank of America did not admit wrongdoing as part of the settlement. The bank said in a statement that it chose to resolve the matter to avoid the cost and distraction of prolonged litigation.<sup>[1](#ref-1)</sup>
+The settlement covers women who were abused or trafficked by Epstein or his associates between 30 June 2008 and 6 July 2019. Lawyers for the survivors say there are at least 60.<sup>[1](#ref-1)</sup>
 
-## Third Major Bank Settlement
+## Approval
 
-The $72.5 million agreement makes Bank of America the third major financial institution to settle Epstein-related litigation. **JPMorgan Chase** reached a $290 million settlement with Epstein victims in June 2023, the largest such agreement to date.<sup>[3](#ref-3)</sup> **Deutsche Bank** settled for $75 million in May 2023.<sup>[4](#ref-4)</sup>
-
-Combined, the three bank settlements total approximately $437.5 million in compensation for survivors of Epstein's trafficking operation. Legal experts told CBS News that the settlements reflect the financial industry's significant exposure to liability for enabling Epstein's crimes over a period spanning more than a decade.<sup>[3](#ref-3)</sup>
-
-The JPMorgan settlement drew particular attention because the bank maintained its relationship with Epstein even after his 2008 conviction, only closing his accounts in 2013. Former JPMorgan executive **Jes Staley** was sued by the bank over his role in facilitating Epstein's access to its services.<sup>[3](#ref-3)</sup>
-
-The settlement covers at least 60 women who were victimized by Epstein between June 2008 and July 2019, according to CNBC.<sup>[2](#ref-2)</sup>
-
-The final hearing in August will determine whether the settlement terms are fair to all class members. Victims who are part of the class will have an opportunity to object to the settlement terms before final approval.
+Judge **Jed Rakoff** later gave the settlement final approval.<sup>[2](#ref-2)</sup> JPMorgan Chase paid $290 million and Deutsche Bank $75 million to settle similar lawsuits in 2023.<sup>[1](#ref-1)</sup>
 
 ## References
 
-1. <span id="ref-1"></span>[NBC News — "Bank of America settles Epstein lawsuit for $72.5 million"](https://www.nbcnews.com)
-2. <span id="ref-2"></span>[CNBC — "Bank of America to pay $72.5M in Epstein trafficking settlement"](https://www.cnbc.com)
-3. <span id="ref-3"></span>[CBS News — "Third major bank settles with Epstein victims"](https://www.cbsnews.com)
-4. <span id="ref-4"></span>[PBS — "Deutsche Bank, JPMorgan, and now Bank of America: How banks enabled Epstein"](https://www.pbs.org)
-5. <span id="ref-5"></span>[PBS — "Survivors react to Bank of America settlement"](https://www.pbs.org)
+1. <span id="ref-1"></span>[NBC News: Bank of America agrees to pay $72.5 million to settle Epstein survivors suit](https://www.nbcnews.com/news/us-news/bank-america-agrees-pay-72-million-epstein-survivors-rcna265607)
+2. <span id="ref-2"></span>[ABC News: Judge approves Bank of America's $72 million settlement with Epstein accusers](https://abcnews.com/US/judge-final-approval-bank-americas-72-million-settlement/story?id=136002279)

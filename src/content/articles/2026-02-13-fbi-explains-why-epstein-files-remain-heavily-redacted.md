@@ -5,19 +5,16 @@ source: Bloomberg
 sourceUrl: "https://www.bloomberg.com/news/newsletters/2026-02-13/epstein-files-fbi-s-reasons-for-redacting-the-documents"
 image: "/images/documents/flight-logs-page.jpg"
 imageCaption: "Documents released in the Epstein files investigation."
-summary: "The FBI cited ongoing investigations, intelligence sources, and privacy rights as justifications for heavy redactions in the Epstein files, according to Bloomberg."
+summary: "The Epstein Files Transparency Act allows redactions on a short list of grounds. Lawmakers who saw unredacted files say the Justice Department went further."
 articleType: news
 status: published
 people:
-  - ghislaine-maxwell
   - jeffrey-epstein
-  - leslie-wexner
   - pam-bondi
-  - donald-trump
   - thomas-massie
 relatedArticles:
   - 2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act
-  - 2026-02-13-ag-bondi-caught-spying-on-democrats-epstein-files-searches
+  - 2026-02-13-bondi-photographed-with-record-of-lawmaker-searches
   - 2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release
   - 2026-02-13-trump-calls-for-end-to-epstein-investigation
   - 2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files
@@ -27,51 +24,43 @@ tags:
   - transparency-act
   - document-release
 keyTakeaways:
-  - "The FBI cited three justifications for redactions: protecting ongoing investigations, shielding intelligence sources and methods, and preventing harm to individuals not charged with crimes."
-  - "Rep. Thomas Massie named six individuals on the House floor whose identities had been redacted, including Les Wexner, whom he labeled a co-conspirator."
-  - "The FBI's explanations came more than a week after AG Pam Bondi faced a five-hour aggressive questioning session before the House Judiciary Committee."
-  - "Critics question the 'ongoing investigation' rationale given Epstein died in August 2019 and Ghislaine Maxwell was sentenced in June 2022."
-  - "The Epstein Transparency Act mandated document release, but critics say the FBI's explanations satisfy legal requirements without providing substantive transparency."
+  - "The law allows redactions for victims' identities, child sexual abuse material, images of abuse or death, active investigations and classified material."
+  - "It bars redactions made because of embarrassment, reputational harm or political sensitivity."
+  - "The Justice Department said its reviewers were told to limit redactions to the protection of victims and their families."
+  - "Reps. Ro Khanna and Thomas Massie said they found six names that should not have been redacted. The department said four of the men had no ties to Epstein."
 aiGenerated: true
 confidence: 0.95
 ---
-The FBI has provided its justifications for redacting portions of the Epstein files, Bloomberg reported Friday.<sup>[1](#ref-1)</sup> The bureau cited three reasons: protecting ongoing investigations, shielding intelligence sources and methods, and preventing harm to individuals not charged with crimes.
 
-Transparency advocates and lawmakers have criticized these justifications, noting that more than six years after Epstein's death in August 2019 and more than two years after Ghislaine Maxwell's conviction, many names remain withheld.<sup>[1](#ref-1)</sup>
+Bloomberg published a newsletter on Feb. 13, 2026 on the FBI's reasons for redacting documents in the Epstein files.<sup>[1](#ref-1)</sup> Lawmakers from both parties have questioned the redactions.
 
-## FBI Justifications Questioned
+## What the Law Allows
 
-The FBI's explanations came more than a week after [Attorney General Pam Bondi faced questioning](/news/2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release) from the House Judiciary Committee.<sup>[2](#ref-2)</sup> Members from both parties questioned the DOJ's handling of the files.
+The Epstein Files Transparency Act lets the Justice Department withhold or redact:
 
-The FBI statement followed [Rep. Thomas Massie naming six individuals on the House floor](/news/2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act) whose identities had been redacted — including billionaire Les Wexner, whom Massie described as a co-conspirator.<sup>[3](#ref-3)</sup>
+- personal information about victims, and medical files
+- child sexual abuse material
+- images of death, physical abuse or injury
+- material that would jeopardize an active federal investigation or prosecution, if the redaction is narrow and temporary
+- properly classified national defense or foreign policy information<sup>[2](#ref-2)</sup>
 
-Those disclosures were followed by corporate departures. [Goldman Sachs' top lawyer resigned](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files) after emails surfaced.<sup>[4](#ref-4)</sup> Multiple executives left their positions. Academic leaders faced calls to step down.
+No record may be withheld or redacted because of "embarrassment, reputational harm, or political sensitivity."<sup>[2](#ref-2)</sup>
 
-## Intelligence Sources Justification
+## What the Justice Department Says
 
-The FBI's stated need to protect "intelligence sources and methods" has drawn scrutiny from lawmakers, according to Bloomberg.<sup>[1](#ref-1)</sup> Congressional investigators have asked which intelligence agencies had knowledge of Epstein's activities and when.
+When it released more than 3 million pages on Jan. 30, 2026, the department said reviewers had been told to limit redactions to the protection of victims and their families. It said that notable individuals and politicians were not redacted. It also withheld some records as privileged.<sup>[3](#ref-3)</sup>
 
-The "ongoing investigation" rationale has also been questioned given that Epstein died in August 2019 and Maxwell was sentenced in June 2022.<sup>[1](#ref-1)</sup> Lawmakers have asked what active investigations require withholding the names of individuals who communicated with a convicted sex trafficker.
+## What Lawmakers Say
 
-The third category — protecting people not charged with crimes — has prompted debate about whether privacy interests outweigh the public interest in disclosure.<sup>[1](#ref-1)</sup>
+Reps. **Ro Khanna** and **Thomas Massie** reviewed unredacted files on Feb. 9 and said that six men's names had been wrongly redacted. Khanna [read the names on the House floor](/news/2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act) the next day. The Justice Department said four of the men had nothing to do with Epstein.<sup>[4](#ref-4)</sup>
 
-## Transparency Act and Compliance
-
-The Epstein Transparency Act mandated the release of documents related to the case. The released documents remain heavily redacted, and critics say the FBI's explanations satisfy technical legal requirements without providing substantive transparency, according to Bloomberg.<sup>[1](#ref-1)</sup>
-
-Congress has the authority to demand unredacted files through its oversight powers. Whether Republican leadership will exercise that authority remains uncertain, particularly after President Trump called for ending the Epstein investigation.<sup>[1](#ref-1)</sup>
-
-## Redaction Debate
-
-Bloomberg's reporting does not specify which individuals the FBI seeks to protect, whether any redacted names belong to foreign nationals, or how the bureau distinguishes between the stated justifications.<sup>[1](#ref-1)</sup>
-
-Lawmakers and advocacy groups continue to press for specifics on whether redactions serve the stated security purposes.
-
-The FBI has provided its justifications. Congressional investigators have said the explanations lack specificity.<sup>[1](#ref-1)</sup>
+Massie also said that the law requires the department to release internal memos about its charging decisions.<sup>[5](#ref-5)</sup> On Feb. 11, Attorney General **Pam Bondi** [answered questions about the redactions](/news/2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release) at a House Judiciary Committee hearing.<sup>[6](#ref-6)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[Epstein Files: FBI's Reasons for Redacting the Documents](https://www.bloomberg.com/news/newsletters/2026-02-13/epstein-files-fbi-s-reasons-for-redacting-the-documents) — Bloomberg
-2. <span id="ref-2"></span>[Bondi Grilled on Epstein Files](/news/2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release)
-3. <span id="ref-3"></span>[Lawmaker Names 6 Men Hidden in Epstein Files](/news/2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act)
-4. <span id="ref-4"></span>[Goldman Sachs Top Lawyer Resigns After Named in Epstein Files](/news/2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files)
+2. <span id="ref-2"></span>[Public Law 119-38: Epstein Files Transparency Act — U.S. Congress](https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.pdf)
+3. <span id="ref-3"></span>[Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act — U.S. Department of Justice](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)
+4. <span id="ref-4"></span>[Under oath and unredacted: The top political stories on Epstein this week — NPR](https://www.npr.org/2026/02/14/nx-s1-5714031/epstein-files-massie-bondi-doj)
+5. <span id="ref-5"></span>[Bondi says all Epstein files released as lawmakers dispute claim — BBC News](https://www.bbc.com/news/articles/cz7genjx9njo)
+6. <span id="ref-6"></span>[Pam Bondi hearing devolves into shouting matches with Democrats over Epstein and DOJ prosecutions — NBC News](https://www.nbcnews.com/politics/justice-department/pam-bondi-hearing-jeffrey-epstein-trump-rcna258522)

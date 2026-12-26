@@ -11,6 +11,7 @@ interface Props {
   ogImage?: string;
   publishedTime?: Date;
   modifiedTime?: Date;
+  noindex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
@@ -33,7 +34,7 @@ const props = Astro.props;
   </head>
   <body class="min-h-screen flex flex-col bg-surface text-text font-sans antialiased">
     <Header />
-    <main class="flex-1" data-pagefind-body>
+    <main class="flex-1" data-pagefind-body={props.noindex ? undefined : ''}>
       <slot />
     </main>
     <Footer />

@@ -11,8 +11,8 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30
 sources:
-  - title: "Epstein Network's Political Reach Draws New Scrutiny in 2026 File Releases — Reuters"
-    url: "https://www.reuters.com/world/us/epstein-network-political-reach-2026-file-releases"
+  - title: "Epstein orbited Peter Thiel for years over money, connections and advice — The Daily Gazette"
+    url: "https://www.dailygazette.com/tribune/epstein-orbited-peter-thiel-for-years-over-money-connections-and-advice/article_0f61796f-b610-5c1a-ac1a-78ed7bb80f5b.html"
   - title: "House Oversight Committee — Jeffrey Epstein email correspondence release (Nov. 2025)"
     url: "https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising"
   - title: "House Oversight Committee — Epstein records provided by the DOJ (33,295 pages, 2025)"

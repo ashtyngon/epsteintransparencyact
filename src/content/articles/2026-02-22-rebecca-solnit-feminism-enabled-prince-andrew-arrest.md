@@ -1,11 +1,11 @@
 ---
-title: "Rebecca Solnit: Feminism Enabled Prince Andrew Arrest"
+title: "Rebecca Solnit: Feminism Led to Former Prince Andrew's Arrest"
 publishedAt: "2026-02-22T19:46:09.000Z"
 source: "The Guardian (US)"
 sourceUrl: "https://www.theguardian.com/commentisfree/2026/feb/22/andrew-mountbatten-windsor-epstein-files-trump"
 image: "/images/people/prince-andrew.jpg"
 imageCaption: "Prince Andrew"
-summary: "A member of the British royal family was arrested this week in the United Kingdom on suspicion of misconduct in public office related to communications with"
+summary: "Guardian columnist Rebecca Solnit wrote that decades of feminist activism led to the release of the Epstein files and the arrest of the former Prince Andrew."
 people:
   - prince-andrew
   - jeffrey-epstein
@@ -13,45 +13,43 @@ people:
   - gordon-brown
 relatedArticles:
   - epstein-transparency-act-signed-into-law
-  - fbi-begins-epstein-records-review
   - 2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings
 tags:
   - opinion
   - prince-andrew
 keyTakeaways:
-  - "Andrew Mountbatten-Windsor was arrested this week on suspicion of misconduct in public office related to communications with Jeffrey Epstein, the first royal arrest in the U.K. since 1647."
-  - "The charges relate to trade-related communications and allegations that Andrew leaked state secrets to Epstein, not sexual wrongdoing allegations."
-  - "Guardian columnist Rebecca Solnit wrote that \"the outcry and activism of the 2010s – itself enabled by earlier generations of feminists – brought us to this moment."
-  - "Public outrage in the U.S. about Epstein forced the government to release files that included emails between Andrew and Epstein now under investigation."
+  - "Guardian columnist Rebecca Solnit wrote that earlier feminist activism 'brought us to this moment.'"
+  - "Andrew Mountbatten-Windsor was arrested on suspicion of misconduct in public office, not over allegations of sexual abuse. He has not been charged and denies wrongdoing."
+  - "Solnit wrote that public anger in the United States forced the government to release files that included his emails with Epstein."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-A member of the British royal family was arrested this week in the United Kingdom on suspicion of misconduct in public office related to communications with Jeffrey Epstein, marking the first arrest of a royal family member in the U.K. since 1647, The Guardian reported.<sup>[1](#ref-1)</sup>
 
-Guardian columnist Rebecca Solnit wrote that "the outcry and activism of the 2010s – itself enabled by earlier generations of feminists – brought us to this moment."<sup>[1](#ref-1)</sup> Public outrage in the United States about Epstein forced the government to release files that included emails between Andrew Mountbatten-Windsor and Epstein now under investigation in the criminal case, according to Solnit.<sup>[1](#ref-1)</sup>
+Guardian columnist Rebecca Solnit wrote that decades of feminist activism led to the arrest of Andrew Mountbatten-Windsor, the former Prince Andrew.<sup>[1](#ref-1)</sup> This was an opinion column.
 
-## Trade Secrets, Not Sex Charges
+"The outcry and activism of the 2010s – itself enabled by earlier generations of feminists – brought us to this moment," said the introduction to the column.<sup>[1](#ref-1)</sup>
 
-The charges relate to trade-related communications with Epstein and allegations that Andrew leaked state secrets to him, not to allegations of sexual wrongdoing, The Guardian reported.<sup>[1](#ref-1)</sup> Emails between Andrew and Epstein are now under investigation in the criminal case.<sup>[1](#ref-1)</sup>
+Solnit wrote that public outrage in the United States about Jeffrey Epstein forced the government to release files that included emails between Mountbatten-Windsor and Epstein. British police are now investigating.<sup>[1](#ref-1)</sup>
 
-Virginia Giuffre accused Andrew of having sex with her when she was a minor being trafficked by Epstein.<sup>[1](#ref-1)</sup> Andrew has always denied wrongdoing, according to The Guardian.<sup>[1](#ref-1)</sup> Until his arrest, only his family had held him accountable for his ongoing association with Epstein, Solnit wrote.<sup>[1](#ref-1)</sup>
+She pointed to a wave of public debate about violence against women that began around 2013, and to the Miami Herald investigation of Epstein by Julie K. Brown.<sup>[1](#ref-1)</sup>
 
-## Feminist Movement's Role in Transparency Push
+## The Arrest
 
-Solnit's column argues that decades of feminist organizing created the conditions that led to the document release and subsequent arrest. "The outcry and activism of the 2010s – itself enabled by earlier generations of feminists – brought us to this moment," she wrote.<sup>[1](#ref-1)</sup>
+Andrew Mountbatten-Windsor, the former Prince Andrew, was arrested on February 19, 2026 by Thames Valley Police in Norfolk on suspicion of misconduct in public office. He was released the same day. He has not been charged and has denied wrongdoing in connection with Epstein.<sup>[2](#ref-2)</sup>
 
-She also warned that "if the Trump administration has its way, opposing forces will prevail."<sup>[1](#ref-1)</sup>
+The arrest was over allegations that he shared government information with Epstein, not over allegations of sexual abuse. Solnit wrote that it was the first arrest of a royal family member in the U.K. since 1647.<sup>[1](#ref-1)</sup>
 
-The [Epstein Transparency Act](/news/epstein-transparency-act-signed-into-law), which passed the Senate unanimously in December 2024, requires declassification and public release of records related to Epstein held by federal agencies.<sup>[2](#ref-2)</sup> The [FBI began its review of Epstein-related records](/news/fbi-begins-epstein-records-review) under the new law in January 2025.<sup>[3](#ref-3)</sup>
+Virginia Giuffre accused him of having sex with her when she was a minor trafficked by Epstein. He has always denied wrongdoing.<sup>[1](#ref-1)</sup>
 
-Former Prime Minister Gordon Brown previously [demanded a probe into meetings between Andrew and Epstein at an RAF base](/news/2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings), according to prior reporting.<sup>[4](#ref-4)</sup>
+## The Law
+
+The Epstein Files Transparency Act, [signed by President Donald Trump on November 19, 2025](/news/epstein-transparency-act-signed-into-law/), required the Justice Department to publish its Epstein records. The department published more than 3 million pages on January 30, 2026.<sup>[3](#ref-3)</sup>
 
 ## References
 
 1. <span id="ref-1"></span>[The Guardian — "Decades of feminism paved the road to Andrew's arrest"](https://www.theguardian.com/commentisfree/2026/feb/22/andrew-mountbatten-windsor-epstein-files-trump)
-2. <span id="ref-2"></span>[Epstein Transparency Act signed into law](/news/epstein-transparency-act-signed-into-law)
-3. <span id="ref-3"></span>[FBI Begins Review of Epstein-Related Records Under New Law](/news/fbi-begins-epstein-records-review)
-4. <span id="ref-4"></span>[Gordon Brown Demands Probe Into Andrew's RAF Base Epstein Meetings](/news/2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings)
+2. <span id="ref-2"></span>[NBC News — "Epstein files fallout: Tracking the resignations, firings and investigations"](https://www.nbcnews.com/politics/justice-department/epstein-files-fallout-resignations-firings-investigations-rcna259702)
+3. <span id="ref-3"></span>[Department of Justice — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act"](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)

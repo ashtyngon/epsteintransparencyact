@@ -1,11 +1,11 @@
 ---
-title: "How Epstein's Academic Donations Exposed University Vetting Failures"
+title: "Opinion: Epstein's Academic Donations Show Why Universities Should Vet Donors"
 publishedAt: "2026-02-23T15:43:14.000Z"
 source: "Chronicle of Philanthropy"
 sourceUrl: "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb3owbDI1bVNWY0ZKZm91Y3BqOEg5emwzU0JzRTA0bE5McW4zdll2WHU5Y3g1QzlwQkNicFB1LUpLZ2lKVUxoM0syUHB0LWYwR2hpZ1N0RWI5Sk5mVHVmS1RPeFZlVGRJYkxlNWJsLW9RcDZ3cmo1VnlmQ2dDVEtYa3d4Wm9OcEFiaWw3b0p2Y2E4alNNNllmOUQ4cmFHUW80eXhDekU1VldEZDlnMkRTYWJsMEk1QQ?oc=5"
 image: "/images/people/jeffrey-epstein.jpg"
 imageCaption: "Jeffrey Epstein"
-summary: "A recent opinion piece in the Chronicle of Philanthropy has highlighted the importance of donor screening procedures at academic institutions, citing Jeffrey"
+summary: "A Chronicle of Philanthropy opinion piece used Jeffrey Epstein's ties with academics to argue for donor screening. MIT received $850,000 from him and Harvard $9.1 million."
 people:
   - jeffrey-epstein
   - joi-ito
@@ -16,50 +16,38 @@ tags:
   - associates
   - investigation
 keyTakeaways:
-  - "Chronicle of Philanthropy published commentary on February 23, 2026, examining Jeffrey Epstein's academic relationships as a donor screening case study."
-  - "MIT accepted at least $800,000 from Epstein and allowed campus visits after his 2008 conviction for soliciting a minor, according to the university's internal investigation."
-  - "Harvard maintained a relationship with Epstein, who kept an office at a university-affiliated research center following his guilty plea."
-  - "The Epstein case prompted universities to implement stricter background checks and gift acceptance committees for evaluating donors with criminal records."
+  - "A Chronicle of Philanthropy opinion piece used Jeffrey Epstein's ties with academics to argue for screening donors."
+  - "MIT received 10 donations from Epstein totaling $850,000 between 2002 and 2017, according to a 2020 review."
+  - "Harvard received $9.1 million from Epstein between 1998 and 2008 and accepted nothing after his conviction, according to its own report."
 status: published
 aiGenerated: true
 articleType: news
 confidence: 0.95
 ---
 
-A recent opinion piece in the Chronicle of Philanthropy examines Jeffrey Epstein's relationships with academic institutions as a case study in donor screening failures.<sup>[1](#ref-1)</sup>
 
-The article, published February 23, 2026, focuses on how Epstein cultivated ties with researchers and universities, using the case to illustrate vulnerabilities in standard fundraising practices at educational institutions.<sup>[1](#ref-1)</sup>
+An opinion piece in the Chronicle of Philanthropy said Jeffrey Epstein's ties with academics show why institutions should screen possible donors.<sup>[1](#ref-1)</sup>
 
-## Epstein's Academic Network
+## MIT
 
-Epstein funded scientific research and academic programs at multiple prestigious institutions before his 2008 guilty plea to soliciting a minor in Florida state court. He was arrested again in July 2019 on federal sex trafficking charges and died in federal custody the following month.
+MIT received 10 donations from Epstein between 2002 and 2017 that totaled $850,000, according to a review by the law firm Goodwin Procter that was released in January 2020. Epstein visited the campus nine times between 2013 and 2017.<sup>[2](#ref-2)</sup>
 
-His philanthropic activities included substantial donations to [Harvard University and MIT](/news/2026-02-13-college-presidents-professors-named-in-epstein-files-fallout).<sup>[1](#ref-1)</sup> MIT accepted at least $800,000 from Epstein, according to the university's internal investigation released in January 2020. That review found Epstein visited campus and met with researchers even after his 2008 conviction, with some visits facilitated by Media Lab director Joi Ito, who resigned in September 2019 after the extent of his Epstein ties became public.
+The review found that three MIT vice presidents learned in 2013 of Epstein's donations to the Media Lab and of his status as a convicted sex offender. MIT had no policy on controversial gifts, so the decision to accept them did not break one. The report called it the result of "collective and significant errors in judgment."<sup>[2](#ref-2)</sup>
 
-Harvard faced similar scrutiny over its relationship with Epstein, who maintained an office at the Program for Evolutionary Dynamics, a university-affiliated research center, through 2018. The university's 2020 review documented that Epstein donated $6.5 million to Harvard between 1998 and 2007, primarily to the Program for Evolutionary Dynamics and the Department of Psychology.
+The visits and the gifts after his conviction were driven by **Joi Ito**, then director of the Media Lab, or by professor Seth Lloyd, the review said. It found that **L. Rafael Reif**, MIT's president at the time, did not know that the institute was accepting the donations.<sup>[2](#ref-2)</sup>
 
-## University Vetting Failures
+## Harvard
 
-Multiple universities continued accepting Epstein's donations and granting him campus access years after his 2008 conviction became public record. This pattern revealed significant gaps in institutional due diligence procedures for evaluating donors.
+Harvard received $9.1 million from Epstein between 1998 and 2008 for research and faculty activities. It accepted no gifts from him after his 2008 conviction, according to a report that the university released in 2020.<sup>[3](#ref-3)</sup>
 
-Following media investigations into Epstein's academic ties in 2019, universities faced criticism from students, faculty, and the public. MIT President L. Rafael Reif apologized in a campus-wide letter, acknowledging the institution's failures. Harvard President Lawrence Bacow announced the university would donate all unspent Epstein funds to organizations supporting trafficking victims.
+A separate review found that $200,937 of his gifts had not been spent. Harvard divided the money between two groups that support victims of trafficking and sexual assault, My Life My Choice and Girls Educational & Mentoring Services.<sup>[3](#ref-3)</sup>
 
-## Policy Reforms
+## Background
 
-The Chronicle's commentary highlights how academic institutions have since revised their approach to major gifts.<sup>[1](#ref-1)</sup> Development offices at major universities now conduct more extensive background checks on potential donors, particularly for contributions exceeding certain thresholds.
-
-Many institutions established or strengthened gift acceptance committees that review donations from individuals with criminal records, adverse media coverage, or potential conflicts of interest. These committees typically include representatives from development, legal, and academic leadership who evaluate whether accepting a gift could compromise institutional integrity.
-
-The reforms reflect a broader shift in higher education fundraising, where reputational risk assessment has become a standard component of donor vetting. Universities now routinely conduct criminal background checks, media searches, and litigation reviews before accepting significant contributions.
-
-Some institutions also adopted retrospective review policies, requiring periodic reassessment of major donors' standing even after initial gifts are accepted. This addresses cases like Epstein's, where criminal conduct or reputational issues emerge after a donor relationship begins.
-
-## Ongoing Impact
-
-The Epstein case continues to shape fundraising practices across higher education. Universities must balance their need for philanthropic support with increased scrutiny from stakeholders who demand ethical standards in donor relationships.
-
-The Chronicle article emphasizes that while philanthropic funding remains crucial for academic research and programs, institutions need clear policies for screening donors and mechanisms for declining gifts that could damage their missions or reputations.<sup>[1](#ref-1)</sup>
+Epstein pleaded guilty in Florida in 2008 to state charges that included one involving a minor. He was arrested on federal sex trafficking charges in July 2019 and died in jail on August 10, 2019.
 
 ## References
 
 1. <span id="ref-1"></span>[Chronicle of Philanthropy — "Jeffrey Epstein's Ties With Academics Show Why Screening Potential Donors Matters"](https://news.google.com/rss/articles/CBMitgFBVV95cUxNb3owbDI1bVNWY0ZKZm91Y3BqOEg5emwzU0JzRTA0bE5McW4zdll2WHU5Y3g1QzlwQkNicFB1LUpLZ2lKVUxoM0syUHB0LWYwR2hpZ1N0RWI5Sk5mVHVmS1RPeFZlVGRJYkxlNWJsLW9RcDZ3cmo1VnlmQ2dDVEtYa3d4Wm9OcEFiaWw3b0p2Y2E4alNNNllmOUQ4cmFHUW80eXhDekU1VldEZDlnMkRTYWJsMEk1QQ?oc=5)
+2. <span id="ref-2"></span>[MIT News — "MIT releases results of fact-finding on engagements with Jeffrey Epstein"](https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110)
+3. <span id="ref-3"></span>[Harvard University — "Report Regarding Jeffrey Epstein's Connections to Harvard"](https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/)
