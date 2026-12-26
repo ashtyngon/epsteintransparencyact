@@ -30,7 +30,7 @@ const groups = (Object.keys(FILE_ROLE) as FileRole[])
                   const says = getSummary(id);
                   return (
                     <li>
-                      <span class="soft">{fileDate(date)}</span>
+                      <span class="soft">{fileDate(date)}</span>{' '}
                       <a href={link.href}>{says || link.label}</a>
                     </li>
                   );

@@ -52,10 +52,6 @@ Ito resigned on September 7, 2019, less than a day after The New Yorker publishe
 
 MIT launched a fact-finding investigation conducted by the law firm Goodwin Procter, which released its findings on January 10, 2020. The review found that the Epstein donations were driven by Ito or by Seth Lloyd, and that three MIT vice presidents had learned of Epstein's donations and criminal status in 2013 and created an informal framework for accepting subsequent gifts while keeping them unpublicized. The report stated that MIT President L. Rafael Reif was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them.
 
-## Broader Significance
-
-The MIT Media Lab scandal was a notable moment in the broader Epstein story, illustrating how an elite academic institution accepted money from a convicted sex offender after his 2008 conviction and took steps to keep the relationship out of public records. The case showed some of the mechanisms by which Epstein sought to maintain influence — using donations and investment connections to tie himself to prominent individuals and institutions.
-
 ## What the emails say
 
 The released files have about 2,170 emails from Ito to Epstein and about 1,710 from Epstein to Ito, from February 2013 to December 2018.

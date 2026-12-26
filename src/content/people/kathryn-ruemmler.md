@@ -45,6 +45,16 @@ Documents released from the Justice Department's Epstein files in early 2026 inc
 
 The contact continued after Epstein's 2008 guilty plea to state prostitution charges and his registration as a sex offender — a period during which many public figures distanced themselves from him. According to reporting on the released files, citing Epstein's schedule, Ruemmler met with Epstein on dozens of occasions between July 2014 and May 2019, and maintained an email correspondence with him from 2014 to 2019. Reporting on the released files also indicates she was listed as a backup executor in a January 2019 version of Epstein's will. Ruemmler's representatives have said she knew Epstein through her work as a criminal defense attorney and was friendly with him in that professional context; she was reported to have denied that certain trips on his schedule, including a 2015 Paris flight and a 2017 stop at his U.S. Virgin Islands home, took place.
 
+## What Kathryn Ruemmler told Congress
+
+On July 15, 2026, Ruemmler gave [an interview](https://oversight.house.gov/wp-content/uploads/2026/07/Ruemmler-Final-Transcript_Redact-7.28.26.pdf) to the House Oversight Committee.
+
+- She said Epstein called her at her law firm in July 2014, and that she had not heard of him before.
+- She said he was never her client, but sent her clients and asked her for advice.
+- She said she soon learned about his guilty plea. Epstein told her he had not known that any of the women were underage.
+- She said she did not see evidence of crimes while she dealt with him, and that contact ended in July 2019.
+- On the gifts she said: "I didn't ask for them, I didn't need them". On the relationship she said: "It was a mistake to deal with him, and I regret it."
+
 ## What the emails say
 
 The released files have more than 1,000 emails from Ruemmler to Epstein and more than 1,000 from Epstein to Ruemmler, dated 2014 to 2019.
@@ -58,12 +68,6 @@ On May 18, 2017, the lawyer Brad Karp [agreed to join Epstein and Ruemmler](/fil
 In February 2026, Ruemmler announced that she would step down as chief legal officer and general counsel of Goldman Sachs, effective June 30, 2026. She said she would "step down as Chief Legal Officer and General Counsel of Goldman Sachs as of June 30, 2026," and, in an interview, attributed the decision to media attention: "I made the determination that the media attention on me, relating to my prior work as a defence attorney, was becoming a distraction." Goldman Sachs chief executive David Solomon said in a statement, "I accepted her resignation, and I respect her decision." A spokesperson said Ruemmler "regrets ever knowing" Epstein.
 
 The announcement came after the public release of the emails. Reporting indicated Goldman Sachs moved to manage reputational risk after the "Uncle Jeffrey" emails became public; Ruemmler co-chaired the firm's reputational risk committee.
-
-## Significance
-
-Ruemmler's planned departure was among several high-profile reactions to the Epstein file releases. Her case was notable for the intersection of the Epstein network with the highest levels of both government and Wall Street — a former White House counsel who became a top Goldman Sachs executive, with a personal relationship with a convicted sex offender that continued for years after his 2008 conviction.
-
-The emails raised questions about how Epstein maintained relationships with powerful legal and financial figures even after his 2008 conviction. Ruemmler is not accused of any crime, and she has said she regrets ever knowing him.
 
 ## Other records
 

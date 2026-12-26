@@ -59,6 +59,15 @@ JPMorgan separately sued Staley, alleging he had hidden Epstein's crimes to keep
 
 Staley has not been charged with any crime, and he has denied knowledge of Epstein's criminal activities. What is documented is that he maintained extensive personal correspondence with Epstein after the 2008 conviction, visited Epstein's U.S. Virgin Islands property, was found by a UK tribunal to have recklessly misled the financial regulator about that relationship, and lost his position at one of the world's largest banks. His former employer paid $290 million to settle claims brought by trafficking victims.
 
+## What Jes Staley told Congress
+
+On July 23, 2026, Staley gave [an interview](https://oversight.house.gov/wp-content/uploads/2026/08/Jes-Staley-Final-Transcript_Redacted-8.26.26.pdf) to the House Oversight Committee.
+
+- He said his contact with Epstein was mostly about business and his career, and that he used "warm language" with many people.
+- He said he visited Epstein's island about three times, his New York house, and his New Mexico ranch once.
+- He said he knew of the 2006 indictment and the 2008 plea, and learned then that minors were involved.
+- A woman had claimed in a lawsuit against JPMorgan that he sexually assaulted her. Asked if he had abused women or girls he met through Epstein, he said: "No."
+
 ## What the emails say
 
 The files released by the Justice Department have about 1,320 emails from Staley to Epstein and about 2,230 from Epstein to Staley. They are dated from July 2008 to October 2015.

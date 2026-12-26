@@ -25,12 +25,6 @@ Emails released under the Epstein Transparency Act showed Ferro in correspondenc
 
 The Tribune reported that the meeting was set for April 15, 2019, at Epstein's home in Palm Beach.
 
-## Significance
-
-Ferro's case is notable for what it illustrates about Epstein's reach into American media. His newspapers controlled editorial coverage across major metropolitan markets. While canceling the meeting suggests Ferro did not follow through on whatever engagement was proposed, the correspondence demonstrates that Epstein's network actively attempted to cultivate relationships with media executives who controlled news coverage and editorial direction.
-
-Ferro's appearance in the files came during the same week that brought other media-related revelations: British broadcaster Piers Morgan was documented 29 times in the files, and podcast host [Joe Rogan](/people/joe-rogan) addressed his own name appearing in the documents — his name surfaced in a 2017 email where Epstein asked physicist Lawrence Krauss to introduce them, though Rogan never responded and no meeting occurred.
-
 ## Context
 
 The Ferro revelation was reported alongside a wave of disclosures affecting executives across finance, politics, and academia. The January 30, 2026 DOJ release contained approximately 3 million pages of documents, triggering resignations at Goldman Sachs, DP World, and multiple universities. Deputy Attorney General Todd Blanche accused some congressional members of naming "completely random people" with no actual Epstein ties during floor speeches, highlighting the difficulty of distinguishing meaningful connections from incidental mentions in a dataset of this scale.

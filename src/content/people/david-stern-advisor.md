@@ -33,10 +33,6 @@ Stern's role extends the documented connections between Epstein and Prince Andre
 
 Stern's position as an intermediary between the royal and Epstein places him among several advisers and associates who facilitated access between elite circles and the convicted sex offender. The files document similar patterns of assistance from individuals across multiple sectors — lawyers providing legal cover, consultants brokering introductions, and associates like Stern offering practical guidance to navigate bureaucratic obstacles.
 
-## Legal Significance
-
-The visa advice documented in the files represents a concrete instance of active assistance to a convicted sex offender in evading legal consequences. While many individuals named in the Epstein documents appear in the context of social events, business correspondence, or networking, Stern's documented role was specifically to help Epstein circumvent legal barriers arising from his criminal record.
-
 ## Context
 
 Stern's revelation was part of a broader wave of disclosures showing how Epstein's network extended through facilitators who provided specific forms of assistance. A former Clifford Chance lawyer's ties were exposed in separate emails. Consultants pitched Epstein's access to New York Democrats in exchange for campaign contributions. The pattern described by victims' attorneys is one of a sophisticated operation requiring cooperation from advisers in law, finance, politics, and social circles.

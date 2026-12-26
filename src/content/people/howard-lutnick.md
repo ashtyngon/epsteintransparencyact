@@ -40,6 +40,16 @@ Lutnick's situation follows a pattern of high-profile departures triggered by th
 
 Lutnick oversees trade policy, business regulation, and economic strategy as Commerce Secretary. His role gives him significant influence over the Trump administration's economic decisions.
 
+## What Howard Lutnick told Congress
+
+On May 6, 2026, Lutnick gave [a voluntary interview](https://oversight.house.gov/wp-content/uploads/2026/05/Lutnick-Transcript.pdf) to the House Oversight Committee. He said he met Epstein in person three times in 14 years as neighbors:
+
+- In 2005 he and his wife had coffee at Epstein's house and left after what he called "a crude and gross remark".
+- In 2011 he went to Epstein's house and talked in the entrance hall. "As far as I recall, it was about scaffolding."
+- In late 2012 his family and another family had lunch on Epstein's island.
+
+He said he had "no personal or professional relationship with this individual" and saw nothing illegal.
+
 ## What the emails say
 
 The released files have 2 emails from Lutnick to Epstein, both from December 20, 2012. About 110 other emails mention his name.

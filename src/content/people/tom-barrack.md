@@ -42,10 +42,6 @@ CBS News stated there is "no evidence to suggest Barrack participated in or had 
 
 Barrack was indicted on July 20, 2021, on federal charges of acting as an unregistered foreign agent for the United Arab Emirates, obstruction of justice, and making false statements to the FBI. He was found not guilty on all counts on November 4, 2022. That case is unrelated to the Epstein file references.
 
-## Political Significance
-
-Barrack's appearance in the Epstein files drew attention because of his close ties to Trump. As chairman of the 2017 inaugural committee, a longtime adviser, and a sitting U.S. diplomat, he is among the higher-profile Trump associates named in the documents.
-
 ## Ongoing Position
 
 Several figures named in the February 2026 release stepped down within days. Goldman Sachs general counsel Kathryn Ruemmler resigned on February 12, 2026, and Sultan Ahmed bin Sulayem resigned as chief executive and chairman of Dubai's DP World on February 13, 2026, both over their disclosed ties to Epstein. As of the February 2026 reporting, Barrack had not resigned and continued to serve as U.S. ambassador to Turkey and as a U.S. special envoy.

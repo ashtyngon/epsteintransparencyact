@@ -27,6 +27,15 @@ The Alligator further reported that 2005 emails "showed a discussion of a $35,00
 
 Separately, Newsweek reported (January 2, 2024) that in 2020 Band told Vanity Fair that the former president visited Epstein's island in January 2003, adding that Band said he did not accompany Clinton; a Clinton spokesperson responded that the former president had never been to the island.
 
+## What Doug Band told Congress
+
+On June 30, 2026, Band gave [a voluntary interview](https://oversight.house.gov/wp-content/uploads/2026/07/Band-Final-Transcript-7.16.26.pdf) to the House Oversight Committee.
+
+- He said he met Epstein around 2001 or 2002, as he remembered it, at a meal with Bill Clinton, and "rarely interacted with him".
+- He said he and Ghislaine Maxwell became friends, and that the friendship ended "well over a decade ago".
+- He said that around 2011, after hearing reports about Maxwell, he had her removed from Clinton's contact lists.
+- He said he never visited Epstein's island, Palm Beach home or ranch, and had no information that Clinton ever went to the island.
+
 ## What the emails say
 
 The released files have no emails between Band and Epstein. They have 2004 emails between Band and [Ghislaine Maxwell](/people/ghislaine-maxwell/).

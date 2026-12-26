@@ -58,10 +58,6 @@ The disclosures about Jagland prompted scrutiny in Norway. Norwegian authorities
 
 A spokesperson for Branson said, "Richard believes that Epstein's actions were abhorrent and supports the right to justice for his many victims," and stated that Branson had no knowledge of Epstein's crimes. The spokesperson characterized their interactions as a small number of contacts in group or business settings more than a decade earlier. The Virgin Group has disputed implications drawn from Branson's appearance in the documents.
 
-## Significance
-
-Branson's appearance in the Epstein files has been cited as an illustration of how Epstein cultivated relationships with prominent figures, in part by advertising access to prestigious institutions and individuals. The Nobel committee connection, in particular, has been highlighted in reporting as an example of Epstein leveraging one high-status relationship to engage others. As with other public figures named in the files, being mentioned is not itself evidence of involvement in or knowledge of Epstein's crimes.
-
 ## What the emails say
 
 The released files hold about 58 emails from Branson to Epstein and 110 from Epstein to Branson, from 2011 to 2017. On January 7, 2011, Epstein told [Peter Mandelson](/people/peter-mandelson/) that he [had breakfast with Branson](/files/EFTA01832499/). In August 2011 Epstein [offered Branson construction equipment from his island](/files/EFTA02036845/). On March 7, 2012, Branson [thanked him and asked what equipment he had](/files/EFTA01840161/).

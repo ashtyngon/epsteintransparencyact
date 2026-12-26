@@ -1,14 +1,13 @@
 ---
 name: "Sarah Kellen"
 seoTitle: "Is Sarah Kellen in the Epstein files?"
-seoDescription: "Sarah Kellen was Jeffrey Epstein's personal assistant and alleged recruiter of underage girls. Identified as a potential co-conspirator in the 2008 plea deal. Later named Sarah Kellen Vickers."
+seoDescription: "Sarah Kellen was Jeffrey Epstein's assistant. The 2008 plea deal protected her from federal charges. In 2026 she told Congress that Epstein abused her too."
 aliases:
   - "Sarah Kellen Vickers"
   - "Sarah K. Vickers"
-role: "Epstein's personal assistant and alleged recruiter"
-image: "/images/people/sarah-kellen.jpg"
+role: "Former assistant to Epstein"
 category: "associate"
-shortBio: "Jeffrey Epstein's personal assistant who was identified as a potential co-conspirator in the 2008 non-prosecution agreement. Victims described Kellen as scheduling appointments and recruiting girls. She received immunity under the controversial 2008 plea deal negotiated by then-U.S. Attorney Alexander Acosta. Later married and changed her name to Sarah Kellen Vickers."
+shortBio: "Sarah Kellen was Jeffrey Epstein's assistant. The 2008 non-prosecution agreement named her as a potential co-conspirator and protected her from federal charges. Several victims said she scheduled their visits. In May 2026 she told the House Oversight Committee that Epstein abused her too. She was never charged."
 notableConnections:
   - jeffrey-epstein
   - ghislaine-maxwell
@@ -43,11 +42,19 @@ The deal was later found to have violated the Crime Victims' Rights Act because 
 
 ## Later Life
 
-Kellen later married and changed her name to Sarah Kellen Vickers. She has not made public statements about her role in Epstein's operation. She was not prosecuted after Epstein's 2019 arrest on new federal charges, as the immunity agreement from 2008 remained in effect.
+Kellen later married and changed her name to Sarah Kellen Vickers. She was not prosecuted after Epstein's 2019 arrest on new federal charges, as the immunity agreement from 2008 remained in effect.
 
 ## What Is Established
 
 Kellen was named as a potential co-conspirator by federal prosecutors. Victims identified her as playing a logistical role in Epstein's abuse. She received immunity and was never charged. Her exact knowledge of and participation in the criminal activity — beyond what victims described in sworn statements — has not been tested in court.
+
+## What Sarah Kellen told Congress
+
+On May 21, 2026, Kellen gave an interview to the House Oversight Committee. [The committee's report](https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf) of November 10, 2026 calls her a survivor.
+
+- She said Epstein abused her for years while she worked for him, and described herself as "a literal indentured slave" to Epstein and Maxwell.
+- She said: "I was a high school dropout from North Carolina. I was a silent body in a chair beside men who started and ended wars."
+- She said two other men, [Philip Levine](/people/philip-levine/) and [Frederic Fekkai](/people/frederic-fekkai/), also abused her. Both deny it. The committee asked the Justice Department to investigate.
 
 ## What the emails say
 

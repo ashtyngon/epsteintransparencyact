@@ -177,6 +177,15 @@ What is established is that Clinton had multi-year documented contact with Epste
 
 The federal investigative files that might provide further clarity on the broader case have been released only in part and with redactions. The Epstein Transparency Act may eventually provide a fuller picture. Until then, the documented record establishes association, not criminal conduct.
 
+## What Bill Clinton told Congress
+
+On February 27, 2026, Clinton gave [a sworn deposition](https://oversight.house.gov/wp-content/uploads/2026/11/WJC-Final-Transcript.pdf) to the House Oversight Committee.
+
+- He said he first remembered meeting Epstein when he boarded his plane for a foundation trip, "I think, 2002".
+- He said that outside of the trips Epstein came once to his office in Harlem, and that he paid one short visit to Epstein's New York house.
+- Asked about Epstein's island, he said: "I've never been to that island."
+- He called it a "brief acquaintance" and said he "never witnessed" any sign of what was going on.
+
 ## What the emails say
 
 Clinton's name is in about 500 of the released emails. None was sent by him to Epstein or by Epstein to him.

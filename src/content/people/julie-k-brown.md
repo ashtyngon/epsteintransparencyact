@@ -44,7 +44,7 @@ Brown also reported that Epstein's defense team had hired private investigators 
 
 ## Impact
 
-The investigation produced immediate and cascading consequences:
+What followed:
 
 - The FBI reopened its inquiry into Epstein
 - The U.S. Attorney's Office for the Southern District of New York began a new investigation
@@ -52,8 +52,6 @@ The investigation produced immediate and cascading consequences:
 - Bipartisan pressure mounted in Congress for accountability
 - [Alexander Acosta](/people/alexander-acosta), who had become Trump's Secretary of Labor, resigned on July 19, 2019, after the plea deal he had brokered came under intense public scrutiny
 - A federal judge ruled in February 2019 that prosecutors had violated the Crime Victims' Rights Act by failing to notify victims of the plea agreement
-
-The series demonstrated that a single investigative reporter at a regional newspaper could reopen a case that the federal government, powerful defense attorneys, and institutional inertia had conspired to close.
 
 ## Book
 

@@ -57,12 +57,6 @@ Rep. [Ro Khanna](/people/ro-khanna) (D-CA), co-author of the Epstein Transparenc
 
 Khanna and Rep. [Thomas Massie](/people/thomas-massie) (R-KY) pointed to the DP World case as proof that the DOJ's redactions were protecting powerful figures, not victims.
 
-## Significance
-
-Bin Sulayem's departure was one of the most consequential corporate exits triggered by the Epstein file releases, alongside [Kathryn Ruemmler](/people/kathryn-ruemmler)'s resignation from Goldman Sachs. The DP World case demonstrated the global reach of the Epstein revelations — extending from American politics and finance into the governance structures of sovereign wealth-backed enterprises in the Gulf.
-
-The scale of his mentions in the files — more than 4,700 — raised questions about the depth and duration of Epstein's connections to powerful figures in the Middle East, and about what role those connections played in Epstein's financial and social network.
-
 ## What the emails say
 
 The files we checked hold 1,446 emails from Bin Sulayem to Epstein and 1,566 from Epstein to him, sent between April 2009 and March 2019. Many are about business and introductions.

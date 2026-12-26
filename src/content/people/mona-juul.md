@@ -31,7 +31,7 @@ On February 8, 2026, Norway's Ministry of Foreign Affairs announced Juul's resig
 
 ## Corruption Investigation
 
-Norwegian police launched a corruption investigation into both Juul and her husband, Terje Rød-Larsen, as of February 8, 2026. The investigation relates to the financial dealings between the couple and Epstein. Among the details that drew scrutiny was the revelation that Juul and Rød-Larsen had been left $10 million in Epstein's will — a bequest that raised questions about the nature of their relationship with him.
+Norwegian police launched a corruption investigation into both Juul and her husband, Terje Rød-Larsen, as of February 8, 2026. The investigation relates to the financial dealings between the couple and Epstein. Epstein's will, signed two days before his death in 2019, left $5 million to each of the couple's two children.
 
 The investigation placed Juul among a small number of individuals facing criminal-level scrutiny in connection with the Epstein documents, distinguishing her case from the broader wave of resignations and institutional departures that followed the file releases. [Thorbjorn Jagland](/people/thorbjorn-jagland), another prominent Norwegian figure, separately faced fallout for his documented ties to Epstein.
 

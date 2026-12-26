@@ -18,9 +18,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   window.addEventListener('DOMContentLoaded', () => {
     new PagefindUI({
       element: '#search',
-      showSubResults: true,
+      showSubResults: false,
       showImages: false,
       resetStyles: false,
+      ranking: { pageLength: 0, termFrequency: 0, termSaturation: 0.1 },
     });
   });
 </script>
@@ -35,7 +36,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     --pagefind-ui-tag: #3a3835;
     --pagefind-ui-border-width: 1px;
     --pagefind-ui-border-radius: 0;
-    --pagefind-ui-font: inherit;
+    --pagefind-ui-font: 'Familjen Grotesk', sans-serif;
   }
   .pagefind-ui mark {
     background: none;

@@ -61,6 +61,17 @@ In February 2026, [school districts began canceling contracts with Lifetouch](/n
 
 [Multiple additional districts severed ties](/news/2026-02-18-school-districts-sever-lifetouch-ties-over-epstein-black-revelations) as the story spread, and [Central Dauphin School District in Pennsylvania issued a public response](/news/2026-02-19-central-dauphin-school-district-responds-to-lifetouch-epstein-link) to parent concerns about the Lifetouch connection.
 
+## What Leon Black told Congress
+
+On June 26, 2026, Black gave [a voluntary interview](https://oversight.house.gov/wp-content/uploads/2026/07/Leon-Black-Final-Transcript-7.16.26.pdf) to the House Oversight Committee.
+
+- He said he had known Epstein for 18 years before he first paid him.
+- He said a law firm's review put the payments at $158 million, and that Epstein had wrongly told him the fees were tax-deductible.
+- He said he fired Epstein in 2018 and that Epstein had not repaid most of a $30 million loan.
+- He said: "I have never paid Epstein for access to women. I was never blackmailed by Epstein."
+
+He refused to answer some questions, and the committee subpoenaed him the same day. On September 3, 2026, he [did not come to his deposition](https://oversight.house.gov/wp-content/uploads/2026/11/Black-Empty-Chair-Final-Transcript.pdf) and sued the committee. On September 16, 2026, the House [held him in contempt of Congress](/timeline/046-leon-black-contempt/). That is a referral to the Justice Department, not a criminal charge.
+
 ## What the emails say
 
 The released files have 13 emails from Black's own account to Epstein and about 270 from Epstein to Black, dated 2010 to 2017. Several thousand other emails mention Black.

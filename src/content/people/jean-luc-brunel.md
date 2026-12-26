@@ -64,12 +64,6 @@ The circumstances drew immediate comparisons to Epstein's own death in a Manhatt
 
 [Virginia Giuffre](/people/virginia-giuffre) responded publicly: "The monsters are getting away with it. I've been saying it all along. Nobody is going to be held accountable."
 
-## Significance
-
-Brunel's death eliminated the possibility of a trial that could have exposed the international dimensions of Epstein's operation — particularly the role of the fashion industry as a recruitment mechanism and the cross-border logistics of trafficking. He was the only person besides [Ghislaine Maxwell](/people/ghislaine-maxwell) to face criminal charges directly tied to Epstein's network, and the only one to die before trial.
-
-His case remains central to understanding how Epstein's operation extended beyond the United States, using legitimate industries and immigration systems to access and exploit young women.
-
 ## What the emails say
 
 The released files have about 1,540 emails from Brunel to Epstein and about 1,600 from Epstein to Brunel, from November 2009 to February 2015.

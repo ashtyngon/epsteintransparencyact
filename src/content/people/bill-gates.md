@@ -64,6 +64,15 @@ In February 2026, Gates [withdrew from a scheduled appearance at an artificial i
 
 Gates has not been accused of any criminal conduct in connection with Epstein, and reporting on the released documents does not allege that he participated in or knew of Epstein's crimes. The documented facts are: he met Epstein multiple times after the 2008 conviction, Gates Foundation staff discussed possible philanthropic arrangements with Epstein, and no charitable partnership resulted. Gates has repeatedly described the association as a mistake and an error in judgment, and has denied any wrongdoing related to Epstein.
 
+## What Bill Gates told Congress
+
+On June 10, 2026, Gates gave [a voluntary interview](https://oversight.house.gov/wp-content/uploads/2026/06/Bill-Gates-Transcript.pdf) to the House Oversight Committee.
+
+- He said he was introduced to Epstein in 2011, met him three times that year and twice in 2012, and had longer talks in 2013 and 2014 about raising money for global health. No money was raised.
+- He said he "never went to his island, his ranch, or his Florida home".
+- He said Epstein learned that he had been unfaithful in his marriage and used it to press him to stay in contact. He said there was no open threat: "I was not blackmailed".
+- He said contact ended in December 2014. "I should never have met with Epstein in the first place."
+
 ## What the emails say
 
 The files have about 40 emails from Gates to Epstein and about 279 from Epstein to Gates, from 2011 to 2019.

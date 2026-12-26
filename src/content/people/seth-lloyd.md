@@ -41,10 +41,6 @@ In September 2019, following the exposure of the broader MIT-Epstein relationshi
 
 MIT placed Lloyd on paid administrative leave while it reviewed the situation. The university's January 2020 fact-finding report addressed the broader institutional relationship with Epstein but did not impose public sanctions on Lloyd. He returned to teaching after his leave.
 
-## Significance
-
-Epstein gave money for the work of single researchers as well as to institutions. Lloyd's acceptance of the money and his visits to Epstein's island illustrate how Epstein used financial generosity to cultivate relationships with prominent scientists, leveraging their credibility and intellectual prestige for his own purposes.
-
 ## What the emails say
 
 The files we checked hold 63 emails from Lloyd to Epstein, sent between 2012 and 2018, and 616 other emails that name him.

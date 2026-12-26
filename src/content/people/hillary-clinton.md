@@ -37,6 +37,12 @@ Most of the documented Clinton-Epstein connection involves Bill Clinton's air tr
 
 In a more recent development, Axios reported on February 3, 2026, that Bill and Hillary Clinton "agreed to testify before Congress about Jeffrey Epstein after the House threatened to hold them in criminal contempt." Axios wrote then that "Hillary Clinton does not appear to have been mentioned in the Epstein files." A text search of the released files shows otherwise: her name is in hundreds of emails, most of them news articles and messages between other people. Axios also reported that "the Clintons denied any wrongdoing tied to Epstein and have advocated for more transparency over the files," and quoted a spokesperson questioning "what the hell Hillary Clinton has to do with" the House investigation.
 
+## What Hillary Clinton told Congress
+
+On February 26, 2026, Clinton gave [a sworn deposition](https://oversight.house.gov/wp-content/uploads/2026/11/HRC-Final-Transcript.pdf) to the House Oversight Committee. She said: "I do not recall ever encountering Mr. Epstein. I never flew on his plane or visited his island, homes, or offices."
+
+The next day Bill Clinton told the committee that a photo shows them both shaking hands with Epstein in 1993, in a line at a fundraiser for the White House Historical Association. He said neither of them remembered it.
+
 ## What the emails say
 
 The released files have no emails between Hillary Clinton and Epstein. About 510 emails mention her name, many of them in news articles.

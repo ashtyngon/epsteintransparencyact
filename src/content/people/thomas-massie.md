@@ -69,10 +69,6 @@ On May 19, 2026, Massie lost the Republican primary in Kentucky's 4th district t
 
 He said that if survivors compiled a list of names, he would read them, and he accused acting Attorney General [Todd Blanche](/people/todd-blanche) of failing to comply with the Epstein Files Transparency Act by keeping millions of pages withheld. Massie has previously named billionaires [Leon Black](/people/leon-black), [Jes Staley](/people/jes-staley), and [Leslie Wexner](/people/leslie-wexner) from the floor; none has been charged, and all deny wrongdoing.
 
-## Significance
-
-Massie's role in the Epstein transparency movement illustrated how a single legislator, working across party lines, could use procedural tools to overcome entrenched institutional resistance. The discharge petition — a mechanism that had succeeded only a handful of times in modern congressional history — became the vehicle that forced the most significant transparency legislation of the decade.
-
 ## What the emails say
 
 The files we checked hold no emails between Massie and Epstein. His name appears in FBI news briefings, which collect press stories for staff.

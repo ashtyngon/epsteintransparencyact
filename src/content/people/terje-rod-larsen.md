@@ -1,12 +1,12 @@
 ---
 name: "Terje Rød-Larsen"
 seoTitle: "Is Terje Rød-Larsen in the Epstein files?"
-seoDescription: "Norwegian diplomat Terje Rød-Larsen is under criminal investigation in Norway over financial dealings with Jeffrey Epstein, including a $10 million bequest."
+seoDescription: "Norwegian diplomat Terje Rød-Larsen is under criminal investigation in Norway over financial dealings with Jeffrey Epstein, including $10 million left to the couple's children."
 aliases:
   - "Terje Rod-Larsen"
 role: "Former President of the International Peace Institute, Norwegian diplomat"
 category: "named-in-documents"
-shortBio: "Norwegian diplomat and former president of the International Peace Institute who is under criminal investigation in Norway over financial dealings with Jeffrey Epstein. Rød-Larsen and his wife, Mona Juul, were left $10 million in Epstein's will. He previously resigned from the International Peace Institute in 2020 after documents revealed he had received donations and a personal loan from Epstein."
+shortBio: "Norwegian diplomat and former president of the International Peace Institute who is under criminal investigation in Norway over financial dealings with Jeffrey Epstein. Epstein's will left $10 million to the children of Rød-Larsen and his wife, Mona Juul. He previously resigned from the International Peace Institute in 2020 after documents revealed he had received donations and a personal loan from Epstein."
 notableConnections:
   - jeffrey-epstein
   - mona-juul
@@ -29,7 +29,7 @@ Rød-Larsen's connection to [Jeffrey Epstein](/people/jeffrey-epstein) first bec
 
 ## The $10 Million Bequest
 
-Newly unsealed documents made public in early 2026 revealed that Rød-Larsen and his wife, Mona Juul, had been left $10 million in Epstein's will. The bequest indicated that the financial relationship between the couple and Epstein was more extensive than had been established by the 2020 disclosures. Epstein died in August 2019 while awaiting federal trial on sex trafficking charges.
+Newly unsealed documents made public in early 2026 showed that Epstein's will left $5 million to each of the two children of Rød-Larsen and his wife, Mona Juul. Epstein died in August 2019 while awaiting federal trial on sex trafficking charges.
 
 ## Criminal Investigation
 
@@ -47,5 +47,5 @@ In January 2014 Epstein passed on to him a message from [Lawrence Summers](/peop
 
 ## Other records
 
-- **[House Oversight Committee: additional Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)**: As reported by The New York Times, records made public in early 2026 showed that Rød-Larsen and his wife, Mona Juul, were left $10 million in Epstein's will, indicating a financial relationship more extensive than the donations and personal loan disclosed in 2020.
+- **[House Oversight Committee: additional Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)**: As reported by The New York Times, records made public in early 2026 showed that the two children of Rød-Larsen and his wife, Mona Juul, were left $10 million in Epstein's will, indicating a financial relationship more extensive than the donations and personal loan disclosed in 2020.
 - **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Rød-Larsen's documented financial ties to Epstein form part of the broader body of Epstein records released under the Epstein Files Transparency Act.

@@ -16,6 +16,7 @@ interface Props {
 }
 
 const props = Astro.props;
+const listPage = ['/', '/news', '/files', '/connections', '/doj-list', '/timeline'].includes(Astro.url.pathname.replace(/\/$/, '') || '/');
 ---
 
 <!doctype html>
@@ -34,7 +35,7 @@ const props = Astro.props;
   </head>
   <body class="min-h-screen flex flex-col">
     <Header />
-    <main id="main" data-pagefind-body={props.noindex ? undefined : ''}>
+    <main id="main" data-pagefind-body={props.noindex || listPage ? undefined : ''}>
       <slot />
     </main>
     <Footer />

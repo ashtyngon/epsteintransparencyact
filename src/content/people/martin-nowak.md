@@ -68,10 +68,6 @@ According to the Harvard Crimson and Boston.com, the sanctions barred Nowak for 
 
 In response to the 2021 sanctions, Nowak said, "I regret the connection I was part of … and the hurt that it has caused." His attorney, Ellen J. Zucker, argued that "individuals, and not institutions, are too often left alone to take responsibility."
 
-## Significance
-
-Nowak's case is one of the most direct examples of Epstein's use of targeted academic funding to gain access and prestige. A $6.5 million gift to create a named research program gave Epstein a reason to visit campus, an office with keycard access, and a platform to present himself as a serious science philanthropist — access that persisted for years after a sex-crimes conviction. The episode illustrates the difficulty institutions faced in severing ties with a donor embedded in their intellectual infrastructure.
-
 ## Other records
 
 - **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Nowak is named once in the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). In a court filing, Alan Dershowitz lists "Martin Nowak" among "dozens of other academics and public figures who were associated with Mr. Epstein" — alongside names such as Larry Summers, Stephen Hawking, Steven Pinker, George Church and Richard Dawkins — as part of an argument that mere association with Epstein does not implicate a person. The mention concerns Epstein's academic circle, not any allegation against Nowak.

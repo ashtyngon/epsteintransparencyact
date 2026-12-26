@@ -39,7 +39,3 @@ On September 2, 2025, Mace signed the discharge petition alongside [Thomas Massi
 When the White House pressured Mace to remove her name from the petition, she held firm. She communicated directly with [Donald Trump](/people/donald-trump) via direct message, explaining why she was supporting the bill. Publicly, she posted that she would "defend every last attack on President Trump to the death" on other issues but would "NEVER abandon other survivors."
 
 This framing distinguished Mace from [Marjorie Taylor Greene](/people/marjorie-taylor-greene), who broke with Trump entirely. Mace positioned her stand not as a repudiation of Trump or the MAGA movement, but as a singular, immovable moral principle. She maintained her broader support for the administration while drawing a clear line on the Epstein issue.
-
-## Significance
-
-Mace's approach demonstrated that members of Congress could defy the White House on the Epstein files without necessarily breaking with the president on all other issues. Her framing as a survivor — rather than as a political dissident — made her position difficult for the administration to attack publicly, and her refusal to back down contributed to the petition's success.
