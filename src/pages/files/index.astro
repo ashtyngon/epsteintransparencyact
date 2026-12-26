@@ -24,7 +24,7 @@ const years = [...new Set(rows.map((r) => r[0].slice(0, 4)))].sort().reverse();
       <label>Role
         <select id="files-role">
           <option value="">All</option>
-          {Object.entries(FILE_ROLE).map(([k, label]) => <option value={k} selected={k === 'w'}>{label}</option>)}
+          {Object.entries(FILE_ROLE).map(([k, label]) => <option value={k}>{label}</option>)}
         </select>
       </label>
       <label>Year
@@ -81,7 +81,7 @@ const years = [...new Set(rows.map((r) => r[0].slice(0, 4)))].sort().reverse();
         const li = document.createElement('li');
         const top = document.createElement('span');
         top.className = 'soft';
-        top.append(`${fileDate(r[0])}, `, link(`/people/${r[3]}/`, r[4]), `, ${FILE_ROLE[r[2]].toLowerCase().replace('epstein', 'Epstein')}`);
+        top.append(r[0] ? `${fileDate(r[0])}, ` : '', link(`/people/${r[3]}/`, r[4]), `, ${FILE_ROLE[r[2]].toLowerCase().replace('epstein', 'Epstein')}`);
         li.append(top, r[5] ? link(`/files/${r[1]}/`, r[6] || r[1]) : link(documentUrl(r[1]), r[6] || `${r[1]} (justice.gov)`));
         return li;
       }),

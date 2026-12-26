@@ -134,4 +134,17 @@ const survivors = defineCollection({
   }),
 });
 
-export const collections = { articles, people, timeline, survivors };
+// Questions people type into search engines, with a direct answer and sources
+const questions = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/questions' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    updatedAt: z.coerce.date(),
+    order: z.number(),
+    table: z.enum(['celebrities', 'politicians', 'most-named']).optional(),
+    sources: z.array(z.object({ title: z.string(), url: z.string().url() })).default([]),
+  }),
+});
+
+export const collections = { articles, people, timeline, survivors, questions };

@@ -36,7 +36,7 @@ Magnani's case illustrated how Epstein's network could penetrate academic instit
 
 ## What the emails say
 
-The files we checked hold 56 emails from Magnani's side to Epstein and 56 from Epstein to him, sent between March 2012 and January 2019. Many are about dinners with deans of Columbia University's dental college.
+The files we checked hold 56 emails from Magnani's side to Epstein and 51 from Epstein to him, sent between March 2012 and January 2019. Many are about dinners with deans of Columbia University's dental college.
 
 On April 23, 2012, Magnani's office wrote that the dean [wanted to meet Epstein in the evening](/files/EFTA00414663/). The visit was set for May 8, 2012 at Epstein's home. On September 4, 2012, Magnani asked for [a dinner with an interim dean](/files/EFTA00942381/). Another dinner was set for [January 14, 2013](/files/EFTA02151474/).
 

@@ -6,6 +6,7 @@ const links = [
   { href: '/connections/', label: 'Connections' },
   { href: '/timeline/', label: 'Timeline' },
   { href: '/news/', label: 'News' },
+  { href: '/questions/', label: 'Questions' },
   { href: '/about/', label: 'About' },
   { href: '/search/', label: 'Search' },
 ];
@@ -20,5 +21,20 @@ const current = (href: string) =>
     {links.map((l) => (
       <a href={l.href} aria-current={path === l.href ? 'page' : current(l.href) ? 'true' : undefined}>{l.label}</a>
     ))}
+    <button type="button" id="theme" hidden>Dark mode</button>
   </nav>
 </header>
+
+<script>
+  const root = document.documentElement;
+  const button = document.getElementById('theme') as HTMLButtonElement;
+  const label = () => { button.textContent = root.dataset.theme === 'dark' ? 'Light mode' : 'Dark mode'; };
+  button.addEventListener('click', () => {
+    const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = theme;
+    try { localStorage.setItem('theme', theme); } catch {}
+    label();
+  });
+  label();
+  button.hidden = false;
+</script>

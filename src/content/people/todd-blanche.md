@@ -64,6 +64,10 @@ In Senate testimony on May 19, 2026, Blanche sought to close off one avenue of s
 
 Blanche's dual history — Trump's paid defense lawyer, then the acting head of the department investigating and disclosing materials that touch the president — is the central criticism leveled against him. Watchdogs and Democratic lawmakers have argued that an official who built his recent career defending Trump should not be the one making decisions about Epstein records, redactions, and a potential Maxwell pardon, all of which carry political stakes for Trump.
 
+## December 2026: the second Epstein files law
+
+On December 17, 2026, Congress [overrode President Trump's veto](/timeline/061-transparency-act-ii-veto-override/) of the [Epstein Files Transparency Act II](/questions/epstein-files-transparency-act-ii/). Blanche said the government would fight parts of the law in court. Two survivor lawsuits and one from Oklahoma [followed within two days](/timeline/062-first-lawsuits-under-act-ii/).
+
 ## What Is Established
 
 Blanche has not been accused of any crime in connection with Epstein. What is documented is his proximity to every major decision point in the government's handling of the case during 2025 and 2026: he interviewed the only living person convicted alongside Epstein, he oversaw the contested release of the federal files, and he is the official who would advise the president on any clemency request. Whether that record reflects ordinary stewardship of a difficult matter or an unresolved conflict of interest is the question his critics continue to press.

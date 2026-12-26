@@ -1,7 +1,7 @@
 ---
 name: "Lesley Groff"
 seoTitle: "Is Lesley Groff in the Epstein files?"
-seoDescription: "Lesley Groff was Epstein's assistant from 2001 to 2019 and sent about 28,400 emails to him. She told Congress in 2026 that she did not know of his crimes."
+seoDescription: "Lesley Groff was Epstein's assistant from 2001 to 2019 and sent about 28,700 emails to him. She told Congress in 2026 that she did not know of his crimes."
 aliases: []
 role: "Jeffrey Epstein's executive assistant in New York, 2001 to 2019"
 category: associate
@@ -40,4 +40,4 @@ Lawmakers also asked about flights booked through American Express for women or 
 
 ## Is Lesley Groff in the Epstein files?
 
-Yes. Lesley Groff sent Epstein about 28,400 emails, and he sent her about 11,300. Her name is in about 65,000 other emails and about 9,900 other files. Her name is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Lesley Groff sent Epstein about 28,700 emails, and he sent her about 11,300. Her name is in about 64,500 other emails and about 9,900 other files. Her name is not on the list of names the Justice Department sent to Congress on February 14, 2026.

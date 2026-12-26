@@ -28,7 +28,7 @@ Brin's name appears in reporting on the documents commonly referred to as the Ep
 
 In March 2003 [Ghislaine Maxwell](/people/ghislaine-maxwell/) invited Brin to a dinner at Epstein's house in New York. Brin first said [his travel plans were not final](/files/EFTA02332520/). On April 9, 2003, he wrote that he would be in New York late on April 15 and until 2 on April 16. He said: ["Let me know what works for you and Jeffrey."](/files/EFTA00578854/) These emails do not show whether the dinner took place.
 
-On June 1, 2011, Epstein replied to a long list of people, Brin among them, about [a science event in Napa, California](/files/EFTA01866406/). On February 28, 2012, [John Brockman](/people/john-brockman/) sent Epstein the guest list for a dinner in Long Beach, California. It named [Brin, Jeff Bezos and others](/files/EFTA00419126/), and asked Epstein to "show up alone".
+On June 1, 2011, Epstein answered an invitation to [a science event in Napa, California](/files/EFTA01866406/) that went to a long list of people, Brin among them. The released copy does not show who got the answer. On February 28, 2012, [John Brockman](/people/john-brockman/) sent Epstein the guest list for a dinner in Long Beach, California. It named [Brin, Jeff Bezos and others](/files/EFTA00419126/), and asked Epstein to "show up alone".
 
 On November 19, 2018, [Maria Drokova](/people/maria-drokova/) asked Epstein to meet a friend who, she said, had [worked with Elon Musk and Brin](/files/EFTA01016177/). Epstein agreed.
 

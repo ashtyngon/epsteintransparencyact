@@ -34,7 +34,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The released files have 30 emails from Smolin to Epstein and 21 from Epstein to Smolin.
+The released files have 29 emails from Smolin to Epstein and 21 from Epstein to Smolin.
 
 On September 26, 2009, Smolin wrote: ["I hear that you are out and living there at home"](/files/EFTA02437473/). Epstein [offered to fly Smolin and family to Florida](/files/EFTA01818077/) for a weekend. On January 11, 2011, Smolin sent Epstein a paper and said he hoped to see him the next week. Epstein [forwarded the paper to Jes Staley](/files/EFTA00901817/) of JPMorgan.
 

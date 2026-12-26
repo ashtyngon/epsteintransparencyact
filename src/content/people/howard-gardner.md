@@ -28,11 +28,11 @@ Gardner's documented connection to [Jeffrey Epstein](/people/jeffrey-epstein) be
 
 Gardner has stated that he ended financial ties with Epstein. He told BuzzFeed News by email, "I told JE explicitly that I could not and would not accept any further support from him." Asked about a photograph said to place him at a 2012 meeting attended by Epstein, Gardner told BuzzFeed News, "I have no memory of this." The Harvard report cited here does not name Gardner.
 
-Emails released by the Justice Department show contact after Epstein's 2008 guilty plea. On January 28, 2013 Gardner wrote to Epstein: "It was good to see you on Sunday and to catch up" (EFTA00396796). In June 2014 Epstein's assistant tried to arrange a meeting at Martin Nowak's institute in Cambridge. Gardner agreed to one date and, when it changed, replied that he was busy and wrote "Next time!" (EFTA00368093).
+Emails released by the Justice Department show contact after Epstein's 2008 guilty plea. On January 28, 2013 Gardner wrote in a letter that was forwarded to Epstein: "It was good to see you on Sunday and to catch up" (EFTA00396796). In June 2014 Epstein's assistant tried to arrange a meeting at Martin Nowak's institute in Cambridge. Gardner agreed to one date and, when it changed, replied that he was busy and wrote "Next time!" (EFTA00368093).
 
 ## What the emails say
 
-The released files have 3 emails from Gardner to Epstein and 2 from Epstein to Gardner, all from January 2013. Other messages went through Epstein's office.
+The released files have one email from Gardner to Epstein and one from Epstein to Gardner, both from February 2013. Other messages went through Epstein's office.
 
 - On October 7, 2010, Epstein named Gardner among ["twenty or so scientists that i have funded"](/files/EFTA00732645/). He wanted to use their stories on web pages about himself.
 - On December 10, 2012, Gardner could not meet Epstein because he was in the United Kingdom. He wrote: ["Please wish Jeffrey my best."](/files/EFTA00949178/)

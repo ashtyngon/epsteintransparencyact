@@ -19,7 +19,7 @@ Simon Ghraichy is a concert pianist based in France. He is in the files because 
 
 - On January 7, 2014, Ghraichy [sent Epstein new year wishes](/files/EFTA01943190/). He wrote that in 2013 he had met Epstein in Paris "through my friend, Jack Lang". [Lang](/people/jack-lang/) is a former French culture minister.
 - On June 2, 2014, he [thanked Epstein](/files/EFTA00718179/) for having him over and for the contact with [Leon Botstein](/people/leon-botstein/), the president of Bard College.
-- On April 30, 2015, he [asked to see Epstein](/files/EFTA02079416/) and said he would play at Bard that summer.
+- On April 30, 2015, he [asked Epstein's office for a meeting](/files/EFTA02079416/) and said he would play at Bard that summer.
 - On August 17, 2015, Botstein [told Epstein](/files/EFTA02491172/) that Ghraichy took part in the Bard Music Festival and that he "was very well liked".
 - On October 5, 2015, Ghraichy [asked an assistant to thank Epstein](/files/EFTA02070715/) for a visit the day before. He wrote that "playing for Woody Allen was like an incredible experience to me!" [Woody Allen](/people/woody-allen/) was a friend of Epstein.
 

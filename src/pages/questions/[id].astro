@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import NamesTable from '../../components/NamesTable.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  return (await getCollection('questions')).map((q) => ({ params: { id: q.id }, props: { q } }));
+}
+
+const { q } = Astro.props;
+const { Content } = await render(q);
+const { title, description, updatedAt, sources, table } = q.data;
+const others = (await getCollection('questions', (x) => x.id !== q.id)).sort((a, b) => a.data.order - b.data.order);
+const url = `https://epsteintransparencyact.com/questions/${q.id}/`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  url,
+  dateModified: updatedAt.toISOString(),
+  citation: sources.map((s) => s.url),
+};
+---
+
+<BaseLayout title={title} description={description} modifiedTime={updatedAt} jsonLd={jsonLd}>
+  <div class="page">
+    <Breadcrumbs items={[{ name: 'Questions', href: '/questions/' }, { name: title, href: `/questions/${q.id}/` }]} />
+    <h1>{title}</h1>
+    <p class="soft" style="margin-bottom:20px">
+      Updated {updatedAt.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
+    </p>
+    <div class="prose"><Content /></div>
+    {table && <NamesTable table={table} />}
+    {sources.length > 0 && (
+      <section>
+        <h2>Sources</h2>
+        <ul class="rows" style="max-width:68ch">
+          {sources.map((s) => <li><a href={s.url}>{s.title}</a></li>)}
+        </ul>
+      </section>
+    )}
+    <section>
+      <h2>Other questions</h2>
+      <ul class="rows" style="max-width:68ch">
+        {others.map((o) => <li><a href={`/questions/${o.id}/`}>{o.data.title}</a></li>)}
+      </ul>
+    </section>
+  </div>
+</BaseLayout>

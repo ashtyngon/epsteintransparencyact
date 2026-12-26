@@ -29,7 +29,7 @@ Menchel has disputed the characterization of his relationship with Epstein. As q
 
 ## What the emails say
 
-On May 18, 2010, [Lesley Groff](/people/lesley-groff/) told Epstein she had [emailed and left a message for Menchel about an appointment in New York](/files/EFTA02424246/) and had not heard back. In January 2011 Epstein invited Menchel to lunch and said [Peter Mandelson](/people/peter-mandelson/) would join. On January 24, 2011, Menchel [answered "Sure" and said he had court downtown that morning](/files/EFTA00648393/). On December 24, 2012, Menchel was copied when [a note from Epstein was forwarded to Howard Lutnick](/files/EFTA00398744/). The files show seven emails from Epstein to Menchel, all from 2011.
+On May 18, 2010, [Lesley Groff](/people/lesley-groff/) told Epstein she had [emailed and left a message for Menchel about an appointment in New York](/files/EFTA02424246/) and had not heard back. In January 2011 Epstein invited Menchel to lunch and said [Peter Mandelson](/people/peter-mandelson/) would join. On January 24, 2011, Menchel [answered "Sure" and said he had court downtown that morning](/files/EFTA00648393/). On December 24, 2012, Menchel was copied when [a note from Epstein was forwarded to Howard Lutnick](/files/EFTA00398744/). The files show seven emails from Epstein to Menchel and two from Menchel to Epstein, all from 2011.
 
 ## Is Matthew Menchel in the Epstein files?
 

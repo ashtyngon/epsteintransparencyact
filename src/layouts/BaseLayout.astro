@@ -16,12 +16,15 @@ interface Props {
 }
 
 const props = Astro.props;
-const listPage = ['/', '/news', '/files', '/connections', '/doj-list', '/timeline'].includes(Astro.url.pathname.replace(/\/$/, '') || '/');
+const listPage = ['/', '/news', '/files', '/connections', '/doj-list', '/timeline', '/questions'].includes(Astro.url.pathname.replace(/\/$/, '') || '/');
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
+    <script is:inline>
+      try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}
+    </script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VP428HEEDS"></script>
     <script is:inline>

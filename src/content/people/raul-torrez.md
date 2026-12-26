@@ -27,6 +27,14 @@ In February 2026, Torrez ordered that the state's criminal investigation into Je
 
 The Santa Fe New Mexican reported that New Mexico's earlier inquiry into the ranch had been closed in 2019 "at the request of the U.S. Department of Justice for the Southern District of New York," and that state investigators now intend to "follow the facts wherever they lead" and to seek "immediate access to the complete, unredacted federal case file." CBS News reported that, on March 10, 2026, law enforcement searched Zorro Ranch, and that Torrez's office said the search was "being done with the cooperation of the current ranch owners."
 
+## Lawsuit against the Justice Department
+
+On August 5, 2026, Torrez [sued the Justice Department](/news/2026-08-05-new-mexico-sues-justice-department-epstein-files/) for unredacted Epstein files. He said his office had asked for them 10 times. The department said court orders do not let it share information that identifies victims.
+
+## Lawsuit against Epstein's lawyer and accountant
+
+On October 21, 2026, Torrez [sued Darren Indyke and Richard Kahn](/news/2026-10-21-new-mexico-sues-darren-indyke-richard-kahn/). The state says they helped finance and conceal Epstein's sex trafficking. Both men deny it.
+
 ## Is Raul Torrez in the Epstein files?
 
 Based on the sources reviewed for this profile, Raul Torrez appears in connection with the Epstein matter solely as a public official, not as an individual named in the files as connected to Epstein. As New Mexico Attorney General, Torrez reopened the state's criminal investigation into Epstein's Zorro Ranch in February 2026 after the federal government released previously sealed records under the Epstein Files Transparency Act, and his office searched the property in March 2026 (Santa Fe New Mexican; CBS News). The reviewed sources describe him as the investigator and prosecuting authority pursuing the New Mexico matter, and do not indicate that he is personally named in the Epstein files as an associate or subject of Epstein-related conduct.

@@ -38,6 +38,6 @@ The files have about 780 emails from Lang to Epstein and about 960 from Epstein 
 
 On March 25, 2012, Lang [thanked Epstein for a dinner](/files/EFTA00647546/). On November 27, 2012, Epstein [wrote to her](/files/EFTA00876426/): "the foundation will wire the first 50k euros today". On April 11, 2013, his office [asked for the draft agreement](/files/EFTA00958882/) that he and her father, [Jack Lang](/people/jack-lang/), had discussed.
 
-On March 24, 2014, she [told him she would arrive in Miami on April 20, 2014](/files/EFTA02110995/) for a visit. On January 4, 2016, Epstein [said he hoped to be in Paris](/files/EFTA00637637/) "to discuss our great project".
+On March 24, 2014, she [told his assistant she would arrive in Miami on April 20, 2014](/files/EFTA02110995/) for a visit. On January 4, 2016, Epstein [said he hoped to be in Paris](/files/EFTA00637637/) "to discuss our great project".
 
 On October 2, 2018, Epstein [asked for a contact in the French government for Tom Pritzker](/files/EFTA01021165/). Lang said she would ask her father. On October 9, 2018, Epstein [wrote that he had asked for bank details](/files/EFTA01020386/) for the "friends of jack project".

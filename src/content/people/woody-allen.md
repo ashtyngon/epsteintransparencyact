@@ -32,7 +32,7 @@ In a September 13, 2025 interview with The Times, Allen described attending dinn
 
 ## What the emails say
 
-The files we checked hold 35 emails to Epstein from Allen's account, most of them written by his office, and 17 from Epstein to it. Another 4,365 emails name him.
+The files we checked hold 31 emails to Epstein from Allen's account, most of them written by his office, and 15 from Epstein to it. Another 4,365 emails name him.
 
 On March 22, 2013, Epstein told [Lyndon Lea](/people/lyndon-lea/) that he was in Paris for the week with Allen, ["laughing every minute"](/files/EFTA01900755/). In April 2013 Allen's office set [a time for a walk with Epstein](/files/EFTA00391194/) in New York. In September 2014 it said Epstein could come and [watch Allen edit a film](/files/EFTA00362656/) "whenever he wants". In January 2016 it offered him [a screening of Allen's film](/files/EFTA00331015/).
 

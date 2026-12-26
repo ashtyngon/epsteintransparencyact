@@ -23,7 +23,6 @@
     "rss-parser": "^3.13.0",
     "satori": "^0.19.2",
     "sharp": "^0.34.5",
-    "sigma": "^3.0.3",
     "tailwindcss": "^4.1.18"
   }
 }

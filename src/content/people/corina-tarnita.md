@@ -42,4 +42,4 @@ The files have about 62 emails from Tarnita to Epstein and about 56 from Epstein
 
 In April 2009 Tarnita [asked Epstein who should get wire transfer details](/files/EFTA01827742/). Epstein answered: "rich in my office". On September 1, 2009, she [told him about a lunch with directors of Microsoft Research](/files/EFTA00653636/). On December 14, 2009, she [told him the Society of Fellows had accepted her](/files/EFTA00743589/) and wrote: "thank you so much for your advice".
 
-On February 14, 2011, she [wrote to him](/files/EFTA02000372/): "these people you bring together are amazing.." On December 16, 2011, she [wrote](/files/EFTA01846278/): "princeton officially wants me!" On March 29, 2012, she [agreed to meet him in Cambridge](/files/EFTA02172776/) on April 15, 2012.
+On February 14, 2011, she [wrote to him](/files/EFTA02000372/): "these people you bring together are amazing.." On December 16, 2011, she [wrote](/files/EFTA01846278/): "princeton officially wants me!" On March 29, 2012, she [agreed, through his office, to meet him in Cambridge](/files/EFTA02172776/) on April 15, 2012.

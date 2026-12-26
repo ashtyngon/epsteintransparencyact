@@ -25,19 +25,6 @@ export interface ConnectionEdge {
   docs: string[];
 }
 
-export interface GraphNode {
-  id: string;
-  name: string;
-  category: string;
-  degree: number;
-}
-
-export interface GraphEdge {
-  source: string;
-  target: string;
-  weight: number;
-}
-
 /** Map slug -> {name, category, image}; the single resolver for all edges. */
 export function getPeopleIndex(people: CollectionEntry<'people'>[]): Map<string, PersonRef> {
   const idx = new Map<string, PersonRef>();
@@ -64,26 +51,4 @@ export function getConnectionsFor(
     if (ref) out.push({ slug: ref.slug, name: ref.name, category: ref.category, emails, docs });
   }
   return out.sort((x, y) => y.emails - x.emails || x.name.localeCompare(y.name));
-}
-
-/** Nodes and undirected edges for the network page. People with no edge are left out. */
-export function buildGlobalGraph(people: CollectionEntry<'people'>[]): {
-  nodes: GraphNode[];
-  edges: GraphEdge[];
-} {
-  const idx = getPeopleIndex(people);
-  const edges = LINKS.filter(([a, b]) => idx.has(a) && idx.has(b)).map(([source, target, weight]) => ({
-    source,
-    target,
-    weight,
-  }));
-  const degree: Record<string, number> = {};
-  for (const e of edges) {
-    degree[e.source] = (degree[e.source] || 0) + 1;
-    degree[e.target] = (degree[e.target] || 0) + 1;
-  }
-  const nodes = people
-    .filter((p) => degree[p.id])
-    .map((p) => ({ id: p.id, name: p.data.name, category: p.data.category, degree: degree[p.id] }));
-  return { nodes, edges };
 }

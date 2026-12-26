@@ -70,7 +70,7 @@ On June 26, 2026, Black gave [a voluntary interview](https://oversight.house.gov
 - He said he fired Epstein in 2018 and that Epstein had not repaid most of a $30 million loan.
 - He said: "I have never paid Epstein for access to women. I was never blackmailed by Epstein."
 
-He refused to answer some questions, and the committee subpoenaed him the same day. On September 3, 2026, he [did not come to his deposition](https://oversight.house.gov/wp-content/uploads/2026/11/Black-Empty-Chair-Final-Transcript.pdf) and sued the committee. On September 16, 2026, the House [held him in contempt of Congress](/timeline/046-leon-black-contempt/). That is a referral to the Justice Department, not a criminal charge.
+He refused to answer some questions, and the committee subpoenaed him the same day. On September 3, 2026, he [did not come to his deposition](https://oversight.house.gov/wp-content/uploads/2026/11/Black-Empty-Chair-Final-Transcript.pdf) and sued the committee. On September 16, 2026, the House [held him in contempt of Congress](/timeline/046-leon-black-contempt/). That is a referral to the Justice Department, not a criminal charge. On November 4, 2026, Black [sued Rep. Robert Garcia for defamation](/news/2026-11-04-leon-black-sues-robert-garcia-defamation/) over remarks that tied him to Epstein's crimes.
 
 ## What the emails say
 

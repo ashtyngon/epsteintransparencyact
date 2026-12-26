@@ -35,7 +35,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The files we checked hold 7 emails from Yau to Epstein and 10 from Epstein to him, sent between September 2015 and November 2016. [Martin Nowak](/people/martin-nowak/) had sent Epstein [Yau's phone number in February 2011](/files/EFTA00666083/).
+The files we checked hold 9 emails from Yau to Epstein and 14 from Epstein to him, sent between September 2015 and November 2016. [Martin Nowak](/people/martin-nowak/) had sent Epstein [Yau's phone number in February 2011](/files/EFTA00666083/).
 
 On September 28, 2015, Epstein asked Yau if experts named in ["your acupuncture proposal"](/files/EFTA00845026/) ever came to New York. On October 24, 2015, Yau sent him details of [an office building for sale in Cambridge, Massachusetts](/files/EFTA02362328/). Two days later Epstein told Yau and Nowak that the real estate was ["the tail"](/files/EFTA00842464/) and that they should first plan the scientists.
 

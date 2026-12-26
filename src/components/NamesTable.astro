@@ -1,0 +1,72 @@
+---
+import groups from '../data/groups.json';
+import famous from '../data/famous.json';
+import { getCollection } from 'astro:content';
+import { getFiles, FILE_ROLE } from '../utils/files';
+
+interface Props {
+  table: 'celebrities' | 'politicians' | 'most-named';
+}
+type Famous = { name: string; group: string; country?: string; files: number; line: string };
+
+const { table } = Astro.props;
+const names = new Map((await getCollection('people')).map((p) => [p.id, p.data] as const));
+const num = (n: number) => n.toLocaleString('en-US');
+const last = (n: string) => n.replace(/,? (Jr\.|II|III|V)$/, '').split(' ').at(-1) as string;
+const row = (id: string) => ({ id, name: names.get(id)!.name, role: names.get(id)!.role, f: getFiles(id) });
+const byContact = (a: ReturnType<typeof row>, b: ReturnType<typeof row>) =>
+  b.f.w + b.f.r - (a.f.w + a.f.r) || b.f.m - a.f.m;
+
+let lists: { heading: string; rows: ReturnType<typeof row>[] }[] = [];
+if (table === 'celebrities') {
+  lists = [{ heading: 'Celebrities with a page on this site', rows: groups.celebrities.map(row).sort(byContact) }];
+} else if (table === 'politicians') {
+  lists = Object.entries(groups.politicians).map(([heading, ids]) => ({ heading, rows: ids.map(row).sort(byContact) }));
+} else {
+  const all = [...names.keys()].filter((id) => id !== 'jeffrey-epstein' && names.get(id)!.category !== 'victim-survivor');
+  lists = [{ heading: 'The 50 people with the most emails with Epstein', rows: all.map(row).sort(byContact).slice(0, 50) }];
+}
+const others = (famous as Famous[])
+  .filter((x) => x.group === table)
+  .sort((a, b) => last(a.name).localeCompare(last(b.name)) || a.name.localeCompare(b.name));
+---
+
+{lists.map(({ heading, rows }) => (
+  <section>
+    <h2>{heading}</h2>
+    <div class="scroll">
+      <table style="max-width:1000px">
+        <thead>
+          <tr>
+            <th scope="col">Name</th><th scope="col">{FILE_ROLE.w}</th><th scope="col">{FILE_ROLE.r}</th><th scope="col">{FILE_ROLE.m}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(({ id, name, f }) => (
+            <tr><td><a href={`/people/${id}/`}>{name}</a></td><td>{num(f.w)}</td><td>{num(f.r)}</td><td>{num(f.m)}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+))}
+{others.length > 0 && (
+  <section>
+    <h2>{table === 'celebrities' ? 'Other famous people whose names appear' : 'Other leaders, politicians and royals whose names appear'}</h2>
+    <p style="max-width:68ch;margin-bottom:14px">We found no personal emails between these people and Epstein.</p>
+    <div class="scroll">
+      <table style="max-width:1000px">
+        <thead>
+          <tr>
+            <th scope="col">Name</th>{table === 'politicians' && <th scope="col">Country</th>}<th scope="col">Files with the name</th><th scope="col">Where the name appears</th>
+          </tr>
+        </thead>
+        <tbody>
+          {others.map((x) => (
+            <tr><td>{x.name}</td>{table === 'politicians' && <td>{x.country}</td>}<td>{num(x.files)}</td><td>{x.line}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+)}

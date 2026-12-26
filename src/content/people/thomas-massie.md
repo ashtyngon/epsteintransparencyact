@@ -67,7 +67,11 @@ Both members expressed concern that the releases were excessively redacted and t
 
 On May 19, 2026, Massie lost the Republican primary in Kentucky's 4th district to Ed Gallrein, a challenger backed by [Donald Trump](/people/donald-trump), in what Newsweek described as the most expensive House primary in U.S. history — a defeat widely tied to Massie's break with Trump over forcing the Epstein files' release. With his term running through January 2027 and reelection no longer a constraint, Massie said he intended to use his remaining months to read additional redacted names from the files aloud on the House floor, where the Constitution's Speech or Debate Clause shields members from liability for what they say in legislative proceedings.
 
-He said that if survivors compiled a list of names, he would read them, and he accused acting Attorney General [Todd Blanche](/people/todd-blanche) of failing to comply with the Epstein Files Transparency Act by keeping millions of pages withheld. Massie has previously named billionaires [Leon Black](/people/leon-black), [Jes Staley](/people/jes-staley), and [Leslie Wexner](/people/leslie-wexner) from the floor; none has been charged, and all deny wrongdoing.
+He said that if survivors compiled a list of names, he would read them, and he accused acting Attorney General [Todd Blanche](/people/todd-blanche) of failing to comply with the Epstein Files Transparency Act by keeping millions of pages withheld. Massie has previously named billionaires [Leon Black](/people/leon-black), [Jes Staley](/people/jes-staley), and [Leslie Wexner](/people/leslie-wexner) from the floor; none has been charged, and all deny wrongdoing. On August 31, 2026, he [read 14 names on the House floor](/news/2026-07-15-epstein-files-transparency-act-ii-introduced/) and asked for those people to be investigated.
+
+## The second law
+
+Massie introduced the [Epstein Files Transparency Act II](/questions/epstein-files-transparency-act-ii/) in July 2026. It became law on December 17, 2026, when Congress [overrode President Trump's veto](/timeline/061-transparency-act-ii-veto-override/).
 
 ## What the emails say
 

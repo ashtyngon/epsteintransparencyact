@@ -1,0 +1,552 @@
+[
+ {
+  "name": "Samuel L. Jackson",
+  "group": "celebrities",
+  "files": 2,
+  "line": "Named in a 2012 Fandango film trailer email and in a newsletter sent to Epstein about a film he narrates"
+ },
+ {
+  "name": "James L. Brooks",
+  "group": "celebrities",
+  "files": 2,
+  "line": "Named in a conference program, in the biography of Simpsons creator Matt Groening"
+ },
+ {
+  "name": "Whoopi Goldberg",
+  "group": "celebrities",
+  "files": 24,
+  "line": "In a May 2013 email a sender sought a plane to take Whoopi Goldberg to Monaco for a charity; Epstein replied no thanks"
+ },
+ {
+  "name": "Zayn Malik",
+  "group": "celebrities",
+  "files": 3,
+  "line": "Named in a JNS newsletter sent to Epstein and in Daily Mail headlines printed in court filings"
+ },
+ {
+  "name": "Nigel Farage",
+  "group": "politicians",
+  "country": "United Kingdom",
+  "files": 32,
+  "line": "Named in news articles, market newsletters and event invitations sent to Epstein, and in an FBI news briefing"
+ },
+ {
+  "name": "Gabriel Iglesias",
+  "group": "celebrities",
+  "files": 7,
+  "line": "Named in January 2014 emails in which Epstein asked for show tickets, and in Ticketmaster newsletters"
+ },
+ {
+  "name": "Carole Radziwill",
+  "group": "celebrities",
+  "files": 4,
+  "line": "Named in Google alerts about her book and in notes of a 2021 FBI interview about Ghislaine Maxwell"
+ },
+ {
+  "name": "Zohran Mamdani",
+  "group": "politicians",
+  "country": "United States",
+  "files": 2,
+  "line": "Named only in FBI daily news briefings from August and November 2025, about the New York mayor election"
+ },
+ {
+  "name": "John F. Kennedy Jr.",
+  "group": "celebrities",
+  "files": 2,
+  "line": "Named in 2021 notes of an interview with a former Epstein employee, and in a 2020 Atlantic article"
+ },
+ {
+  "name": "Jacob Zuma",
+  "group": "politicians",
+  "country": "South Africa",
+  "files": 15,
+  "line": "A sender wrote in March 2010 of arranging a small dinner for Zuma at the Ritz Hotel; also in news articles"
+ },
+ {
+  "name": "Jim Carrey",
+  "group": "celebrities",
+  "files": 12,
+  "line": "Peggy Siegal wrote in May 2009 about his arrival at a Cannes film event; also named in film newsletters and articles"
+ },
+ {
+  "name": "George H.W. Bush",
+  "group": "politicians",
+  "country": "United States",
+  "files": 136,
+  "line": "Named in news articles and newsletters sent to Epstein, and in a 2011 listing for a New York dinner with Bush as speaker"
+ },
+ {
+  "name": "Emmanuel Macron",
+  "group": "politicians",
+  "country": "France",
+  "files": 50,
+  "line": "Ariane de Rothschild wrote to Epstein in March 2016 that she had lunch planned with Macron; also in news briefings"
+ },
+ {
+  "name": "Mira Nair",
+  "group": "celebrities",
+  "files": 12,
+  "line": "Peggy Siegal wrote that Mira Nair was at a film party in Ghislaine Maxwell's townhouse; also on film event lists"
+ },
+ {
+  "name": "Taylor Swift",
+  "group": "celebrities",
+  "files": 67,
+  "line": "Epstein wrote in a March 2012 email that he likes Taylor Swift; also named in newsletters and news articles"
+ },
+ {
+  "name": "Lady Gaga",
+  "group": "celebrities",
+  "files": 60,
+  "line": "Deepak Chopra wrote to Epstein in 2016 that Lady Gaga is a friend; also in a 2013 invitation to her album party"
+ },
+ {
+  "name": "Katy Perry",
+  "group": "celebrities",
+  "files": 20,
+  "line": "Named in newsletters, music lists and Twitter emails sent to Epstein, and in news headlines printed in court filings"
+ },
+ {
+  "name": "Will Smith",
+  "group": "celebrities",
+  "files": 12,
+  "line": "Elisa New wrote to Epstein in 2013 that she hoped to have Will Smith in poetry videos; also in newsletters"
+ },
+ {
+  "name": "Adam Sandler",
+  "group": "celebrities",
+  "files": 53,
+  "line": "Named in film news, Quora emails and event newsletters sent to Epstein between 2010 and 2015"
+ },
+ {
+  "name": "Johnny Depp",
+  "group": "celebrities",
+  "files": 50,
+  "line": "Named in emails between Lawrence Krauss and Epstein, and in a 2016 invitation to hear Depp speak in Arizona"
+ },
+ {
+  "name": "Paris Hilton",
+  "group": "celebrities",
+  "files": 31,
+  "line": "Peggy Siegal named Paris Hilton in a May 2009 email about Cannes; also in news articles and a 2012 festival brochure"
+ },
+ {
+  "name": "Steven Tyler",
+  "group": "celebrities",
+  "files": 10,
+  "line": "Named in music newsletters sent to Epstein, musician biographies and news headlines printed in court filings"
+ },
+ {
+  "name": "Mark Carney",
+  "group": "politicians",
+  "country": "Canada",
+  "files": 72,
+  "line": "Named in 2013 market newsletters as the new Bank of England governor, and in a 2025 FBI news briefing"
+ },
+ {
+  "name": "Geert Wilders",
+  "group": "politicians",
+  "country": "Netherlands",
+  "files": 11,
+  "line": "Named in news articles sent to Epstein and in tips from the public to the FBI, which are not proven"
+ },
+ {
+  "name": "George Papandreou",
+  "group": "politicians",
+  "country": "Greece",
+  "files": 3,
+  "line": "Named in a July 2015 Deutsche Bank invitation to a call about Greece, and in two newsletters"
+ },
+ {
+  "name": "Mike Johnson",
+  "group": "politicians",
+  "country": "United States",
+  "files": 13,
+  "line": "Named in FBI daily news briefings from 2024 and 2025 as Speaker of the House"
+ },
+ {
+  "name": "Ted Cruz",
+  "group": "politicians",
+  "country": "United States",
+  "files": 142,
+  "line": "Named in newsletters sent to Epstein between 2013 and 2016, FBI news briefings and a 2023 Senate hearing transcript"
+ },
+ {
+  "name": "Bernie Sanders",
+  "group": "politicians",
+  "country": "United States",
+  "files": 104,
+  "line": "Named in newsletters sent to Epstein, FBI news briefings and 2019 news emails from prison staff"
+ },
+ {
+  "name": "Gavin Newsom",
+  "group": "politicians",
+  "country": "United States",
+  "files": 50,
+  "line": "Named in FBI news briefings from 2020 to 2025, and in an article emailed between Epstein and Sultan Bin Sulayem"
+ },
+ {
+  "name": "Hakeem Jeffries",
+  "group": "politicians",
+  "country": "United States",
+  "files": 21,
+  "line": "Named in fundraiser invitations sent to Epstein in 2013 and 2017, and in news briefings"
+ },
+ {
+  "name": "Dalai Lama",
+  "group": "politicians",
+  "country": "Tibet",
+  "files": 135,
+  "line": "Epstein wrote in May 2015 that he was working on having the Dalai Lama for dinner; also in newsletters and emails"
+ },
+ {
+  "name": "Alex Jones",
+  "group": "celebrities",
+  "files": 16,
+  "line": "Named in Epstein's text messages with Steve Bannon, FBI news briefings and news articles"
+ },
+ {
+  "name": "Conor McGregor",
+  "group": "celebrities",
+  "files": 3,
+  "line": "Named in UFC marketing emails and a YouTube alert, most about his August 2017 fight with Floyd Mayweather"
+ },
+ {
+  "name": "LeBron James",
+  "group": "celebrities",
+  "files": 9,
+  "line": "Named in newsletters, a Twitter email and a 2011 magazine email about his Haute Living cover"
+ },
+ {
+  "name": "Lawrence O'Donnell",
+  "group": "celebrities",
+  "files": 24,
+  "line": "Named on a 2011 guest list, in a 2013 film screening invitation and in court filings that quote his MSNBC show"
+ },
+ {
+  "name": "Angelina Jolie",
+  "group": "celebrities",
+  "files": 70,
+  "line": "Named in Epstein's September 2017 schedule for the premiere of her film, and in film invitations and news articles"
+ },
+ {
+  "name": "Eminem",
+  "group": "celebrities",
+  "files": 17,
+  "line": "Named in music newsletters from the website Jango, a 2015 Quora email and a LinkedIn news email"
+ },
+ {
+  "name": "Sean Penn",
+  "group": "celebrities",
+  "files": 68,
+  "line": "Peggy Siegal wrote to Epstein in May 2012 about Sean Penn's Haiti dinner in Cannes; also on a 2014 list of names"
+ },
+ {
+  "name": "Prince Harry",
+  "group": "politicians",
+  "country": "United Kingdom",
+  "files": 53,
+  "line": "Named in news articles and briefings about the royal family, and in Elton John's 2017 dinner invitation"
+ },
+ {
+  "name": "Prince William",
+  "group": "politicians",
+  "country": "United Kingdom",
+  "files": 109,
+  "line": "Named in news articles about the royal family, and in March 2011 emails about a reporter asking questions"
+ },
+ {
+  "name": "Boris Johnson",
+  "group": "politicians",
+  "country": "United Kingdom",
+  "files": 105,
+  "line": "Named in news briefings; Michael Wolff wrote to Epstein in 2017 that a plan to meet Johnson did not happen"
+ },
+ {
+  "name": "Stephen Colbert",
+  "group": "celebrities",
+  "files": 43,
+  "line": "Named in 2014 emails about political donations, a 2017 documentary plan and news articles"
+ },
+ {
+  "name": "Robert Downey Jr",
+  "group": "celebrities",
+  "files": 4,
+  "line": "Named in Peggy Siegal's Oscars diary, a 2018 bank report on films and two newsletters"
+ },
+ {
+  "name": "Demi Moore",
+  "group": "celebrities",
+  "files": 56,
+  "line": "Named in accounts of St. Barths and Oscars parties, a butler's job letters and a 2015 email about her New York home"
+ },
+ {
+  "name": "Arnold Schwarzenegger",
+  "group": "celebrities",
+  "files": 21,
+  "line": "Named in newsletters and news articles sent to Epstein, and in a court transcript from a Florida fraud case"
+ },
+ {
+  "name": "Rihanna",
+  "group": "celebrities",
+  "files": 34,
+  "line": "Named in music newsletters, Twitter alerts and shopping emails sent to Epstein, and in news articles"
+ },
+ {
+  "name": "Imran Khan",
+  "group": "politicians",
+  "country": "Pakistan",
+  "files": 21,
+  "line": "Named in 2013 emails from Terje Rod-Larsen about polio in Pakistan, and on World Economic Forum guest lists"
+ },
+ {
+  "name": "JD Vance",
+  "group": "politicians",
+  "country": "United States",
+  "files": 17,
+  "line": "Named in FBI news briefings from 2024 and 2025, and in emails from the public to the FBI"
+ },
+ {
+  "name": "King Charles III",
+  "group": "politicians",
+  "country": "United Kingdom",
+  "files": 97,
+  "line": "Named in news articles about the royal family and a 2018 email by Michael Wolff on an evening that featured him"
+ },
+ {
+  "name": "Jennifer Lawrence",
+  "group": "celebrities",
+  "files": 16,
+  "line": "Named in a 2014 email by Lawrence Krauss about his videos with her, and in Peggy Siegal's 2011 Oscars article"
+ },
+ {
+  "name": "Volodymyr Zelensky",
+  "group": "politicians",
+  "country": "Ukraine",
+  "files": 60,
+  "line": "Named in FBI news briefings, and in a 2019 message to Epstein from a contact who said he was visiting him"
+ },
+ {
+  "name": "Queen Elizabeth II",
+  "group": "politicians",
+  "country": "United Kingdom",
+  "files": 110,
+  "line": "Named in news articles about Prince Andrew, and in a 2011 email asking if she had seen The King's Speech"
+ },
+ {
+  "name": "Kid Rock",
+  "group": "celebrities",
+  "files": 13,
+  "line": "Named in concert and music newsletters, and in news articles sent to Epstein"
+ },
+ {
+  "name": "Justin Trudeau",
+  "group": "politicians",
+  "country": "Canada",
+  "files": 30,
+  "line": "Named in FBI news briefings, email newsletters and 2017 emails from Austin Hill about regulation in Canada"
+ },
+ {
+  "name": "Viktor Orban",
+  "group": "politicians",
+  "country": "Hungary",
+  "files": 10,
+  "line": "Named in news articles sent to Epstein, a 2018 message quoting Hillary Clinton, and FBI news briefings"
+ },
+ {
+  "name": "Ashton Kutcher",
+  "group": "celebrities",
+  "files": 13,
+  "line": "Named in a 2011 article on a holiday in St. Barths and in Peggy Siegal's 2011 Oscars article, both sent to Epstein"
+ },
+ {
+  "name": "Narendra Modi",
+  "group": "politicians",
+  "country": "India",
+  "files": 37,
+  "line": "Named in news articles sent to Epstein, and in messages between Epstein and Anil Ambani"
+ },
+ {
+  "name": "Justin Bieber",
+  "group": "celebrities",
+  "files": 31,
+  "line": "Named in a 2014 statement from the mayor of Miami Beach, music newsletters and news articles"
+ },
+ {
+  "name": "Madonna",
+  "group": "celebrities",
+  "files": 212,
+  "line": "Named in emails from Peggy Siegal about parties and film festivals, and in music newsletters; some files are about artworks"
+ },
+ {
+  "name": "Morgan Freeman",
+  "group": "celebrities",
+  "files": 20,
+  "line": "Named in emails about his TV series The Story of God, a film gala notice and news articles"
+ },
+ {
+  "name": "Tom Cruise",
+  "group": "celebrities",
+  "files": 32,
+  "line": "Named in 2012 emails from an actor about an audition for his film, and in Peggy Siegal's 2011 Oscars article"
+ },
+ {
+  "name": "Ryan Reynolds",
+  "group": "celebrities",
+  "files": 9,
+  "line": "Named in film promotions and celebrity news, including a 2010 press release about a documentary"
+ },
+ {
+  "name": "Kanye West",
+  "group": "celebrities",
+  "files": 88,
+  "line": "Named mainly in music newsletters sent to Epstein, and in a 2018 email from the doctor Mark Tramo"
+ },
+ {
+  "name": "Kim Kardashian",
+  "group": "celebrities",
+  "files": 29,
+  "line": "Named in Twitter alerts sent to Epstein in 2015 and 2016, and in headlines on saved news pages"
+ },
+ {
+  "name": "Quentin Tarantino",
+  "group": "celebrities",
+  "files": 17,
+  "line": "Named in Peggy Siegal's film festival and party reports, and in film invitations and promotions"
+ },
+ {
+  "name": "Stephen Harper",
+  "group": "politicians",
+  "country": "Canada",
+  "files": 4,
+  "line": "Named in news articles and email newsletters sent to Epstein between 2012 and 2016"
+ },
+ {
+  "name": "Alexis Tsipras",
+  "group": "politicians",
+  "country": "Greece",
+  "files": 13,
+  "line": "Named in 2012 and 2015 news digests, newsletters and bank reports about the Greek debt crisis"
+ },
+ {
+  "name": "Dominique Strauss-Kahn",
+  "group": "politicians",
+  "country": "France",
+  "files": 42,
+  "line": "Named in 2011 and 2012 emails and news articles about his case, some by the writer Edward Jay Epstein"
+ },
+ {
+  "name": "Marco Rubio",
+  "group": "politicians",
+  "country": "United States",
+  "files": 152,
+  "line": "Named in news articles and email newsletters sent to Epstein, and in FBI news briefings"
+ },
+ {
+  "name": "Mitt Romney",
+  "group": "politicians",
+  "country": "United States",
+  "files": 313,
+  "line": "Named mostly in articles and newsletters about the 2012 US election that were sent to Epstein"
+ },
+ {
+  "name": "Nancy Pelosi",
+  "group": "politicians",
+  "country": "United States",
+  "files": 139,
+  "line": "Named in 2018 emails and messages by Epstein about US politics, in newsletters and in FBI news briefings"
+ },
+ {
+  "name": "Pope Francis",
+  "group": "politicians",
+  "country": "Vatican City",
+  "files": 71,
+  "line": "Named in news articles and newsletters sent to Epstein, and in FBI news briefings"
+ },
+ {
+  "name": "Tucker Carlson",
+  "group": "celebrities",
+  "files": 37,
+  "line": "Named in FBI news briefings and in a summary of his January 2023 Fox News segment"
+ },
+ {
+  "name": "Charlie Kirk",
+  "group": "celebrities",
+  "files": 11,
+  "line": "Named in FBI news briefings from 2025 and in a 2018 news article emailed to Epstein"
+ },
+ {
+  "name": "Tiger Woods",
+  "group": "celebrities",
+  "files": 47,
+  "line": "Named in emails that mention news about him in 2009 and 2010, and in advertising and newsletters"
+ },
+ {
+  "name": "Cristiano Ronaldo",
+  "group": "celebrities",
+  "files": 5,
+  "line": "Named in a 2011 news digest, a 2012 news article and a 2016 email about a UEFA ceremony"
+ },
+ {
+  "name": "Brad Pitt",
+  "group": "celebrities",
+  "files": 78,
+  "line": "Named on a 2013 invitation to a World War Z screening and in Epstein's 2014 schedule for a Fury event"
+ },
+ {
+  "name": "Jennifer Aniston",
+  "group": "celebrities",
+  "files": 14,
+  "line": "Named in a 2013 email saying that a job candidate worked for her, and in Peggy Siegal's 2011 Oscars article"
+ },
+ {
+  "name": "Snoop Dogg",
+  "group": "celebrities",
+  "files": 19,
+  "line": "Named in UFC and music newsletters, and in a 2015 email by Ariane de Rothschild from his concert"
+ },
+ {
+  "name": "Harry Styles",
+  "group": "celebrities",
+  "files": 2,
+  "line": "Named only in celebrity headlines on saved news pages from 2015"
+ },
+ {
+  "name": "Meghan Markle",
+  "group": "politicians",
+  "country": "United Kingdom",
+  "files": 8,
+  "line": "Named in news articles, a 2020 British TV request to New York prosecutors and emails from the public to the FBI"
+ },
+ {
+  "name": "David Beckham",
+  "group": "celebrities",
+  "files": 15,
+  "line": "Named in a 2004 email to Ghislaine Maxwell about an art project, and in Peggy Siegal's 2011 Oscars article"
+ },
+ {
+  "name": "Pierre Trudeau",
+  "group": "politicians",
+  "country": "Canada",
+  "files": 4,
+  "line": "Named in a 2012 draft of Alan Dershowitz's autobiography as someone he advised, and in email newsletters"
+ },
+ {
+  "name": "Ivana Trump",
+  "group": "celebrities",
+  "files": 12,
+  "line": "Named in a 2009 email whose writer says she saw her on holiday, and in newspaper articles"
+ },
+ {
+  "name": "Mark Wahlberg",
+  "group": "celebrities",
+  "files": 19,
+  "line": "Named on invitations to screenings of The Fighter in 2010 and Lone Survivor in 2013"
+ },
+ {
+  "name": "Sylvester Stallone",
+  "group": "celebrities",
+  "files": 5,
+  "line": "Named in film and theater newsletters and in a 2020 news article"
+ }
+]

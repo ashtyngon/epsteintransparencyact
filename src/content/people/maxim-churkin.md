@@ -33,4 +33,4 @@ CNN also reported that Epstein offered to help Maxim Churkin get a job at a weal
 
 ## Is Maxim Churkin in the Epstein files?
 
-Yes. He sent Epstein about 40 emails and Epstein sent him about 50. About 300 other emails mention his name. His name is not on the list that the Justice Department published on February 14, 2026.
+Yes. He sent Epstein about 40 emails and Epstein sent him about 45. About 300 other emails mention his name. His name is not on the list that the Justice Department published on February 14, 2026.

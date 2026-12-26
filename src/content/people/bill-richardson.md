@@ -34,7 +34,7 @@ Giuffre, who died in 2025, repeated her accusation in her memoir. Richardson con
 
 ## What the emails say
 
-The files have 5 emails from Richardson to Epstein. Most plans were made by their offices.
+The files have 4 emails from Richardson to Epstein. Most plans were made by their offices.
 
 On July 7, 2011, [Lesley Groff](/people/lesley-groff/) [told Richardson that Epstein would be at his ranch](/files/EFTA01860852/) on Sunday, July 10, 2011. On September 19, 2016, Epstein [invited Soon-Yi Previn to a dinner with Richardson](/files/EFTA00818032/) that night and wrote: "hes very nice and fun stories".
 

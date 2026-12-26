@@ -27,7 +27,7 @@ ARTnews reported Pigozzi's response in a phone call: he said he did not remember
 
 ## What the emails say
 
-The released files have 21 emails from Pigozzi to Epstein and 20 from Epstein to Pigozzi, from June 2011 to April 2014.
+The released files have 21 emails from Pigozzi to Epstein and 21 from Epstein to Pigozzi, from June 2011 to April 2014.
 
 - On May 10, 2010, [Ghislaine Maxwell](/people/ghislaine-maxwell/) sent Epstein Pigozzi's prices: [over 300 million for land in France](/files/EFTA00758968/) and over $150 million for an island in Panama.
 - On June 25, 2013, Pigozzi asked Epstein if he was ["coming to the south of France this summer"](/files/EFTA00645471/). Epstein answered: ["maybe 9th"](/files/EFTA00963681/).

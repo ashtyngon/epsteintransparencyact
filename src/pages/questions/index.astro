@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getCollection } from 'astro:content';
+
+const questions = (await getCollection('questions')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout
+  title="Questions about the Epstein files"
+  description="Are all the Epstein files out, how to search them, who is named, who voted against the 2026 law and other common questions, answered with sources."
+>
+  <div class="page">
+    <Breadcrumbs items={[{ name: 'Questions', href: '/questions/' }]} />
+    <h1>Questions about the Epstein files</h1>
+    <ul class="rows" style="max-width:68ch;font-size:1.25rem">
+      {questions.map((q) => <li><a href={`/questions/${q.id}/`}>{q.data.title}</a></li>)}
+    </ul>
+  </div>
+</BaseLayout>

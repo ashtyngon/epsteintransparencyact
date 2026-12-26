@@ -41,4 +41,4 @@ In June 2023, he said that JPMorgan Chase had agreed to pay $290 million to sett
 
 ## Is David Boies in the Epstein files?
 
-Yes. We counted 2 emails that he sent to Epstein, and about 70 other emails that mention him. About 250 other files contain his name, many of them court papers. He is on the list of names that the Justice Department published on February 14, 2026.
+Yes. We counted 3 emails that he sent to Epstein, and about 70 other emails that mention him. About 250 other files contain his name, many of them court papers. He is on the list of names that the Justice Department published on February 14, 2026.

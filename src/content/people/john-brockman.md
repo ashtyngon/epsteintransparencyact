@@ -28,7 +28,7 @@ The released files have about 450 emails from Brockman to Epstein and about 400 
 
 - On October 5, 2009, Epstein asked Brockman to help find a writer to interview ["the scientists that i have funded"](/files/EFTA01819068/).
 - On August 25, 2010, Brockman told Epstein that the scientist [Marc Hauser](/people/marc-hauser/) seemed to need money. Epstein answered: ["You and I can speak about it"](/files/EFTA00895548/).
-- On February 28, 2012, Brockman wrote to Epstein about a dinner that night with 21 guests: ["Please show up alone."](/files/EFTA00419126/) The next day Epstein called it ["clearly the best gathering"](/files/EFTA00930599/).
+- On February 28, 2012, Brockman wrote about a dinner that night with 21 guests: ["Please show up alone."](/files/EFTA00419126/) The next day Epstein called it ["clearly the best gathering"](/files/EFTA00930599/).
 - On May 6, 2015, Epstein told Brockman that he and [Joi Ito](/people/joi-ito/) could hold [a dinner in Brockman's honor at MIT](/files/EFTA00857428/). He added: "I pay".
 - In February 2016, Brockman asked for [a ride from Vancouver to New York](/files/EFTA01742517/) for three people. On March 15, 2016, he wrote that Epstein had [offered him a ride to Boston](/files/EFTA02057786/).
 - On January 4, 2019, Brockman asked Epstein to confirm for [a book event and dinner](/files/EFTA01009365/) in Cambridge, Massachusetts.

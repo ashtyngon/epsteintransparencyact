@@ -60,6 +60,10 @@ When [Sultan Ahmed Bin Sulayem](/people/sultan-ahmed-bin-sulayem) was forced out
 
 By February 2026, Khanna and Massie had begun discussing pursuing inherent contempt proceedings against Attorney General [Pam Bondi](/people/pam-bondi), arguing the DOJ had failed to fully comply with the Transparency Act. The threat of inherent contempt — a congressional power to enforce compliance without relying on the DOJ to prosecute itself — represented an escalation in the standoff between Congress and the executive branch over the files.
 
+## The second law
+
+Khanna also introduced the [Epstein Files Transparency Act II](/questions/epstein-files-transparency-act-ii/) with Thomas Massie in July 2026. It became law on December 17, 2026, when Congress [overrode President Trump's veto](/timeline/061-transparency-act-ii-veto-override/).
+
 ## What the emails say
 
 The files we checked hold no emails between Khanna and Epstein. His name appears in news texts that were sent to other people or kept in files.

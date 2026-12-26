@@ -34,6 +34,10 @@ The dispute over the format of Bondi's appearance became a point of contention. 
 
 The released files have no emails between Comer and Epstein. About 20 emails mention Comer, mostly as chairman of the House Oversight Committee. An FBI email of February 2025 is about [five letters from Comer and Chairwoman Luna](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655627.pdf) that ask for briefings on declassifying files. A news summary of August 19, 2025 says that Comer [welcomed the plan to give Epstein records](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01654393.pdf) to his committee. FBI news summaries from 2023 and 2024 mention Comer's inquiry into [the family of Joe Biden](https://www.justice.gov/epstein/files/DataSet%209/EFTA00160409.pdf).
 
+## Contempt vote on Leon Black
+
+On September 16, 2026, the House held investor [Leon Black](/people/leon-black/) [in contempt of Congress](/news/2026-09-16-house-holds-leon-black-in-contempt/) after he refused two subpoenas from Comer's committee. Black denies any part in Epstein's crimes.
+
 ## Is James Comer in the Epstein files?
 
 Based on the sources reviewed for this profile, James Comer's connection to the Epstein matter is as the lawmaker overseeing the congressional investigation, not as an individual personally named in the files as an Epstein associate. Both CBS News and NBC New York describe Comer in his official capacity as Chairman of the House Oversight Committee, conducting the probe into the Justice Department's handling and release of Epstein-related records. None of the sources opened for this profile indicate that Comer appears in the files as a person connected to Epstein.

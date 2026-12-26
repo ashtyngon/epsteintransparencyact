@@ -30,7 +30,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-In July 2014, Epstein's office and DiChristina, then editor in chief of Scientific American, [arranged a call](/files/EFTA02101614/). On July 29, 2014, DiChristina thanked Epstein for his time and wrote that she was ["inspired to help him"](/files/EFTA02716301/).
+In July 2014, Epstein's office and DiChristina, then editor in chief of Scientific American, [arranged a call](/files/EFTA02101614/). On July 29, 2014, DiChristina wrote to Epstein's office to thank him for his time and said that she was ["inspired to help him"](/files/EFTA02716301/).
 
 On August 11, 2014, DiChristina [suggested September 29, 2014](/files/EFTA01977867/) as a day for Epstein to be a guest editor of the magazine's website.
 

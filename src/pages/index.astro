@@ -112,6 +112,7 @@ const itemListJsonLd = {
     bill: 'william', bob: 'robert', larry: 'lawrence', steve: 'stephen', les: 'leslie', kathy: 'kathryn', tom: 'thomas',
     andy: 'andrew', jim: 'james', dick: 'richard', mike: 'michael', liz: 'elizabeth', joe: 'joseph', dan: 'daniel',
   };
+  const label = Object.fromEntries([...buttons].map((b) => [b.dataset.role, b.textContent!]));
   let role = 'w';
 
   // Letters of a mistyped name may differ by one edit (two in long names).
@@ -137,25 +138,34 @@ const itemListJsonLd = {
     return exact.length ? exact : items.filter((li) => has(li, close));
   }
 
+  // A list shows only the people on it. A name search looks through every list and
+  // says on each tile which lists the person is on, until a list is chosen again.
   function draw() {
-    const n = (li: HTMLLIElement) => Number(li.dataset[role]);
+    const n = (li: HTMLLIElement, r = role) => Number(li.dataset[r]);
+    const count = (k: number) => `${k.toLocaleString('en-US')} ${k === 1 ? 'email' : 'emails'}`;
     const text = q.value.trim();
-    const show = new Set(text ? find(text) : items.filter((li) => n(li) > 0));
-    const order = [...items].sort((a, b) => n(b) - n(a));
+    const show = new Set((text ? find(text) : items).filter((li) => !role || n(li) > 0));
+    const by = role || 'w';
+    const order = [...items].sort((a, b) => n(b, by) - n(a, by));
     for (const li of order) {
       li.hidden = !show.has(li);
-      li.querySelector('b')!.textContent = `${n(li).toLocaleString('en-US')} ${n(li) === 1 ? 'email' : 'emails'}`;
+      li.querySelector('b')!.textContent = role
+        ? count(n(li))
+        : ['w', 'r', 'm'].filter((r) => n(li, r)).map((r) => `${label[r]}: ${n(li, r).toLocaleString('en-US')}`).join('\n');
     }
     wall.append(...order);
     none.hidden = show.size > 0;
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.role === role)));
   }
 
   buttons.forEach((b) =>
     b.addEventListener('click', () => {
-      role = b.dataset.role || 'w';
-      buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      role = b.dataset.role!;
       draw();
     }),
   );
-  q.addEventListener('input', draw);
+  q.addEventListener('input', () => {
+    role = q.value.trim() ? '' : role || 'w';
+    draw();
+  });
 </script>

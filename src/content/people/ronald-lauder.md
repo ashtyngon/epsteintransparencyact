@@ -28,7 +28,7 @@ The Daily Pennsylvanian reported on February 11, 2026, that documents released b
 
 ## What the emails say
 
-The files we checked hold one email from Epstein to Lauder, none from Lauder to Epstein, and 242 other emails that name him.
+The files we checked hold no email between Epstein and Lauder and 243 emails that name him.
 
 On August 17, 2014, Epstein asked [Bill Gates](/people/bill-gates/) whom he knew or would like to know, and gave a list that included ["ronald lauder"](/files/EFTA00995604/).
 

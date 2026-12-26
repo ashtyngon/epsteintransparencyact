@@ -237,6 +237,10 @@ On February 12, after AG Bondi testified before Congress, Trump posted on Truth 
 
 Trump did not substantively address the 38,000+ mentions of his name, the Epstein email stating he "knew about the girls," or the contradiction between the flight logs and his public statements about never flying on Epstein's plane.
 
+## Veto of the second Epstein files law
+
+On December 16, 2026, Trump vetoed the [Epstein Files Transparency Act II](/questions/epstein-files-transparency-act-ii/), which lets survivors, states and members of Congress sue for files. He called it "patently unconstitutional" and said it would harm victims and innocent witnesses. Congress [overrode the veto](/timeline/061-transparency-act-ii-veto-override/) the next day, 415 to 5 in the House and 98 to 1 in the Senate.
+
 ## The Contrast with Clinton
 
 The comparison with [Bill Clinton](/people/bill-clinton) is instructive. Clinton's documented contacts with Epstein are extensive — at least 26 flight segments, trips with Maxwell, White House visits. But when the files were released, Clinton's spokesperson Angel Urena issued a statement demanding the DOJ release everything: "What the Department of Justice has released so far, and the manner in which it did so, makes one thing clear: someone or something is being protected. We do not know whom, what or why. But we do know this: We need no such protection." Urena specifically called on Trump to direct Bondi to "immediately release any remaining materials referring to, mentioning, or containing a photograph of Bill Clinton."

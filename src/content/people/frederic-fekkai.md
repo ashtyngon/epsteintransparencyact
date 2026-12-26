@@ -33,4 +33,4 @@ Fekkai's spokesperson, Mark Herr, told CNN: "These allegations are false. Mr. Fe
 
 ## Is Frederic Fekkai in the Epstein files?
 
-Yes. The files hold about 38 emails to Epstein under the name Frederic Fekkai and about 14 from Epstein. About 530 other emails and about 400 other files mention the name. Some of these are about the salons. The name is not on the Justice Department's February 14, 2026 list.
+Yes. The files hold about 33 emails to Epstein under the name Frederic Fekkai and about 14 from Epstein. About 530 other emails and about 400 other files mention the name. Some of these are about the salons. The name is not on the Justice Department's February 14, 2026 list.

@@ -30,7 +30,7 @@ Schoen has also publicly questioned the official determination that Epstein died
 
 ## What the emails say
 
-The files have 11 emails from Schoen to Epstein and 25 from Epstein to him, from 2013 to 2019. On February 25, 2010, Epstein got [a reminder to call Schoen](/files/EFTA02429037/).
+The files have 11 emails from Schoen to Epstein and 24 from Epstein to him, from 2013 to 2019. On February 25, 2010, Epstein got [a reminder to call Schoen](/files/EFTA02429037/).
 
 On February 22, 2019, Schoen [sent Epstein a Fox News story](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02634196.pdf) on a judge's ruling that prosecutors broke the law in the 2007 deal. On February 26, 2019, he [was on his way to see Epstein in New York](/files/EFTA02275528/). On February 28, 2019, he [sent Epstein a Justice Department opinion on crime victims' rights](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02634105.pdf). That day he also [told Epstein that two groups were paying for his trip to Israel](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02633170.pdf).
 

@@ -36,4 +36,4 @@ The Telegraph reported in 2026 that the British adviser [Ian Osborne](/people/ia
 
 ## Is Sean Parker in the Epstein files?
 
-Yes. The files list about 6 emails from Sean Parker to Epstein and about 14 from Epstein to him, some of them sent to groups. About 190 other emails and about 70 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. The files list about 6 emails from Sean Parker to Epstein and about 12 from Epstein to him, some of them sent to groups. About 190 other emails and about 70 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.

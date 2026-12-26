@@ -45,7 +45,7 @@ Church told STAT News, "I certainly apologize for my poor awareness and judgment
 
 ## What the emails say
 
-The released files have about 50 emails from Church to Epstein and about 80 from Epstein to Church.
+The released files have about 47 emails from Church to Epstein and about 72 from Epstein to Church.
 
 - On November 2, 2010, Church answered a request made for Epstein by [Al Seckel](/people/al-seckel/). He wrote that he had [added two links to his web page](/files/EFTA02415819/).
 - On September 24, 2013, Epstein's office asked Church for ["an update on his genome"](/files/EFTA02127270/). Church said there was no good answer yet.

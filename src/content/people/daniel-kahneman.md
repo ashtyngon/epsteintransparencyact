@@ -30,7 +30,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The files have 6 emails each way between Kahneman and Epstein, all from 2011.
+The files have 5 emails each way between Kahneman and Epstein, all from 2011.
 
 On July 26, 2011, Epstein wrote that he was working on "a gigantic transaction" and that Kahneman might play a role. On August 16, 2011, Kahneman [told John Brockman it would be interesting but "would put me in conflict"](/files/EFTA00714164/). He wrote: "Can't work with financial organizations." Brockman forwarded this to Epstein.
 

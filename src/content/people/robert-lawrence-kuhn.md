@@ -33,7 +33,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The files we checked hold 59 emails from Kuhn to Epstein and 57 from Epstein to him, sent between August 2016 and March 2019. Many are about Kuhn's television series "Closer To Truth".
+The files we checked hold 58 emails from Kuhn to Epstein and 57 from Epstein to him, sent between August 2016 and March 2019. Many are about Kuhn's television series "Closer To Truth".
 
 On October 18, 2016, they agreed to meet at 4:30 to talk about [sleep, power laws and encryption](/files/EFTA02447408/). On February 13, 2017, Kuhn wrote to Epstein: ["Great talking. Covered lots. All fun!"](/files/EFTA00711168/)
 

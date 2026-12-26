@@ -106,7 +106,7 @@ Prosecutors had sought a sentence of 30 to 55 years. The defense asked for lenie
 
 ## Appeal
 
-Maxwell appealed her conviction, raising issues including a juror who failed to disclose his own history of sexual abuse during jury selection and a 2007 non-prosecution agreement between Epstein and federal prosecutors in Florida that she argued should have shielded her from prosecution. On September 17, 2024, the U.S. Court of Appeals for the Second Circuit rejected her arguments and upheld her convictions and sentence. On October 6, 2025, the U.S. Supreme Court declined to hear her appeal, leaving the conviction in place.
+Maxwell appealed her conviction, raising issues including a juror who failed to disclose his own history of sexual abuse during jury selection and a 2007 non-prosecution agreement between Epstein and federal prosecutors in Florida that she argued should have shielded her from prosecution. On September 17, 2024, the U.S. Court of Appeals for the Second Circuit rejected her arguments and upheld her convictions and sentence. On October 6, 2025, the U.S. Supreme Court declined to hear her appeal, leaving the conviction in place. On August 25, 2026, Judge Paul Engelmayer [rejected a new petition](/news/2026-08-25-judge-rejects-ghislaine-maxwell-petition/) that she had filed in December 2025.
 
 ## Current Incarceration
 

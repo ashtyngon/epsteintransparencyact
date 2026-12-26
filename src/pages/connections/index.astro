@@ -2,123 +2,245 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
-import { buildGlobalGraph } from '../../utils/connections';
 import emailLinks from '../../data/email-links.json';
 import { documentLink } from '../../utils/files';
+import { layoutMap, MAP_W, MAP_H, type Pair } from '../../utils/network-map';
 import { connectionsPageJsonLd } from '../../utils/json-ld';
 
 const people = await getCollection('people');
-const { nodes, edges } = buildGlobalGraph(people);
-const personName = new Map(people.map((p) => [p.id, p.data.name]));
-const pairs = (emailLinks as unknown as [string, string, number, string[]][]).filter(
-  ([a, b]) => personName.has(a) && personName.has(b),
-);
+const byId = new Map(people.map((p) => [p.id, p.data]));
+const name = new Map(people.map((p) => [p.id, p.data.name]));
+const pairs = (emailLinks as unknown as Pair[]).filter(([a, b]) => byId.has(a) && byId.has(b));
+const { pos, lines, h } = layoutMap(pairs, name);
 
-const jsonLd = connectionsPageJsonLd(nodes.map((n) => ({ name: n.name, slug: n.id })));
+const partners = new Map<string, number>();
+for (const [a, b] of pairs) for (const p of [a, b]) partners.set(p, (partners.get(p) ?? 0) + 1);
+const ids = [...partners.keys()].sort((a, b) => name.get(a)!.localeCompare(name.get(b)!));
+const faces = [...ids].sort((a, b) => partners.get(b)! - partners.get(a)!).slice(0, 30);
+const data = {
+  people: Object.fromEntries(ids.map((id) => [id, [name.get(id), byId.get(id)!.role, byId.get(id)!.image ?? '']])),
+  pairs: pairs.map(([a, b, n, docs]) => [a, b, n, docs.map((d) => [documentLink(d).label, documentLink(d).href])]),
+};
+const jsonLd = connectionsPageJsonLd(ids.map((slug) => ({ name: name.get(slug)!, slug })));
 ---
 
 <BaseLayout
   title="Who emailed whom in the Epstein files"
-  description={`${nodes.length} people named in the Epstein files who appear on the same emails, with the number of emails and links to the released documents.`}
+  description={`Pick one of ${ids.length} people in the Epstein files and see who they emailed, how often, and the released emails.`}
   jsonLd={jsonLd}
 >
   <div class="page wide">
     <Breadcrumbs items={[{ name: 'Connections', href: '/connections/' }]} />
     <h1>Who emailed whom</h1>
-    <p class="map-p">{nodes.length} people, {pairs.length} pairs. Emails with only Jeffrey Epstein are left out.</p>
-    <div
-      id="graph"
-      data-version={`${nodes.length}x${edges.length}`}
-      role="img"
-      aria-label={`Map of ${nodes.length} people on the same emails. The list below has the same pairs.`}
-    ></div>
-    <div class="filters" id="map-buttons" hidden>
-      <button type="button" data-zoom="in">Zoom in</button>
-      <button type="button" data-zoom="out">Zoom out</button>
-      <button type="button" data-zoom="reset">Whole map</button>
-    </div>
-    <h2>All pairs</h2>
-    <table style="max-width:1000px">
-      <thead><tr><th scope="col">Names</th><th scope="col">Emails</th><th scope="col">Files</th></tr></thead>
-      <tbody>
-        {pairs.map(([a, b, count, docs]) => (
-          <tr>
-            <td><a href={`/people/${a}/`}>{personName.get(a)}</a> and <a href={`/people/${b}/`}>{personName.get(b)}</a></td>
-            <td>{count}</td>
-            <td>{docs.map((id, i) => <>{i > 0 && ', '}<a href={documentLink(id).href}>{documentLink(id).label}</a></>)}</td>
-          </tr>
+    <form id="pick" class="filters" hidden>
+      <label>Name <input name="q" list="pick-names" autocomplete="off" /></label>
+      <datalist id="pick-names">{ids.map((id) => <option value={name.get(id)} />)}</datalist>
+      <button type="submit">Show</button>
+      <button type="button" id="all" hidden>Everyone</button>
+      <span id="pick-status" role="status"></span>
+    </form>
+
+    <div id="everyone">
+      <svg class="map" viewBox={`0 0 ${MAP_W} ${MAP_H}`} role="group" aria-label="Map of people on the same emails">
+        {lines.map(([a, b, n]) => (
+          <line data-a={a} data-b={b} x1={pos.get(a)!.x} y1={pos.get(a)!.y} x2={pos.get(b)!.x} y2={pos.get(b)!.y} stroke-width={Math.min(7, 0.8 + Math.sqrt(n) * 0.3).toFixed(1)} />
         ))}
-      </tbody>
-    </table>
+        {[...pos].map(([id, p]) => (
+          <a href={`#${id}`} data-id={id}>
+            <rect x={p.x - p.w / 2} y={p.y - h / 2} width={p.w} height={h} />
+            <text x={p.x} y={p.y + 5} text-anchor="middle">{name.get(id)}</text>
+          </a>
+        ))}
+      </svg>
+      <ul class="wall faces">
+        {faces.map((id) => (
+          <li>
+            <a href={`#${id}`}>
+              {byId.get(id)!.image && <img src={byId.get(id)!.image} alt="" loading="lazy" />}
+              <span>{name.get(id)}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="map-p">The map has the {pos.size} people with the most emails. Jeffrey Epstein and his assistant <a href="#lesley-groff">Lesley Groff</a> are left out because they emailed nearly everyone.</p>
+    </div>
+
+    <div id="one" hidden>
+      <svg id="ego" viewBox="-400 -330 800 660" role="group" aria-label="People on the most emails with this person"></svg>
+      <div>
+        <h2 id="one-name" tabindex="-1"></h2>
+        <p id="one-role"></p>
+        <table>
+          <thead><tr><th scope="col">Emailed with</th><th scope="col">Emails</th><th scope="col">Examples</th></tr></thead>
+          <tbody id="one-rows"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <details id="pairs">
+      <summary>All {pairs.length} pairs</summary>
+      <table style="max-width:1000px">
+        <thead><tr><th scope="col">Names</th><th scope="col">Emails</th></tr></thead>
+        <tbody>
+          {pairs.map(([a, b, count]) => (
+            <tr>
+              <td><a href={`/people/${a}/`}>{name.get(a)}</a> and <a href={`/people/${b}/`}>{name.get(b)}</a></td>
+              <td>{count.toLocaleString('en-US')}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </details>
+    <script type="application/json" id="links" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
   </div>
 </BaseLayout>
 
 <script>
-  import Graph from 'graphology';
-  import Sigma from 'sigma';
+  type Row = [string, number, [string, string][]];
+  const $ = <T extends Element = HTMLElement>(id: string) => document.getElementById(id) as unknown as T;
+  const { people, pairs } = JSON.parse($('links').textContent!) as {
+    people: Record<string, [string, string, string]>;
+    pairs: [string, string, number, [string, string][]][];
+  };
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = (tag: string, attrs: Record<string, string | number>, text = '') => {
+    const e = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, String(v));
+    e.textContent = text;
+    return e;
+  };
+  const link = (href: string, text: string) => Object.assign(document.createElement('a'), { href, textContent: text });
+  const form = $<HTMLFormElement>('pick');
+  const input = form.elements.namedItem('q') as HTMLInputElement;
+  const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  const find = (q: string) => {
+    const f = fold(q);
+    const ids = Object.keys(people);
+    return f && (ids.find((id) => fold(people[id][0]) === f) ?? ids.find((id) => fold(people[id][0]).includes(f)));
+  };
 
-  const box = document.getElementById('graph');
-  const INK = '#e2ded6';
-  const DIM = '#4a4743';
-  const EDGE = '#5a5752';
-
-  async function init() {
-    if (!box) return;
-    const res = await fetch(`/connections/graph.json?v=${box.dataset.version}`);
-    if (!res.ok) throw new Error(String(res.status));
-    const data = await res.json();
-    const graph = new Graph({ type: 'undirected' });
-    for (const n of data.nodes) graph.addNode(n.id, { label: n.label, x: n.x, y: n.y, size: n.size, color: INK });
-    for (const e of data.edges) {
-      if (graph.hasNode(e.source) && graph.hasNode(e.target) && !graph.hasEdge(e.source, e.target)) {
-        graph.addEdge(e.source, e.target, { size: Math.min(3, 0.6 + Math.log2(e.weight + 1) * 0.3), color: EDGE });
-      }
+  function drawEgo(id: string, rows: Row[]) {
+    const ego = $<SVGSVGElement>('ego');
+    ego.replaceChildren();
+    const near = rows.slice(0, 12);
+    const max = Math.sqrt(near[0][1]);
+    const spots = near.map((r, i) => {
+      const t = (i / near.length) * 2 * Math.PI - Math.PI / 2;
+      return { r, x: Math.cos(t) * 285, y: Math.sin(t) * 285 };
+    });
+    for (const { r, x, y } of spots) ego.append(svg('line', { x1: 0, y1: 0, x2: x, y2: y, 'stroke-width': 1 + (Math.sqrt(r[1]) / max) * 11 }));
+    const [title, , photo] = people[id];
+    if (photo) ego.append(svg('image', { href: photo, x: -115, y: -115, width: 230, height: 230, preserveAspectRatio: 'xMidYMin slice' }));
+    else {
+      const w = title.length * 10 + 20;
+      ego.append(svg('rect', { x: -w / 2, y: -20, width: w, height: 40 }), svg('text', { x: 0, y: 6, 'text-anchor': 'middle' }, title));
     }
-    let over: string | null = null;
-    const near = (n: string) => !over || n === over || graph.areNeighbors(n, over);
-    const text = (ctx: CanvasRenderingContext2D, d: any, s: any) => {
-      if (!d.label) return;
-      ctx.font = `500 ${s.labelSize}px ${s.labelFont}`;
-      ctx.lineWidth = 4;
-      ctx.lineJoin = 'round';
-      ctx.strokeStyle = '#2a2927';
-      ctx.strokeText(d.label, d.x + d.size + 4, d.y + s.labelSize / 3);
-      ctx.fillStyle = INK;
-      ctx.fillText(d.label, d.x + d.size + 4, d.y + s.labelSize / 3);
-    };
-    const map = new Sigma(graph, box, {
-      labelFont: "'Familjen Grotesk', Arial, sans-serif",
-      labelSize: 15,
-      labelRenderedSizeThreshold: 8,
-      labelGridCellSize: 190,
-      labelDensity: 0.6,
-      defaultDrawNodeLabel: text,
-      defaultDrawNodeHover: text,
-      minCameraRatio: 0.15,
-      maxCameraRatio: 1.6,
-      zIndex: true,
-      nodeReducer: (n, d) => (near(n) ? { ...d, forceLabel: Boolean(over), zIndex: 1 } : { ...d, color: DIM, label: '', zIndex: 0 }),
-      edgeReducer: (e, d) => (!over ? d : graph.hasExtremity(e, over) ? { ...d, color: INK, zIndex: 1 } : { ...d, hidden: true }),
-    });
-    map.on('enterNode', ({ node }) => { over = node; box.style.cursor = 'pointer'; map.refresh(); });
-    map.on('leaveNode', () => { over = null; box.style.cursor = ''; map.refresh(); });
-    map.on('clickNode', ({ node }) => { location.href = `/people/${node}/`; });
-    map.getMouseCaptor().on('wheel', (e) => e.preventSigmaDefault());
-    const buttons = document.getElementById('map-buttons')!;
-    buttons.hidden = false;
-    buttons.addEventListener('click', (e) => {
-      const z = (e.target as HTMLElement).dataset.zoom;
-      const cam = map.getCamera();
-      if (z === 'in') cam.animatedZoom();
-      if (z === 'out') cam.animatedUnzoom();
-      if (z === 'reset') cam.animatedReset();
-    });
+    for (const { r, x, y } of spots) {
+      const n = people[r[0]][0];
+      const w = n.length * 9.6 + 14;
+      const a = svg('a', { href: `#${r[0]}` });
+      a.append(svg('rect', { x: x - w / 2, y: y - 18, width: w, height: 36 }), svg('text', { x, y: y + 6, 'text-anchor': 'middle' }, n));
+      ego.append(a);
+    }
   }
 
-  init().catch(() => box?.remove());
+  function show(focus: boolean) {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const on = Boolean(people[id]);
+    $('everyone').hidden = on;
+    $('pairs').hidden = on;
+    $('one').hidden = !on;
+    $('all').hidden = !on;
+    $('pick-status').textContent = '';
+    input.value = on ? people[id][0] : '';
+    if (!on) return;
+    const rows = pairs
+      .filter(([a, b]) => a === id || b === id)
+      .map(([a, b, n, docs]): Row => [a === id ? b : a, n, docs])
+      .sort((x, y) => y[1] - x[1]);
+    $('one-name').replaceChildren(link(`/people/${id}/`, people[id][0]));
+    $('one-role').textContent = people[id][1];
+    $('one-rows').replaceChildren(
+      ...rows.map(([other, n, docs]) => {
+        const tr = document.createElement('tr');
+        const cells = [0, 1, 2].map(() => tr.insertCell());
+        cells[0].append(link(`#${other}`, people[other][0]));
+        cells[1].textContent = n.toLocaleString('en-US');
+        docs.forEach(([label, href], i) => cells[2].append(i ? ' ' : '', link(href, label)));
+        return tr;
+      }),
+    );
+    drawEgo(id, rows);
+    if (focus) {
+      $('one-name').focus({ preventScroll: true });
+      form.scrollIntoView({ block: 'start' });
+    }
+  }
+
+  form.hidden = false;
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const id = find(input.value);
+    if (id) location.hash = id;
+    else $('pick-status').textContent = 'No match';
+  });
+  input.addEventListener('change', () => {
+    const id = Object.keys(people).find((k) => people[k][0] === input.value);
+    if (id) location.hash = id;
+  });
+  $('all').addEventListener('click', () => {
+    history.pushState(null, '', location.pathname);
+    show(false);
+  });
+  addEventListener('hashchange', () => show(true));
+  addEventListener('popstate', () => show(false));
+
+  // Pointing at a name shows only that person's lines
+  const map = document.querySelector<SVGSVGElement>('.map')!;
+  const light = (id?: string) => {
+    map.classList.toggle('over', Boolean(id));
+    const near = new Set([id]);
+    map.querySelectorAll('line').forEach((l) => {
+      const hit = l.dataset.a === id || l.dataset.b === id;
+      l.classList.toggle('on', hit);
+      if (hit) near.add(l.dataset.a).add(l.dataset.b);
+    });
+    map.querySelectorAll<SVGAElement>('a').forEach((a) => a.classList.toggle('on', near.has(a.dataset.id)));
+  };
+  for (const type of ['pointerover', 'focusin']) map.addEventListener(type, (e) => light((e.target as Element).closest<SVGAElement>('a')?.dataset.id));
+  for (const type of ['pointerleave', 'focusout']) map.addEventListener(type, () => light());
+  show(false);
 </script>
 
-<style>
-  .map-p { margin: -12px 0 18px; }
-  #graph { height: clamp(440px, 78vh, 860px); }
+<style is:global>
+  #pick button { text-decoration: underline; text-underline-offset: 3px; color: inherit; }
+  #pick { align-items: center; scroll-margin-top: 12px; }
+  .map, #ego { display: block; width: 100%; height: auto; }
+  .map line, #ego line { stroke: var(--color-edge); }
+  #one-name:focus { outline: none; }
+  .map rect, #ego rect { fill: var(--color-bg); }
+  .map text { font-size: 15px; font-weight: 500; fill: var(--color-ink); }
+  #ego text { font-size: 18px; font-weight: 500; fill: var(--color-ink); }
+  #ego image { filter: grayscale(1); }
+  .map a, #ego a { text-decoration: none; }
+  .map a:hover text, #ego a:hover text, .map a:focus-visible text, #ego a:focus-visible text { text-decoration: underline; }
+  .map.over line { opacity: 0.12; }
+  .map.over a text { opacity: 0.35; }
+  .map.over line.on { opacity: 1; stroke: var(--color-ink); }
+  .map.over a.on text { opacity: 1; }
+  .map-p { margin: 18px 0; max-width: 68ch; }
+  .page .faces { display: none; }
+  #one:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 4vw; align-items: start; }
+  #ego { position: sticky; top: 10px; }
+  #one #one-name { margin: 0; font-size: clamp(2rem, 4.2vw, 3.75rem); line-height: 1.05; font-weight: 500; }
+  #one-name a { text-decoration-thickness: 2px; }
+  #one-role { margin: 10px 0 24px; font-size: 1.25rem; line-height: 1.35; }
+  #pairs { margin-top: 24px; }
+  @media (max-width: 900px) {
+    .map { display: none; }
+    .page .faces { display: grid; margin-inline: -16px; }
+    #one:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+    #ego { position: static; }
+    #ego text { font-size: 24px; }
+  }
 </style>

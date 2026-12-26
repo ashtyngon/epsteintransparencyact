@@ -1,0 +1,161 @@
+{
+ "celebrities": [
+  "alec-baldwin",
+  "annabelle-neilson",
+  "beyonce",
+  "brett-ratner",
+  "bruce-willis",
+  "cameron-diaz",
+  "cate-blanchett",
+  "charlie-rose",
+  "chelsea-handler",
+  "chris-tucker",
+  "courtney-love",
+  "david-blaine",
+  "deepak-chopra",
+  "diana-ross",
+  "dustin-hoffman",
+  "ellen-degeneres",
+  "george-clooney",
+  "george-lucas",
+  "george-stephanopoulos",
+  "harvey-weinstein",
+  "jay-z",
+  "jeff-koons",
+  "jimmy-kimmel",
+  "joe-rogan",
+  "katie-couric",
+  "kevin-spacey",
+  "leonardo-dicaprio",
+  "marina-abramovic",
+  "marla-maples",
+  "martha-stewart",
+  "michael-jackson",
+  "mick-jagger",
+  "naomi-campbell",
+  "oprah-winfrey",
+  "peter-attia",
+  "piers-morgan",
+  "robert-de-niro",
+  "sean-combs",
+  "stephen-hawking",
+  "steve-tisch",
+  "tom-hanks",
+  "tommy-mottola",
+  "vera-wang",
+  "woody-allen"
+ ],
+ "politicians": {
+  "United States": [
+   "al-gore",
+   "albert-bryan-jr",
+   "alexander-acosta",
+   "barack-obama",
+   "bill-clinton",
+   "bill-richardson",
+   "bob-kerrey",
+   "chuck-schumer",
+   "donald-trump",
+   "george-mitchell",
+   "george-w-bush",
+   "hillary-clinton",
+   "howard-lutnick",
+   "ivanka-trump",
+   "j-b-pritzker",
+   "james-comer",
+   "jamie-raskin",
+   "jared-kushner",
+   "joe-biden",
+   "john-de-jongh-jr",
+   "kamala-harris",
+   "kash-patel",
+   "kenneth-mapp",
+   "lauren-boebert",
+   "lawrence-summers",
+   "marjorie-taylor-greene",
+   "mehmet-oz",
+   "melania-trump",
+   "michael-bloomberg",
+   "michelle-obama",
+   "nancy-mace",
+   "pam-bondi",
+   "philip-levine",
+   "pramila-jayapal",
+   "ro-khanna",
+   "robert-f-kennedy-jr",
+   "robert-garcia",
+   "stacey-plaskett",
+   "steve-bannon",
+   "thomas-massie",
+   "todd-blanche",
+   "tom-barrack",
+   "william-burns"
+  ],
+  "United Kingdom": [
+   "gordon-brown",
+   "keir-starmer",
+   "ken-macdonald",
+   "peter-mandelson",
+   "prince-andrew",
+   "princess-eugenie",
+   "sarah-ferguson",
+   "tony-blair"
+  ],
+  "France": [
+   "fabrice-aidan",
+   "jack-lang",
+   "nicolas-sarkozy",
+   "olivier-colom"
+  ],
+  "Israel": [
+   "benjamin-netanyahu",
+   "ehud-barak",
+   "ehud-olmert"
+  ],
+  "Norway": [
+   "borge-brende",
+   "mette-marit",
+   "mona-juul",
+   "terje-rod-larsen",
+   "thorbjorn-jagland"
+  ],
+  "Sweden": [
+   "princess-sofia-of-sweden"
+  ],
+  "Slovakia": [
+   "miroslav-lajcak"
+  ],
+  "Russia": [
+   "sergei-belyakov",
+   "vitaly-churkin",
+   "vladimir-putin"
+  ],
+  "Australia": [
+   "kevin-rudd"
+  ],
+  "India": [
+   "hardeep-singh-puri"
+  ],
+  "Saudi Arabia": [
+   "mohammed-bin-salman"
+  ],
+  "United Arab Emirates": [
+   "hind-alowais"
+  ],
+  "Qatar": [
+   "jabor-bin-yousef-al-thani"
+  ],
+  "Kuwait": [
+   "anas-alrasheed"
+  ],
+  "Senegal": [
+   "karim-wade"
+  ],
+  "Maldives": [
+   "mohamed-waheed"
+  ],
+  "Zimbabwe": [
+   "robert-mugabe"
+  ]
+ }
+}

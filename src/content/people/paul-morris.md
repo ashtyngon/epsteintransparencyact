@@ -1,11 +1,11 @@
 ---
 name: "Paul Morris"
 seoTitle: "Is Paul Morris in the Epstein files?"
-seoDescription: "Banker who handled Epstein's accounts at JPMorgan and then Deutsche Bank from 2006 to 2016. Paul Morris sent Epstein about 850 emails."
+seoDescription: "Banker who handled Epstein's accounts at JPMorgan and then Deutsche Bank from 2006 to 2016. Paul Morris sent Epstein about 840 emails."
 aliases: []
 role: "Banker for Epstein at JPMorgan and Deutsche Bank"
 category: associate
-shortBio: "Paul Morris was Jeffrey Epstein's relationship manager at JPMorgan from 2006 to 2013 and at Deutsche Bank from 2013 to 2016. He sent Epstein about 850 emails. He gave sworn testimony in a civil case on April 18, 2023."
+shortBio: "Paul Morris was Jeffrey Epstein's relationship manager at JPMorgan from 2006 to 2013 and at Deutsche Bank from 2013 to 2016. He sent Epstein about 840 emails. He gave sworn testimony in a civil case on April 18, 2023."
 notableConnections: []
 sources:
   - title: "Letter to the Justice Department on Paul Morris, December 8, 2026, Senator Ron Wyden"
@@ -37,4 +37,4 @@ Wyden's letter of December 8, 2026 quotes Morris's testimony from April 18, 2023
 
 ## Is Paul Morris in the Epstein files?
 
-Yes. Paul Morris sent Epstein about 850 emails, and Epstein sent him about 500. About 6,180 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Paul Morris sent Epstein about 840 emails, and Epstein sent him about 480. About 6,180 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
