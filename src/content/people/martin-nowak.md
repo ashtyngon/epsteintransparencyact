@@ -1,6 +1,6 @@
 ---
 name: "Martin Nowak"
-seoTitle: "Martin Nowak Epstein Funding — Harvard Evolutionary Dynamics"
+seoTitle: "Is Martin Nowak in the Epstein files?"
 seoDescription: "Harvard professor Martin Nowak directed the $6.5M Epstein-funded Program for Evolutionary Dynamics; Harvard sanctioned him and closed the program in 2021."
 aliases:
   - "Martin A. Nowak"
@@ -11,6 +11,9 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2019-09-12
 image: "/images/people/martin-nowak.jpg"
+imageCredit: "Filip Antoni Malinowski"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dr._Martin_Nowak.jpg"
 sources:
   - title: "Report Regarding Jeffrey Epstein's Connections to Harvard — Harvard University (Office of the President)"
     url: "https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/"
@@ -47,6 +50,16 @@ Harvard's review concluded that Epstein "maintained a relationship with the dire
 
 The review was commissioned by then-President Lawrence S. Bacow and carried out by Harvard's Office of the General Counsel, led by Vice President and General Counsel Diane Lopez, together with the outside law firm Foley Hoag.
 
+## What the emails say
+
+The released files have about 1,350 emails from Nowak to Epstein and 960 from Epstein to Nowak, dated 2009 to 2019.
+
+On April 5, 2010, Epstein asked Henry Jarecki to [give "at least 500k"](/files/EFTA01827037/) to the Harvard program. In April 2014, Nowak asked two other Harvard professors, [George Church](/files/EFTA02108852/) and [Andrew Strominger](/files/EFTA02108159/), to meet Epstein on campus.
+
+On January 1, 2015, Nowak wrote to Epstein: ["Thank you so much for your great friendship."](/files/EFTA02373004/) On September 30, 2015, Nowak wrote that the Leon Black Foundation had sent $4 million of a $5 million pledge, and [asked about the last $1 million](/files/EFTA00639930/).
+
+On August 6, 2016, Epstein's assistant wrote that Epstein would [visit Nowak that day](/files/EFTA00532599/), with Noam Chomsky and Stephen Wolfram due at 3 pm. On May 6, 2019, Nowak [wrote about a possible visit to China](/files/EFTA02285022/).
+
 ## Administrative Leave and 2021 Sanctions
 
 On the day the report was released in May 2020, the Faculty of Arts and Sciences placed Nowak on paid administrative leave. In March 2021, FAS Dean Claudine Gay announced sanctions, writing that she had "determined that sanctions are warranted" after concluding that Nowak had violated the FAS Professional Conduct Policy and policies concerning campus access, among others. Gay ordered the Program for Evolutionary Dynamics to be shut down "as soon as it is feasible," with Nowak's research absorbed by the mathematics department.
@@ -59,8 +72,6 @@ In response to the 2021 sanctions, Nowak said, "I regret the connection I was pa
 
 Nowak's case is one of the most direct examples of Epstein's use of targeted academic funding to gain access and prestige. A $6.5 million gift to create a named research program gave Epstein a reason to visit campus, an office with keycard access, and a platform to present himself as a serious science philanthropist — access that persisted for years after a sex-crimes conviction. The episode illustrates the difficulty institutions faced in severing ties with a donor embedded in their intellectual infrastructure.
 
-## Documents
+## Other records
 
-Primary-source records that reference Martin Nowak. Inclusion in these documents is not, by itself, evidence of wrongdoing; Nowak's connection to Epstein was an academic-funding relationship, and he has not been accused of any crime.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Nowak is named once in the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). In a court filing, Alan Dershowitz lists "Martin Nowak" among "dozens of other academics and public figures who were associated with Mr. Epstein" — alongside names such as Larry Summers, Stephen Hawking, Steven Pinker, George Church and Richard Dawkins — as part of an argument that mere association with Epstein does not implicate a person. The mention concerns Epstein's academic circle, not any allegation against Nowak.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Nowak is named once in the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). In a court filing, Alan Dershowitz lists "Martin Nowak" among "dozens of other academics and public figures who were associated with Mr. Epstein" — alongside names such as Larry Summers, Stephen Hawking, Steven Pinker, George Church and Richard Dawkins — as part of an argument that mere association with Epstein does not implicate a person. The mention concerns Epstein's academic circle, not any allegation against Nowak.

@@ -1,6 +1,6 @@
 ---
 name: "Matthew Menchel"
-seoTitle: "Is Matthew Menchel in the Epstein files? — Former federal prosecutor"
+seoTitle: "Is Matthew Menchel in the Epstein files?"
 seoDescription: "Matthew Menchel, a former federal prosecutor who worked on the 2007 talks over Jeffrey Epstein's plea deal and later met with him, is named in reporting on the Epstein files."
 aliases: []
 role: "Former federal prosecutor; partner at Kobre & Kim"
@@ -27,13 +27,15 @@ The ABA Journal, reporting on records from Epstein's estate that the House Overs
 
 Menchel has disputed the characterization of his relationship with Epstein. As quoted by Yahoo News, he stated: "I had no business relationship with Mr. Epstein at any point, not before, during or after my tenure at the US Attorney's Office," adding that when Epstein's team asked his firm to handle litigation, "we declined." According to that report, after publication Menchel told the Miami Herald that he never skied with Epstein, but did not deny that he had met with Epstein after leaving the U.S. Attorney's Office.
 
+## What the emails say
+
+On May 18, 2010, [Lesley Groff](/people/lesley-groff/) told Epstein she had [emailed and left a message for Menchel about an appointment in New York](/files/EFTA02424246/) and had not heard back. In January 2011 Epstein invited Menchel to lunch and said [Peter Mandelson](/people/peter-mandelson/) would join. On January 24, 2011, Menchel [answered "Sure" and said he had court downtown that morning](/files/EFTA00648393/). On December 24, 2012, Menchel was copied when [a note from Epstein was forwarded to Howard Lutnick](/files/EFTA00398744/). The files show seven emails from Epstein to Menchel, all from 2011.
+
 ## Is Matthew Menchel in the Epstein files?
 
 Yes. Matthew Menchel is named in the released Epstein files and in reporting by the ABA Journal and others as the former federal prosecutor who worked on the 2007 negotiations over Epstein's plea deal and later met with him on several occasions. Menchel has denied having any business relationship with Epstein. Being named in the files is not evidence of any crime or wrongdoing; people appear in these documents in many contexts. See the sources above for the specific documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Matthew Menchel. Inclusion in these documents is not, by itself, evidence of wrongdoing; Menchel has denied having any business relationship with Epstein.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Menchel is referenced in a deposition transcript among the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), where he is identified as one of the Assistant U.S. Attorneys in the Southern District of Florida office at the time of Epstein's case. The reference concerns his role as a prosecutor, not any allegation against him.
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The Department of Justice release includes messages from Epstein's office about meetings with Menchel, among them a dinner planned for Tuesday, December 13 (document EFTA00687268) and a lunch with Menchel and the lawyer Reid Weingarten planned for Friday, March 2 (EFTA00419023).
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Menchel is referenced in a deposition transcript among the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), where he is identified as one of the Assistant U.S. Attorneys in the Southern District of Florida office at the time of Epstein's case. The reference concerns his role as a prosecutor, not any allegation against him.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The Department of Justice release includes messages from Epstein's office about meetings with Menchel, among them a dinner planned for Tuesday, December 13 (document EFTA00687268) and a lunch with Menchel and the lawyer Reid Weingarten planned for Friday, March 2 (EFTA00419023).

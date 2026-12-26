@@ -1,14 +1,17 @@
 ---
 name: "Ehud Barak"
-seoTitle: "Is Ehud Barak in the Epstein files? — Former Israeli Prime Minister"
+seoTitle: "Is Ehud Barak in the Epstein files?"
 seoDescription: "Ehud Barak, former Prime Minister of Israel, exchanged emails with and visited Jeffrey Epstein over many years. He says he regrets the association and saw no wrongdoing."
 aliases: []
 role: "Former Prime Minister of Israel"
-image: "/images/people/ehud-barak.jpg"
 category: official
 shortBio: "Ehud Barak is a former Prime Minister and Minister of Defense of Israel whose long association with Jeffrey Epstein — including emails, dozens of meetings, business ventures, and stays at Epstein's properties — is documented in released files and reporting. Barak says he regrets the relationship and was unaware of Epstein's crimes until 2019."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/ehud-barak.jpg"
+imageCredit: "Yaakov Saar"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ehud_Barak_1999.jpg"
 sources:
   - title: "Israel's ex-PM Ehud Barak and Epstein had close relationship, emails reveal — Al Jazeera"
     url: "https://www.aljazeera.com/news/2025/12/9/israels-ex-pm-ehud-barak-and-jeffrey-epstein-had-close-relationship-emails-reveal"
@@ -41,15 +44,25 @@ Separately, the Wexner Foundation — the philanthropy founded by retail magnate
 
 In response to the renewed scrutiny, Barak has expressed regret while denying knowledge of Epstein's crimes. As reported by Al Jazeera, he stated that "there is room to question whether I should have investigated more thoroughly. I regret not doing so." He said that across the years he knew Epstein he "never saw any unreasonable occurrence" and that he "did not know the manner of his crimes until 2019." Through his lawyers he had earlier denied any awareness that Epstein "was paying underage girls for sex," and he says he cut off contact after Epstein's 2019 arrest. He has also said he never attended parties or events involving girls or women in any improper context. Barak has not been accused of wrongdoing in connection with Epstein's offenses.
 
+## What the emails say
+
+The released files have about 870 emails from Barak to Epstein and about 1,010 from Epstein to Barak, from April 2013 to March 2019. Older emails about meetings went through Barak's wife, Nili Priell Barak, and Epstein's office.
+
+- On February 10, 2011, when Barak was defense minister, Epstein told [Boris Nikolic](/people/boris-nikolic/) that Barak's next stop was ["this morning at my house 8 am for a couple of hours"](/files/EFTA00904430/). Barak had met Secretary of State [Hillary Clinton](/people/hillary-clinton/) before that.
+- On July 23, 2013, Epstein sent Barak [the answer of Elon Musk](/files/EFTA01966824/) on why Tesla was not coming to Israel yet.
+- On December 18, 2014, Barak told Epstein that a decision on an investment would be ready by Monday, ["most probably a positive one"](/files/EFTA01748029/).
+- On September 10, 2015, Barak agreed to [meet Epstein and Noam Chomsky in Cambridge](/files/EFTA00846655/) on September 16.
+- Epstein's schedule for May 20, 2016 had [Vitaly Churkin](/people/vitaly-churkin/) at 1pm and [Barak at 3pm](/files/EFTA02052144/).
+- On April 12, 2018, Barak's wife asked Epstein to [order copies of Barak's autobiography](/files/EFTA00835757/) before it came out.
+- On March 11, 2019, after Epstein introduced them, Barak invited [Kathryn Ruemmler](/people/kathryn-ruemmler/) to [his home in Tel Aviv for coffee](/files/EFTA02630483/).
+
 ## Is Ehud Barak in the Epstein files?
 
 Yes. Ehud Barak is named in the released Epstein files and associated reporting, which document years of email correspondence, dozens of meetings, business ventures, and stays at Epstein's properties. Barak says he regrets the association and was unaware of Epstein's crimes until 2019.
 
 Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, meetings, scheduling, business discussions, or passing references. See the sources above for the specific documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Ehud Barak. Inclusion in these documents is not, by itself, evidence of wrongdoing; Barak has not been accused of wrongdoing in connection with Epstein's offenses and says he was unaware of Epstein's crimes until 2019.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Barak is referenced in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433): a deposition includes a question about whether the witness had met "Prime Minister Ehud Barak from Israel" (answered no), and a declaration by Alan Dershowitz lists Barak among prominent people associated with Epstein. No allegation of wrongdoing by Barak is made in these records.
-- **[House Oversight Committee — Epstein email correspondence (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — Barak appears extensively in the email correspondence released by the House Oversight Committee. As reported by Al Jazeera, the records document a long-running relationship — years of emails, repeated meetings, business discussions around Israeli technology ventures, and stays at a Manhattan apartment linked to Epstein between 2015 and 2019. Barak says he regrets the association.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Barak is referenced in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433): a deposition includes a question about whether the witness had met "Prime Minister Ehud Barak from Israel" (answered no), and a declaration by Alan Dershowitz lists Barak among prominent people associated with Epstein. No allegation of wrongdoing by Barak is made in these records.
+- **[House Oversight Committee: Epstein email correspondence (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)**: Barak appears extensively in the email correspondence released by the House Oversight Committee. As reported by Al Jazeera, the records document a long-running relationship — years of emails, repeated meetings, business discussions around Israeli technology ventures, and stays at a Manhattan apartment linked to Epstein between 2015 and 2019. Barak says he regrets the association.

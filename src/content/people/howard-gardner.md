@@ -1,14 +1,17 @@
 ---
 name: "Howard Gardner"
-seoTitle: "Is Howard Gardner in the Epstein files? — Harvard developmental psychologist"
+seoTitle: "Is Howard Gardner in the Epstein files?"
 seoDescription: "Howard Gardner, the Harvard psychologist, took research money from Jeffrey Epstein before 2008. Released emails show they met again in January 2013."
 aliases: []
 role: "Harvard developmental psychologist, originator of the theory of multiple intelligences"
-image: "/images/people/howard-gardner.jpg"
 category: named-in-documents
 shortBio: "Howard Gardner is a Harvard developmental psychologist best known for his theory of multiple intelligences. Jeffrey Epstein supported some of his research. Gardner says he told Epstein he would not accept further support. Emails released by the Justice Department show the two met in January 2013 and stayed in contact until at least 2014."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/howard-gardner.jpg"
+imageCredit: "Citizen University"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Howard_Gardner_(2013)_(cropped).png"
 sources:
   - title: "Jeffrey Epstein's Links To Scientists Are Even More Extensive Than We Thought — BuzzFeed News"
     url: "https://www.buzzfeednews.com/article/peteraldhous/jeffrey-epstein-science-donations-apologies-statements"
@@ -27,13 +30,19 @@ Gardner has stated that he ended financial ties with Epstein. He told BuzzFeed N
 
 Emails released by the Justice Department show contact after Epstein's 2008 guilty plea. On January 28, 2013 Gardner wrote to Epstein: "It was good to see you on Sunday and to catch up" (EFTA00396796). In June 2014 Epstein's assistant tried to arrange a meeting at Martin Nowak's institute in Cambridge. Gardner agreed to one date and, when it changed, replied that he was busy and wrote "Next time!" (EFTA00368093).
 
+## What the emails say
+
+The released files have 3 emails from Gardner to Epstein and 2 from Epstein to Gardner, all from January 2013. Other messages went through Epstein's office.
+
+- On October 7, 2010, Epstein named Gardner among ["twenty or so scientists that i have funded"](/files/EFTA00732645/). He wanted to use their stories on web pages about himself.
+- On December 10, 2012, Gardner could not meet Epstein because he was in the United Kingdom. He wrote: ["Please wish Jeffrey my best."](/files/EFTA00949178/)
+- On January 28, 2013, Gardner sent Epstein [articles about ethics and a cheating scandal](/files/EFTA00396796/).
+
 ## Is Howard Gardner in the Epstein files?
 
 Yes. Emails released by the Justice Department show that Howard Gardner met Epstein in January 2013 and discussed another meeting in June 2014. Epstein had supported Gardner's research at Harvard before his 2008 guilty plea. Gardner says he told Epstein that he would not accept any further support. Being named in the files is not evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that reference Howard Gardner. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The files include Gardner's emails to Epstein and his office from January 2013 (EFTA00396796) and June 2014 (EFTA00368093).
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Gardner is named in a declaration unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). The filing lists him among a group of Harvard-affiliated academics — alongside figures such as Larry Summers, Henry Rosovsky, and Stephen Jay Gould — described as having been friendly with Epstein because of his funding of academic research at Harvard. The list is offered to illustrate the breadth of Epstein's academic contacts.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The files include Gardner's emails to Epstein and his office from January 2013 (EFTA00396796) and June 2014 (EFTA00368093).
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Gardner is named in a declaration unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). The filing lists him among a group of Harvard-affiliated academics — alongside figures such as Larry Summers, Henry Rosovsky, and Stephen Jay Gould — described as having been friendly with Epstein because of his funding of academic research at Harvard. The list is offered to illustrate the breadth of Epstein's academic contacts.

@@ -1,14 +1,17 @@
 ---
 name: "Jack Horner"
-seoTitle: "Is Jack Horner in the Epstein files? — Paleontologist"
+seoTitle: "Is Jack Horner in the Epstein files?"
 seoDescription: "Paleontologist Jack Horner appears in correspondence in the Epstein files: he visited an Epstein-owned New Mexico property in 2012 and later exchanged emails."
 aliases: []
 role: "American paleontologist; technical advisor on the Jurassic Park films and partial inspiration for the character Dr. Alan Grant"
-image: "/images/people/jack-horner.jpg"
 category: named-in-documents
 shortBio: "American paleontologist known for discovering Maiasaura and for serving as technical advisor on the Jurassic Park films, where he was a partial inspiration for the character Dr. Alan Grant. He appears in correspondence in the Epstein files after visiting an Epstein-owned New Mexico property in 2012 and exchanging emails thereafter; his employment at Chapman University ended in early 2026."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/jack-horner.jpg"
+imageCredit: "Jonathunder"
+imageLicense: "GFDL 1.2"
+imageSource: "https://commons.wikimedia.org/wiki/File:2015_Jack_Horner_(cropped).jpg"
 sources:
   - title: "Famed Montana paleontologist Jack Horner named in Epstein files — Daily Montanan"
     url: "https://dailymontanan.com/2026/02/02/famed-montana-paleontologist-jack-horner-named-in-epstein-files/"
@@ -25,12 +28,19 @@ Horner's documented appearance in connection with [Jeffrey Epstein](/people/jeff
 
 According to The Panther, Chapman University's student newspaper, Chapman ended its employment relationship with Horner after the U.S. Department of Justice released emails linking him to Epstein, with his classes canceled in the days after the emails became public. The Panther reports that Chapman's director of strategic communications, Robert Hitchcock, confirmed Horner was no longer employed but did not say whether he was fired or left voluntarily, and did not confirm that the separation was due to the Epstein connection. Neither the Daily Montanan nor The Panther published a direct response from Horner or his representatives.
 
+## What the emails say
+
+The released files have 14 emails from Horner to Epstein, from June to November 2012. Other messages went through Epstein's office.
+
+- On April 20, 2012, Horner told Epstein's office that he ["would love to see his ranch"](/files/EFTA01875816/).
+- On June 26, 2012, Horner offered to come in late July and asked if his airfare would be paid. Epstein answered ["of course"](/files/EFTA00410242/).
+- On June 28, 2012, Epstein asked his office to give Horner [a geological map of the ranch](/files/EFTA02165669/).
+- On September 19, 2012, Horner asked Epstein to pay for [a two-day meeting about research on chicken embryos](/files/EFTA01884976/). The budget was $8,650. The email does not show that Epstein paid.
+
 ## Is Jack Horner in the Epstein files?
 
 Yes. Paleontologist Jack Horner is named in the Epstein files through correspondence: according to the Daily Montanan, he visited an Epstein-owned New Mexico property in 2012 and exchanged emails afterward, including discussion of Epstein's interest in funding a research project. As reported by The Panther, his employment at Chapman University ended in early 2026 following the release of those emails. Being named in this context is not evidence of any crime or wrongdoing, and the reporting reviewed here does not allege any. Horner had not provided a public response in the sources reviewed. See the sources above for the specific, documented details.
 
-## Documents
+## Other records
 
-Primary-source records that reference Jack Horner. Inclusion in these documents is not, by itself, evidence of wrongdoing; the reporting reviewed here does not allege any wrongdoing by Horner.
-
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Horner is named in email correspondence among the Epstein files released by the Department of Justice. As reported by the Daily Montanan, the emails document his summer 2012 visit to an Epstein-owned New Mexico ranch for a paleontological tour and subsequent exchanges, including Epstein's expressed interest in funding Horner's "Dinochicken Project." The reporting describes him only as named in released correspondence, not as an accuser or wrongdoer.
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Horner is named in email correspondence among the Epstein files released by the Department of Justice. As reported by the Daily Montanan, the emails document his summer 2012 visit to an Epstein-owned New Mexico ranch for a paleontological tour and subsequent exchanges, including Epstein's expressed interest in funding Horner's "Dinochicken Project." The reporting describes him only as named in released correspondence, not as an accuser or wrongdoer.

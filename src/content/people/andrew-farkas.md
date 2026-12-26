@@ -1,6 +1,6 @@
 ---
 name: "Andrew Farkas"
-seoTitle: "Is Andrew Farkas in the Epstein files? — Real-estate investor, founder of Island Capital Group"
+seoTitle: "Is Andrew Farkas in the Epstein files?"
 seoDescription: "Andrew Farkas, the real-estate investor behind Island Capital Group, co-owned a St. Thomas marina with Jeffrey Epstein and exchanged emails with him; he says he regrets the association."
 aliases: []
 role: "Real-estate investor, founder of Island Capital Group"
@@ -25,12 +25,20 @@ Farkas is named in connection with Jeffrey Epstein primarily through a marina pa
 
 [GV Wire](https://gvwire.com/2026/02/09/billionaire-called-epstein-a-blessing-as-they-made-deals/), republishing reporting on the released files, states that the two exchanged nearly 2,000 emails over more than a decade and quotes a December 31, 2010 message in which Farkas wrote, "You are one of the blessings in my life and I cherish our friendship." That report says Farkas took trips to Epstein's island, and that a July 2006 email had Farkas telling Epstein, "We are now in contract to buy American Yacht Harbor, where you keep your tenders." As for his response, The San Juan Daily Star reports that, through a spokesperson, Farkas said the relationship was "entirely a business one," adding, "He regrets their association and condemns Epstein's crimes." GV Wire reports he issued statements saying, "I deeply regret ever associating with Jeffrey Epstein," and, "At no time have I conducted myself inappropriately."
 
+## What the emails say
+
+The files have about 1,480 emails from Farkas to Epstein and about 2,350 from Epstein to him, from 2009 to 2019.
+
+On November 29, 2010, Epstein [told Farkas that Prince Andrew "will be at my house all week"](/files/EFTA00633165/) and suggested breakfast. On May 28, 2013, Epstein [introduced him to David Stern for a plan in China](/files/EFTA00961214/) and called him "the real estate guru and great friend". On September 26, 2014, Epstein [sent him an agreement from Brock Pierce](/files/EFTA00997712/).
+
+On April 12, 2015, Farkas [offered Epstein 3% plus a share of profits](/files/EFTA02505595/) for helping to raise money. Farkas wrote that he was also talking with Qatar and private equity firms. Epstein told him to come back if he preferred to go to others first.
+
+On March 29, 2016, Epstein [asked him](/files/EFTA01792805/): "why dont i see you anymore?" Farkas offered to visit at about 6 that day.
+
 ## Is Andrew Farkas in the Epstein files?
 
-Yes, in a documented business context. The released material and reporting describe a real partnership: Farkas and Epstein co-owned the American Yacht Harbor marina in St. Thomas, and the two exchanged nearly 2,000 emails over more than a decade, including warm personal notes from Farkas. Farkas has publicly characterized the relationship as a business one, said he regrets the association, and stated he never conducted himself inappropriately. Being named in the files — even in the context of a business relationship and friendly correspondence — is not in itself evidence of any crime or wrongdoing. See the sources above for the specific documented context, and the note at the bottom of this page.
+Yes, in a documented business context. The released material and reporting describe a real partnership: Farkas and Epstein co-owned the American Yacht Harbor marina in St. Thomas, and the released files have about 3,800 emails between them from 2009 to 2019, including warm personal notes from Farkas. Farkas has publicly characterized the relationship as a business one, said he regrets the association, and stated he never conducted himself inappropriately. Being named in the files — even in the context of a business relationship and friendly correspondence — is not in itself evidence of any crime or wrongdoing. See the sources above for the specific documented context, and the note at the bottom of this page.
 
-## Documents
+## Other records
 
-Primary-source records that reference Andrew Farkas. Inclusion in these documents is not, by itself, evidence of wrongdoing; Farkas has said the relationship was business-related, that he regrets the association, and that he never conducted himself inappropriately.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The roughly 2,000 emails between Farkas and Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (about 3 million pages released on January 30, 2026). As reported on the release, the correspondence spans more than a decade and documents their co-ownership of the American Yacht Harbor marina in St. Thomas; in a December 31, 2010 message Farkas wrote that Epstein was "one of the blessings in my life."
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The emails between Farkas and Epstein, about 3,800 from 2009 to 2019, are part of the Justice Department's Epstein Files Transparency Act disclosure (about 3 million pages released on January 30, 2026). As reported on the release, the correspondence spans more than a decade and documents their co-ownership of the American Yacht Harbor marina in St. Thomas; in a December 31, 2010 message Farkas wrote that Epstein was "one of the blessings in my life."

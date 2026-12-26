@@ -1,6 +1,6 @@
 ---
 name: "Ro Khanna"
-seoTitle: "Ro Khanna Epstein Transparency Act — Named Wexner Co-Conspirator"
+seoTitle: "Is Ro Khanna in the Epstein files?"
 seoDescription: "Rep. Ro Khanna co-authored the Epstein Transparency Act, named 6 redacted individuals from the House floor, labeled Wexner an FBI 'co-conspirator.'"
 aliases: []
 role: "U.S. Representative (D-CA)"
@@ -13,6 +13,9 @@ notableConnections:
   - pam-bondi
 firstMentionedDate: 2025-07-01
 image: "/images/people/ro-khanna.jpg"
+imageCredit: "U.S. Congress/Eric Connolly"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ro_Khanna,_official_portrait,_115th_Congress_(3x4).jpg"
 sources:
   - title: "Rep. Khanna names 6 men he says were redacted from Epstein files; DOJ says some had no Epstein ties — CBS News"
     url: "https://www.cbsnews.com/news/massie-khanna-epstein-files-6-men/"
@@ -56,3 +59,11 @@ When [Sultan Ahmed Bin Sulayem](/people/sultan-ahmed-bin-sulayem) was forced out
 ## Inherent Contempt
 
 By February 2026, Khanna and Massie had begun discussing pursuing inherent contempt proceedings against Attorney General [Pam Bondi](/people/pam-bondi), arguing the DOJ had failed to fully comply with the Transparency Act. The threat of inherent contempt — a congressional power to enforce compliance without relying on the DOJ to prosecute itself — represented an escalation in the standoff between Congress and the executive branch over the files.
+
+## What the emails say
+
+The files we checked hold no emails between Khanna and Epstein. His name appears in news texts that were sent to other people or kept in files.
+
+In May 2013 a newsletter by Gregory Brown shared a Washington Post article by Khanna [about manufacturing jobs](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02674542.pdf). Other mentions come from FBI news briefings. One from August 2020 quotes him [questioning the postmaster general about mail-sorting machines](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01658425.pdf). One from April 2021 says he urged [Joe Biden](/people/joe-biden/) [to send unused vaccine doses to India](https://www.justice.gov/epstein/files/DataSet%209/EFTA00149760.pdf).
+
+Two later briefings are about the Epstein files. On August 15, 2025, a briefing said Khanna and Thomas Massie [planned to force a vote on releasing them](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163621.pdf). On September 4, 2025, another said Khanna was [collecting signatures for that vote](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655417.pdf).

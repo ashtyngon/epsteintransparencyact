@@ -1,14 +1,17 @@
 ---
 name: "Robert Trivers"
-seoTitle: "Is Robert Trivers in the Epstein files? — Evolutionary biologist"
+seoTitle: "Is Robert Trivers in the Epstein files?"
 seoDescription: "Robert Trivers, an evolutionary biologist and former Rutgers professor who died in 2026, received research funding from Jeffrey Epstein and defended him publicly."
 aliases: []
 role: "Evolutionary biologist; former Rutgers University professor (1943–2026)"
-image: "/images/people/robert-trivers.jpg"
 category: named-in-documents
 shortBio: "Robert Trivers was an American evolutionary biologist and former Rutgers University professor, known for his theories of reciprocal altruism and parental investment. He received about $40,000 from Jeffrey Epstein for research and defended him in a 2015 interview. He died in March 2026."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/robert-trivers.jpg"
+imageCredit: "Lois Nelson"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_Trivers_speaking_at_University_of_California,_Santa_Cruz_(1978)_(cropped).jpg"
 sources:
   - title: "Some Professors Defend Ties to Financier Accused of Using Underage Girls — Inside Higher Ed"
     url: "https://www.insidehighered.com/quicktakes/2015/02/02/some-professors-defend-ties-financier-accused-using-underage-girls"
@@ -27,38 +30,31 @@ Inside Higher Ed reported on February 1, 2015 that Trivers, then described as a 
 
 A separate Inside Higher Ed article from February 3, 2026 ("9 More Higher Ed Names in the Epstein Files") quoted a released email in which Trivers wrote to Epstein that "the basic problem is simple—i am going against a strong national trend—well-known man after well-known man is being brought low for alleged his misbehaviour toward women." The New York Daily News dated that email to 2018. In an August 2017 email to Epstein's publicist, Trivers wrote that his discussions with Epstein were "valuable mostly because he is extremely bright, open-minded and widely travelled" (document EFTA00680607).
 
+## What the emails say
+
+The files we checked hold 131 emails from Trivers to Epstein and 71 from Epstein to him, sent between April 2015 and April 2019. Other emails name him earlier. On January 26, 2012, Epstein told [Richard Axel](/people/richard-axel/) that Trivers ["is bright crazy funny"](/files/EFTA01844980/).
+
+On August 24, 2017, [Maria Drokova](/people/maria-drokova/) asked Trivers for a quote about Epstein's donations, for an article planned with the Huffington Post. Trivers wrote: ["They have permitted me to work on whatever i choose in whatever way I choose."](/files/EFTA00680607/) He added that the support came [at "NEGLIGIBLE COST TO ME"](/files/EFTA00680606/), because he did not have to write grant applications.
+
+On November 18, 2017, he told [Gordon Getty](/people/gordon-getty/) and Epstein about [a lecture he had given and had filmed](/files/EFTA02565483/), and thanked them both. On October 22, 2018, he sent Epstein a text about [Donald Trump](/people/donald-trump/) and said it was ["under consideration at Washington Post"](/files/EFTA01018921/).
+
+Trivers also asked Epstein about money. On October 26, 2018, he wrote that he had ["lost 10% of my money in last two months on the market"](/files/EFTA01018430/) and asked what to do. Epstein answered: "keep".
+
 ## Is Robert Trivers in the Epstein files?
 
 Yes. Robert Trivers is named in the released files and in earlier reporting about Epstein's ties to academics. According to Inside Higher Ed and the New York Daily News, he received research funding from Epstein, and the released files include emails between them. Being named in the files or in related reporting is not in itself evidence of any crime or wrongdoing.
 
-## Evidence
-
-These passages come from the Epstein correspondence in the **DOJ Epstein Files** release, transcribed below as reported by Inside Higher Ed and the New York Daily News, with our annotations tying each to what this profile states. The quoted lines are Trivers's own words as recorded in the released emails.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released files — U.S. Department of Justice</span><span>2026</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Robert Trivers to Jeffrey Epstein, 2018</p>
-      <p class="ev-body">“<mark class="ev-hl">the basic problem is simple—i am going against a strong national trend—well-known man after well-known man is being brought low for alleged his misbehaviour toward women<sup class="ev-num">1</sup></mark>.”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Epstein financial records, around April 2015</p>
-      <p class="ev-body"><mark class="ev-hl">Epstein wrote a $30,000 check to Trivers's foundation</mark><sup class="ev-num">2</sup>.</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> "strong national trend" — 2018</b><p>The message Inside Higher Ed reported from the files in which Trivers framed the allegations against prominent men as a national trend he was resisting.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> $30,000 check — around April 2015</b><p>The New York Daily News reported that a copy of the check is in the released files. Trivers told Reuters in 2015 that he had received about $40,000 from Epstein for research on knee symmetry. Being named is not evidence of wrongdoing.</p></div>
-  </div>
+  <p class="ev-from">Robert Trivers to Jeffrey Epstein, 2018</p>
+  <p class="ev-body">“the basic problem is simple—i am going against a strong national trend—well-known man after well-known man is being brought low for alleged his misbehaviour toward women.”</p>
+  <p class="ev-from">Epstein financial records, around April 2015</p>
+  <p class="ev-body">Epstein wrote a $30,000 check to Trivers's foundation.</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files (EFTA release portal) ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files (EFTA release portal)</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Robert Trivers. Inclusion in these documents is not, by itself, evidence of wrongdoing; Trivers's documented tie to Epstein is as a funded researcher and correspondent.
-
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Per Inside Higher Ed (Feb. 2026), the DOJ release of Epstein's correspondence includes emails to and from Trivers, in which he complained about the "strong national trend" of misconduct allegations against prominent men. He told Reuters in 2015 that he had received about $40,000 from Epstein for research on knee symmetry and sprinting ability.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Per Inside Higher Ed (Feb. 2026), the DOJ release of Epstein's correspondence includes emails to and from Trivers, in which he complained about the "strong national trend" of misconduct allegations against prominent men. He told Reuters in 2015 that he had received about $40,000 from Epstein for research on knee symmetry and sprinting ability.

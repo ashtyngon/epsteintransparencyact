@@ -1,17 +1,20 @@
 ---
 name: "Keir Starmer"
-seoTitle: "Keir Starmer & Epstein Files — Mandelson Vetting Failure"
+seoTitle: "Is Keir Starmer in the Epstein files?"
 seoDescription: "Former UK Prime Minister Keir Starmer appointed Peter Mandelson as ambassador despite Epstein warnings, fired him in September 2025, and left office in July 2026."
 aliases:
   - "Sir Keir Starmer"
 role: "Former Prime Minister of the United Kingdom (2024–2026)"
-image: "/images/people/keir-starmer.jpg"
 category: "official"
 shortBio: "UK Prime Minister from 2024 to 2026 who appointed Peter Mandelson as ambassador to the United States despite warnings about his Epstein connections. Starmer fired Mandelson in September 2025 as the scandal intensified and faced sustained calls to resign over the vetting failure. His Labour Party suffered heavy losses in local elections in May 2026. He resigned as prime minister on 20 July 2026."
 notableConnections:
   - jeffrey-epstein
   - peter-mandelson
 firstMentionedDate: 2026-01-30
+image: "/images/people/keir-starmer.jpg"
+imageCredit: "Prime Minister's Office"
+imageLicense: "OGL 3"
+imageSource: "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_Portrait_(cropped).jpg"
 sources:
   - title: "British PM Keir Starmer fires Peter Mandelson as US ambassador over Epstein ties — Euronews"
     url: "https://www.euronews.com/2025/09/11/british-pm-keir-starmer-fires-peter-mandelson-as-us-ambassador-over-epstein-ties"
@@ -32,7 +35,7 @@ sources:
 status: published
 ---
 
-Keir Starmer was Prime Minister of the United Kingdom from July 2024 to July 2026. He is a former Director of Public Prosecutions, who led the Crown Prosecution Service from 2008 to 2013. Starmer himself is not among the individuals named in the released Epstein files. His documented relevance to the Epstein matter is indirect: it concerns his decision as Prime Minister to appoint [Peter Mandelson](/people/peter-mandelson) — a man with extensively documented ties to [Jeffrey Epstein](/people/jeffrey-epstein) — as the UK's Ambassador to the United States, and the political fallout that followed when those ties became public.
+Keir Starmer was Prime Minister of the United Kingdom from July 2024 to July 2026. He is a former Director of Public Prosecutions, who led the Crown Prosecution Service from 2008 to 2013. Starmer's name appears in the released Epstein files only in a few news briefings and messages from the public, and none of them shows contact with Epstein. His documented relevance to the Epstein matter is indirect: it concerns his decision as Prime Minister to appoint [Peter Mandelson](/people/peter-mandelson) — a man with extensively documented ties to [Jeffrey Epstein](/people/jeffrey-epstein) — as the UK's Ambassador to the United States, and the political fallout that followed when those ties became public.
 
 ## The Mandelson Appointment
 
@@ -50,6 +53,12 @@ The Mandelson affair left Starmer badly weakened heading into local elections on
 
 Starmer resigned as prime minister on 20 July 2026 and was succeeded by Andy Burnham. Al Jazeera listed his decision to appoint Mandelson among the controversies that had put his premiership under pressure.
 
+## What the emails say
+
+The released files have no emails between Starmer and Epstein. Starmer's name is in news briefings and in messages from members of the public, all from 2025.
+
+An FBI news briefing from June 6, 2025 says that FBI Director Kash Patel [dined with King Charles III and Starmer at Windsor Castle](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01656034.pdf). An email from April 22, 2025 complains about the police and asks [how many times Starmer met Rupert Murdoch](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01652521.pdf). A complaint about the New York police from October 2025 [lists Starmer among many officials](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163940.pdf).
+
 ## Is Keir Starmer in the Epstein files?
 
-Based on the sources opened and read for this profile, there is no indication that Keir Starmer is himself named in the Epstein files; he does not appear among the individuals documented in the released materials. Starmer's connection to the matter is political rather than personal: it stems from his appointment of Peter Mandelson as ambassador, his subsequent dismissal of Mandelson once the Epstein emails surfaced, and the controversy over the security-vetting process that preceded the appointment. Being associated with these events is not evidence of any wrongdoing by Starmer in relation to Epstein.
+Yes, but only in passing. His name appears in a few news briefings and messages from members of the public. They show no contact between Starmer and Epstein. Starmer's connection to the matter is political rather than personal: it stems from his appointment of Peter Mandelson as ambassador, his subsequent dismissal of Mandelson once the Epstein emails surfaced, and the controversy over the security-vetting process that preceded the appointment. Being associated with these events is not evidence of any wrongdoing by Starmer in relation to Epstein.

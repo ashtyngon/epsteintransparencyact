@@ -1,14 +1,17 @@
 ---
 name: "Marc Rowan"
-seoTitle: "Is Marc Rowan in the Epstein files? — Chairman and CEO of Apollo Global Management"
+seoTitle: "Is Marc Rowan in the Epstein files?"
 seoDescription: "Marc Rowan, chairman and CEO of Apollo Global Management, appears in released Epstein documents through 2013–2016 emails, including a jet-purchase inquiry and 2016 correspondence on Apollo tax matters. He denies any relationship with Epstein."
 aliases: []
 role: "Chairman and CEO of Apollo Global Management"
-image: "/images/people/marc-rowan.jpg"
 category: named-in-documents
 shortBio: "Marc Rowan is the chairman and chief executive of Apollo Global Management, which he co-founded in 1990 and has led as CEO since March 2021, when he succeeded co-founder Leon Black. Released documents show emails between Rowan and Epstein from 2013 to 2016, with plans to meet at Epstein's home. They include a January 2016 inquiry by Epstein about buying Rowan's private jet, a 2016 exchange discussing a potential Apollo corporate inversion, and an instance in which Rowan forwarded internal Apollo tax correspondence to Epstein. Rowan and Apollo say neither he nor anyone at the firm other than Black had a business or personal relationship with Epstein. He has not been charged with any crime."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/marc-rowan.jpg"
+imageCredit: "Mercatus Center"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marc_Rowan_in_Mercatus_Center_interview_2024_(cropped).png"
 sources:
   - title: "Investors sue Apollo CEO Rowan over alleged Epstein cover-up — InvestmentNews"
     url: "https://www.investmentnews.com/regulation-legal-compliance/investors-sue-apollo-ceo-rowan-over-alleged-epstein-cover-up/266399"
@@ -39,48 +42,33 @@ Rowan and Apollo have disputed the characterization of any relationship. Accordi
 
 Shareholders have sued Apollo, Rowan and Black in federal court in Manhattan, alleging the firm misrepresented its relationship with Epstein in regulatory filings. InvestmentNews reports that an [earlier class action](https://www.investmentnews.com/regulation-legal-compliance/legal-class-action-accuses-apollo-of-hiding-epstein-ties-in-sec-filings/265521) was "filed March 2 in the Southern District of New York" and targets the firm "alongside CEO Marc Rowan and co-founder Leon Black," claiming Apollo's public statements that it "never did any business with Jeffrey Epstein" were false. InvestmentNews separately identifies a case as Perez v. Apollo Global Management, Inc., et al., No. 1:26-cv-03550, "filed April 29, 2026 in the U.S. District Court for the Southern District of New York."
 
+## What the emails say
+
+The released files have 29 emails from Rowan's account to Epstein and 37 from Epstein to Rowan. The direct emails this site found are dated February to August 2016.
+
+On February 5, 2016, Epstein wrote that a fee arrangement was up to Rowan and "josh", and asked: ["what do you think fair?"](/files/EFTA00835023/) On February 19, 2016, Epstein sent Rowan [a file named "Black_Family_Partners"](/files/EFTA00833950/). On February 21, 2016, Rowan wrote that he had [found a long valuation report](/files/EFTA01742245/) from his own estate planning.
+
+On March 14, 2016, Epstein asked about the numbers on Apollo's balance sheet, and Rowan answered: ["They are undiscounted"](/files/EFTA00629357/). On March 22, 2016, Epstein told Rowan to do his own checks on a man he had introduced. Rowan replied: ["Seeing him Thursday."](/files/EFTA00677100/) On August 26, 2016, Epstein wrote that he was ["Happy to explain my thinking on the 8865 issue"](/files/EFTA00820395/).
+
 ## Is Marc Rowan in the Epstein files?
 
 Yes. Released documents include emails between Rowan and Epstein, and between their offices, from 2013 to 2016. The Daily Pennsylvanian reported multiple plans to meet at Epstein's New York home, including on September 8, 2013 and January 6, 2016. The records also include a January 2016 inquiry by Epstein about buying Rowan's private jet, a 2016 exchange about a potential Apollo corporate inversion, and an instance in which Rowan forwarded internal Apollo tax correspondence to Epstein — as reported by the Philadelphia Inquirer, The Daily Pennsylvanian and InvestmentNews. Much of the documented connection runs through Apollo and through co-founder Leon Black, whose paid tax-advisory relationship with Epstein is the more extensively documented one. Rowan and Apollo say that neither he nor anyone at the firm other than Black had a business or personal relationship with Epstein, and that any contact concerned Epstein's tax work for Black. Rowan has not been charged with any crime, and being named in these documents is not evidence of any crime or wrongdoing.
 
-## Evidence
-
-These passages are drawn from the 2013–2016 Epstein emails released by the **U.S. Department of Justice**, as reported by The Daily Pennsylvanian, the Philadelphia Inquirer and InvestmentNews; the annotations connect each to what this profile states, including Rowan's and Apollo's denials.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released files — U.S. Department of Justice (EFTA)</span><span>2013–2016</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Epstein’s assistant → “Irene”, January 2016</p>
-      <p class="ev-body">Requests “<mark class="ev-hl">the details of Marc's plane for sale … the hours, photos, any pertinent information!<sup class="ev-num">1</sup></mark>”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Jet company → Epstein, 2016</p>
-      <p class="ev-body"><mark class="ev-hl">Offered Epstein the Gulfstream G450 for $18.9 million, noting it was in “immaculate condition”<sup class="ev-num">2</sup></mark>; the plane was ultimately sold to another buyer.</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Marc Rowan → Jeffrey Epstein, March 2016</p>
-      <p class="ev-body"><mark class="ev-hl">Forwarded a detailed internal calculation of Apollo's tax receivable agreement to Epstein<sup class="ev-num">3</sup></mark>.</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Email exchange, September 2013</p>
-      <p class="ev-body"><mark class="ev-hl">Arranged a meeting between members of Apollo — including “Leon” and “Josh” — and Epstein on Oct. 22, 2013<sup class="ev-num">4</sup></mark>.</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> Jet inquiry — Jan. 2016</b><p>The basis for this profile’s account of Epstein’s January 2016 inquiry about buying Rowan’s private jet. A spokesperson for Rowan declined to comment to the Inquirer.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> Gulfstream G450, $18.9M — 2016</b><p>The price the jet company quoted Epstein, per the Philadelphia Inquirer; the plane was sold to another buyer.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">3</span> Apollo tax-receivable calculation — March 2016</b><p>Backs the profile’s statement that Rowan forwarded internal Apollo tax correspondence to Epstein. Apollo says any such contact related to Epstein’s tax-advisory work for Leon Black; it says neither Rowan nor anyone other than Black had a business or personal relationship with Epstein.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">4</span> Apollo meeting — Sept. 2013</b><p>The September 2013 exchange arranging an Apollo–Epstein meeting, per The Daily Pennsylvanian. A Dechert review said neither Rowan nor co-founder Josh Harris “hired Epstein or consulted with him on their personal matters,” according to CNN.</p></div>
-  </div>
+  <p class="ev-from">Epstein’s assistant to “Irene”, January 2016</p>
+  <p class="ev-body">Requests “the details of Marc's plane for sale … the hours, photos, any pertinent information!”</p>
+  <p class="ev-from">Jet company to Epstein, 2016</p>
+  <p class="ev-body">Offered Epstein the Gulfstream G450 for $18.9 million, noting it was in “immaculate condition”; the plane was ultimately sold to another buyer.</p>
+  <p class="ev-from">Marc Rowan to Jeffrey Epstein, March 2016</p>
+  <p class="ev-body">Forwarded a detailed internal calculation of Apollo's tax receivable agreement to Epstein.</p>
+  <p class="ev-from">Email exchange, September 2013</p>
+  <p class="ev-body">Arranged a meeting between members of Apollo — including “Leon” and “Josh” — and Epstein on Oct. 22, 2013.</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files (EFTA release) ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files (EFTA release)</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that reference Marc Rowan. Inclusion in these documents is not, by itself, evidence of wrongdoing; Rowan and Apollo say that neither he nor anyone at the firm other than Leon Black had a business or personal relationship with Epstein.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The Department of Justice's release of Epstein records includes the 2013–2016 emails in which Rowan is referenced: a September 2013 message arranging an Apollo meeting with Epstein, a January 2016 inquiry by Epstein's office about purchasing Rowan's private jet, a 2016 exchange about a potential Apollo corporate inversion, and a March 2016 message in which Rowan forwarded an internal Apollo tax calculation to Epstein. The Philadelphia Inquirer (Jan. 30, 2026) and The Daily Pennsylvanian (Feb. 2, 2026) reported these contacts from the DOJ release of Epstein documents. Apollo says any such contact related to Epstein's tax-advisory work for Black.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The Department of Justice's release of Epstein records includes the 2013–2016 emails in which Rowan is referenced: a September 2013 message arranging an Apollo meeting with Epstein, a January 2016 inquiry by Epstein's office about purchasing Rowan's private jet, a 2016 exchange about a potential Apollo corporate inversion, and a March 2016 message in which Rowan forwarded an internal Apollo tax calculation to Epstein. The Philadelphia Inquirer (Jan. 30, 2026) and The Daily Pennsylvanian (Feb. 2, 2026) reported these contacts from the DOJ release of Epstein documents. Apollo says any such contact related to Epstein's tax-advisory work for Black.

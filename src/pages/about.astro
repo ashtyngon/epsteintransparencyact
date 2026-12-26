@@ -4,75 +4,59 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 ---
 
 <BaseLayout
-  title="About the Epstein Files Tracker"
+  title="About this site"
   description="An independent record of the people, documents and events in the Epstein files, and how it is compiled."
 >
-  <!-- Header -->
-  <header class="bg-primary text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6">
-      <Breadcrumbs items={[{ name: 'About', href: '/about' }]} />
-    </div>
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 pb-10">
-      <h1 class="text-3xl md:text-[2.75rem] font-serif font-bold leading-[1.15] mb-4">
-        About the Epstein Files Tracker
-      </h1>
-      <p class="text-base text-white/60 leading-relaxed max-w-2xl">
-        An independent record of the people, documents and events in the Epstein files.
-      </p>
-    </div>
-  </header>
-
-  <!-- Content -->
-  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
-    <div class="prose-article">
-      <h2>What Is This?</h2>
+  <div class="page">
+    <Breadcrumbs items={[{ name: 'About', href: '/about/' }]} />
+    <h1>About this site</h1>
+    <div class="prose">
       <p>
-        The Epstein Transparency Project covers the Epstein files, which the U.S. Justice
-        Department released under the Epstein Files Transparency Act, signed on November 19, 2025.
-        The Epstein Files Transparency Act II became law on December 17, 2026. It lets survivors,
-        states and members of Congress sue over withheld files. It keeps the protection for
-        victims’ names.
+        This is an independent record of the people, documents and events in the Epstein files. It has no connection to
+        the US government.
+      </p>
+      <p>
+        The Justice Department released the files under the Epstein Files Transparency Act, signed on November 19, 2025.
+        The Epstein Files Transparency Act II became law on December 17, 2026. It lets survivors, states and members of
+        Congress sue over withheld files. It keeps the protection for victims’ names.
       </p>
 
-      <h2>Our Approach</h2>
+      <h2>How emails are counted</h2>
       <p>
-        <strong>Documents.</strong> Document counts come from a text search of the 1.38 million
-        documents released by the Justice Department. A document counts as written or received
-        when the person’s name is in the sender or recipient line of an email in it, and as
-        mentioned when the name appears elsewhere. Scanning errors, nicknames and people who
-        share a name make the counts approximate. Up to 40 documents are listed per person,
-        spread across the years. Text shown on this site has the names and contact details of
-        private people removed. Documents that touch on victims, minors, sex, health or family
-        link to the Justice Department only.
+        The numbers come from a text search of the 1.38 million released documents. Copies of the same email count once.
       </p>
+      <ul>
+        <li><strong>Emailed Epstein:</strong> emails the person sent to Jeffrey Epstein.</li>
+        <li><strong>Epstein emailed them:</strong> emails Epstein sent to the person, including copies.</li>
+        <li><strong>Mentioned in emails:</strong> other emails that contain the person’s name.</li>
+      </ul>
       <p>
-        <strong>Connections.</strong> Two people are connected when one of them sent an email
-        on which the other was a recipient. A connection shows contact, nothing more.
-      </p>
-      <p>
-        <strong>Timeline.</strong> A chronological record of key events in the case,
-        from 1976 to December 2026.
-      </p>
-      <p>
-        <strong>People.</strong> Profiles cover people named in the documents, officials,
-        associates, lawyers, witnesses and survivors.
+        The numbers are approximate. The scans contain reading errors, and some people share a name or used an assistant’s
+        address.
       </p>
 
-      <h2>Disclaimer</h2>
+      <h2>How files are shown</h2>
       <p>
-        This site presents publicly available information from established reporting,
-        public records, and official government document releases. Inclusion of any individual
-        in the people database does not imply guilt, wrongdoing, or criminal conduct of any kind.
-        Many individuals appear in the files only in passing, as part of routine correspondence,
-        or because they are mentioned in news articles and links shared with or about Epstein.
-        Each profile specifies the exact nature and context of their connection based on publicly
-        available documents.
+        Each file on a person’s page has one line on what it says. The line was written with AI from the text of the file.
+        The text shown here has the names and contact details of private people removed. Files about victims, minors, sex,
+        health or family are not shown here. Some of them are linked at justice.gov.
+      </p>
+
+      <h2>Connections</h2>
+      <p>
+        Two people are connected when one of them sent an email and the other received it. This shows contact and nothing
+        more.
+      </p>
+
+      <h2>What it means to be named</h2>
+      <p>
+        Being named in these files is not evidence of a crime. Many people appear only in news articles, guest lists or
+        messages between others.
       </p>
 
       <h2>Contact</h2>
       <p>
-        For corrections, takedown requests, or other inquiries, please reach out
-        via email at
+        To report an error or ask for a removal, write to
         <a href="mailto:contact@epsteintransparencyact.com">contact@epsteintransparencyact.com</a>.
       </p>
     </div>

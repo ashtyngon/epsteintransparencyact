@@ -10,6 +10,10 @@ category: named-in-documents
 shortBio: "Kip Thorne is a Caltech physicist who shared the 2017 Nobel Prize in Physics. He attended a March 2006 physics conference on St. Thomas that Jeffrey Epstein paid for."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/kip-thorne.jpg"
+imageCredit: "Cmichel67"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kip_Thorne_in_2022_by_Christopher_Michel.jpg"
 sources:
   - title: "Epstein paid for a conference of top scientists in 2006. His motives are now clear (NPR)"
     url: "https://www.npr.org/2026/03/09/nx-s1-5721150/epstein-paid-for-a-conference-of-top-scientists-in-2006-his-motives-are-now-clear"
@@ -31,3 +35,11 @@ A press release about the conference lists Thorne among about 20 physicists who 
 The conference took place before Epstein's first arrest, in July 2006.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The released files have no emails between Thorne and Epstein. Thorne's name is in emails between other people.
+
+In November 2009, emails to Epstein about a physics conference in Los Angeles had [a list of people that included Thorne](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02435063.pdf). On August 20, 2010, Epstein asked Lisa Randall who knew the most about relativity, and Randall [named "Kip Thorne's group"](/files/EFTA02407164/) among others.
+
+On June 25, 2013, Epstein was sent [a list of scientists to call](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02389130.pdf), and Thorne was on it. The email also spoke of more than 30 organizations Epstein had given money to. On July 1, 2013, the same project [suggested adding Thorne](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02361663.pdf) to the scientists asked to post links on their websites.

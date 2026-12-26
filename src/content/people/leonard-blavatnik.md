@@ -1,14 +1,17 @@
 ---
 name: "Leonard Blavatnik"
-seoTitle: "Is Leonard Blavatnik in the Epstein files? — British-American billionaire businessman"
+seoTitle: "Is Leonard Blavatnik in the Epstein files?"
 seoDescription: "Leonard Blavatnik, the British-American billionaire behind Access Industries, appears in Epstein-files correspondence over more than a decade, including invitations he is reported to have declined."
 aliases: []
 role: "British-American billionaire businessman; founder and chairman of Access Industries"
-image: "/images/people/leonard-blavatnik.jpg"
 category: named-in-documents
 shortBio: "Leonard Blavatnik is a Soviet-born British-American businessman and philanthropist, founder and chairman of the holding company Access Industries and owner of most of Warner Music Group. His name appears in Epstein-files correspondence released by the US Department of Justice, which documents emails and gathering invitations over more than a decade."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/leonard-blavatnik.jpg"
+imageCredit: "Mark Neyman"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Len_Blavatnik.png"
 sources:
   - title: "Epstein files reveal messages with UK billionaire Blavatnik — Middle East Eye"
     url: "https://www.middleeasteye.net/news/epstein-files-reveal-messages-uk-billionaire-blavatnik"
@@ -27,8 +30,6 @@ Middle East Eye additionally cited a trip itinerary that listed a "Harvey Weinst
 
 Yes. Leonard Blavatnik is named among those who appear in the released files, and Middle East Eye, reviewing documents released by the US Department of Justice, reported correspondence between Epstein and Blavatnik spanning more than a decade, including invitations to gatherings that he is described as having declined. Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, invitations, scheduling, contact books or passing references — and the reporting reviewed here records contact and invitations rather than any allegation against Blavatnik. See the sources above for the documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Leonard Blavatnik. Inclusion in these documents is not, by itself, evidence of wrongdoing; the reporting records contact and invitations rather than any allegation against Blavatnik.
-
-- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)** — The Justice Department's release of investigative records includes email correspondence referencing Blavatnik over more than a decade, including gathering invitations he is reported to have declined, as detailed by Middle East Eye.
+- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)**: The Justice Department's release of investigative records includes email correspondence referencing Blavatnik over more than a decade, including gathering invitations he is reported to have declined, as detailed by Middle East Eye.

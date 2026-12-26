@@ -1,14 +1,17 @@
 ---
 name: "Jean Todt"
-seoTitle: "Is Jean Todt in the Epstein files? — Former FIA president; former Ferrari team principal"
+seoTitle: "Is Jean Todt in the Epstein files?"
 seoDescription: "Jean Todt, former FIA president and ex-Ferrari executive, is named in reporting on the Epstein files over a 2017 contact and visit after an introduction."
 aliases: []
 role: "Former FIA president; former Ferrari team principal"
-image: "/images/people/jean-todt.jpg"
 category: named-in-documents
 shortBio: "Jean Todt is a French motorsport executive who led Scuderia Ferrari and served as president of the FIA from 2009 to 2021. He is named in reporting on the Epstein files in connection with a 2017 contact and visit to Jeffrey Epstein's home after a mutual acquaintance introduced them."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/jean-todt.jpg"
+imageCredit: "Photographer: Lukasz Kobus / European Union"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean_Todt_(2023).jpg"
 sources:
   - title: "Epstein Emails Show His F1 Ties Ran Deep — Front Office Sports"
     url: "https://frontofficesports.com/epstein-emails-show-his-f1-ties-ran-deep/"
@@ -25,12 +28,16 @@ Todt's name surfaced in reporting on the Epstein files in connection with corres
 
 The reporting describes contact and a single visit after an introduction; it does not allege wrongdoing by Todt. The sources reviewed for this profile do not include any response or statement from Jean Todt or his representatives addressing the correspondence, so none is recorded here.
 
+## What the emails say
+
+The released files have 2 copies of one email from Todt to Epstein, dated May 6, 2017. Todt wrote that it was nice to get to know Epstein through ["our common friend Terje"](https://www.justice.gov/epstein/files/DataSet%209/EFTA00696037.pdf). Epstein later told [Eduardo Teodorani](/people/eduardo-teodorani/) that Todt had been at his house and called him an ["odd guy"](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02650656.pdf).
+
+Todt's name came up before. On November 30, 2013, [Olivier Colom](/people/olivier-colom/) told Epstein that he was [going out at Todt's that night](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01946433.pdf) and asked if Epstein knew him. He later called the evening ["boring"](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01946617.pdf). In October 2017, a chat between Epstein and "Terje" included [a contact card for Todt](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01614372.pdf).
+
 ## Is Jean Todt in the Epstein files?
 
 Yes. Jean Todt, the former Ferrari executive and former FIA president, is named in reporting on the Epstein files. According to Front Office Sports and Yahoo Sports, Todt was introduced to Jeffrey Epstein in 2017 through their mutual acquaintance Terje Rød-Larsen, exchanged a message with Epstein, and visited Epstein's home; Epstein later described him as "odd." Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, introductions, scheduling, or passing references. See the sources above for the documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Jean Todt. Inclusion in these documents is not, by itself, evidence of wrongdoing; the reporting reviewed here describes only a 2017 introduction and a single visit, and alleges no wrongdoing by Todt.
-
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Todt is named in email correspondence among the Epstein files released by the Department of Justice. As reported by Front Office Sports and Yahoo Sports, a 2017 email shows Todt writing that it was "nice to get to know you through our common friend Terje" — a reference to former Norwegian diplomat Terje Rød-Larsen — after which Epstein noted that Todt had visited his home and described him as "odd."
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Todt is named in email correspondence among the Epstein files released by the Department of Justice. As reported by Front Office Sports and Yahoo Sports, a 2017 email shows Todt writing that it was "nice to get to know you through our common friend Terje" — a reference to former Norwegian diplomat Terje Rød-Larsen — after which Epstein noted that Todt had visited his home and described him as "odd."

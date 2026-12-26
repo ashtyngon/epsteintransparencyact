@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Leonard Mlodinow is a physicist and author who wrote two books with Stephen Hawking. A planning list in the released files marks him as confirmed for a January 2011 scientists' gathering arranged for Jeffrey Epstein."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/leonard-mlodinow.jpg"
+imageCredit: "Martin.haburaj"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Leonard_Mlodinow.jpg"
 sources:
   - title: "The Mindshift Conference: Nobel Laureates, an Academic Impostor, and Jeffrey Epstein (The California Tech)"
     url: "https://tech.caltech.edu/2026/02/24/the-mindshift-conference-nobel-laureates-an-academic-imposter-and-jeffrey-epstein/"

@@ -3,7 +3,6 @@ import { getCollection } from 'astro:content';
 import Graph from 'graphology';
 import forceAtlas2 from 'graphology-layout-forceatlas2';
 import { buildGlobalGraph } from '../../utils/connections';
-import { categoryColorHex } from '../../utils/categories';
 
 /**
  * Static endpoint: emits the people-network graph as JSON with a ForceAtlas2
@@ -92,7 +91,6 @@ export const GET: APIRoute = async () => {
     x: attrs.x,
     y: attrs.y,
     size: attrs.size,
-    color: categoryColorHex[attrs.category] || categoryColorHex.other,
     degree: attrs.degree,
   }));
 

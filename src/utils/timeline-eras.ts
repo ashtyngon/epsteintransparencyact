@@ -10,7 +10,7 @@ export interface Era {
 export const ERAS: Era[] = [
   {
     id: 'origins',
-    label: 'Origins & Network Building',
+    label: 'Before the police case',
     shortLabel: 'Origins',
     dateRange: '1976–2004',
     description:
@@ -19,7 +19,7 @@ export const ERAS: Era[] = [
   },
   {
     id: 'first-prosecution',
-    label: 'First Prosecution',
+    label: 'First prosecution',
     shortLabel: 'Prosecution',
     dateRange: '2005–2011',
     description:
@@ -28,7 +28,7 @@ export const ERAS: Era[] = [
   },
   {
     id: 'exposure',
-    label: 'Public Exposure',
+    label: 'Lawsuits and press reports',
     shortLabel: 'Exposure',
     dateRange: '2014–2018',
     description:
@@ -37,7 +37,7 @@ export const ERAS: Era[] = [
   },
   {
     id: 'reckoning',
-    label: 'Arrest & Death',
+    label: 'Arrest and death',
     shortLabel: 'Reckoning',
     dateRange: '2019',
     description:
@@ -46,7 +46,7 @@ export const ERAS: Era[] = [
   },
   {
     id: 'aftermath',
-    label: 'Aftermath & Accountability',
+    label: 'Maxwell trial and lawsuits',
     shortLabel: 'Aftermath',
     dateRange: '2020–2024',
     description:
@@ -55,7 +55,7 @@ export const ERAS: Era[] = [
   },
   {
     id: 'transparency',
-    label: 'The Transparency Era',
+    label: 'Release of the files',
     shortLabel: 'Transparency',
     dateRange: '2025–Present',
     description:

@@ -1,6 +1,6 @@
 ---
 name: "Steve Bannon"
-seoTitle: "Steve Bannon Named in Epstein Files — Pope Francis Plot, Nobel Connection"
+seoTitle: "Is Steve Bannon in the Epstein files?"
 seoDescription: "DOJ files show Bannon courted Epstein over a documentary he texted would 'take down' Pope Francis, and that he filmed 12–15 hours with Epstein in 2019."
 aliases:
   - "Stephen K. Bannon"
@@ -13,6 +13,9 @@ notableConnections:
   - donald-trump
 firstMentionedDate: 2026-02-14
 image: "/images/people/steve-bannon.jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_Bannon_(54670596383)_(cropped2).jpg"
 sources:
   - title: "Steve Bannon Courted Epstein in Efforts to 'Take Down' Pope Francis — CNN"
     url: "https://www.cnn.com/2026/02/14/world/bannon-epstein-take-down-pope-francis-latam-intl"
@@ -87,8 +90,18 @@ Bannon has acknowledged his contact with Epstein, saying he courted the financie
 
 The released files show that Bannon maintained a personal, communicative relationship with Epstein through at least June 2019 — weeks before Epstein's arrest — and that, by his own account, he filmed roughly 12 to 15 hours of videotaped sessions with Epstein that same year. The communications included discussion of a media project targeting Pope Francis, with Bannon texting that Epstein was its "exec producer," though accounts differ on how serious that proposal was and Epstein did not take it up in the exchange. Bannon is named in the files and has not been accused of any crime in connection with Epstein; he has positioned himself as a public advocate for the files' release while acknowledging his own dealings with Epstein.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Steve Bannon. Inclusion in these documents is not, by itself, evidence of wrongdoing; Bannon has not been accused of any crime in connection with Epstein.
+The files we checked hold 266 emails from Bannon to Epstein and 485 from Epstein to him, sent between December 2017 and May 2019.
 
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Per CNN, the Associated Press, and other reporting on the early-2026 DOJ release, the files contain 2018–2019 text messages and emails between Bannon and Epstein, including the exchange in which Bannon wrote a proposed documentary would "take down [Pope] Francis" and called Epstein its "exec producer," and the September 2018 messages in which Epstein invoked his Nobel Committee ties.
+On January 15, 2018, Epstein told Bannon he was thinking of a lunch for his 65th birthday with [James Watson, Woody Allen and Kathryn Ruemmler](/files/EFTA00910039/), and asked if he would come. Days later Epstein introduced him to [Thomas Pritzker](/people/thomas-pritzker/), and Bannon suggested [meeting at the Regency](/files/EFTA00905060/).
+
+In February 2018 Bannon asked Epstein how to launch a political group by announcing it had ["$100 million worth of bitcoin"](/files/EFTA02524440/). Epstein answered that such gifts [could cause tax problems for the givers](/files/EFTA00881498/).
+
+In April 2018 Epstein introduced him to [Sultan Ahmed Bin Sulayem](/people/sultan-ahmed-bin-sulayem/). Bannon wrote: ["Thanks Jeffrey"](/files/EFTA00826124/). On May 3, 2018, Bin Sulayem offered him [a helicopter tour of Dubai](/files/EFTA00815945/) and a meeting.
+
+On October 6, 2018, Epstein proposed that he and Bannon visit [Noam Chomsky](/people/noam-chomsky/). Bannon answered: ["Honored"](/files/EFTA01020626/). Epstein's schedule for April 5, 2019 lists [an appointment with Ruemmler and Bannon](/files/EFTA00492962/).
+
+## Other records
+
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Per CNN, the Associated Press, and other reporting on the early-2026 DOJ release, the files contain 2018–2019 text messages and emails between Bannon and Epstein, including the exchange in which Bannon wrote a proposed documentary would "take down [Pope] Francis" and called Epstein its "exec producer," and the September 2018 messages in which Epstein invoked his Nobel Committee ties.

@@ -1,12 +1,11 @@
 ---
 name: "Ken Starr"
-seoTitle: "Ken Starr & Epstein Files — From Clinton Prosecutor to Epstein Attorney"
+seoTitle: "Is Ken Starr in the Epstein files?"
 seoDescription: "Ken Starr, the independent counsel known for the Clinton investigation, later joined Jeffrey Epstein's defense team for the 2008 plea deal. He died in 2022."
 aliases:
   - "Kenneth Starr"
   - "Kenneth W. Starr"
 role: "Former independent counsel, attorney, university president (deceased 2022)"
-image: "/images/people/ken-starr.jpg"
 category: "named-in-documents"
 shortBio: "Former independent counsel who led the investigation of President Bill Clinton and later served as president of Baylor University. Starr joined Jeffrey Epstein's defense team and played a role in the legal effort that produced the controversial 2008 non-prosecution agreement in Florida. He died in September 2022."
 notableConnections:
@@ -15,6 +14,10 @@ notableConnections:
   - alexander-acosta
 firstMentionedDate: 2026-01-30
 sensitive: false
+image: "/images/people/ken-starr.jpg"
+imageCredit: "U.S. government"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kenneth_W._Starr.jpg"
 sources:
   - title: "How a Future Trump Cabinet Member Gave a Serial Sex Abuser the Deal of a Lifetime — Miami Herald"
     url: "https://www.miamiherald.com/news/local/article220097825.html"
@@ -36,13 +39,19 @@ The defense team negotiated a non-prosecution agreement with then–U.S. Attorne
 
 In later public comments, Starr described his role favorably. Speaking on the record, as quoted by Fox News, Starr said he was "in the room" during the negotiations, called Alexander Acosta "a person of complete integrity," and said the parties "ultimately came to an agreement that everyone was satisfied with." In 2019, a federal judge (Judge Kenneth Marra of the U.S. District Court for the Southern District of Florida) found that the non-prosecution agreement had violated victims' rights under the Crime Victims' Rights Act; this decision was later overturned by an appellate court in 2020.
 
+## What the emails say
+
+The released files have about 145 emails from Starr to Epstein and 170 from Epstein to Starr, dated 2009 to 2019.
+
+On December 29, 2009, Starr [thanked Epstein for lunch](/files/EFTA02432236/), and Epstein offered to send his helicopter next time. On January 28, 2010, Epstein wished Starr luck and wrote: ["i am forever in your corner"](/files/EFTA00888219/). On January 30, 2010, Starr told him that ["round 3 went well"](/files/EFTA00764363/). On March 15, 2012, Starr wrote: ["My friend, my brother - all is well. Come see me."](/files/EFTA00659594/)
+
+On May 19, 2018, Epstein [introduced Starr to the author Michael Wolff](/files/EFTA01055612/), who was working on a book about the legal case against Donald Trump. On December 21, 2018, Starr asked Epstein about sending in a submission. Epstein answered that it was ["safer for the moment to stand down"](/files/EFTA02611407/), and Starr replied "Got it."
+
 ## Is Ken Starr in the Epstein files?
 
-Ken Starr's connection to Jeffrey Epstein is as one of Epstein's defense attorneys. He was among the defense lawyers who represented Epstein during the proceedings that led to the 2007–2008 federal non-prosecution agreement in Florida. The "Epstein files" are a body of documents detailing Epstein's activities, separate from the roster of his legal representatives, and the reporting reviewed here does not identify Starr as a subject named in those files. Starr's role in this matter was that of legal counsel for Epstein, not that of a person named in those files.
+Ken Starr's connection to Jeffrey Epstein is as one of Epstein's defense attorneys. He was among the defense lawyers who represented Epstein during the proceedings that led to the 2007–2008 federal non-prosecution agreement in Florida. His name is also in the released files. They have emails between Starr and Epstein from 2009 to 2019. Being named in the files is not evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that reference Ken Starr. Starr's role in the Epstein matter was that of one of Epstein's defense lawyers; being named in these records is not, by itself, evidence of wrongdoing.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Starr is referenced in the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), but only as counsel: an email exhibit names "Kenneth Starr" alongside Alan Dershowitz as among the lawyers who negotiated Epstein's plea agreement — the records expressly note he is mentioned "as one of the lawyers," not as an abuser.
-- **[DOJ Office of Professional Responsibility report on the 2006–2008 investigation and non-prosecution agreement (Nov. 2020)](https://www.justice.gov/opr/page/file/1336471/dl)** — This report examines the federal investigation and the resulting non-prosecution agreement that Starr's defense team negotiated with then–U.S. Attorney Alexander Acosta. Starr has said publicly that he was "in the room" during those negotiations.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Starr is referenced in the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), but only as counsel: an email exhibit names "Kenneth Starr" alongside Alan Dershowitz as among the lawyers who negotiated Epstein's plea agreement — the records expressly note he is mentioned "as one of the lawyers," not as an abuser.
+- **[DOJ Office of Professional Responsibility report on the 2006–2008 investigation and non-prosecution agreement (Nov. 2020)](https://www.justice.gov/opr/page/file/1336471/dl)**: This report examines the federal investigation and the resulting non-prosecution agreement that Starr's defense team negotiated with then–U.S. Attorney Alexander Acosta. Starr has said publicly that he was "in the room" during those negotiations.

@@ -1,6 +1,6 @@
 ---
 name: "Peter Mandelson"
-seoTitle: "Peter Mandelson Epstein — Sacked UK Ambassador, Asked to Testify"
+seoTitle: "Is Peter Mandelson in the Epstein files?"
 seoDescription: "Lord Mandelson, sacked as UK Ambassador to the US in September 2025 over his Epstein ties, was arrested by the Met Police and asked by Congress to cooperate in the Epstein probe in February 2026."
 aliases:
   - "Lord Mandelson"
@@ -13,6 +13,9 @@ notableConnections:
   - prince-andrew
 firstMentionedDate: 2026-02-13
 image: "/images/people/peter-mandelson.jpg"
+imageCredit: "UKinUSA from Washington, D.C., USA"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lord_Mandelson_official_headshot_1_(54367603918)_(cropped).jpg"
 sources:
   - title: "Congress Subpoenas Mandelson Over Epstein Ties in Major Probe — The Hill"
     url: "https://thehill.com/homenews/house/5737647-jeffrey-epstein-peter-mandelson-testimony/"
@@ -65,41 +68,28 @@ The committee sought Mandelson's voluntary cooperation; it does not have the aut
 
 The request to Mandelson came amid a broader congressional inquiry into Epstein's network. The House Oversight Committee separately voted to subpoena Attorney General Pam Bondi over the handling of Epstein records, and the fallout from the released files extended to political and business figures in the United States and Europe.
 
-## Evidence
+## What the emails say
 
-These passages come from the Epstein-estate materials released by the **House Oversight Committee** — the 2003 "birthday book" and the released emails — with our annotations connecting each to the claims this profile makes. Read the originals via the links beneath the panel.
+The released files hold about 829 emails from Mandelson to Epstein and 1,754 from Epstein to Mandelson, from 2008 to 2016. On January 22, 2003, Mandelson [asked Ghislaine Maxwell for help with a meeting at Apollo](/files/EFTA00578749/). On November 29, 2009, Epstein [advised him on what to say to "gb"](/files/EFTA01822041/) in a talk that night.
+
+On March 30, 2010, [Jes Staley](/people/jes-staley/) [sent Mandelson talking points on bank rules](/files/EFTA01826780/). On May 11, 2010, Mandelson asked Epstein, ["You won't leave me, will you?"](/files/EFTA01811950/) Epstein answered "never". On June 14, 2010, Epstein [commented on the opening of Mandelson's book](/files/EFTA00747715/). On October 7, 2010, Mandelson [asked Staley about an iron ore mine in Congo](/files/EFTA02418828/), and Staley forwarded the email to Epstein.
+
+On November 9, 2016, the day after the US election, Mandelson wrote, ["Well? What now?"](/files/EFTA01062819/) Epstein answered "Fun".
+
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released documents — U.S. House Oversight Committee</span><span>Epstein estate · 2003–2010</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Birthday-book entry, Peter Mandelson on Epstein · 2003</p>
-      <p class="ev-body">Mandelson described Epstein as “<mark class="ev-hl">my best pal<sup class="ev-num">1</sup></mark>” and an “<mark class="ev-hl">intelligent sharp-witted man<sup class="ev-num">2</sup></mark>”.</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Released emails, Peter Mandelson → Jeffrey Epstein · before 2008</p>
-      <p class="ev-body">Mandelson encouraged Epstein to “<mark class="ev-hl">fight for early release<sup class="ev-num">3</sup></mark>” before his 2008 sentence and suggested the conviction was wrongful and should be challenged.</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Estate financial records · 2003–2004</p>
-      <p class="ev-body"><mark class="ev-hl">Three payments of US$25,000 referencing Mandelson<sup class="ev-num">4</sup></mark> (reported as upwards of $75,000 in total to Mandelson and his husband over the period).</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. This is a text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> "my best pal" — 2003</b><p>From Mandelson's entry in the book compiled for Epstein's 50th birthday — the basis for this profile's account of the years-long relationship.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> "intelligent sharp-witted man" — 2003</b><p>The same birthday-book entry. Mandelson has since apologised "to the women and girls whose voices should have been heard," and says he knew nothing of Epstein's criminal activities.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">3</span> "fight for early release" — before 2008</b><p>The released emails (reported by The Sun) that led Prime Minister Keir Starmer to dismiss Mandelson as UK Ambassador; Starmer called the comments "reprehensible." Mandelson has denied any criminal wrongdoing.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">4</span> $25,000 payments — 2003–2004</b><p>Backs this profile's statement that newly released documents indicate Epstein made three payments referencing Mandelson.</p></div>
-  </div>
+  <p class="ev-from">Birthday-book entry, Peter Mandelson on Epstein, 2003</p>
+  <p class="ev-body">Mandelson described Epstein as “my best pal” and an “intelligent sharp-witted man”.</p>
+  <p class="ev-from">Released emails, Peter Mandelson to Jeffrey Epstein, before 2008</p>
+  <p class="ev-body">Mandelson encouraged Epstein to “fight for early release” before his 2008 sentence and suggested the conviction was wrongful and should be challenged.</p>
+  <p class="ev-from">Estate financial records, 2003–2004</p>
+  <p class="ev-body">Three payments of US$25,000 referencing Mandelson (reported as upwards of $75,000 in total to Mandelson and his husband over the period).</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/" target="_blank" rel="noopener">House Oversight — Epstein estate documents (birthday book) ↗</a> · <a href="https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising" target="_blank" rel="noopener">House Oversight — email correspondence release ↗</a> · <a href="https://zeteo.com/p/epstein-26000-emails-read-search-trump-summers-thiel" target="_blank" rel="noopener">Zeteo searchable copy ↗</a></p>
+<p class="ev-src">Sources: <a href="https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/" target="_blank" rel="noopener">House Oversight — Epstein estate documents (birthday book)</a>, <a href="https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising" target="_blank" rel="noopener">House Oversight — email correspondence release</a>, <a href="https://zeteo.com/p/epstein-26000-emails-read-search-trump-summers-thiel" target="_blank" rel="noopener">Zeteo searchable copy</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Peter Mandelson. Inclusion in these documents is not, by itself, evidence of wrongdoing; Mandelson has denied any criminal wrongdoing in connection with his relationship with Epstein.
-
-- **[House Oversight Committee — additional Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)** — This release includes the "birthday book" compiled for Epstein's 50th birthday in 2003, which contains Mandelson's roughly ten-page entry describing Epstein as "my best pal."
-- **[House Oversight Committee — Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — The released emails are the basis for the correspondence in which Mandelson urged Epstein to "fight for early release" before his 2008 sentence and suggested the conviction should be challenged — the messages that led to his dismissal as UK Ambassador.
+- **[House Oversight Committee: additional Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)**: This release includes the "birthday book" compiled for Epstein's 50th birthday in 2003, which contains Mandelson's roughly ten-page entry describing Epstein as "my best pal."
+- **[House Oversight Committee: Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)**: The released emails are the basis for the correspondence in which Mandelson urged Epstein to "fight for early release" before his 2008 sentence and suggested the conviction should be challenged — the messages that led to his dismissal as UK Ambassador.

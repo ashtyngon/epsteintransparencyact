@@ -1,6 +1,6 @@
 ---
 name: "Christof Koch"
-seoTitle: "Is Christof Koch in the Epstein files? — Neuroscientist"
+seoTitle: "Is Christof Koch in the Epstein files?"
 seoDescription: "Christof Koch, a neuroscientist, attended the January 2011 Mindshift Conference that Jeffrey Epstein hosted. No wrongdoing is alleged."
 aliases: []
 role: "Neuroscientist; former Caltech professor; former Chief Scientist of the Allen Institute for Brain Science"
@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Christof Koch is a neuroscientist and former Caltech professor. He attended the Mindshift Conference that Jeffrey Epstein hosted in January 2011, according to The California Tech."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/christof-koch.jpg"
+imageCredit: "Zereshk"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Koch_TASC2008.JPG"
 sources:
   - title: "The Mindshift Conference: Nobel Laureates, an Academic Impostor, and Jeffrey Epstein (The California Tech)"
     url: "https://tech.caltech.edu/2026/02/24/the-mindshift-conference-nobel-laureates-an-academic-imposter-and-jeffrey-epstein/"
@@ -23,3 +27,11 @@ Yes. The California Tech reported on February 24, 2026 that Koch attended the Mi
 The article says Koch had met Seckel at Caltech and later warned others about him. It does not accuse Koch of wrongdoing.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have no emails between Koch and Epstein. Other people wrote about him.
+
+On September 13, 2010, [Al Seckel](/people/al-seckel/) [listed Koch among people who had confirmed](/files/EFTA01982313/) for a January 2011 meeting on Epstein's island. Another email with Seckel's list [reached Epstein on September 17, 2010](/files/EFTA02419356/). It also names [Frances Arnold](/people/frances-arnold/) and [Gerald Sussman](/people/gerald-jay-sussman/) as confirmed.
+
+On March 24, 2014, after Epstein toured a laboratory in Seattle, a scientist there [told him she would discuss his suggestions with Koch](/files/EFTA02582237/). She wrote that the two "would both enjoy meeting" each other.

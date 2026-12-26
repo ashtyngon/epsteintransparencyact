@@ -1,14 +1,18 @@
 ---
 name: "Bob Kerrey"
-seoTitle: "Is Bob Kerrey in the Epstein files? — Former U.S. senator from Nebraska"
-seoDescription: "Bob Kerrey, a former U.S. senator, met Jeffrey Epstein in 2013. He resigned from the board of Monolith in February 2026 over the ties."
+seoTitle: "Is Bob Kerrey in the Epstein files?"
+seoDescription: "Bob Kerrey, a former U.S. senator, met Jeffrey Epstein in 2013 and 2014. He resigned from the board of Monolith in February 2026 over the ties."
 aliases:
   - "Joseph Robert Kerrey"
 role: "Former U.S. Senator and Governor of Nebraska; Medal of Honor recipient"
 category: official
-shortBio: "Bob Kerrey is a former governor of Nebraska and U.S. senator. Released files show he arranged to meet Jeffrey Epstein at least twice in the summer of 2013. He resigned from the board of the clean-energy company Monolith in February 2026. He is not accused of a crime."
+shortBio: "Bob Kerrey is a former governor of Nebraska and U.S. senator. Released files show he had dinner and breakfast with Jeffrey Epstein in 2013 and met him again in July 2014. He resigned from the board of the clean-energy company Monolith in February 2026. He is not accused of a crime."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/bob-kerrey.jpg"
+imageCredit: "United States Congress"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Senator_Bob_Kerrey.jpg"
 sources:
   - title: "Democrat quits clean energy firm over Epstein links (CNN Business)"
     url: "https://www.cnn.com/2026/02/24/business/epstein-democrat-bob-kerrey"
@@ -26,3 +30,11 @@ Yes. CNN reported on February 24, 2026 that the files show Kerrey arranged to me
 Kerrey confirmed to CNN that he met Epstein in 2013 and said he did so to support a university. "I am willing to accept it was a lack of moral judgment. But the stories and files are misleading," he said. He resigned from the board of Monolith, a Nebraska clean-energy company, saying he did not want to harm it. CNN reported that he has not been accused of criminal wrongdoing.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have about 20 emails from Kerrey to Epstein and about 16 from Epstein to him.
+
+On February 27, 2013, Epstein [invited Kerrey to stop by his house while Bill Gates was there](/files/EFTA00394788/). Kerrey was in California. He wrote: "Invite me again!" On April 9, 2013, Epstein [invited him to a dinner with Woody Allen](/files/EFTA00958014/) on April 23, 2013. The next day Kerrey [wrote "Thanks for a wonderful evening"](/files/EFTA01760931/). On May 5, 2013, he [wrote](/files/EFTA00959964/): "Thanks for breakfast. It was great being with you."
+
+On July 19, 2014, Kerrey [told Epstein](/files/EFTA00694005/): "You are very good company !" On July 20, 2014, Epstein [offered to send a plane for him](/files/EFTA01916387/) if he was in Aspen. On September 29, 2014, Kerrey [called Boris Nikolic "first rate"](/files/EFTA00997848/). He asked if Epstein would invest in Nikolic's fund and when they would next meet.

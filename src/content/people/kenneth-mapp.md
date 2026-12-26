@@ -1,14 +1,17 @@
 ---
 name: "Kenneth Mapp"
-seoTitle: "Is Kenneth Mapp in the Epstein files? — Former Governor of the U.S. Virgin Islands"
+seoTitle: "Is Kenneth Mapp in the Epstein files?"
 seoDescription: "Kenneth Mapp, former Governor of the U.S. Virgin Islands (2015–2019), is named in the Epstein files over 2016 emails about a loan request and meetings."
 aliases: []
 role: "Former Governor of the U.S. Virgin Islands (2015–2019)"
-image: "/images/people/kenneth-mapp.jpg"
 category: official
 shortBio: "Kenneth Mapp is an American politician who served as the eighth Governor of the U.S. Virgin Islands from 2015 to 2019. He is named in the Epstein files in connection with 2016 emails in which he asked Jeffrey Epstein about a loan for the territorial government, and he later acknowledged in sworn testimony having lunch with Epstein on Little St. James."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/kenneth-mapp.jpg"
+imageCredit: "United States Department of the Interior"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kenneth_Ezra_Mapp.png"
 sources:
   - title: "Files reveal Epstein's efforts to influence V.I. officials; emails with Mapp — The Virgin Islands Daily News"
     url: "https://www.virginislandsdailynews.com/news/files-reveal-epstein-s-efforts-to-influence-v-i-officials-emails-with-mapp/article_2dd4fe69-4daf-4dc2-b3b8-37a929002bb6.html"
@@ -25,14 +28,20 @@ Documents released by the U.S. Justice Department include email exchanges betwee
 
 The VI Consortium reports, based on the Justice Department records, that Mapp also sought a $50,000 contribution to his political action committee during his 2018 re-election campaign, and that in sworn testimony given in May 2023 — during litigation between the U.S. Virgin Islands government and JPMorgan Chase — Mapp acknowledged having had lunch with Epstein on Little St. James while serving as governor, placing the meeting around 2016. Neither outlet reports a separate public statement from Mapp responding specifically to the released emails.
 
+## What the emails say
+
+The released files also have emails from August 2014, when Mapp was running for governor.
+
+On August 11, 2014, Cecile de Jongh wrote that Epstein had asked her to [set up a meeting with "gubernatorial candidate Kenneth Mapp"](/files/EFTA00365548/) on August 15, 2014. The email asked the people on it to keep the meeting between them. Later that day de Jongh wrote that [Mapp could meet at 1 pm](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02100947.pdf).
+
+[Epstein's schedule for August 15, 2014](https://www.justice.gov/epstein/files/DataSet%209/EFTA00669663.pdf) lists the meeting. On the morning of August 15, 2014, de Jongh wrote that she had [reconfirmed the time](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02099560.pdf) the day before. A schedule does not show that a meeting took place.
+
 ## Is Kenneth Mapp in the Epstein files?
 
 Yes. Kenneth Mapp, the former Governor of the U.S. Virgin Islands, appears in the Epstein files. The documented context, per The Virgin Islands Daily News and the VI Consortium, is a set of 2016 emails in which Mapp asked Epstein about a possible loan to the territorial government, a later request for a campaign contribution, and Mapp's 2023 sworn testimony acknowledging a lunch meeting with Epstein on Little St. James.
 
 Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, flight logs, contact books, scheduling, photographs, or passing references. See the sources above for the specific, documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Kenneth Mapp. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)** — The Justice Department's release of investigative records includes 2016 email correspondence between Mapp and Epstein concerning territorial financing, and a request for a $50,000 contribution to Mapp's political action committee during his 2018 re-election campaign, as reported by The Virgin Islands Daily News and the VI Consortium.
+- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)**: The Justice Department's release of investigative records includes 2016 email correspondence between Mapp and Epstein concerning territorial financing, and a request for a $50,000 contribution to Mapp's political action committee during his 2018 re-election campaign, as reported by The Virgin Islands Daily News and the VI Consortium.

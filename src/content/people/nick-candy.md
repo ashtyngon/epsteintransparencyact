@@ -1,6 +1,6 @@
 ---
 name: "Nick Candy"
-seoTitle: "Is Nick Candy in the Epstein files? — British luxury property developer"
+seoTitle: "Is Nick Candy in the Epstein files?"
 seoDescription: "Nick Candy, a British luxury property developer and Reform UK treasurer, is named in the Epstein files over 2004 emails with an Epstein associate, Sarah Kellen."
 aliases: []
 role: "British luxury property developer and businessman; Reform UK treasurer"
@@ -25,12 +25,14 @@ Candy is named in the released Epstein files. Reporting by Middle East Eye (Imra
 
 None of the sources reviewed for this profile quoted a direct statement from Candy himself responding to the files. Middle East Eye reported that it had contacted Reform and invited both the party and Candy to comment.
 
+## What the emails say
+
+In late 2004 a woman [answered an email from Candy about joining the aSmallWorld network](/files/EFTA00577004/) and wrote that it would be nice to catch up. On December 5, 2004, a woman told Candy that [Ghislaine Maxwell was sorry to miss his visit](https://www.justice.gov/epstein/files/DataSet%209/EFTA00576931.pdf) and offered dinner. A friend of Maxwell also [wrote to him after a Halloween dinner](https://www.justice.gov/epstein/files/DataSet%209/EFTA00576920.pdf) and hoped to see him again. No emails between Candy and Epstein were found in the released files.
+
 ## Is Nick Candy in the Epstein files?
 
 Yes. Nick Candy is named in the Epstein files on the basis of emails — chiefly from 2004 — in which he was in contact with Epstein's associate Sarah Kellen and asked for Ghislaine Maxwell's contact details, alongside a reported 2010 property dealing involving One Hyde Park. The reporting reviewed here describes correspondence with members of Epstein's network rather than evidence of any unlawful conduct, and the outlets covering it state explicitly that there is no suggestion of wrongdoing on Candy's part. Being named in these documents is not evidence of any crime. See the sources below for the specific, documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Nick Candy. Inclusion in these documents is not, by itself, evidence of wrongdoing; the outlets reviewing the material state explicitly that there is no suggestion of wrongdoing on Candy's part.
-
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Per Middle East Eye and Left Foot Forward (February 2026), the released files contain emails — chiefly from 2004 — in which Candy was in contact with Epstein associate Sarah Kellen and sought the email address and phone number of Ghislaine Maxwell. The reporting describes correspondence with members of Epstein's network rather than evidence of any unlawful conduct.
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Per Middle East Eye and Left Foot Forward (February 2026), the released files contain emails — chiefly from 2004 — in which Candy was in contact with Epstein associate Sarah Kellen and sought the email address and phone number of Ghislaine Maxwell. The reporting describes correspondence with members of Epstein's network rather than evidence of any unlawful conduct.

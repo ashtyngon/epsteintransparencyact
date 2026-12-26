@@ -1,15 +1,18 @@
 ---
 name: "Chris Tucker"
-seoTitle: "Is Chris Tucker in the Epstein files? — Actor and comedian"
+seoTitle: "Is Chris Tucker in the Epstein files?"
 seoDescription: "Chris Tucker, the actor and comedian, traveled on a September 2002 Clinton Foundation humanitarian trip to Africa aboard Jeffrey Epstein's plane. Not accused of wrongdoing."
 aliases: []
 role: "Actor and comedian"
-image: "/images/people/chris-tucker.jpg"
 category: named-in-documents
 shortBio: "Chris Tucker is an American actor and comedian, best known for the Rush Hour film series. He is connected to the Epstein record through a September 2002 humanitarian trip to Africa aboard Jeffrey Epstein's plane, a trip also taken by Bill Clinton and Kevin Spacey. He has not been accused of any wrongdoing."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2002-09-21
+image: "/images/people/chris-tucker.jpg"
+imageCredit: "Gage Skidmore"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chris_Tucker_by_Gage_Skidmore.jpg"
 sources:
   - title: "The Epstein Connections Fueling Conspiracy Theories — FactCheck.org"
     url: "https://www.factcheck.org/2019/08/the-epstein-connections-fueling-conspiracy-theories/"
@@ -26,15 +29,17 @@ FactCheck.org reports that this Africa trip "was the longest trip Clinton took o
 
 An email released by the Justice Department shows a later contact. On August 3, 2013 Epstein's assistant wrote that Tucker had called to say he would be in New York and wondered whether Epstein could have dinner. Epstein replied "Cannot" (EFTA00386125).
 
+## What the emails say
+
+On July 26, 2013, Epstein asked for Tucker's contact details. He [told Lesley Groff to ask if Tucker wanted to stop by](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01966475.pdf) "tonight before his show". Epstein's staff [were told that day that Tucker would come](/files/EFTA02132764/) "sometime before his show tonight". On August 3, 2013, Groff [told Epstein that Tucker had called](/files/EFTA01963012/) and asked about dinner. The files have no email from Tucker to Epstein.
+
 ## Is Chris Tucker in the Epstein files?
 
-Yes. Chris Tucker is named in a 2013 email about a dinner that Epstein declined, and in records of the September 2002 humanitarian trip to Africa aboard Epstein's plane, a flight he shared with Bill Clinton and Kevin Spacey for HIV/AIDS relief work, as documented by FactCheck.org. He has not been accused of any wrongdoing.
+Yes. Chris Tucker is named in 2013 emails about a visit to Epstein before a show and a dinner that Epstein declined, and in records of the September 2002 humanitarian trip to Africa aboard Epstein's plane, a flight he shared with Bill Clinton and Kevin Spacey for HIV/AIDS relief work, as documented by FactCheck.org. He has not been accused of any wrongdoing.
 
 Being named or appearing in connection with the files is **not** evidence of any crime or wrongdoing. People appear in this record in many contexts — flight logs, correspondence, contact books, scheduling, photographs, or passing references. See the sources above for the specific, documented context, and the note at the bottom of this page.
 
-## Documents
+## Other records
 
-Primary-source records that reference Chris Tucker. Inclusion in these documents is not, by itself, evidence of wrongdoing; Tucker has not been accused of any crime.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Tucker is referenced in Ghislaine Maxwell's deposition in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Counsel directs Maxwell to a flight-log exhibit and reads an entry listing "President Clinton, Kevin Spacey, Chris Tucker, Jeffrey Epstein and the initials GM," asking whether she recalls the trip.
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft record Tucker as a passenger on the September 2002 trip to Africa for HIV/AIDS relief work, which he took alongside Bill Clinton and Kevin Spacey.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Tucker is referenced in Ghislaine Maxwell's deposition in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Counsel directs Maxwell to a flight-log exhibit and reads an entry listing "President Clinton, Kevin Spacey, Chris Tucker, Jeffrey Epstein and the initials GM," asking whether she recalls the trip.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft record Tucker as a passenger on the September 2002 trip to Africa for HIV/AIDS relief work, which he took alongside Bill Clinton and Kevin Spacey.

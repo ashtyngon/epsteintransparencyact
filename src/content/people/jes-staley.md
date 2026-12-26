@@ -1,18 +1,21 @@
 ---
 name: "Jes Staley"
-seoTitle: "Jes Staley & Epstein — Barclays CEO Departure, 1,200 Emails"
+seoTitle: "Is Jes Staley in the Epstein files?"
 seoDescription: "Former Barclays CEO Jes Staley exchanged approximately 1,200 emails with Jeffrey Epstein over four years. Departed Barclays in 2021 amid regulatory investigations into his Epstein ties."
 aliases:
   - "James E. Staley"
   - "James Staley"
 role: "Former CEO of Barclays, former JPMorgan executive"
-image: "/images/people/jes-staley.jpg"
 category: "named-in-documents"
 shortBio: "Former CEO of Barclays who exchanged approximately 1,200 emails with Jeffrey Epstein between 2008 and 2012 while a senior executive at JPMorgan. Departed Barclays in November 2021 after UK regulators investigated whether he had been transparent about his Epstein relationship. In 2025 the Upper Tribunal upheld the Financial Conduct Authority's decision to ban him from senior UK finance roles and fined him £1.1 million, finding he had recklessly misled the regulator. JPMorgan separately settled for $290 million with Epstein victims over the bank's relationship with Epstein."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2020-02-13
 sensitive: false
+image: "/images/people/jes-staley.jpg"
+imageCredit: "Prime Minister's Office"
+imageLicense: "GODL-India"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_CEO,_Barclays,_Mr._Jes_Staley_calling_on_the_Prime_Minister,_Shri_Narendra_Modi,_in_New_Delhi_on_July_20,_2016_(cropped).jpg"
 sources:
   - title: "Barclays bank CEO Jes Staley resigns in shadow of probe of Jeffrey Epstein ties — CBS News"
     url: "https://www.cbsnews.com/news/barclays-bank-ceo-quits-in-shadow-of-probe-of-jeffrey-epstein-ties/"
@@ -56,8 +59,18 @@ JPMorgan separately sued Staley, alleging he had hidden Epstein's crimes to keep
 
 Staley has not been charged with any crime, and he has denied knowledge of Epstein's criminal activities. What is documented is that he maintained extensive personal correspondence with Epstein after the 2008 conviction, visited Epstein's U.S. Virgin Islands property, was found by a UK tribunal to have recklessly misled the financial regulator about that relationship, and lost his position at one of the world's largest banks. His former employer paid $290 million to settle claims brought by trafficking victims.
 
-## Documents
+## What the emails say
 
-Primary-source records that document Jes Staley's relationship with Epstein. Being named in these documents is not, by itself, evidence of wrongdoing; Staley has not been charged with any crime and denies knowledge of Epstein's offenses.
+The files released by the Justice Department have about 1,320 emails from Staley to Epstein and about 2,230 from Epstein to Staley. They are dated from July 2008 to October 2015.
 
-- **[Government of the U.S. Virgin Islands v. JPMorgan Chase — court records (S.D.N.Y., 2022)](https://www.justice.gov/epstein/doj-disclosures/court-records-government-united-states-virgin-islands-v-jpmorgan-chase-bank-na-no-122-cv-10904-sdny-2022)** — The USVI's lawsuit against JPMorgan over its handling of Epstein's accounts (No. 1:22-cv-10904). Filings in this case put on the record roughly 1,200 emails between Staley and Epstein and the bank's own third-party claim against Staley; JPMorgan settled with the USVI for $75 million in September 2023. Staley is not identified in the Jan. 2024 *Giuffre v. Maxwell* unsealing.
+- On March 30, 2010, Staley asked for [a call with Epstein and Peter Mandelson](/files/EFTA00762032/). The same day he sent Mandelson [talking points on bank rules](/files/EFTA01826780/). Epstein called them "blather".
+- On September 2, 2010, Epstein told the reporter [Landon Thomas Jr.](/people/landon-thomas-jr/) to contact Staley, a ["very close friend"](/files/EFTA00895262/), off the record.
+- On February 17, 2011, a person writing for Staley sent Epstein [questions from a JPMorgan team](/files/EFTA00904714/) that was working on ideas for Gates.
+- On May 3, 2011, Epstein wrote that Staley was ["like my brother"](/files/EFTA00909962/).
+- On September 28, 2011, Epstein proposed to Staley and [Mary Erdoes](/people/mary-erdoes/) that JPMorgan [pay a share of its profits to an outside entity](/files/EFTA00920609/).
+- On August 21, 2012, Epstein told Thomas that Staley was seen as [the frontrunner to lead a bank](/files/EFTA01887452/).
+- On December 31, 2013, after he had left JPMorgan, Staley wished Epstein a happy new year. He wrote: ["I hope your are on Little St Jeff."](/files/EFTA01944742/)
+
+## Other records
+
+- **[Government of the U.S. Virgin Islands v. JPMorgan Chase: court records (S.D.N.Y., 2022)](https://www.justice.gov/epstein/doj-disclosures/court-records-government-united-states-virgin-islands-v-jpmorgan-chase-bank-na-no-122-cv-10904-sdny-2022)**: The USVI's lawsuit against JPMorgan over its handling of Epstein's accounts (No. 1:22-cv-10904). Filings in this case put on the record roughly 1,200 emails between Staley and Epstein and the bank's own third-party claim against Staley; JPMorgan settled with the USVI for $75 million in September 2023. Staley is not identified in the Jan. 2024 *Giuffre v. Maxwell* unsealing.

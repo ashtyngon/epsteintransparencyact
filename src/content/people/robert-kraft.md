@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "Robert Kraft is the owner of the New England Patriots. He is named in 2019 emails between Jeffrey Epstein and Epstein's lawyer Jack Goldberger, who later joined Kraft's defense team. No direct contact between Kraft and Epstein is shown."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/robert-kraft.jpg"
+imageCredit: "Office of the Governor of Massachusetts"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_Kraft_52918031556_o_(2)_(cropped)_(cropped).jpg"
 sources:
   - title: "Jeffrey Epstein wanted Robert Kraft to hire his lawyer amid Patriots owner's prostitution case, documents show (Boston Globe)"
     url: "https://www.bostonglobe.com/2026/02/02/metro/robert-kraft-jeffrey-epstein-documents-justice-department/"
@@ -26,3 +30,13 @@ On 22 February 2019 Epstein's lawyer Jack Goldberger wrote to him about a solici
 Kraft was never arrested, the Globe reported. He faced a misdemeanor solicitation charge, which was later dropped.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold no emails between Kraft and Epstein. Other people's messages and company papers name him.
+
+On August 17, 2014, Epstein asked [Bill Gates](/people/bill-gates/), "who do you know and like? or would like to know." He then gave a list of names that included ["bob kraft"](/files/EFTA00995604/). The email does not say that Epstein knew Kraft.
+
+A report by the company Reporty for December 2016 lists Kraft as [an investor of $1 million](https://www.justice.gov/epstein/files/DataSet%209/EFTA00614842.pdf).
+
+In February 2019 an FBI news briefing quoted ABC News on [a police case in Florida involving Kraft](https://www.justice.gov/epstein/files/DataSet%209/EFTA00160949.pdf), who denied it. On March 10, 2019, [Steve Bannon](/people/steve-bannon/) sent Epstein a news article about that case. Epstein answered: ["90 percent inaccurate"](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02630940.pdf).

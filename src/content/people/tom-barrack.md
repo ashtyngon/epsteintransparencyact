@@ -1,6 +1,6 @@
 ---
 name: "Tom Barrack"
-seoTitle: "Tom Barrack Epstein — Trump Inaugural Chair Named in Files"
+seoTitle: "Is Tom Barrack in the Epstein files?"
 seoDescription: "Tom Barrack, Trump's 2017 inaugural chair and Colony Capital founder, was in regular contact with Epstein for years after Epstein's 2008 conviction, per a CBS News review of files."
 aliases:
   - "Thomas Barrack"
@@ -13,6 +13,9 @@ notableConnections:
   - donald-trump
 firstMentionedDate: 2026-02-14
 image: "/images/people/tom-barrack.jpg"
+imageCredit: "US State Department"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:United_States_Ambassador_to_Turkey_Thomas_Joseph_Barrack_Jr.jpg"
 sources:
   - title: "Trump insider Tom Barrack kept in regular contact with Jeffrey Epstein for years, files show — CBS News"
     url: "https://www.cbsnews.com/news/tom-barrack-jeffrey-epstein-files/"
@@ -47,9 +50,17 @@ Barrack's appearance in the Epstein files drew attention because of his close ti
 
 Several figures named in the February 2026 release stepped down within days. Goldman Sachs general counsel Kathryn Ruemmler resigned on February 12, 2026, and Sultan Ahmed bin Sulayem resigned as chief executive and chairman of Dubai's DP World on February 13, 2026, both over their disclosed ties to Epstein. As of the February 2026 reporting, Barrack had not resigned and continued to serve as U.S. ambassador to Turkey and as a U.S. special envoy.
 
-## Documents
+## What the emails say
 
-Primary-source records that reference Tom Barrack. Inclusion in these documents is not, by itself, evidence of wrongdoing; CBS News found no evidence that Barrack participated in or had knowledge of any criminal conduct by Epstein, and he has not been charged.
+The files we checked hold 44 emails from Barrack to Epstein and 104 from Epstein to him. On September 14, 2009, after Epstein left jail, Barrack wrote: ["Thinking about u_hope u r good and life is calm again."](/files/EFTA02436988/) On August 14, 2011, he wrote: ["Miss u"](/files/EFTA00695161/).
 
-- **[House Oversight Committee — Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — Barrack appears in Epstein's correspondence among the records made public in the 2025–2026 disclosures. A CBS News analysis of more than 100 texts and email exchanges found Barrack "was in regular, close contact with Jeffrey Epstein for years after Epstein's 2008 conviction," spanning roughly 2002 through 2018, including mutual introductions to diplomats and investors and discussions of business opportunities.
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Barrack's correspondence with Epstein forms part of the broader body of Epstein records released by the U.S. Department of Justice under the Epstein Files Transparency Act in February 2026.
+In January 2012 they planned a tour of Epstein's New York house for a guest whose name is blacked out. Epstein asked if he should take down [photos of Bill Gates with Lawrence Summers](/files/EFTA01844429/). Barrack later wrote: ["He saw ur house."](/files/EFTA02024040/) He said it did not have enough bedrooms for the guest.
+
+On March 9, 2016, Epstein told him he got many calls a week from reporters, and that he always said ["i have nothing to say"](/files/EFTA00665155/). Barrack answered: "Let's catch up". On July 14, 2016, Epstein told [Peter Thiel](/people/peter-thiel/) that Barrack was ["great"](/files/EFTA02456884/) and was raising money for Donald Trump.
+
+On April 1, 2017, Epstein asked him: ["you ok? im aware of madness"](/files/EFTA01050962/). In July 2017 Barrack [suggested architects for Epstein's second island](/files/EFTA00638377/).
+
+## Other records
+
+- **[House Oversight Committee: Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)**: Barrack appears in Epstein's correspondence among the records made public in the 2025–2026 disclosures. A CBS News analysis of more than 100 texts and email exchanges found Barrack "was in regular, close contact with Jeffrey Epstein for years after Epstein's 2008 conviction," spanning roughly 2002 through 2018, including mutual introductions to diplomats and investors and discussions of business opportunities.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Barrack's correspondence with Epstein forms part of the broader body of Epstein records released by the U.S. Department of Justice under the Epstein Files Transparency Act in February 2026.

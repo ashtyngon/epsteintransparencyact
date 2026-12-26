@@ -1,14 +1,17 @@
 ---
 name: "Carl Icahn"
-seoTitle: "Is Carl Icahn in the Epstein files? — Activist investor"
+seoTitle: "Is Carl Icahn in the Epstein files?"
 seoDescription: "Carl Icahn, the activist investor, is listed in a 1990s address book attributed to Jeffrey Epstein and named in 2014 scheduling emails. No wrongdoing is alleged."
 aliases: []
 role: "Activist investor and businessman, founder of Icahn Enterprises"
-image: "/images/people/carl-icahn.jpg"
 category: named-in-documents
-shortBio: "Carl Icahn is an American activist investor and the founder of Icahn Enterprises. His name is in a 1990s address book attributed to Jeffrey Epstein. In 2014 emails Epstein asked his staff to arrange time with Icahn. The emails do not show whether the two men met. Being listed is not evidence of wrongdoing."
+shortBio: "Carl Icahn is an American activist investor and the founder of Icahn Enterprises. His name is in a 1990s address book attributed to Jeffrey Epstein. In 2014 emails Epstein asked his staff to arrange time with Icahn. In July 2014 an assistant wrote that the two had spent time together that weekend. Being listed is not evidence of wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/carl-icahn.jpg"
+imageCredit: "AviateHistory"
+imageLicense: "CC0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Icahn,_1980s.jpg"
 sources:
   - title: "Jeffrey Epstein's 'little black book' just went up for auction. Here's whose names are listed in it — Scripps News"
     url: "https://www.scrippsnews.com/us-news/jeffrey-epsteins-little-black-book-just-went-up-for-auction-heres-whose-names-are-listed-in-it"
@@ -23,8 +26,14 @@ Carl Icahn is an American activist investor and businessman, and the founder of 
 
 Icahn's name appears in an address book attributed to Epstein. According to a [Business Insider report republished by Yahoo News](https://www.yahoo.com/news/billionaires-carl-icahn-john-catsimatidis-154500742.html), Icahn's name appears in a newly surfaced address book dating to 1997 that likely belonged to Epstein, and his entry is one of a few highlighted in yellow — the significance of the highlighting being unclear. That report states that a representative for Icahn declined to comment, and it describes no meeting, communication, or business dealing between the two men beyond the listing itself. [Scripps News](https://www.scrippsnews.com/us-news/jeffrey-epsteins-little-black-book-just-went-up-for-auction-heres-whose-names-are-listed-in-it), reporting on the auction of an Epstein "little black book" dating from the mid-1990s, also lists Icahn among the names in that book and notes that none of the prominent figures listed have been implicated in Epstein's crimes.
 
-Emails released by the Justice Department in 2026 also name Icahn. On August 12, 2014 Epstein asked his assistant to "see if icahn has time to meet" (EFTA00365030). A schedule sent to Epstein on September 8, 2014 has the reminder "Call Icahn" (EFTA00363580). The emails do not show whether a call or meeting took place.
+Emails released by the Justice Department in 2026 also name Icahn. On August 12, 2014 Epstein asked his assistant to "see if icahn has time to meet" (EFTA00365030). A schedule sent to Epstein on September 8, 2014 has the reminder "Call Icahn" (EFTA00363580). These two emails do not show whether that call or meeting took place.
+
+## What the emails say
+
+On February 14, 2011, Epstein [told Jes Staley that Leon Black and Icahn would be on a boat](/files/EFTA00903859/) in St. Barts.
+
+On July 28, 2014, Epstein's assistant [asked for Icahn's phone number](/files/EFTA00365878/). The assistant wrote that "Jeffrey and Carl 'hung out' Saturday night". Two weeks later, on August 12, 2014, Epstein asked if Icahn had time to meet. The files have no email from Icahn to Epstein.
 
 ## Is Carl Icahn in the Epstein files?
 
-Yes. His name is in a 1990s address book attributed to Epstein, as Business Insider and Scripps News reported, and in 2014 emails in which Epstein asked his staff to arrange time with him. An address-book entry is contact information, and the emails do not show that a meeting took place. Scripps News noted that none of the prominent people listed in the book have been implicated in Epstein's crimes. Being named is not evidence of any crime or wrongdoing.
+Yes. His name is in a 1990s address book attributed to Epstein, as Business Insider and Scripps News reported, and in 2014 emails in which Epstein asked his staff to arrange time with him. A July 28, 2014 email from Epstein's assistant says the two spent time together that Saturday night. An address-book entry is contact information. Scripps News noted that none of the prominent people listed in the book have been implicated in Epstein's crimes. Being named is not evidence of any crime or wrongdoing.

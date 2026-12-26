@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Martha Stewart is a media personality and businesswoman. Emails and schedules from 2013 to 2016 in the released files show Jeffrey Epstein's office in contact with her or her staff."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/martha-stewart.jpg"
+imageCredit: "Colleen Sturtevant"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Martha_stewart.jpg"
 sources:
   - title: "Breaking down boldface names in the Epstein files (CNN)"
     url: "https://www.cnn.com/2026/02/03/politics/epstein-files-musk-lutnick-branson-emails"
@@ -25,3 +29,11 @@ Yes. Martha Stewart is named in emails and schedules from Jeffrey Epstein's offi
 In a message from February 2014 an assistant told Epstein that Stewart was asking whether he had room on his plane to and from the TED conference (EFTA02581858). The documents reviewed here do not show whether she flew with him. In April 2016 his assistant Lesley Groff wrote to Stewart's office (EFTA00326214).
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The released files have no emails sent directly between Stewart and Epstein. Stewart's name is in about 165 emails, many of them from the publicist Peggy Siegal.
+
+On August 3, 2010, Siegal told Epstein that she [might travel with Stewart](/files/EFTA00737353/) the next week. On November 2, 2013, Stewart sent a short message that was passed on by email: ["Have Jeffrey call me. Martha"](/files/EFTA00975192/). On December 1, 2013, Siegal wrote to Epstein that [Stewart had cooked Thanksgiving dinner](/files/EFTA02403996/) for her in Bedford, New York.
+
+On May 7, 2017, the artist Andres Serrano asked Epstein: ["Did you go Frieze? Martha Stewart went!"](/files/EFTA02650131/) Frieze is an art fair.

@@ -1,15 +1,18 @@
 ---
 name: "Stacey Plaskett"
-seoTitle: "Is Stacey Plaskett in the Epstein files? — U.S. Delegate for the U.S. Virgin Islands"
+seoTitle: "Is Stacey Plaskett in the Epstein files?"
 seoDescription: "Stacey Plaskett, U.S. Delegate for the Virgin Islands, exchanged texts with Jeffrey Epstein during a 2019 House hearing. She said she sought information; a censure vote failed."
 aliases: []
 role: "U.S. Delegate for the U.S. Virgin Islands; governor-elect"
-image: "/images/people/stacey-plaskett.jpg"
 category: official
 shortBio: "Stacey Plaskett is the nonvoting Delegate to the U.S. House of Representatives from the U.S. Virgin Islands. Released estate records show she exchanged text messages with Jeffrey Epstein during a February 2019 House hearing; she has said she believed Epstein had useful information and noted he was then a Virgin Islands constituent."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2019-02-27
+image: "/images/people/stacey-plaskett.jpg"
+imageCredit: "House Creative Services"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stacey_Plaskett_119th_Congress.jpg"
 sources:
   - title: "House votes against censuring Rep. Plaskett over texting Epstein during congressional hearing — ABC News"
     url: "https://abcnews.com/US/house-votes-censuring-plaskett-epstein-texts/story?id=127670527"
@@ -26,12 +29,18 @@ According to ABC News, released documents showed that on February 27, 2019 — t
 
 Plaskett has defended the exchange. ABC News quoted her telling CNN, "I believed that Jeffrey Epstein had information, and I was going to get information to get at the truth," and adding, "Having a friendship with him is not something that I would deem to have." On the House floor, per ABC News, she said she "began to get innumerable texts from friends, from foes, from constituents," including one from Epstein, "who at the time, was my constituent, who ... was sharing information with me." Newsweek reported that her office said she "received texts from staff, constituents and the public at large offering advice, support and in some cases partisan vitriol, including from Epstein."
 
+## What the emails say
+
+The files we checked hold 5 emails from Plaskett to Epstein's side and none that Epstein wrote to her himself.
+
+On August 11, 2014, the lawyer [Erika Kellerhals](/people/erika-kellerhals/) asked Epstein's office when he had ["30 min to meet with Stacey on Friday"](/files/EFTA02100896/). His schedule for August 18, 2014 lists [an 11:00 am appointment with Kellerhals and Plaskett](/files/EFTA02099303/), before he left his island for New York.
+
+On July 12, 2018, Plaskett sent Epstein's office an invitation to a fundraiser in New York. She wrote: ["I would be grateful for his support"](/files/EFTA02250296/). The office asked for the largest amount allowed. Plaskett answered that "our campaign can receive $5,400 from each individual contributor", because there would be a primary and a general election.
+
 ## Is Stacey Plaskett in the Epstein files?
 
 Yes. Released records and reporting reviewed for this profile document that Stacey Plaskett exchanged text messages with Jeffrey Epstein during the February 27, 2019, House Oversight Committee hearing at which Michael Cohen testified, and that Epstein supplied her with information used in her questioning. A 2025 House resolution to censure her over the texts failed. Plaskett has said she sought information to "get at the truth" and has noted that Epstein, who owned property in the U.S. Virgin Islands, was a constituent at the time. Being named in or connected to the Epstein files is not, by itself, evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Stacey Plaskett. Inclusion in these documents is not, by itself, evidence of wrongdoing; Plaskett has said she was seeking information and was not censured by the House.
-
-- **[House Oversight Committee — additional Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)** — As ABC News and Newsweek reported, this 20,000-page release of Epstein estate records includes the text exchange in which Epstein fed Plaskett information — including a reference to Rhona Graff as "keeper of the secrets" — during the February 27, 2019 hearing at which Michael Cohen testified, followed by Epstein's message "Good work."
+- **[House Oversight Committee: additional Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)**: As ABC News and Newsweek reported, this 20,000-page release of Epstein estate records includes the text exchange in which Epstein fed Plaskett information — including a reference to Rhona Graff as "keeper of the secrets" — during the February 27, 2019 hearing at which Michael Cohen testified, followed by Epstein's message "Good work."

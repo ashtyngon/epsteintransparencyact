@@ -1,6 +1,6 @@
 ---
 name: "Sultan Ahmed Bin Sulayem"
-seoTitle: "Bin Sulayem Epstein — DP World CEO Forced Out"
+seoTitle: "Is Sultan Ahmed Bin Sulayem in the Epstein files?"
 seoDescription: "DP World CEO Sultan Ahmed bin Sulayem forced out after appearing 4,700+ times in Epstein files. Managed 80+ ports globally, P&O Ferries."
 aliases:
   - "Bin Sulayem"
@@ -11,6 +11,9 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-02-13
 image: "/images/people/sultan-ahmed-bin-sulayem.jpg"
+imageCredit: "World Economic Forum"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sultan_Ahmed_bin_Sulayem_(born_1955)_at_World_Economic_Forum_Annual_Meeting_2025.png"
 sources:
   - title: "Head of Dubai-based ports giant DP World quits after Epstein links revealed — BBC News"
     url: "https://www.bbc.com/news/articles/ce82xgd2g3yo"
@@ -60,9 +63,17 @@ Bin Sulayem's departure was one of the most consequential corporate exits trigge
 
 The scale of his mentions in the files — more than 4,700 — raised questions about the depth and duration of Epstein's connections to powerful figures in the Middle East, and about what role those connections played in Epstein's financial and social network.
 
-## Documents
+## What the emails say
 
-Primary-source records that reference Sultan Ahmed Bin Sulayem. Inclusion in these documents is not, by itself, evidence of wrongdoing; the specific nature of the communications remains the subject of ongoing review, and Bin Sulayem has not been charged with any crime.
+The files we checked hold 1,446 emails from Bin Sulayem to Epstein and 1,566 from Epstein to him, sent between April 2009 and March 2019. Many are about business and introductions.
 
-- **[House Oversight Committee — Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — Bin Sulayem appears in Epstein's email correspondence among the records made public in the 2025–2026 disclosures. A Justice Department spokesperson said his name appears more than 4,700 times in the released files, CBS News reported.
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — The Bin Sulayem correspondence forms part of the broader body of Epstein records released by the U.S. Department of Justice under the Epstein Files Transparency Act.
+On November 9, 2009, Bin Sulayem forwarded Epstein a letter he had sent to [Peter Mandelson](/people/peter-mandelson/) [about the London Gateway port](/files/EFTA00768545/). In December 2009 he agreed to [meet Thomas Pritzker in Dubai](/files/EFTA00743899/). On April 1, 2010, Epstein asked if he could see [Jean-Luc Brunel](/people/jean-luc-brunel/), whom he called ["my great friend"](/files/EFTA00747717/).
+
+On July 31, 2013, Bin Sulayem wrote to [Joi Ito](/people/joi-ito/) that he was ["always very happy to meet any one from the Epstein club !"](/files/EFTA00675167/) On June 4, 2016, he told Epstein he planned to [arrive in St. Thomas on June 9](/files/EFTA02050821/) and leave the next day.
+
+On July 10, 2017, Epstein said Dubai should back a digital currency. Bin Sulayem answered: ["I want to do this"](/files/EFTA02346556/). In May 2018 he offered [Steve Bannon](/people/steve-bannon/), whom he had met through Epstein, [a helicopter tour of Dubai](/files/EFTA00815945/). The same month Epstein told [Jide Zeitlin](/people/jide-zeitlin/) that Bin Sulayem was ["totally trustworthy"](/files/EFTA02452897/). On November 2, 2018, he introduced him to [Miroslav Lajčák](/people/miroslav-lajcak/) [by email](/files/EFTA01017895/).
+
+## Other records
+
+- **[House Oversight Committee: Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)**: Bin Sulayem appears in Epstein's email correspondence among the records made public in the 2025–2026 disclosures. A Justice Department spokesperson said his name appears more than 4,700 times in the released files, CBS News reported.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: The Bin Sulayem correspondence forms part of the broader body of Epstein records released by the U.S. Department of Justice under the Epstein Files Transparency Act.

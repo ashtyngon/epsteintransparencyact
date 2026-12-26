@@ -1,6 +1,6 @@
 ---
 name: "Joanna Rubinstein"
-seoTitle: "Joanna Rubinstein Epstein — Sweden for UNHCR Chair Resigns After Island Visit Revealed"
+seoTitle: "Is Joanna Rubinstein in the Epstein files?"
 seoDescription: "Joanna Rubinstein resigned as chair of Sweden for UNHCR after unsealed documents revealed she visited Jeffrey Epstein's private island in 2012."
 aliases: []
 role: "Former Chair of Sweden for UNHCR"
@@ -30,8 +30,14 @@ Rubinstein resigned as chair of Sweden for the U.N. High Commission for Refugees
 
 Her case was among several announced in the same week in February 2026, alongside that of former French culture minister [Jack Lang](/people/jack-lang), as international institutions moved to limit reputational damage from the ongoing document releases.
 
-## Documents
+## What the emails say
 
-Primary-source records that reference Joanna Rubinstein. Inclusion in these documents is not, by itself, evidence of wrongdoing; Rubinstein has said that what has since emerged about the abuse is "appalling" and that she "strongly distance[s]" herself from it.
+The released files have 2 emails from Rubinstein to Epstein and one from Epstein to her, all about the visit in December 2012. About 30 other emails mention her name.
 
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Rubinstein is referenced in records among the Epstein files released by the Department of Justice. As reported by Anadolu Agency, France 24, and the Swedish newspaper Expressen, the material includes a December 26, 2012 email in which Rubinstein thanked Epstein for "a wonderful lunch and an afternoon in paradise" following a family visit to his private island, Little St. James. The disclosure prompted her resignation as chair of Sweden for the UNHCR.
+- On July 26, 2011, an email said that Rubinstein and her husband [might meet Epstein and Eva Andersson-Dubin](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02185354.pdf) in September 2011.
+- On September 15, 2011, [Lesley Groff](/people/lesley-groff/) asked Epstein if a lunch with Rubinstein could go ahead without him. He answered: ["ok with me"](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01856779.pdf).
+- On December 26, 2012, Epstein answered Rubinstein's thank you email for lunch on the island with one word, ["tack"](https://www.justice.gov/epstein/files/DataSet%209/EFTA00950884.pdf). It is Swedish for "thanks".
+
+## Other records
+
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Rubinstein is referenced in records among the Epstein files released by the Department of Justice. As reported by Anadolu Agency, France 24, and the Swedish newspaper Expressen, the material includes a December 26, 2012 email in which Rubinstein thanked Epstein for "a wonderful lunch and an afternoon in paradise" following a family visit to his private island, Little St. James. The disclosure prompted her resignation as chair of Sweden for the UNHCR.

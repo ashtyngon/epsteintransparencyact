@@ -1,6 +1,6 @@
 ---
 name: "Boris Nikolic"
-seoTitle: "Is Boris Nikolic in the Epstein files? — Biotech venture capitalist; former chief science adviser to Bill Gates"
+seoTitle: "Is Boris Nikolic in the Epstein files?"
 seoDescription: "Boris Nikolic, a biotech investor and former chief science adviser to Bill Gates, was named the backup executor of Jeffrey Epstein's will. He said he never consented to the role."
 aliases: []
 role: "Biotech venture capitalist; former chief science and technology adviser to Bill Gates; co-founder of Biomatics Capital"
@@ -28,6 +28,16 @@ Nikolic's documented appearance in connection with [Jeffrey Epstein](/people/jef
 Nikolic has said he did not agree to the designation. Fox Business reported that he said he was "shocked" and that his spokesperson stated "he was never consulted on these matters and has no intent to fulfill these duties, whatsoever." Fox News quoted Nikolic as saying, "I was not consulted in these matters and I have no intent to fulfill these duties, whatsoever." According to Fox Business, a spokesperson said Nikolic and Epstein "had no business ties," though both had been clients of JPMorgan Chase's private bank; Fox News reported that the extent of their relationship was unclear.
 
 Emails released by the Justice Department show that Nikolic and Epstein corresponded for years, from 2009 on. In October 2011 Nikolic wrote to Epstein about introducing him to Christopher Poole, the founder of 4chan, MS NOW reported.
+
+## What the emails say
+
+The files have about 4,470 emails from Nikolic to Epstein and about 6,740 from Epstein to him, from October 2009 to April 2019.
+
+On December 20, 2009, Epstein [introduced him to Peter Mandelson](/files/EFTA00766683/). On January 30, 2011, Nikolic [asked to bring "bill"](/files/EFTA01801573/) at 7:30 pm the next day. In August 2013 Epstein [sent him a draft agreement by Darren Indyke](/files/EFTA01142680/) on leaving his job with [Bill Gates](/people/bill-gates/). On August 29, 2013, Epstein [sent the terms agreed with Gates](/files/EFTA00649520/), with a "2.5 million advance". Nikolic wrote: "It was difficult for everyone involved."
+
+On December 21, 2013, Epstein [asked Richard Merkin to invest at least $10 million](/files/EFTA00979353/) in a health fund planned by Nikolic and [Yuri Milner](/people/yuri-milner/). In April 2014 Milner's side [explained why it would not go ahead with the fund](/files/EFTA00988435/). Epstein [drafted a reply for Nikolic](/files/EFTA00988442/).
+
+On April 6, 2019, Nikolic [wrote to Epstein](/files/EFTA02635610/): "Called you twice."
 
 ## Is Boris Nikolic in the Epstein files?
 

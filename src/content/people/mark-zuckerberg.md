@@ -1,15 +1,18 @@
 ---
 name: "Mark Zuckerberg"
-seoTitle: "Is Mark Zuckerberg in the Epstein files? — Co-founder and CEO of Meta"
+seoTitle: "Is Mark Zuckerberg in the Epstein files?"
 seoDescription: "Mark Zuckerberg met Jeffrey Epstein at a 2015 dinner in Palo Alto, his spokesperson said. Emails about contact details followed; no reply from him is shown."
 aliases: []
 role: "Co-founder, chairman, and CEO of Meta Platforms"
-image: "/images/people/mark-zuckerberg.jpg"
 category: named-in-documents
 shortBio: "Mark Zuckerberg is the co-founder, chairman, and CEO of Meta Platforms (formerly Facebook). He was at an August 2015 dinner in Palo Alto that Jeffrey Epstein also attended. Released emails show Epstein's office and Reid Hoffman following up afterwards. His spokesperson said he met Epstein once in passing and did not communicate with him again."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2015-08-20
+image: "/images/people/mark-zuckerberg.jpg"
+imageCredit: "The White House"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg"
 sources:
   - title: "Mark Zuckerberg's 'Wild' Dinner With Epstein Revealed in Files — The Daily Beast"
     url: "https://www.thedailybeast.com/mark-zuckerbergs-wild-dinner-with-epstein-revealed-in-files/"
@@ -32,12 +35,16 @@ On August 5, 2015, Epstein's assistant Lesley Groff sent Epstein's contact detai
 
 A spokesperson for Zuckerberg told Vanity Fair in 2019: "Mark met Epstein in passing one time at a dinner honoring scientists that was not organized by Epstein. Mark did not communicate with Epstein again following the dinner."
 
+## What the emails say
+
+On February 9, 2012, Ian Osborne told Epstein that he had been in [meetings with Larry Page and Zuckerberg](/files/EFTA00660701/) in Silicon Valley. On May 21, 2012, the film director Michel Hazanavicius joked to Epstein that [Zuckerberg could be given the Nobel prize](/files/EFTA00935405/).
+
+On July 26, 2015, Joi Ito told Epstein about [a dinner with Zuckerberg, Reid Hoffman and others](/files/EFTA00850328/) that had been planned "for like a year". On July 31, 2015, the details were sent out for the dinner on August 2, 2015. [The guest list has both Epstein and Zuckerberg on it](/files/EFTA02073963/), with Hoffman, Peter Thiel and Elon Musk.
+
 ## Is Mark Zuckerberg in the Epstein files?
 
 Yes. Mark Zuckerberg is named in released emails about an August 2015 dinner in Palo Alto that Epstein also attended, and in messages sent to him or his office in the days after it. His spokesperson said he met Epstein once in passing and did not communicate with him again. Being named in these documents is not evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that reference Mark Zuckerberg. Inclusion in these documents is not, by itself, evidence of wrongdoing; his spokesperson says he met Epstein in passing once and had no further contact.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — Among the Department of Justice's release of Epstein records is a photograph Epstein sent himself (dated August 3, 2015) showing attendees at an August 2015 Palo Alto dinner, including Zuckerberg and Priscilla Chan, and an August 20, 2015 email in which Epstein described the gathering as "wild." The release also has the August 5, 2015 messages from Epstein's assistant and Reid Hoffman. The Daily Beast and the San Francisco Chronicle reported on these records.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: Among the Department of Justice's release of Epstein records is a photograph Epstein sent himself (dated August 3, 2015) showing attendees at an August 2015 Palo Alto dinner, including Zuckerberg and Priscilla Chan, and an August 20, 2015 email in which Epstein described the gathering as "wild." The release also has the August 5, 2015 messages from Epstein's assistant and Reid Hoffman. The Daily Beast and the San Francisco Chronicle reported on these records.

@@ -1,6 +1,6 @@
 ---
 name: "Katie Couric"
-seoTitle: "Is Katie Couric in the Epstein files? — Television journalist"
+seoTitle: "Is Katie Couric in the Epstein files?"
 seoDescription: "Katie Couric attended a December 2010 dinner at Jeffrey Epstein's home and thanked him by email. A source said it was the only time she met him."
 aliases: []
 role: "Television journalist and host"
@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Katie Couric is a television journalist. She attended a dinner at Jeffrey Epstein's Manhattan home in December 2010 with the then Prince Andrew. Two days later she thanked Epstein by email and declined another invitation."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/katie-couric.jpg"
+imageCredit: "PhilipRomanoPhoto"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:KatieCouric-byPhilipRomano.jpg"
 sources:
   - title: "New emails show how Epstein used the media to rehab his reputation (Semafor)"
     url: "https://www.semafor.com/article/02/08/2026/new-emails-show-how-epstein-used-the-media-to-rehab-his-reputation"
@@ -25,3 +29,11 @@ Yes. Couric attended a dinner at Epstein's home in 2010. The dinner was held at 
 A source close to Couric told The Hollywood Reporter that the dinner was the first and last time she was with Epstein, according to NTD.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+On December 3, 2010, a reporter asked Couric about a dinner for Prince Andrew. Couric sent the message to the publicist Peggy Siegal, who [passed on Epstein's advice](/files/EFTA02413967/). He suggested an answer: "The dinner was private and off the record".
+
+On December 4, 2010, Epstein invited Couric to tea. Couric declined and [thanked him for the dinner](/files/EFTA00751174/), which she said had "an interesting, very eclectic crowd".
+
+On March 1, 2011, Couric wrote to Siegal that the invitation to Epstein's house had ["brought me a world of trouble"](/files/EFTA01995716/). Siegal forwarded the message. In May 2015, Epstein's office bought ten tickets to a benefit hosted by Couric and said that [Epstein would not go that year](/files/EFTA02079698/).

@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "William Haseltine is a biotechnology entrepreneur and former Harvard Medical School professor who founded Human Genome Sciences. Jeffrey Epstein rented his house in Cambridge, Massachusetts, until July 1995."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/william-a-haseltine.jpg"
+imageCredit: "ACCESS Health International"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:William_A._Haseltine.jpg"
 sources:
   - title: "Epstein Rented Cambridge Home From Prominent Biotechnology Entrepreneur, New Files Reveal (Harvard Crimson)"
     url: "https://www.thecrimson.com/article/2026/2/3/jeffrey-epstein-cambridge-house/"
@@ -24,3 +28,11 @@ Yes. William Haseltine is named in the released files. The Harvard Crimson repor
 In 2013 Epstein mentioned the house again when an acquaintance, Mark Lloyd, asked him about Haseltine. Haseltine did not respond to the newspaper. The report does not accuse him of wrongdoing.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold no emails between Haseltine and Epstein.
+
+On August 20, 2010, [John Brockman](/people/john-brockman/) sent Epstein an Edge newsletter, and Haseltine was [on its distribution list](https://www.justice.gov/epstein/files/DataSet%209/EFTA00757793.pdf). Another file is an invitation to a political reception with Diana DeGette on October 13, 2010, [at Haseltine's home](https://www.justice.gov/epstein/files/DataSet%209/EFTA00722193.pdf).
+
+On April 23, 2013, Epstein wrote that he knew Haseltine, that Haseltine had a good reputation, and that [he had rented his house in Cambridge](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01893166.pdf). This is Epstein's own account. A program from 2014 lists Haseltine among the names at [a life science summit in Stockholm](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02710939.pdf).

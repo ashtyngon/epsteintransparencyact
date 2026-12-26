@@ -10,6 +10,10 @@ category: official
 shortBio: "Sergei Belyakov is a former deputy economic development minister of Russia who later became board chairman at the St Petersburg International Economic Forum. Released emails show that Jeffrey Epstein asked him for help in July 2015."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/sergei-belyakov.jpg"
+imageCredit: "Михаил Фролов"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rustam_Minnikhanov_(cropped).jpg"
 sources:
   - title: "Epstein sought help of ex-Russian official linked to FSB, files show (Al Jazeera)"
     url: "https://www.aljazeera.com/economy/2026/2/12/epstein-sought-help-of-ex-russian-official-linked-to-fsb-files-show"
@@ -27,3 +31,13 @@ Al Jazeera reported that Epstein also helped Belyakov arrange meetings with Amer
 The blackmail claim is Epstein's own account in the emails.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold two emails from Belyakov to Epstein and none from Epstein to him. Another 26 emails name him.
+
+On January 27, 2015, Belyakov sent plans for a 2015 forum. He wrote about a session on cinema: ["If Woody Allen confirms, we'll be able to arrange it according to his wishes."](/files/EFTA00645167/) Epstein sent this to another person and asked for research on the people taking part.
+
+On April 23, 2015, Belyakov wrote to [Ehud Barak](/people/ehud-barak/) that it was "a pleasure to make your acquaintance at the meeting yesterday". He added: ["thank you and Jeffrey again"](/files/EFTA00628346/). He invited Barak to the forum in Saint Petersburg.
+
+On June 30, 2015, Epstein told [Peter Thiel](/people/peter-thiel/) that ["My very good friend"](/files/EFTA02495275/) was organizing an innovation conference in Moscow and would be in Palo Alto. When Thiel asked who it was, Epstein named Belyakov. Thiel asked for ["more detail on Belyakov?"](/files/EFTA00632147/)

@@ -1,14 +1,17 @@
 ---
 name: "Sergey Brin"
-seoTitle: "Is Sergey Brin in the Epstein files? — Google Co-founder"
+seoTitle: "Is Sergey Brin in the Epstein files?"
 seoDescription: "Sergey Brin, co-founder of Google, is named in the Epstein files. In 2003 emails Ghislaine Maxwell invited him to a dinner at Jeffrey Epstein's home."
 aliases: []
 role: "Co-founder of Google"
-image: "/images/people/sergey-brin.jpg"
 category: named-in-documents
 shortBio: "Sergey Brin is the co-founder of Google. He is named in the Epstein files: 2003 emails reference plans to meet Jeffrey Epstein and Ghislaine Maxwell. Being named is not evidence of wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/sergey-brin.jpg"
+imageCredit: "The White House"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sergey_Brin_DC_Summit_2026_(cropped).jpg"
 sources:
   - title: "A list of powerful men named in the Epstein files (PBS NewsHour)"
     url: "https://www.pbs.org/newshour/nation/a-list-of-powerful-men-named-in-the-epstein-files-from-elon-musk-to-former-prince-andrew"
@@ -21,12 +24,18 @@ Sergey Brin is an American computer scientist and businessman who co-founded Goo
 
 Brin's name appears in reporting on the documents commonly referred to as the Epstein files. According to PBS NewsHour, in 2003 Ghislaine Maxwell invited Brin to a film screening and later to a dinner at Jeffrey Epstein's home, which she described as "happily casual and relaxed." The reporting states that Brin made plans to meet Epstein and Maxwell at Epstein's New York townhouse and offered to bring Google's then-CEO, Eric Schmidt, to the dinner. PBS NewsHour reported that Google representatives did not respond to requests for comment.
 
+## What the emails say
+
+In March 2003 [Ghislaine Maxwell](/people/ghislaine-maxwell/) invited Brin to a dinner at Epstein's house in New York. Brin first said [his travel plans were not final](/files/EFTA02332520/). On April 9, 2003, he wrote that he would be in New York late on April 15 and until 2 on April 16. He said: ["Let me know what works for you and Jeffrey."](/files/EFTA00578854/) These emails do not show whether the dinner took place.
+
+On June 1, 2011, Epstein replied to a long list of people, Brin among them, about [a science event in Napa, California](/files/EFTA01866406/). On February 28, 2012, [John Brockman](/people/john-brockman/) sent Epstein the guest list for a dinner in Long Beach, California. It named [Brin, Jeff Bezos and others](/files/EFTA00419126/), and asked Epstein to "show up alone".
+
+On November 19, 2018, [Maria Drokova](/people/maria-drokova/) asked Epstein to meet a friend who, she said, had [worked with Elon Musk and Brin](/files/EFTA01016177/). Epstein agreed.
+
 ## Is Sergey Brin in the Epstein files?
 
 Yes. Sergey Brin, the co-founder of Google, is named in the Epstein files. Reporting documents 2003 emails in which Ghislaine Maxwell invited him to events including a dinner at Epstein's home. Being named in these documents is not evidence of any crime or wrongdoing. People appear in the files in many contexts — correspondence, scheduling, photographs, or passing references. See the sources above for the specific, documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Sergey Brin. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Per PBS NewsHour, the DOJ release includes 2003 emails in which Ghislaine Maxwell invited Brin to a film screening and to dinner at Epstein's New York home — which Brin offered to attend with Google's then-CEO Eric Schmidt.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Per PBS NewsHour, the DOJ release includes 2003 emails in which Ghislaine Maxwell invited Brin to a film screening and to dinner at Epstein's New York home — which Brin offered to attend with Google's then-CEO Eric Schmidt.

@@ -1,15 +1,18 @@
 ---
 name: "Hardeep Singh Puri"
-seoTitle: "Is Hardeep Singh Puri in the Epstein files? — Indian Union Minister and former diplomat"
+seoTitle: "Is Hardeep Singh Puri in the Epstein files?"
 seoDescription: "Hardeep Singh Puri, India's Union Petroleum Minister and a former diplomat, is named in the Epstein files over a November 2014 email he has acknowledged sending."
 aliases: []
 role: "Indian Union Minister of Petroleum and Natural Gas; former Indian Foreign Service diplomat"
-image: "/images/people/hardeep-singh-puri.jpg"
 category: official
 shortBio: "Hardeep Singh Puri is a retired Indian Foreign Service officer and a BJP politician who serves as India's Union Minister of Petroleum and Natural Gas. He is named in the Epstein files over email exchanges with Jeffrey Epstein from 2014, including a November 13, 2014 message about investment in India's internet sector that Puri has acknowledged sending and described as making the case for initiatives such as 'Digital India.'"
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: "2014-11-13"
+image: "/images/people/hardeep-singh-puri.jpg"
+imageCredit: "Prime Minister's Office"
+imageLicense: "GODL-India"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hardeep_Singh_Puri_with_PM_Modi_(cropped).jpg"
 sources:
   - title: "Union Minister Hardeep Singh Puri and His Many Explanations Over Epstein Link — The Wire"
     url: "https://m.thewire.in/article/diplomacy/union-minister-hardeep-singh-puri-and-his-many-explanations-over-epstein-link"
@@ -26,12 +29,22 @@ Puri's documented appearance in connection with [Jeffrey Epstein](/people/jeffre
 
 Puri has publicly addressed the emails. According to The News Minute, at a February 11, 2026 press conference at the BJP headquarters, Puri said he had referenced initiatives such as "Digital India" and "Make in India" in his November 2014 messages, framing this as evidence that he understood the direction of the Modi government; he also stated, "In November 2014, I was a private citizen." The Wire reported that, across press conferences and television interviews, Puri characterized his contact with Epstein as a small number of meetings — "three or maximum four" over eight years — and, asked about a December 2014 email referencing Epstein's "exotic island," said, "I have an expression I use with everybody... Don't read any meaning into that."
 
+## What the emails say
+
+The released files have 38 emails from Puri to Epstein and 10 from Epstein to Puri, from June 2014 to June 2017.
+
+- On June 23, 2014, Puri told Epstein that he would be ["happy to assist/facilitate Reid Hoffman's visit"](/files/EFTA00695353/) to India.
+- On October 5, 2014, Puri agreed to [come to Epstein on October 10 at 10:30](/files/EFTA00361328/).
+- On December 24, 2014, Puri asked Epstein to ["Give me a shout when you are back"](/files/EFTA02599582/) from his island.
+- On February 4, 2015, Puri had just arrived in the same city as Epstein and suggested to [meet "Around noon"](/files/EFTA02342177/).
+- On December 25, 2015, Puri offered coffee in the week of January 4, 2016. Epstein forwarded one of his emails to [Terje Rød-Larsen](/people/terje-rod-larsen/) with the words ["two faced"](/files/EFTA02476657/).
+- In January 2017, Puri asked to [bring Epstein a copy of his book](/files/EFTA02368737/), "Perilous Interventions".
+- On May 15, 2017, Puri confirmed [a visit to Epstein in New York on May 19](/files/EFTA02211421/) at 11am.
+
 ## Is Hardeep Singh Puri in the Epstein files?
 
 Yes. Hardeep Singh Puri, India's Union Petroleum Minister and a former diplomat, is named in the Epstein files released by the U.S. Department of Justice, which include email exchanges with Jeffrey Epstein from 2014 onward — among them a November 13, 2014 message about investment in India's internet sector that Puri has acknowledged sending. Puri has publicly explained the emails as part of his efforts to promote India's economic and digital initiatives and has said he was a private citizen at the time. Being named in the files is not evidence of any crime or wrongdoing. See the sources above for the specific, documented context, and the note at the bottom of this page.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Hardeep Singh Puri. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (full release)](https://www.justice.gov/epstein)** — The Justice Department records released on January 30, 2026, include the 2014–2017 email exchanges between Puri and Epstein, among them the November 13, 2014 message about investment in India's internet sector that Puri has acknowledged sending, as reported by The Wire and The News Minute.
+- **[DOJ Epstein Files (full release)](https://www.justice.gov/epstein)**: The Justice Department records released on January 30, 2026, include the 2014–2017 email exchanges between Puri and Epstein, among them the November 13, 2014 message about investment in India's internet sector that Puri has acknowledged sending, as reported by The Wire and The News Minute.

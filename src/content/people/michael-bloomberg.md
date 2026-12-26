@@ -10,6 +10,10 @@ category: named-in-documents
 shortBio: "Michael Bloomberg is the founder of Bloomberg LP and was mayor of New York City from 2002 to 2013. The released files name him in invitations and in emails between other people. No direct emails between him and Jeffrey Epstein have been reported."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/michael-bloomberg.jpg"
+imageCredit: "Gage Skidmore"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Michael_Bloomberg_by_Gage_Skidmore.jpg"
 sources:
   - title: "Michael Bloomberg Had Closer Ties to Jeffrey Epstein, Ghislaine Maxwell Than Previously Known (The Reload)"
     url: "https://thereload.com/michael-bloomberg-had-closer-ties-to-jeffrey-epstein-ghislaine-maxwell-than-previously-known/"

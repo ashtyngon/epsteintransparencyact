@@ -1,6 +1,6 @@
 ---
 name: "Joel Klein"
-seoTitle: "Joel Klein Epstein Meetings — NYC Schools Chancellor Connection"
+seoTitle: "Is Joel Klein in the Epstein files?"
 seoDescription: "Former NYC schools chancellor met repeatedly with Epstein in 2013, five years after conviction. Led 1.1M student system, then News Corp exec."
 aliases: []
 role: "Former NYC Schools Chancellor (2002-2010), former News Corp executive"
@@ -10,6 +10,9 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-02-14
 image: "/images/people/joel-klein.jpg"
+imageCredit: "Rubenstein"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joel_Klein.JPG"
 sources:
   - title: "How Former NYC Schools Chief Joel Klein Became Friendly With Epstein — New York Times"
     url: "https://www.nytimes.com/2026/02/14/us/how-former-nyc-schools-chief-joel-klein-became-friendly-with-epstein.html"
@@ -38,8 +41,17 @@ Klein's case is particularly notable given his background leading the nation's l
 
 The disclosure of Klein's Epstein meetings emerged from the New York Times' major investigation into the millions of pages of documents available under the Transparency Act. That review has identified connections between Epstein and numerous figures across education, business, and government. Klein's meetings took place during 2013, six years before Epstein's death on August 10, 2019 at the Metropolitan Correctional Center in Manhattan.
 
-## Documents
+## What the emails say
 
-Primary-source records that reference Joel Klein. Inclusion in these documents is not, by itself, evidence of wrongdoing.
+The released files have 76 emails from Klein to Epstein and 62 from Epstein to Klein, from April to November 2013.
 
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The New York Times reported on February 14, 2026 that records within the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3.5-million-page release made in January 2026) show Klein met repeatedly with Epstein over a several-month period in 2013, five years after Epstein's 2008 conviction. The Times did not specify the nature or context of the meetings.
+- On April 24, 2013, Klein wrote: ["Really enjoyed last night. Like that your mind is anything but conventional."](/files/EFTA00628046/)
+- In early May 2013, they planned [a breakfast at 8 at Epstein's house](/files/EFTA00672869/).
+- On May 24, 2013, Epstein introduced Klein to [Joi Ito](/people/joi-ito/) of the MIT Media Lab. Klein offered to [talk about his company, Amplify](/files/EFTA00707453/). On July 13, he thanked Epstein [after a breakfast with Ito](/files/EFTA01965073/).
+- On September 10, 2013, Klein [turned down a breakfast with Ehud Barak](/files/EFTA01957539/).
+- On September 13, 2013, Epstein asked for a way to have [an old Huffington Post article about him removed](/files/EFTA01955585/). Klein doubted that it would work and wrote that it was "not the kind of thing they do".
+- On November 25, 2013, Klein turned down an invitation: ["Tied up both nights, sorry."](/files/EFTA01947219/)
+
+## Other records
+
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The New York Times reported on February 14, 2026 that records within the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3.5-million-page release made in January 2026) show Klein met repeatedly with Epstein over a several-month period in 2013, five years after Epstein's 2008 conviction. The Times did not specify the nature or context of the meetings.

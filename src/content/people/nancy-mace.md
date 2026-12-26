@@ -1,6 +1,6 @@
 ---
 name: "Nancy Mace"
-seoTitle: "Nancy Mace Epstein Files — Survivor Defies Trump"
+seoTitle: "Is Nancy Mace in the Epstein files?"
 seoDescription: "Rep. Nancy Mace, a sexual violence survivor, defied White House pressure to sign the Epstein files discharge petition. 'NEVER abandon survivors.'"
 aliases: []
 role: "U.S. Representative (R-SC)"
@@ -11,6 +11,9 @@ notableConnections:
   - donald-trump
 firstMentionedDate: 2025-09-02
 image: "/images/people/nancy-mace.jpg"
+imageCredit: "Gage Skidmore"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nancy_Mace_(54620630258)_(cropped2).jpg"
 sources:
   - title: "Mace Defies Trump on Epstein Petition — Newsweek"
     url: "https://www.newsweek.com/epstein-files-nancy-mace-trump-discharge-petition-11038346"

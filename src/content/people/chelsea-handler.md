@@ -1,6 +1,6 @@
 ---
 name: "Chelsea Handler"
-seoTitle: "Is Chelsea Handler in the Epstein files? — Comedian and television host"
+seoTitle: "Is Chelsea Handler in the Epstein files?"
 seoDescription: "Chelsea Handler attended a December 2010 dinner at Jeffrey Epstein's home. She says it was the only time she met him."
 aliases: []
 role: "Comedian, author, and television host"
@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Chelsea Handler is a comedian, author and television host. She attended a dinner at Jeffrey Epstein's Manhattan home in December 2010 with the then Prince Andrew. She has said she did not know who Epstein was and met him only once."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/chelsea-handler.jpg"
+imageCredit: "US Dept. of Education"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sec._John_King_and_Chelsea_Handler_(cropped).jpg"
 sources:
   - title: "ABC's George Stephanopoulos on Attending Jeffrey Epstein Dinner: 'It Was a Mistake' (NTD)"
     url: "https://www.ntd.com/abcs-george-stephanopoulos-on-attending-jeffrey-epstein-dinner-it-was-a-mistake_357417.html"
@@ -25,3 +29,11 @@ Yes. Handler attended a dinner at Epstein's home in 2010. The dinner was held at
 Handler spoke about the dinner on Rob Lowe's podcast in 2021. She said: "I didn't know who Jeffrey Epstein was." She called the dinner "awkward" and "weird" and said it was the only time she met him. She also said she had never been on his island or his plane.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have no emails between Handler and Epstein. She is named in plans for a dinner at his house on December 2, 2010.
+
+On December 1, 2010, [Peggy Siegal](/people/peggy-siegal/) [told Epstein that Katie Couric was asking Handler to come](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02414176.pdf). On December 2, 2010, Siegal [said Couric was coming that night with her boyfriend and Handler](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02414223.pdf). A [seating plan for 11 people](https://www.justice.gov/epstein/files/DataSet%209/EFTA00559879.pdf) names Handler, [Woody Allen](/people/woody-allen/) and Couric.
+
+On May 3, 2011, Epstein's office got [an invitation to a party for Handler's new book](/files/EFTA00434127/) on May 7, 2011.

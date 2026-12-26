@@ -1,6 +1,6 @@
 ---
 name: "Steven Pinker"
-seoTitle: "Steven Pinker Epstein — Harvard Professor, Legal Opinion"
+seoTitle: "Is Steven Pinker in the Epstein files?"
 seoDescription: "Harvard psychologist Steven Pinker flew on Epstein's plane in 2002, was photographed near him, and gave a 2007 linguistic reading of a statute used in Epstein's defense."
 aliases:
   - "Steven Arthur Pinker"
@@ -12,6 +12,9 @@ notableConnections:
   - alan-dershowitz
 firstMentionedDate: 2019-07-12
 image: "/images/people/steven-pinker.jpg"
+imageCredit: "Christopher Michel"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steven_Pinker_in_2023.jpg"
 sources:
   - title: "How Jeffrey Epstein's Legal Defense Wound Up With A Linguistic Footnote From Steven Pinker — BuzzFeed News"
     url: "https://www.buzzfeednews.com/article/peteraldhous/jeffrey-epstein-alan-dershowitz-steven-pinker"
@@ -52,9 +55,19 @@ Pinker has repeatedly distanced himself from Epstein. He has said he had no rela
 
 Pinker's case illustrates how Epstein moved through overlapping academic and literary circles — connections such as Dershowitz, the Harvard mathematician Martin Nowak, and the literary agent John Brockman repeatedly placed prominent scholars in proximity to him. A November 2025 review of released Epstein records by The Boston Globe found references to Pinker and his work but no direct written correspondence between Pinker and Epstein. Pinker's involvement appears more peripheral than figures such as Nowak, who ran an Epstein-funded research program; being named in or near these records is not, by itself, evidence of wrongdoing.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Steven Pinker. Inclusion in these documents is not, by itself, evidence of wrongdoing; Pinker has said he was not a friend of Epstein, was unaware of his crimes, and regrets the 2007 legal favor he provided.
+The files we checked hold no emails between Pinker and Epstein. Another 160 emails name him.
 
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Pinker is named in a declaration filed by Alan Dershowitz in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). The declaration lists Pinker among academics "associated with Mr. Epstein" — alongside Lawrence Summers, Stephen Hawking, and Richard Dawkins — to argue that association with Epstein's academic-funding circle is not, by itself, evidence of any wrongdoing.
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025, record Pinker as a passenger on a single 2002 flight. Pinker has said his literary agent invited him to join a group of TED speakers Epstein flew to California, and that no one then knew of Epstein's crimes.
+In June 2011 the organizer of a science event in Napa, California asked Epstein for support. The email says ["Martin and Pinker would be very happy"](/files/EFTA00649356/) if Epstein came.
+
+In April 2015 a researcher at Duke University sent a list of people he wanted for an online show, and Epstein was asked to help reach them. The list names [Pinker, Robert Trivers, Noam Chomsky, Daniel Dennett and Richard Dawkins](/files/EFTA02403968/).
+
+In June 2015 Pinker wanted to interview [Stephen Hawking](/people/stephen-hawking/) [for a new magazine](/files/EFTA00853597/). Epstein's office got Hawking's email address from [Lawrence Krauss](/people/lawrence-krauss/) and, with Epstein's approval, passed it on. Pinker wrote to [Lesley Groff](/people/lesley-groff/): ["Please thank Jeffrey for me."](/files/EFTA00346461/)
+
+On January 4, 2019, [John Brockman](/people/john-brockman/) invited Epstein to a book event and dinner in Cambridge, Massachusetts on February 21, 2019. Pinker was listed [among the speakers](/files/EFTA01009365/).
+
+## Other records
+
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Pinker is named in a declaration filed by Alan Dershowitz in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). The declaration lists Pinker among academics "associated with Mr. Epstein" — alongside Lawrence Summers, Stephen Hawking, and Richard Dawkins — to argue that association with Epstein's academic-funding circle is not, by itself, evidence of any wrongdoing.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025, record Pinker as a passenger on a single 2002 flight. Pinker has said his literary agent invited him to join a group of TED speakers Epstein flew to California, and that no one then knew of Epstein's crimes.

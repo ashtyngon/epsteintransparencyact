@@ -1,14 +1,17 @@
 ---
 name: "Flavio Briatore"
-seoTitle: "Is Flavio Briatore in the Epstein files? — Italian businessman and former Formula One team principal"
+seoTitle: "Is Flavio Briatore in the Epstein files?"
 seoDescription: "Flavio Briatore, former Formula One team principal, is named in Jeffrey Epstein's emails and messages from 2005 and 2010. No wrongdoing is alleged."
 aliases: []
 role: "Italian businessman; former Formula One team principal (Benetton, Renault)"
-image: "/images/people/flavio-briatore.jpg"
 category: associate
 shortBio: "Flavio Briatore is an Italian businessman and former Formula One team principal who led the Benetton and Renault teams. He is named in Jeffrey Epstein's emails and messages from 2005 and 2010, according to reporting on the released files. Being named does not imply wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/flavio-briatore.jpg"
+imageCredit: "Minerva97"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Briatore_66%C3%A8me_Festival_de_Venise_(Mostra)_-_cropped.jpg"
 sources:
   - title: "Epstein Emails Show His F1 Ties Ran Deep — Front Office Sports"
     url: "https://frontofficesports.com/epstein-emails-show-his-f1-ties-ran-deep/"
@@ -29,31 +32,16 @@ The reporting reviewed for this profile does not describe any allegation of wron
 
 Yes. Front Office Sports and a Yahoo Sports article syndicated from NJ.com reported that Briatore is named in Epstein's emails and messages from 2005 and 2010. The Yahoo Sports article said the two exchanged emails. In the released files we found emails that mention Briatore but none between the two men. Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, contact books, scheduling, or passing references. The sources reviewed for this profile report no allegation against Briatore in connection with Epstein's offenses, and an Alpine spokesperson declined to comment on the correspondence.
 
-## Evidence
-
-These passages come from the released Epstein email correspondence, with our annotations connecting each to what this profile states.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released emails — DOJ Epstein files</span><span>2005–2010</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Epstein email correspondence, 2010</p>
-      <p class="ev-body">Epstein refers to Briatore as his “<mark class="ev-hl">itialin frined<sup class="ev-num">1</sup></mark>” (Italian friend); another message states “<mark class="ev-hl">Briatore wanted to meet<sup class="ev-num">2</sup></mark>”</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> "Italian friend" — 2010</b><p>Per Front Office Sports and a Yahoo Sports article syndicated from NJ.com, Epstein referred to Briatore using this phrase (rendered in the email as "itialin frined"). The email was sent to a third person on October 13, 2010 (EFTA00754244).</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> "Briatore wanted to meet" — 2010</b><p>Per Front Office Sports, one message said this; Briatore is "first mentioned in the files in April 2005, when he was the head of Renault."</p></div>
-  </div>
+  <p class="ev-from">Epstein email correspondence, 2010</p>
+  <p class="ev-body">Epstein refers to Briatore as his “itialin frined” (Italian friend); another message states “Briatore wanted to meet”</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Flavio Briatore. Inclusion in these documents is not, by itself, evidence of wrongdoing; the reporting reviewed here describes no allegation against Briatore in connection with Epstein's crimes.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — In a declaration unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), Alan Dershowitz states that Epstein's address book "contained the circled names of many celebrities and other individuals, including Donald Trump, Flavio Briatore, and Courtney Love, among others" — citing the listing in an argument that being named in the book "is probative of nothing."
-- **[DOJ Epstein Files (full release)](https://www.justice.gov/epstein)** — The records released under the Epstein Files Transparency Act and searchable on the Justice Department's website include a 2005 phone message and 2010 emails that mention Briatore. In one, per Front Office Sports and a Yahoo Sports article syndicated from NJ.com, Epstein referred to Briatore as his "Italian friend."
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: In a declaration unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), Alan Dershowitz states that Epstein's address book "contained the circled names of many celebrities and other individuals, including Donald Trump, Flavio Briatore, and Courtney Love, among others" — citing the listing in an argument that being named in the book "is probative of nothing."
+- **[DOJ Epstein Files (full release)](https://www.justice.gov/epstein)**: The records released under the Epstein Files Transparency Act and searchable on the Justice Department's website include a 2005 phone message and 2010 emails that mention Briatore. In one, per Front Office Sports and a Yahoo Sports article syndicated from NJ.com, Epstein referred to Briatore as his "Italian friend."

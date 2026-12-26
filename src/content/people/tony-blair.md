@@ -9,6 +9,10 @@ category: official
 shortBio: "Tony Blair was prime minister of the United Kingdom from 1997 to 2007. He met Jeffrey Epstein in Downing Street in May 2002, and he is mentioned in a recording of Epstein and Ehud Barak in the released files."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/tony-blair.jpg"
+imageCredit: "Pavel Golovkin"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tony_Blair_(2010).jpg"
 sources:
   - title: "Epstein, Israel's Barak discussed 'gigantic' consultancy sums paid to Blair (Al Jazeera)"
     url: "https://www.aljazeera.com/news/2026/2/4/epstein-israels-barak-discussed-gigantic-consultancy-sums-paid-to-blair"
@@ -26,3 +30,11 @@ Yes. Tony Blair is mentioned in an audio recording that the U.S. Justice Departm
 Blair met Epstein in Downing Street in May 2002. British government papers about the meeting have been made public. They show that Peter Mandelson had asked Blair's office to arrange it and had described Epstein as "safe". Blair's spokesperson said the meeting lasted less than 30 minutes. It took place several years before Epstein was first arrested, in 2006.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold no emails between Blair and Epstein. Another 175 emails name him.
+
+On November 29, 2009, Epstein advised [Jes Staley](/people/jes-staley/) on JPMorgan's work in the Middle East and wrote: ["tony blair can lead that charge."](/files/EFTA00742761/) In June 2010 Epstein edited the opening of [Peter Mandelson](/people/peter-mandelson/)'s book, which describes [his years with Blair and Gordon Brown](/files/EFTA00747715/).
+
+On January 28, 2011, [Boris Nikolic](/people/boris-nikolic/) told Epstein that Blair was expected at [a very big dinner](/files/EFTA00711602/) with Bill Gates. In April 2013 Epstein was sent [his program for a Milken conference](/files/EFTA00391611/), which lists sessions with Blair. These emails do not show that the two met there.

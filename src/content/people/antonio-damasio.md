@@ -1,6 +1,6 @@
 ---
 name: "Antonio Damasio"
-seoTitle: "Is Antonio Damasio in the Epstein files? — USC neuroscientist"
+seoTitle: "Is Antonio Damasio in the Epstein files?"
 seoDescription: "Antonio Damasio, a USC neuroscientist, asked Jeffrey Epstein to fund his research in 2013. Epstein did not. Damasio says he did not know of the conviction."
 aliases:
   - "Antonio R. Damasio"
@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "Antonio Damasio is a neuroscientist at the University of Southern California. Released emails show that he asked Jeffrey Epstein to fund his research in 2013 and met him in New York. Epstein did not fund the work. Damasio says he did not know at the time that Epstein was a convicted sex offender."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/antonio-damasio.jpg"
+imageCredit: "Fronteiras do Pensamento"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Dam%C3%A1sio_no_Fronteiras_do_Pensamento_Porto_Alegre_2013_cropped.png"
 sources:
   - title: "USC professor asked Jeffrey Epstein to privately fund research in 2013 (USC Annenberg Media)"
     url: "https://www.uscannenbergmedia.com/2026/02/02/usc-professor-asked-jeffrey-epstein-to-privately-fund-research-in-2013/"
@@ -28,3 +32,9 @@ Damasio said he and his wife, Hanna Damasio, first met Epstein at a 2009 dinner 
 Damasio called the 2013 meeting a "routine private contact" and said he did not know then that Epstein was a convicted sex offender. "I was looking for a prestigious philanthropist, not a criminal," he said.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+On February 26, 2013, Damasio wrote to Epstein about ["exciting new ideas for investigating the cellular basis of feelings"](/files/EFTA01902253/). He asked if they could discuss "the possibility of you funding this effort". He said he did not want to use regular grants because "we will obviously lose control of the ideas".
+
+On February 28, 2013, the two agreed to meet at Epstein's New York house [at 6 pm that day](/files/EFTA00394493/). On March 1, 2013, Damasio [wrote to Epstein](/files/EFTA01902498/): "This is your chance to get an A." He added that the robots Epstein liked "need to import equivalent machinery".

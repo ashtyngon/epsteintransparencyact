@@ -1,14 +1,17 @@
 ---
 name: "Edward Boyden"
-seoTitle: "Is Edward Boyden in the Epstein files? — MIT neuroscientist"
+seoTitle: "Is Edward Boyden in the Epstein files?"
 seoDescription: "Edward Boyden, an MIT neuroscientist, met Jeffrey Epstein several times to discuss research and funding. He has said he regrets attending the meetings."
 aliases: []
 role: "MIT neuroscientist"
-image: "/images/people/edward-boyden.jpg"
 category: named-in-documents
 shortBio: "Edward Boyden is an MIT neuroscientist known for his work on optogenetics and expansion microscopy. He told MIT investigators that he visited Jeffrey Epstein off campus at least five times to discuss his research and possible funding. Released files show they corresponded between 2013 and 2018. Boyden has said he regrets attending the meetings."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/edward-boyden.jpg"
+imageCredit: "World Economic Forum"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Boyden_World_Economic_Forum_2013_cropped.jpg"
 sources:
   - title: "Mark Zuckerberg's 'Wild' Dinner With Epstein Revealed in Files — The Daily Beast"
     url: "https://www.thedailybeast.com/mark-zuckerbergs-wild-dinner-with-epstein-revealed-in-files/"
@@ -29,12 +32,20 @@ Files released by the Justice Department show that Boyden and Epstein correspond
 
 Boyden was also on the guest list for a dinner in Palo Alto on August 2, 2015 with Epstein, Reid Hoffman, Mark Zuckerberg, Elon Musk and Peter Thiel (EFTA00344566). The Daily Beast reported that Epstein later described the dinner as "wild" in an email.
 
+## What the emails say
+
+The released files have about 40 emails from Boyden to Epstein and about 35 from Epstein to Boyden.
+
+- On March 28, 2013, [Joi Ito](/people/joi-ito/) told Boyden, [Marvin Minsky](/people/marvin-minsky/) and others that Epstein would be in Cambridge in April and that ["it might be worth meeting"](/files/EFTA00639305/).
+- On May 23, 2013, Boyden wrote to Epstein that ["it was great chatting"](/files/EFTA00633396/) about the future of neuroengineering.
+- On June 27, 2016, Epstein asked to talk about the shapes of neurons. Boyden [offered a Skype call on Wednesday](/files/EFTA00699255/).
+- On February 19, 2018, Epstein wrote "great seeing you" and asked for information on a sleep company. Boyden answered that he and his co-founders had ["an investor pitch deck"](/files/EFTA02524963/). The email does not show that Epstein invested.
+- On June 25, 2018, Boyden answered a question from Epstein about [brain scans of people who lie on their side](/files/EFTA00941280/).
+
 ## Is Edward Boyden in the Epstein files?
 
 Yes. Edward Boyden is named in emails and schedules released by the Justice Department, which show contact with Epstein between 2013 and 2018. He has said that he regrets attending the meetings and that they were about research. Being named in the files is not evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that reference Edward Boyden. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The released files include emails between Boyden and Epstein from 2013 to 2018, Epstein's August 2013 schedule (EFTA00284739) and the guest list for the August 2, 2015 dinner in Palo Alto (EFTA00344566).
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The released files include emails between Boyden and Epstein from 2013 to 2018, Epstein's August 2013 schedule (EFTA00284739) and the guest list for the August 2, 2015 dinner in Palo Alto (EFTA00344566).

@@ -1,14 +1,17 @@
 ---
 name: "David Copperfield"
-seoTitle: "Is David Copperfield in the Epstein files? — Illusionist"
+seoTitle: "Is David Copperfield in the Epstein files?"
 seoDescription: "David Copperfield, the American illusionist, is named in Epstein-files reporting via message pads, a 2007 email and deposition testimony. He has denied a friendship."
 aliases: []
 role: "Illusionist"
-image: "/images/people/david-copperfield.jpg"
 category: named-in-documents
 shortBio: "David Copperfield is an American stage magician and illusionist. He is named in reporting on the Jeffrey Epstein files through message pads, a 2007 email and deposition testimony; his attorneys say he and Epstein were at most acquaintances. Inclusion does not imply wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/david-copperfield.jpg"
+imageCredit: "Homer Liwag"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:DCatAGT.JPG"
 sources:
   - title: "David Copperfield Gave Tours, Backstage Passes to Epstein Victims — The Daily Beast"
     url: "https://www.thedailybeast.com/david-copperfield-gave-tours-backstage-passes-to-epstein-victims/"
@@ -31,29 +34,15 @@ Copperfield has, through his attorneys, disputed the characterization of his ass
 
 Yes. Based on the sources reviewed for this profile, David Copperfield is named in reporting and documents associated with the Jeffrey Epstein files — including 2005 message pads, an October 2007 email, deposition testimony describing a 2004 dinner, and photographs with Ghislaine Maxwell, as reported by outlets including The Daily Beast and Yahoo. Copperfield's attorneys have said he and Epstein were "at most, acquaintances" and that he did not know about Epstein's crimes. Being named in the files is not evidence of any crime or wrongdoing; people appear in these documents in many contexts, including correspondence, scheduling, social events, and photographs.
 
-## Evidence
-
-This passage comes from a 2007 email surfaced in the released files, with our annotation connecting it to what this profile states.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released email — DOJ Epstein files</span><span>October 2007</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Internal government email, October 19, 2007</p>
-      <p class="ev-body">The email refers to “<mark class="ev-hl">Epstein's favorite cohort<sup class="ev-num">1</sup></mark>, David Copperfield”.</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> "Epstein's favorite cohort" — October 2007</b><p>From document EFTA00013506. The sender's name is redacted. The FBI investigation it mentions ended in 2010 without charges. Copperfield's attorneys called the reporting "a total distortion of the facts" and said he and Epstein "were, at most, acquaintances" who "only ever met on a handful of occasions."</p></div>
-  </div>
+  <p class="ev-from">Internal government email, October 19, 2007</p>
+  <p class="ev-body">The email refers to “Epstein's favorite cohort, David Copperfield”.</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference David Copperfield. Inclusion in these documents is not, by itself, evidence of wrongdoing; Copperfield's attorneys say he and Epstein were "at most, acquaintances," and he has not been charged with any crime.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Copperfield is referenced repeatedly in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Johanna Sjoberg's deposition describes a dinner at Epstein's home at which Copperfield was present and at which Sjoberg said he "questioned me if I was aware that girls were getting paid to find other girls"; he is also raised in other depositions and motions, where witnesses were questioned about him.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Copperfield is referenced repeatedly in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Johanna Sjoberg's deposition describes a dinner at Epstein's home at which Copperfield was present and at which Sjoberg said he "questioned me if I was aware that girls were getting paid to find other girls"; he is also raised in other depositions and motions, where witnesses were questioned about him.

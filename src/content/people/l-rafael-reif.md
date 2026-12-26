@@ -10,6 +10,10 @@ category: named-in-documents
 shortBio: "L. Rafael Reif was president of the Massachusetts Institute of Technology from 2012 to 2022. He signed a letter in August 2012 thanking Jeffrey Epstein for a gift, and an outside review found he had no role in accepting Epstein's donations."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/l-rafael-reif.jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Future_of_Higher_Education_L._Rafael_Reif_(8411916296).jpg"
 sources:
   - title: "MIT president says he apparently signed thank-you letter to Jeffrey Epstein for donation (CNN)"
     url: "https://www.cnn.com/2019/09/12/us/jeffrey-epstein-mit-donations-cohen/index.html"

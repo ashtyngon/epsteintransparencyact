@@ -1,11 +1,11 @@
 ---
 name: "David Stern"
-seoTitle: "David Stern Epstein Files — Prince Andrew Aide's Visa Fraud"
-seoDescription: "Prince Andrew associate advised Epstein to hide child abuse conviction on Chinese visa application. Files show illegal guidance on fraud."
+seoTitle: "Is David Stern in the Epstein files?"
+seoDescription: "David Stern, an associate of Prince Andrew, advised Epstein not to mention his criminal case on a Chinese visa application, the files show."
 aliases: []
 role: "Close associate of Prince Andrew, Epstein advisor"
 category: "named-in-documents"
-shortBio: "Close associate of Prince Andrew who advised Jeffrey Epstein to illegally conceal his 2008 child sexual abuse conviction when applying for a Chinese visa. Documents released under the Epstein Transparency Act showed Stern guided Epstein to omit criminal charges and prior visa denials from the application form, which constitutes fraud under both U.S. and international law."
+shortBio: "Close associate of Prince Andrew who advised Jeffrey Epstein on a Chinese visa application after his 2008 conviction. The Guardian reported that Stern told Epstein not to mention criminal charges or an earlier refusal on the form."
 notableConnections:
   - jeffrey-epstein
   - prince-andrew
@@ -21,9 +21,9 @@ David Stern is documented in the Epstein files as a close associate of both [Pri
 
 ## The Visa Advice
 
-According to documents released under the Epstein Transparency Act and reported by The Guardian on February 14, 2026, Stern advised Epstein to illegally conceal his child sexual abuse conviction when applying for a Chinese visa. The correspondence shows Stern specifically advised against mentioning "being denied previously or criminal charges" on Epstein's visa application form.
+According to documents released under the Epstein Files Transparency Act and reported by The Guardian on February 14, 2026, Stern advised Epstein to leave out his conviction when applying for a Chinese visa. The correspondence shows Stern specifically advised against mentioning "being denied previously or criminal charges" on Epstein's visa application form.
 
-The guidance came after Epstein's initial visa application was rejected by Chinese authorities. Epstein had been convicted in 2008 in Palm Beach County, Florida for soliciting a minor. Deliberately omitting a criminal conviction on a visa application constitutes fraud under both U.S. and international law.
+The guidance came after Epstein's initial visa application was rejected by Chinese authorities. Epstein had been convicted in 2008 in Palm Beach County, Florida for soliciting a minor.
 
 The files do not indicate whether Epstein followed Stern's advice or whether he ultimately obtained the Chinese visa.
 
@@ -41,8 +41,16 @@ The visa advice documented in the files represents a concrete instance of active
 
 Stern's revelation was part of a broader wave of disclosures showing how Epstein's network extended through facilitators who provided specific forms of assistance. A former Clifford Chance lawyer's ties were exposed in separate emails. Consultants pitched Epstein's access to New York Democrats in exchange for campaign contributions. The pattern described by victims' attorneys is one of a sophisticated operation requiring cooperation from advisers in law, finance, politics, and social circles.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference David Stern. Inclusion in these documents is not, by itself, evidence of wrongdoing.
+The files have about 2,400 emails from Stern to Epstein and about 1,480 from Epstein to him, from April 2009 to March 2019. In them Stern calls Prince Andrew "PA".
 
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — Stern appears in email correspondence released under the Epstein Transparency Act in February 2026. As reported by The Guardian, the emails show Stern advising Epstein on a Chinese visa application — including the suggestion that it would be "better not to tick the boxes re being denied previously or criminal charges" — and a July 2010 chain in which Prince Andrew forwarded information to Stern, who relayed it to Epstein. Stern's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.
+On August 9, 2009, Epstein [told Stern that JPMorgan would be the partner in a joint venture](/files/EFTA01817051/). On September 6, 2010, Stern [wrote to Epstein](/files/EFTA00757405/): "Great trip with PA so far". On November 23, 2010, Stern sent Epstein a message about settling the debts of the Duchess of York, [Sarah Ferguson](/people/sarah-ferguson/). Epstein [answered with "The Duke" in blind copy](/files/EFTA00776952/).
+
+On March 30, 2011, Stern [asked Epstein what to do about an appointment letter](/files/EFTA01868482/). He forwarded a message from Prince Andrew about it. Epstein wrote: "try to fill it out". On June 7, 2013, Stern [asked who Prince Andrew should see in Silicon Valley](/files/EFTA00657676/). On June 30, 2017, Epstein [introduced him to Thomas Pritzker](/files/EFTA00694937/).
+
+On March 9, 2019, Epstein [asked for "the speech you gave me"](/files/EFTA02631215/). Stern answered: "I'm on it".
+
+## Other records
+
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: Stern appears in email correspondence released under the Epstein Transparency Act in February 2026. As reported by The Guardian, the emails show Stern advising Epstein on a Chinese visa application — including the suggestion that it would be "better not to tick the boxes re being denied previously or criminal charges" — and a July 2010 chain in which Prince Andrew forwarded information to Stern, who relayed it to Epstein. Stern's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.

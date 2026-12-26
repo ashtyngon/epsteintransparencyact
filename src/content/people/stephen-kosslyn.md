@@ -1,14 +1,17 @@
 ---
 name: "Stephen Kosslyn"
-seoTitle: "Is Stephen Kosslyn in the Epstein files? — Psychologist and former Harvard dean of social science"
+seoTitle: "Is Stephen Kosslyn in the Epstein files?"
 seoDescription: "Stephen Kosslyn, a psychologist and former Harvard dean, visited Jeffrey Epstein in jail in September 2008 and exchanged emails with him. His lawyer denies a claim made about him."
 aliases: []
 role: "Psychologist and neuroscientist; former Harvard psychology chair and dean of social science"
-image: "/images/people/stephen-kosslyn.jpg"
 category: named-in-documents
 shortBio: "Stephen M. Kosslyn is an American psychologist and neuroscientist and a former dean of social science at Harvard University. Records show he visited Jeffrey Epstein in jail in September 2008, and released emails show continued contact. His lawyer has disputed a claim about him in the files."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/stephen-kosslyn.jpg"
+imageCredit: "PARIMAL AND PRAMOD CHAUDHARI CENTER FOR LEARNING AND TEACHING (PPCCLT)"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Stephen_M.Kosslyn,_2021_(cropped).jpg"
 sources:
   - title: "Psychologist Stephen Kosslyn visited Epstein in jail — The Stanford Daily"
     url: "https://stanforddaily.com/2026/02/05/sexual-assault-epstein-kosslyn/"
@@ -25,13 +28,21 @@ The Stanford Daily reported on February 5, 2026 that, per court documents and th
 
 The Stanford Daily also reported that some released files refer to a claim that Virginia Giuffre was made to have sex with Kosslyn. His lawyer, Christopher Serbagi, sent the newspaper documents that dispute it. Kosslyn has not been charged with any crime. The Stanford Daily reported that those documents referenced a court filing attributing the mention of Kosslyn's name to a "scrivener's error" and included an email from an attorney for Virginia Giuffre stating, "My client Virginia Giuffre did not have sex with Stephen Kosslyn." Times Higher Education reported that Kosslyn did not respond to or comment on the disclosures.
 
+## What the emails say
+
+The files hold about 140 emails from Kosslyn to Epstein and about 115 from Epstein to him. The ones we read are from March 2009 to May 2013. On July 22, 2009, the day he left jail, Epstein wrote to Kosslyn: ["home and free"](/files/EFTA01816201/).
+
+On August 19, 2009, Kosslyn sent Epstein [dates for a visit](/files/EFTA00884915/) and a description of research he wanted to do. On May 4, 2010, he told Epstein about a job: ["You are the first to know: I was just offered it."](/files/EFTA01812151/) The email does not name the job.
+
+On December 26, 2010, during a snowstorm, Kosslyn wrote to [Lesley Groff](/people/lesley-groff/) about [staying longer in an apartment](/files/EFTA00648807/). Epstein told Groff: "Stay".
+
+On February 6, 2013, Kosslyn set up [a Skype call with Joscha Bach](/files/EFTA01908696/) and copied Epstein. On February 27, 2013, Epstein told Kosslyn that [Bill Gates](/people/bill-gates/) would be at his house that night, and asked [if Bob Kerrey knew Gates and would like to come](/files/EFTA01902981/). On September 22, 2014, Kosslyn agreed to [lunch with Epstein](/files/EFTA02097375/).
+
 ## Is Stephen Kosslyn in the Epstein files?
 
 Yes. Stephen Kosslyn, the psychologist and former Harvard dean of social science, is named in the Epstein files. The records include a jail visitor log from September 2008 and emails between the two men. His lawyer disputes a claim made about him in the files. Being named in the files is not evidence of any crime or wrongdoing — people appear in these documents in many contexts, including correspondence, donations, scheduling, and passing references. See the sources above for the specific, documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Stephen Kosslyn. Inclusion in these documents is not, by itself, evidence of wrongdoing; Kosslyn's counsel has contested allegations against him, and an attorney for Virginia Giuffre stated she "did not have sex with Stephen Kosslyn."
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Kosslyn is named once in a January 2024 filing in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), in a list of Harvard academics the filer described as "friendly with" Epstein through his funding of academic research. The filing does not accuse him of anything in that passage.
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Per *The Stanford Daily* and *Times Higher Education* (Feb. 2026), the DOJ files include correspondence involving Kosslyn and, with a Palm Beach County Jail visitor log, record his September 2008 visit to Epstein in jail.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Kosslyn is named once in a January 2024 filing in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), in a list of Harvard academics the filer described as "friendly with" Epstein through his funding of academic research. The filing does not accuse him of anything in that passage.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Per *The Stanford Daily* and *Times Higher Education* (Feb. 2026), the DOJ files include correspondence involving Kosslyn and, with a Palm Beach County Jail visitor log, record his September 2008 visit to Epstein in jail.

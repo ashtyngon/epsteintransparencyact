@@ -1,14 +1,17 @@
 ---
 name: "Ronald Lauder"
-seoTitle: "Is Ronald Lauder in the Epstein files? — Estée Lauder heir & World Jewish Congress president"
+seoTitle: "Is Ronald Lauder in the Epstein files?"
 seoDescription: "Ronald Lauder, Estée Lauder heir and World Jewish Congress president, appears 900+ times in the Epstein files, tied to a 2014 art-purchase LLC."
 aliases: []
 role: "Estée Lauder heir, businessman, art collector, and president of the World Jewish Congress"
-image: "/images/people/ronald-lauder.jpg"
 category: named-in-documents
 shortBio: "Ronald Lauder is an American businessman, heir to the Estée Lauder cosmetics company, art collector, and president of the World Jewish Congress. His name appears more than 900 times in the Epstein files, and documents show Epstein set up a 2014 LLC for Lauder and Leon Black to share ownership of a multimillion-dollar artwork. He has not been accused of any wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/ronald-lauder.jpg"
+imageCredit: "Michael Thaidigsmann"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ronald_S_Lauder_-_Rally_against_anti-Semitism_-_Berlin_14_September_2014_-_1_-_c_MichaelThaidigsmann_(cropped).jpg"
 sources:
   - title: "Files show years of communication between former Penn donor Ronald Lauder and Jeffrey Epstein — The Daily Pennsylvanian"
     url: "https://www.thedp.com/article/2026/02/penn-ronald-lauder-jeffrey-epstein-relationship-wharton"
@@ -23,12 +26,20 @@ According to reporting on the released files, Lauder's name appears in the Epste
 
 The Daily Pennsylvanian reported on February 11, 2026, that documents released by the U.S. Department of Justice show Lauder "kept in touch with convicted sex offender Jeffrey Epstein as recently as 2017." According to that report, Lauder and Leon Black established Friends Ventures LLC "under the supervision of Epstein" around 2013–2014 and arranged to share a purchased artwork, with Epstein describing the arrangement as "each will use it for 2 years and then the other for 2 etc. until death." The article states that in February 2017, Epstein's assistant contacted Lauder's office about a possible meeting, and that Lauder was scheduled to visit Epstein's home on February 24, 2017.
 
+## What the emails say
+
+The files we checked hold one email from Epstein to Lauder, none from Lauder to Epstein, and 242 other emails that name him.
+
+On August 17, 2014, Epstein asked [Bill Gates](/people/bill-gates/) whom he knew or would like to know, and gave a list that included ["ronald lauder"](/files/EFTA00995604/).
+
+On February 18, 2017, Epstein wrote to Gates: ["i think it would be in your interest to seek out ronald lauder."](/files/EFTA01053915/) He said Lauder was interested in paying for health projects. He added: "tell him we are buddies. he is very smart." This is Epstein's description. The email does not show what Lauder thought.
+
+On August 28, 2017, Epstein's office wrote to Lauder's address that Epstein ["would like to take the museum tour"](/files/EFTA02220628/) and would wait until he was back in New York the next month.
+
 ## Is Ronald Lauder in the Epstein files?
 
 Yes. According to reporting on the released files, Ronald Lauder's name appears in the files more than 900 times, in connection with a 2014 LLC Epstein helped arrange for Lauder and Leon Black to jointly own a Kurt Schwitters artwork. The Daily Pennsylvanian reported that documents released by the Department of Justice show communications between the two men's offices as recently as 2017. The Daily Pennsylvanian noted that Lauder "did not respond to a request for comment" and that he "has not been accused of any wrongdoing in connection with Epstein or his crimes." Being named in the files is not evidence of any crime or wrongdoing; people appear in these documents in many contexts, including correspondence, scheduling, and business or financial arrangements.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Ronald Lauder. Inclusion in these documents is not, by itself, evidence of wrongdoing; per *The Daily Pennsylvanian*, Lauder has not been accused of any wrongdoing in connection with Epstein or his crimes.
-
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Per *The Daily Pennsylvanian* (Feb. 11, 2026), the DOJ release contains documents naming Lauder; his name appears in the files more than 900 times. The records describe Friends Ventures LLC, set up around 2013–2014 under Epstein's supervision for Lauder and Leon Black to jointly own a $25 million Kurt Schwitters artwork, and correspondence between the two men's offices as recently as a scheduled February 2017 visit to Epstein's home.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Per *The Daily Pennsylvanian* (Feb. 11, 2026), the DOJ release contains documents naming Lauder; his name appears in the files more than 900 times. The records describe Friends Ventures LLC, set up around 2013–2014 under Epstein's supervision for Lauder and Leon Black to jointly own a $25 million Kurt Schwitters artwork, and correspondence between the two men's offices as recently as a scheduled February 2017 visit to Epstein's home.

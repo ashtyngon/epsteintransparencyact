@@ -1,14 +1,17 @@
 ---
 name: "Gordon Getty"
-seoTitle: "Is Gordon Getty in the Epstein files? — Businessman and composer; Getty Oil heir"
+seoTitle: "Is Gordon Getty in the Epstein files?"
 seoDescription: "Gordon Getty, the billionaire Getty Oil heir and composer, is named in the Epstein files via 2013–2018 emails after an introduction by Robert Trivers."
 aliases: []
 role: "Businessman and classical music composer; Getty Oil heir"
-image: "/images/people/gordon-getty.jpg"
 category: named-in-documents
 shortBio: "Gordon Getty is an American businessman and classical music composer, the fourth child of oil tycoon J. Paul Getty. He is named in the Jeffrey Epstein files through email correspondence dated 2013–2018, after being introduced to Epstein by the evolutionary scientist Robert Trivers."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/gordon-getty.jpg"
+imageCredit: "Steve Fontanini, Los Angeles Times"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gordon_and_Ann_Getty_and_children_at_service_for_J._Paul_Getty_(cropped)_(2).jpg"
 sources:
   - title: "Released Epstein files show billionaire Gordon Getty debating Trump's mental illness diagnoses — Meaww"
     url: "https://news.meaww.com/released-epstein-files-show-billionaire-gordon-getty-debating-trumps-mental-illness-diagnoses"
@@ -23,12 +26,19 @@ Reporting on the Epstein files indicates that the evolutionary scientist Robert 
 
 Reporting by Meaww (published November 2025) independently notes that Getty's emails appeared in material released by the House Oversight Committee, and that around March 2018 Getty used the correspondence to argue that the United States faced "a different and deeper crisis" of presidential temperament. None of the sources reviewed for this profile included any public response, comment, or denial from Gordon Getty or his representatives regarding the emails.
 
+## What the emails say
+
+The released files have 7 emails from Getty to Epstein and 26 from Epstein to Getty.
+
+- On December 2, 2013, Epstein invited Getty to [a lunch in New York with Robert Trivers](/files/EFTA00978091/).
+- On March 24, 2014, Epstein wrote to Getty: ["thank you for your time , your presents and your thoughts"](/files/EFTA00986249/). Two days before, Epstein had told [Reid Hoffman](/people/reid-hoffman/) that he would [see Getty in Pacific Heights](/files/EFTA00986049/).
+- In May 2016, Getty sent Epstein [a draft of his book](/files/EFTA00654879/). Epstein commented on the part about money. On May 12, Getty wrote: "Thanks for the comments."
+- On October 8, 2018, Epstein asked Getty for [suggestions on how to help Trivers](/files/EFTA01020478/).
+
 ## Is Gordon Getty in the Epstein files?
 
 Yes. Gordon Getty is named in connection with the Jeffrey Epstein files through email correspondence dated 2013–2018, after an introduction by Robert Trivers, as documented in the released files and reported by Meaww. Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — including correspondence, contact records, scheduling, and passing references. See the sources above for the specific documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Gordon Getty. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The files released by the Justice Department on January 30, 2026 include emails between Epstein and Getty from 2013 on, and the May 3, 2018 email from Robert Trivers quoted above (EFTA00816165).
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The files released by the Justice Department on January 30, 2026 include emails between Epstein and Getty from 2013 on, and the May 3, 2018 email from Robert Trivers quoted above (EFTA00816165).

@@ -1,6 +1,6 @@
 ---
 name: "Gary King"
-seoTitle: "Is Gary King in the Epstein files? — Former Attorney General of New Mexico"
+seoTitle: "Is Gary King in the Epstein files?"
 seoDescription: "Gary King, former New Mexico Attorney General (2007–2015), is named in reporting on the Epstein files over campaign donations and Epstein-linked jet travel."
 aliases: []
 role: "Former Attorney General of New Mexico (2007–2015)"
@@ -25,14 +25,20 @@ Reporting on the Epstein files indicates that King's father, former Governor Bru
 
 The New Mexico Political Report reported that records show King and his running mate Deb Haaland used a private jet arranged by Epstein to travel from Santa Fe to Washington, D.C., on September 8, 2014, and that the campaign announced one day later that it would return Epstein-linked donations. According to KOB, King initially said of the flight, "The campaign leased a plane that we needed, and we paid fair market value for it. I found out two days ago that it was a plane that belonged to Jeffrey," and said of donations, "I talked to him once then and told him that I wouldn't accept campaign contributions from him anymore." KOB reported that the outlet sought further comment on newly uncovered documents but had not received a response by publication.
 
+## What the emails say
+
+The released files have no emails that King sent straight to Epstein's own address. They have letters from his campaign to Epstein and messages about him from Epstein's office.
+
+- On June 5, 2014, a letter to Epstein thanked him for a talk that day: ["It means a lot to have your friendship and support."](/files/EFTA00367925/) It thanked him for a promise to raise $50,000 and asked for the money by June 28.
+- On June 17, 2014, a second letter [explained the limits on donations](/files/EFTA00367856/), with a limit of $5,200.
+- On August 21, 2014, Epstein's office told him that King had called ["about possibly using your plane"](/files/EFTA00364267/) on September 8 to reach a breakfast in Washington on September 9. The message says King offered to pay for the fuel and the airport fees.
+
 ## Is Gary King in the Epstein files?
 
 Yes. According to reporting by KOB and the New Mexico Political Report, Gary King is named in connection with campaign donations from Jeffrey Epstein and 2014 travel aboard an Epstein-linked private jet. King told KOB he did not know the plane belonged to Epstein. KOB reported that emails show King had asked to speak with Epstein about using his plane, and that King had not responded to questions about them.
 
 Being named in the files is **not** evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, flight logs, contact books, scheduling, photographs, or passing references. See the sources above for the specific, documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Gary King. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The files released by the Justice Department include 2014 emails about King's campaign and the plane. A schedule sent to Epstein on September 8, 2014 has the reminder "Gary King to take charter at 8pm tonight" (EFTA00363580). King has said he did not know the chartered plane belonged to Epstein.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The files released by the Justice Department include 2014 emails about King's campaign and the plane. A schedule sent to Epstein on September 8, 2014 has the reminder "Gary King to take charter at 8pm tonight" (EFTA00363580). King has said he did not know the chartered plane belonged to Epstein.

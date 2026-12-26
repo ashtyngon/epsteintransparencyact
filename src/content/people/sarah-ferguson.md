@@ -1,13 +1,12 @@
 ---
 name: "Sarah Ferguson"
-seoTitle: "Sarah Ferguson & Epstein — Post-Conviction Messages, Company Closures"
+seoTitle: "Is Sarah Ferguson in the Epstein files?"
 seoDescription: "Six Sarah Ferguson-linked companies filed for closure after DOJ documents showed she sent messages to Epstein after his 2008 conviction. Ex-wife of Prince Andrew."
 aliases:
   - "Duchess of York"
   - "Fergie"
   - "Sarah, Duchess of York"
 role: "Author, former member of the British royal family"
-image: "/images/people/sarah-ferguson.jpg"
 category: "named-in-documents"
 shortBio: "Former wife of Prince Andrew and mother to Princesses Beatrice and Eugenie. DOJ documents released in 2026 showed Ferguson sent messages to Jeffrey Epstein after his 2008 conviction. Six Ferguson-linked companies filed for dissolution through Companies House shortly after the revelations. Epstein had previously given Ferguson £15,000 through Prince Andrew in 2011."
 notableConnections:
@@ -16,6 +15,10 @@ notableConnections:
   - ghislaine-maxwell
 firstMentionedDate: 2011-05-15
 sensitive: false
+image: "/images/people/sarah-ferguson.jpg"
+imageCredit: "Mugisha Don de Dieu"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sarah,_Duchess_of_York,_Gahanga_Cricket_Stadium_1_(October_2017)_(cropped).jpg"
 sources:
   - title: "Six Sarah Ferguson-linked companies to close after Epstein revelations — The Guardian"
     url: "https://www.theguardian.com/uk-news/2026/feb/16/six-sarah-ferguson-linked-companies-to-close-after-epstein-revelations"
@@ -45,9 +48,19 @@ Prince Andrew's friendship with Epstein — facilitated through [Ghislaine Maxwe
 
 Ferguson has never been charged with any crime in connection with Epstein. She acknowledged the 2011 payment and called it an error. The 2026 document release added a new dimension: evidence of direct messages to Epstein after his conviction, and the subsequent closure of six businesses. The full scope of her contact with Epstein beyond these documented interactions has not been publicly established.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Sarah Ferguson. Inclusion in these documents is not, by itself, evidence of wrongdoing; Ferguson has never been charged with any crime in connection with Epstein.
+On July 6, 2009, Epstein told Ferguson that [Tommy Mottola](/people/tommy-mottola/) ["loved the idea"](/files/EFTA01828142/) and was working on how to make it earn money for a long time. The email does not say what the idea was.
 
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — In one deposition unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), a witness listing celebrities seen at Epstein's home named "Princess Sarah, the wife of Andrew," confirmed on the record as Sarah Ferguson. This is a single passing reference; no allegation against Ferguson attaches to it.
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Per *The Guardian* (Feb. 2026) and CNN (Mar. 2026), the DOJ release of Epstein's correspondence includes affectionate messages Ferguson sent to Epstein after his 2008 conviction, in which she addressed him as a "supreme friend" and sought financial help.
+On September 7, 2009, Epstein asked for [at least one New York apartment for her](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01817685.pdf), and maybe one for her staff. The next day someone told him she would need [four apartments, and that three were free](https://www.justice.gov/epstein/files/DataSet%209/EFTA00769994.pdf).
+
+On May 23, 2010, a news alert in the files reported [a tabloid sting](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02422358.pdf) in which she appeared to offer access to Prince Andrew.
+
+On August 12, 2011, a person named Sarah wrote to Epstein: ["I would love to call you."](/files/EFTA00429528/) She asked for his Paris number. Three days later a member of his staff asked who the sender was. The answer was "the duchess of york, sarah ferguson".
+
+On October 11, 2018, someone sent Epstein a link to an article about [the wedding of Princess Eugenie and Ferguson's return to royal events](/files/EFTA02620678/).
+
+## Other records
+
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: In one deposition unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), a witness listing celebrities seen at Epstein's home named "Princess Sarah, the wife of Andrew," confirmed on the record as Sarah Ferguson. This is a single passing reference; no allegation against Ferguson attaches to it.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Per *The Guardian* (Feb. 2026) and CNN (Mar. 2026), the DOJ release of Epstein's correspondence includes affectionate messages Ferguson sent to Epstein after his 2008 conviction, in which she addressed him as a "supreme friend" and sought financial help.

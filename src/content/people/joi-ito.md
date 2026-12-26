@@ -1,6 +1,6 @@
 ---
 name: "Joi Ito"
-seoTitle: "Joi Ito Epstein MIT — Media Lab Director Resigned Over Ties"
+seoTitle: "Is Joi Ito in the Epstein files?"
 seoDescription: "MIT Media Lab director Joi Ito resigned in 2019 after reporting revealed concealed Epstein donations — $525K to the Lab and $1.2M to his own funds — and a 'Voldemort' code name."
 aliases:
   - "Joichi Ito"
@@ -11,6 +11,9 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2019-09-07
 image: "/images/people/joi-ito.jpg"
+imageCredit: "Joi Ito"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joichi_Ito_Headshot_2007.jpg"
 sources:
   - title: "Joi Ito Resigns From M.I.T. Media Lab Over Epstein Ties — New York Times"
     url: "https://www.nytimes.com/2019/09/07/business/mit-media-lab-jeffrey-epstein-joichi-ito.html"
@@ -53,8 +56,20 @@ MIT launched a fact-finding investigation conducted by the law firm Goodwin Proc
 
 The MIT Media Lab scandal was a notable moment in the broader Epstein story, illustrating how an elite academic institution accepted money from a convicted sex offender after his 2008 conviction and took steps to keep the relationship out of public records. The case showed some of the mechanisms by which Epstein sought to maintain influence — using donations and investment connections to tie himself to prominent individuals and institutions.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Joi Ito. Inclusion in these documents is not, by itself, evidence of wrongdoing; the documented context concerns donations and academic introductions, and Ito has apologized for his errors in judgment.
+The released files have about 2,170 emails from Ito to Epstein and about 1,710 from Epstein to Ito, from February 2013 to December 2018.
 
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — Emails involving Ito are part of the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3.5-million-page release made on January 30, 2026). As reported by MIT's student newspaper The Tech, the released correspondence includes a 2014 exchange in which Ito and Linda Stone recommended Bitcoin developer Jeremy Rubin to Epstein, and 2015 emails among Ito, Epstein, and MIT researcher Ed Boyden — part of a record showing Epstein visited MIT, mainly the Media Lab under Ito, nine times between 2013 and 2017.
+- On February 28, 2013, after [Linda Stone](/people/linda-stone/) introduced them, Ito wrote: ["Would love to have you over."](/files/EFTA01901077/)
+- On July 11, 2013, Ito introduced Epstein to [Reid Hoffman](/people/reid-hoffman/): ["You have to meet each other at some point."](/files/EFTA01967918/)
+- On July 31, 2013, Epstein put Ito in touch with [Sultan Ahmed Bin Sulayem](/people/sultan-ahmed-bin-sulayem/). Ito wrote: ["Glad to be on the Epstein team with you. ;-)"](/files/EFTA00636827/).
+- On May 23, 2014, Epstein told the founder [Austin Hill](/people/austin-hill/) that he would invest [through Ito's investment company](/files/EFTA01923483/).
+- On September 2, 2014, Epstein told [Bill Gates](/people/bill-gates/) that Hoffman and Ito would [come to his island](/files/EFTA00996420/) in December.
+- On September 9, 2014, Ito asked for [another $100,000](/files/EFTA00626060/) to extend a man's contract at MIT for a year. Epstein answered "yes".
+- On January 5, 2015, MIT staff asked if the anonymous donor [Leon Black](/people/leon-black/) wanted recognition. Ito passed the question to Epstein, who answered ["no group anything"](/files/EFTA00867311/).
+- On March 25, 2018, Epstein [introduced Ito and Steve Bannon](/files/EFTA00848096/) by email.
+- On April 19, 2018, Ito said he had time for [a visit by Epstein on May 2](/files/EFTA00471849/).
+
+## Other records
+
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: Emails involving Ito are part of the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3.5-million-page release made on January 30, 2026). As reported by MIT's student newspaper The Tech, the released correspondence includes a 2014 exchange in which Ito and Linda Stone recommended Bitcoin developer Jeremy Rubin to Epstein, and 2015 emails among Ito, Epstein, and MIT researcher Ed Boyden — part of a record showing Epstein visited MIT, mainly the Media Lab under Ito, nine times between 2013 and 2017.

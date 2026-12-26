@@ -1,14 +1,17 @@
 ---
 name: "Albert Bryan Jr."
-seoTitle: "Is Albert Bryan Jr. in the Epstein files? — Governor of the U.S. Virgin Islands"
+seoTitle: "Is Albert Bryan Jr. in the Epstein files?"
 seoDescription: "Albert Bryan Jr., Governor of the U.S. Virgin Islands, is named in released Epstein files over 2019 messages about an unpermitted-construction dispute on Epstein's islands."
 aliases: []
 role: "Governor of the U.S. Virgin Islands"
-image: "/images/people/albert-bryan-jr.jpg"
 category: official
 shortBio: "Albert Bryan Jr. (born 1968) is the ninth Governor of the U.S. Virgin Islands, in office since January 2019. He appears in released Epstein files through 2019 communications about an unpermitted land-clearing and construction dispute on Epstein's islands."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/albert-bryan-jr.jpg"
+imageCredit: "Office of the Governor, Government of the United States Virgin Islands"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Albert_Bryan_Jr._official_portrait_(2024).jpg"
 sources:
   - title: "Unsealed Epstein files show Bryan offering support to sex offender: 'We got u' — Virgin Islands Daily News"
     url: "https://www.virginislandsdailynews.com/news/unsealed-epstein-files-show-bryan-offering-support-to-sex-offender-we-got-u/article_8ff64112-ca2d-4e9f-8a4c-6f57abb6cd0b.html"
@@ -25,12 +28,16 @@ The released documents show that Epstein reached out to Bryan about an unpermitt
 
 The New Republic, citing the same reporting, states that Epstein contacted Bryan as he faced potential fines, that Bryan said he would intervene with environmental officials, and that the two had been acquainted since at least September 2018; it notes it is unknown whether Bryan actually followed through on the offers. According to both the Virgin Islands Daily News and The New Republic, Bryan testified in a 2023 civil-lawsuit deposition that he had never given Epstein any special treatment. The New Republic adds that, after a remark he made about Epstein's earlier Florida case drew criticism, Bryan apologized through a spokesperson, calling his language "disrespectful" and saying, "I believe that we should honor and support all victims of human trafficking."
 
+## What the emails say
+
+On February 9, 2017, [Erika Kellerhals](/people/erika-kellerhals/) [asked Epstein if he was willing to meet Bryan](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02366934.pdf). In an undated email, [Cecile de Jongh](/people/cecile-de-jongh/) [told Epstein that many people did not see Bryan as a viable candidate](https://www.justice.gov/epstein/files/DataSet%209/EFTA01052369.pdf). On February 16, 2018, she [sent Epstein an overview of the candidates for governor](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02527192.pdf).
+
+On September 5, 2018, Kellerhals [asked to set a meeting between Bryan and Epstein](https://www.justice.gov/epstein/files/DataSet%209/EFTA01024239.pdf). On September 17, 2018, she [put Epstein's office in touch with Bryan and his campaign manager](https://www.justice.gov/epstein/files/DataSet%209/EFTA00481730.pdf). Epstein's [schedule for September 21, 2018](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02622275.pdf) lists a meeting with Bryan at 1:30 pm. An assistant [confirmed the time to Bryan](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02258332.pdf).
+
 ## Is Albert Bryan Jr. in the Epstein files?
 
 Yes. Albert Bryan Jr. appears in the released Epstein files, and reporting on the released documents details 2019 communications in which Epstein contacted him about an unpermitted land-clearing and construction dispute on his islands. Bryan has denied, in 2023 deposition testimony, giving Epstein any special treatment. Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, flight logs, contact books, scheduling, photographs, or passing references. See the sources above for the specific, documented context and Bryan's response.
 
-## Documents
+## Other records
 
-Primary-source records that reference Albert Bryan Jr. Inclusion in these documents is not, by itself, evidence of wrongdoing; Bryan testified in 2023 that he never gave Epstein special treatment.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The 2019 text messages between Bryan and Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (about 3 million pages released on January 30, 2026). As reported by the Virgin Islands Daily News, the messages span early 2019 and concern an unpermitted land-clearing and construction dispute on Epstein's islands; in one exchange Bryan replied "We got u," and in another, asked whether he could spare 15 minutes, "For u absolutely."
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The 2019 text messages between Bryan and Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (about 3 million pages released on January 30, 2026). As reported by the Virgin Islands Daily News, the messages span early 2019 and concern an unpermitted land-clearing and construction dispute on Epstein's islands; in one exchange Bryan replied "We got u," and in another, asked whether he could spare 15 minutes, "For u absolutely."

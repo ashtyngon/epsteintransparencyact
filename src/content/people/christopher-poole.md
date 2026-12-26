@@ -1,15 +1,18 @@
 ---
 name: "Christopher Poole"
-seoTitle: "Is Christopher Poole in the Epstein files? — Founder of 4chan"
+seoTitle: "Is Christopher Poole in the Epstein files?"
 seoDescription: "Christopher Poole, founder of 4chan, appears in released Epstein emails: an adviser introduced them in 2011. Poole says Epstein had no role in his site."
 aliases:
   - "moot"
 role: "Internet entrepreneur; founder of 4chan; later a product manager at Google"
-image: "/images/people/christopher-poole.jpg"
 category: named-in-documents
 shortBio: "Christopher Poole, known online as 'moot,' founded the imageboard 4chan in 2003 and later worked at Google. Released Epstein emails show that in October 2011 Boris Nikolic introduced Poole to Jeffrey Epstein. Poole says they met once. Poole has said Epstein had nothing to do with 4chan and that he regrets ever encountering him."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/christopher-poole.jpg"
+imageCredit: "Jscott"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Christopher_Poole_at_XOXO_Festival_September_2012_(increased_brilliance).jpg"
 sources:
   - title: "Epstein met with 4chan's founder just as the site's infamous political thread began — MS NOW"
     url: "https://www.ms.now/opinion/jeffrey-epstein-4chan-chris-poole"
@@ -30,8 +33,6 @@ Poole has publicly disputed any suggestion that Epstein influenced his site. As 
 
 Yes. Christopher Poole, the founder of 4chan, appears in emails released as part of the Epstein files, which document that Boris Nikolic introduced him to Jeffrey Epstein in October 2011 and that the two met. Poole has stated that Epstein had nothing to do with 4chan, that they met only once, and that he regrets ever encountering Epstein. Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — including correspondence and passing references. See the sources above for the specific, documented details.
 
-## Documents
+## Other records
 
-Primary-source records that reference Christopher Poole. Inclusion in these documents is not, by itself, evidence of wrongdoing; Poole has said Epstein had nothing to do with 4chan and that he met him only once.
-
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Released Epstein records include October–November 2011 email correspondence in which Boris Nikolic introduced Poole to Epstein, and the two then met. As reported by MS NOW, the exchanges do not appear to have continued past the following February.
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Released Epstein records include October–November 2011 email correspondence in which Boris Nikolic introduced Poole to Epstein, and the two then met. As reported by MS NOW, the exchanges do not appear to have continued past the following February.

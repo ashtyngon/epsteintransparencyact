@@ -1,6 +1,6 @@
 ---
 name: "Dr. Letty Moss-Salentijn"
-seoTitle: "Letty Moss-Salentijn Epstein — Columbia Dental Vice Dean Stripped of Title"
+seoTitle: "Is Dr. Letty Moss-Salentijn in the Epstein files?"
 seoDescription: "Columbia University stripped dental college vice dean Letty Moss-Salentijn of her title after documents revealed she helped develop a personalized study plan for Jeffrey Epstein's girlfriend."
 aliases:
   - "Letty Moss-Salentijn"
@@ -32,8 +32,14 @@ Columbia University announced on February 11, 2026 that it was stripping Moss-Sa
 
 Columbia's simultaneous action against Magnani was more complete: the university cut all ties with him, removing him from the admissions review committee and all volunteer leadership roles, though it noted he had not taught at the college since 2017.
 
-## Documents
+## What the emails say
 
-Primary-source records that reference Letty Moss-Salentijn. Inclusion in these documents is not, by itself, evidence of wrongdoing.
+The released files have no emails sent directly between Moss-Salentijn and Epstein. Karyna Shuliak forwarded emails from the vice dean to him.
 
-- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)** — The Justice Department's release of investigative records includes correspondence describing Moss-Salentijn's role in developing a personalized plan of study for a woman in Epstein's circle who enrolled at Columbia's College of Dental Medicine — the disclosures that, as reported by The New York Times, led the university to strip her of the vice dean title in February 2026.
+On March 19, 2012, Shuliak forwarded Epstein [an offer of an appointment at Columbia](/files/EFTA01770200/) on March 28, 2012. The email said the vice dean would try to add a second meeting on the same day.
+
+On June 20, 2018, Shuliak forwarded [a reply from Moss-Salentijn about a proposal](/files/EFTA02307103/). Moss-Salentijn wrote that she would update the proposal and share it early the next week, and that she looked forward to meeting Epstein.
+
+## Other records
+
+- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)**: The Justice Department's release of investigative records includes correspondence describing Moss-Salentijn's role in developing a personalized plan of study for a woman in Epstein's circle who enrolled at Columbia's College of Dental Medicine — the disclosures that, as reported by The New York Times, led the university to strip her of the vice dean title in February 2026.

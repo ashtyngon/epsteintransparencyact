@@ -1,6 +1,6 @@
 ---
 name: "Alan C. Greenberg"
-seoTitle: "Is Alan C. Greenberg in the Epstein files? — Former Bear Stearns CEO"
+seoTitle: "Is Alan C. Greenberg in the Epstein files?"
 seoDescription: "Alan 'Ace' Greenberg hired Jeffrey Epstein at Bear Stearns in 1976 and wrote a letter for his 2003 birthday book. Greenberg died in 2014."
 aliases:
   - "Ace Greenberg"
@@ -31,3 +31,11 @@ In the letter Greenberg wrote: "Working with Jeffrey has been a pleasure, and wa
 His widow, Kathryn Olson Greenberg, told Business Insider that "there was no relationship" between the two men after Epstein left Bear Stearns. She said her husband "would never say no" if asked to write a birthday message. Greenberg died in July 2014.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have no emails between Greenberg and Epstein. Other people wrote about him.
+
+On August 11, 2009, Epstein's office [sent him a reminder](/files/EFTA02441393/): "Please call Ace Greenberg". On August 26, 2010, Epstein [wrote to reporter Landon Thomas Jr.](/files/EFTA00779048/): "ace greenberg at jpm. agrees". In the same email Epstein said President Obama must appoint a new Treasury secretary.
+
+On September 2, 2010, a New York Times reporter [told Epstein he would call Greenberg](/files/EFTA00757249/) for a story about the stock market. Epstein passed the email to [Jes Staley](/people/jes-staley/). On July 25, 2014, [David Mitchell](/people/david-mitchell/) [told Epstein that Greenberg had died that day](/files/EFTA01912661/).

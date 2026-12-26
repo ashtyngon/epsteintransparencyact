@@ -1,6 +1,6 @@
 ---
 name: "Elisa New"
-seoTitle: "Elisa New Epstein — Harvard Professor Loses Show After Epstein Funding Revealed"
+seoTitle: "Is Elisa New in the Epstein files?"
 seoDescription: "Harvard poetry professor and PBS host Elisa New lost her university ties and had her show canceled after Jeffrey Epstein's role in developing and funding 'Poetry in America' was revealed."
 aliases: []
 role: "Former Harvard poetry professor, former PBS host"
@@ -31,8 +31,16 @@ In December 2025, Arizona State University cut ties with New following the Epste
 
 The cancellation of "Poetry in America" effectively ended a television program that had been in production for several years and had received favorable coverage from critics and educators. New did not immediately make a detailed public statement in response to the disclosures about Epstein's involvement in the program's funding and development.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Elisa New. Inclusion in these documents is not, by itself, evidence of wrongdoing.
+The released files list 16 emails from Epstein to New. About 160 other emails mention her name.
 
-- **[House Oversight Committee — Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — The emails that prompted PBS to drop "Poetry in America" and Arizona State University to cut ties were released by the House Oversight Committee in November 2025. According to the Harvard Crimson and the Boston Globe, the correspondence shows New and Epstein exchanged emails from 2013 to at least 2018 about funding for her projects, including a $110,000 donation to her non-profit Verse Video Education in 2016.
+- On February 17, 2013, Lawrence Summers thanked Epstein for the day before, with New in copy. He wrote that it ["was great fun"](/files/EFTA00697734/) and asked if they could leave with Epstein.
+- On October 6, 2013, New wrote to Epstein about [filming a conversation in Cambridge](/files/EFTA01950256/) on October 23. She wrote that it "Depends on what woody is up for."
+- On January 31, 2016, New's office sent [Woody Allen](/people/woody-allen/) [release forms for "Poetry in America"](/files/EFTA00718039/).
+- On May 4, 2016, Epstein forwarded to [Soon-Yi Previn](/people/soon-yi-previn/) [an email from New about an agreement](/files/EFTA02463579/) for a television show.
+- On July 24, 2017, Epstein wrote to New that poetry and music have a vertical harmony, ["like chords over melody"](/files/EFTA01039500/).
+
+## Other records
+
+- **[House Oversight Committee: Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)**: The emails that prompted PBS to drop "Poetry in America" and Arizona State University to cut ties were released by the House Oversight Committee in November 2025. According to the Harvard Crimson and the Boston Globe, the correspondence shows New and Epstein exchanged emails from 2013 to at least 2018 about funding for her projects, including a $110,000 donation to her non-profit Verse Video Education in 2016.

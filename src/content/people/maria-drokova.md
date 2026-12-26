@@ -11,6 +11,10 @@ category: named-in-documents
 shortBio: "Masha Bucher, born Maria Drokova, is the founder of the venture capital firm Day One Ventures. She worked as Jeffrey Epstein's publicist for two years, until his arrest in July 2019, and apologized for the association in February 2026."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/maria-drokova.jpg"
+imageCredit: "kremlin.ru"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maria_Drokova_-_2006-11-04_(cropped).jpg"
 sources:
   - title: "Epstein VC Masha Bucher breaks silence after revelations (SF Standard)"
     url: "https://sfstandard.com/2026/02/10/epstein-vc-masha-bucher-breaks-silence-revelations/"
@@ -30,3 +34,11 @@ On 9 February 2026 Bucher apologized in a post on X. She said she had sought pro
 Bucher was born in Russia and joined the pro-Putin youth movement Nashi at 15. She later left it and moved to the United States.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The released files have about 410 emails from Drokova to Epstein and 230 from Epstein to Drokova, dated 2017 to 2019.
+
+On August 24, 2017, Drokova [asked the scientist Robert Trivers for a quote](/files/EFTA02397676/) on how Epstein's donations had helped his research, for an article in the Huffington Post. On September 30, 2017, she [worked on setting up an interview with the journal Nature](/files/EFTA02225513/). On October 27, 2017, Joi Ito [thanked Epstein for connecting him with Drokova](/files/EFTA00969891/).
+
+On November 23, 2017, Drokova [thanked Epstein](/files/EFTA00990149/) "for the amazing influence you have on my life". On January 23, 2018, she told his office: ["I'm launching my fund in Davos"](/files/EFTA02234913/). On November 30, 2018, she wrote to Epstein: ["I’ve got an idea about your publicity"](/files/EFTA01014965/).

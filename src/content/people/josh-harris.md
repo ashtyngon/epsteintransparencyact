@@ -1,14 +1,17 @@
 ---
 name: "Josh Harris"
-seoTitle: "Is Josh Harris in the Epstein files? — Apollo Global Management co-founder and sports-team owner"
+seoTitle: "Is Josh Harris in the Epstein files?"
 seoDescription: "Josh Harris, Apollo Global Management co-founder and owner of the 76ers, Devils and Commanders, corresponded with Jeffrey Epstein from 2013–2016."
 aliases: []
 role: "Co-founder of Apollo Global Management; owner of the Washington Commanders, Philadelphia 76ers and New Jersey Devils"
-image: "/images/people/josh-harris.jpg"
 category: named-in-documents
 shortBio: "American investor and sports-team owner who co-founded Apollo Global Management. Emails released in January 2026 show correspondence with Jeffrey Epstein from 2013 to 2016 and at least one 2014 breakfast meeting. A spokesperson said Harris never had an independent relationship with Epstein and sought to avoid him."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/josh-harris.jpg"
+imageCredit: "Josh Harris"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Josh_Harris_WAS-NYG_NOV2023_(cropped).jpg"
 sources:
   - title: "New Epstein files show years of email exchanges with Sixers co-owner Josh Harris — The Philadelphia Inquirer"
     url: "https://www.inquirer.com/news/josh-harris-jeffery-epstein-latest-emails-20260130.html"
@@ -25,12 +28,18 @@ According to The Philadelphia Inquirer, emails released in January 2026 show tha
 
 In response to the document release, a spokesperson for Harris, Jonathan Rosen, said in a statement quoted by The Philadelphia Inquirer and Front Office Sports that "Josh Harris never had an independent relationship with Jeffrey Epstein," that "Harris sought to prevent Epstein's attempts to develop a corporate relationship with Apollo," and that "as these emails indicate, Harris sought to avoid meeting with Epstein, canceling meetings and having others return his calls." The Philadelphia Inquirer reported that the emails "do not contain any indication that Harris was involved with sexual misconduct."
 
+## What the emails say
+
+On November 4, 2013, Harris [asked to meet Epstein in person](/files/EFTA00974770/) and wrote: "I don't think our conversation lends itself to a call". On November 5, 2013, Epstein offered to talk at the Apollo offices the next day, and Harris answered that he was [traveling](/files/EFTA00974843/). On January 10, 2014, Epstein [asked Harris for](/files/EFTA00980903/) an organization chart, ownership interests and a summary of trusts.
+
+In late November 2014, Harris asked Epstein: ["Whats this Bill Gates thing about?"](/files/EFTA00639041/) Epstein [told him about a breakfast on Friday, December 5, 2014](/files/EFTA02349711/), and Harris answered "Cool. Will do." On January 13, 2015, Epstein told the banker Paul Morris that he had recently [had breakfast at his house](/files/EFTA01462704/) with Ron Baron, Harris and Bill Gates.
+
+On September 12, 2016, Epstein wrote that Harris should feel free to call him so that he could explain his thinking. Harris replied: ["I'm not sure there is much controversy at this point"](/files/EFTA00676297/).
+
 ## Is Josh Harris in the Epstein files?
 
 Yes. Emails released in January 2026 and reported by The Philadelphia Inquirer and Front Office Sports show that Josh Harris corresponded with Jeffrey Epstein between 2013 and 2016 and attended at least one breakfast meeting in 2014. Being named in these documents is not evidence of any crime or wrongdoing. A spokesperson said Harris never had an independent relationship with Epstein and sought to avoid him, and The Philadelphia Inquirer reported that the emails contain no indication that Harris was involved in sexual misconduct.
 
-## Documents
+## Other records
 
-Primary-source records that reference Josh Harris. Inclusion in these documents is not, by itself, evidence of wrongdoing; a spokesperson said Harris never had an independent relationship with Epstein and sought to avoid him, and The Philadelphia Inquirer reported the emails contain no indication he was involved in sexual misconduct.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — As reported by The Philadelphia Inquirer, emails within the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3-million-page release made on January 30, 2026) show Harris exchanged emails and phone calls with Epstein between 2013 and 2016 after Epstein's 2008 guilty plea, including a 2014 breakfast at Epstein's Manhattan home also attended by Bill Gates, Reid Hoffman and Ron Baron. The Inquirer reported the emails show Harris largely sought to avoid Epstein and contain no indication of involvement in sexual misconduct.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: As reported by The Philadelphia Inquirer, emails within the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3-million-page release made on January 30, 2026) show Harris exchanged emails and phone calls with Epstein between 2013 and 2016 after Epstein's 2008 guilty plea, including a 2014 breakfast at Epstein's Manhattan home also attended by Bill Gates, Reid Hoffman and Ron Baron. The Inquirer reported the emails show Harris largely sought to avoid Epstein and contain no indication of involvement in sexual misconduct.

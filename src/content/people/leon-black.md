@@ -1,6 +1,6 @@
 ---
 name: "Leon Black"
-seoTitle: "Leon Black & Epstein — $158M Payments, Apollo, Lifetouch School Contracts"
+seoTitle: "Is Leon Black in the Epstein files?"
 seoDescription: "Leon Black paid Epstein ~$158M (Senate investigators say ~$170M) after his conviction. Stepped down from Apollo Global Management in 2021. School districts severed Lifetouch ties over Black-Epstein link."
 aliases:
   - "Leon D. Black"
@@ -61,12 +61,20 @@ In February 2026, [school districts began canceling contracts with Lifetouch](/n
 
 [Multiple additional districts severed ties](/news/2026-02-18-school-districts-sever-lifetouch-ties-over-epstein-black-revelations) as the story spread, and [Central Dauphin School District in Pennsylvania issued a public response](/news/2026-02-19-central-dauphin-school-district-responds-to-lifetouch-epstein-link) to parent concerns about the Lifetouch connection.
 
+## What the emails say
+
+The released files have 13 emails from Black's own account to Epstein and about 270 from Epstein to Black, dated 2010 to 2017. Several thousand other emails mention Black.
+
+On March 2, 2010, Black [asked for paperwork and checks for an investment](/files/EFTA02429480/) and offered to cover it. In January 2015, MIT Media Lab staff wrote that [Black's gift was anonymous](/files/EFTA02514927/), and asked if Black might want public recognition. Epstein answered "no group anything".
+
+On October 14, 2015, Epstein told his accountant to [send wire instructions](/files/EFTA00843598/) for the last $1 million of a pledge to Martin Nowak's program. On January 6, 2017, Epstein wrote to Black about tax filings: ["you cant do this piecemeal without serious risk"](/files/EFTA01057171/).
+
+On April 6, 2017, Epstein forwarded Black [an offer of a Gulfstream G550 jet](/files/EFTA01050182/). On September 15, 2017, Epstein wrote that past fees were not settled and that [Black's side would have to pay for any new advice](/files/EFTA01023034/).
+
 ## What Is Established
 
 Black has never been charged with any crime in connection with Epstein, and he has denied wrongdoing. The board-commissioned Dechert review found no evidence that he was involved in Epstein's criminal activities. What is established is that Black maintained a paid relationship with Epstein for five years after Epstein's 2008 conviction, paying him a sum the Dechert review put at about $158 million and Senate investigators later put at about $170 million — and that the institutional consequences of that relationship extended to school districts across the country in 2026. The Senate Finance Committee's [continuing investigation](/news/2026-04-13-wyden-sets-deadline-for-leon-black-on-170-million-epstein-payments) into those payments remains ongoing.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Leon Black. Inclusion in these documents is not, by itself, evidence of wrongdoing; Black has never been charged with any crime in connection with Epstein and denies all allegations, and a board-commissioned independent review found no evidence he was involved in Epstein's criminal activities.
-
-- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)** — The Justice Department's release of investigative records documents Epstein's relationship with Black, including material on the payments Black made to him. The release also contains third-party allegations against Black; through his attorney he has called them "false and fraudulent," and they remain uncharged and disputed.
+- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)**: The Justice Department's release of investigative records documents Epstein's relationship with Black, including material on the payments Black made to him. The release also contains third-party allegations against Black; through his attorney he has called them "false and fraudulent," and they remain uncharged and disputed.

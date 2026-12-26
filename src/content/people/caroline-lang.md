@@ -1,6 +1,6 @@
 ---
 name: "Caroline Lang"
-seoTitle: "Is Caroline Lang in the Epstein files? — French film producer"
+seoTitle: "Is Caroline Lang in the Epstein files?"
 seoDescription: "Caroline Lang, a French film producer, co-founded a company with Jeffrey Epstein in 2016. She says she received no money from it."
 aliases: []
 role: "French film producer; general delegate of the Syndicat de la Production Indépendante (until 2026)"
@@ -31,3 +31,13 @@ A will that Epstein signed two days before his death would have left her $5 mill
 Lang resigned in February 2026 as general delegate of the Syndicat des Producteurs Indépendants. Al Jazeera reported on February 7, 2026 that French financial prosecutors had opened an investigation into her and her father, Jack Lang. An investigation is not a charge. Her father called the accusations "baseless".
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have about 780 emails from Lang to Epstein and about 960 from Epstein to her, from March 2012 to May 2019.
+
+On March 25, 2012, Lang [thanked Epstein for a dinner](/files/EFTA00647546/). On November 27, 2012, Epstein [wrote to her](/files/EFTA00876426/): "the foundation will wire the first 50k euros today". On April 11, 2013, his office [asked for the draft agreement](/files/EFTA00958882/) that he and her father, [Jack Lang](/people/jack-lang/), had discussed.
+
+On March 24, 2014, she [told him she would arrive in Miami on April 20, 2014](/files/EFTA02110995/) for a visit. On January 4, 2016, Epstein [said he hoped to be in Paris](/files/EFTA00637637/) "to discuss our great project".
+
+On October 2, 2018, Epstein [asked for a contact in the French government for Tom Pritzker](/files/EFTA01021165/). Lang said she would ask her father. On October 9, 2018, Epstein [wrote that he had asked for bank details](/files/EFTA01020386/) for the "friends of jack project".

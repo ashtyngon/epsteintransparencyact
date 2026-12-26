@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Stephen Hawking was a British physicist who died in 2018. In March 2006 he attended a physics conference on St. Thomas that Jeffrey Epstein paid for."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/stephen-hawking.jpg"
+imageCredit: "NASA"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg"
 sources:
   - title: "Did Stephen Hawking attend an Epstein conference? (Snopes)"
     url: "https://www.snopes.com/fact-check/stephen-hawking-jeffrey-epsteins-conference/"
@@ -25,3 +29,13 @@ Yes. Stephen Hawking is named in the released files. In March 2006 he attended "
 NPR reported that the program included a trip to Epstein's private island and that Hawking was taken underwater in a submarine chartered from a tour company. Snopes found that a widely shared photograph of Hawking with other physicists was taken at the conference. The conference took place before Epstein's first arrest, in July 2006.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold no emails between Hawking and Epstein. Other people wrote about him.
+
+On May 4, 2010, [Al Seckel](/people/al-seckel/) told Epstein that Hawking was ["seriously interested"](/files/EFTA00759588/) in a Newton painting that Seckel was selling. In the same email Seckel asked Epstein for about $30,000. A list from June 25, 2013 of [scientists to call for Epstein](/files/EFTA02134672/) includes Hawking, [Kip Thorne](/people/kip-thorne/) and [David Gross](/people/david-gross/).
+
+In June 2015 [Steven Pinker](/people/steven-pinker/) wanted to interview Hawking [for a new magazine](/files/EFTA00853597/). Epstein's office asked [Lawrence Krauss](/people/lawrence-krauss/) for Hawking's address. Krauss sent it and wrote: ["I guess since Jeffrey flew stephen on a plane it is ok."](/files/EFTA00346461/) Epstein agreed that it could go to Pinker.
+
+After Hawking died in March 2018, someone sent Epstein [condolences](/files/EFTA02506137/) and wrote that Epstein had worked with him. Epstein answered: "thx".

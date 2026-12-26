@@ -1,6 +1,6 @@
 ---
 name: "Prince Andrew"
-seoTitle: "Prince Andrew & Epstein — Lawsuit, Settlement, Titles"
+seoTitle: "Is Prince Andrew in the Epstein files?"
 seoDescription: "Prince Andrew's ties to Epstein: Virginia Giuffre's allegations, a disastrous 2019 BBC interview, an undisclosed 2022 civil settlement, the 2025 loss of his royal titles, and a 2026 arrest. He denies wrongdoing."
 aliases:
   - "Duke of York"
@@ -15,8 +15,11 @@ notableConnections:
   - ghislaine-maxwell
   - virginia-giuffre
 firstMentionedDate: 2011-01-04
-image: "/images/people/prince-andrew.jpg"
 sensitive: false
+image: "/images/people/prince-andrew.jpg"
+imageCredit: "Titanic Belfast"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Duke_of_York_in_Belfast_(cropped_3).jpg"
 sources:
   - title: "Prince Andrew Interview on Ties to Epstein Widely Panned — NBC News"
     url: "https://www.nbcnews.com/news/world/prince-andrew-interview-ties-epstein-widely-panned-n1084721"
@@ -139,11 +142,17 @@ Andrew was arrested on February 19, 2026, on suspicion of misconduct in public o
 
 What is documented is that Andrew maintained a multi-year friendship with a convicted sex offender — a friendship he sustained after that conviction — visited Epstein's properties, was photographed with an alleged trafficking victim, gave a 2019 interview widely judged to have backfired, settled a civil case for an undisclosed sum, gave up and was then stripped of his royal titles in late 2025, and was arrested in February 2026 in connection with the Epstein files. Throughout, Andrew has consistently denied the allegations against him.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Prince Andrew. Being named in or appearing in these documents is not, by itself, evidence of wrongdoing; Andrew has consistently denied the allegations against him.
+The released files hold about 212 emails from Andrew to Epstein and 340 from Epstein to Andrew, from 2010 to 2012. On May 27, 2010, Epstein told him that the banker [Jes Staley](/people/jes-staley/) ["can be trusted.100%"](/files/EFTA00892484/). On September 29, 2010, Andrew wrote, ["Delighted for you to come here"](/files/EFTA02418772/). On November 3, 2010, he wrote that he would ask a contact [what could be arranged for Epstein in Tripoli](/files/EFTA01795184/).
 
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Andrew is named throughout the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Virginia Giuffre's underlying complaint, filed as "Jane Doe #3," alleged that Maxwell "facilitated Prince Andrew's acts of sexual abuse," and Johanna Sjoberg's deposition places Andrew at Epstein's New York mansion and describes an episode involving a puppet caricature of him.
-- **[Giuffre v. Prince Andrew — civil complaint (2021)](https://www.courtlistener.com/docket/60119368/giuffre-v-prince-andrew/)** — Giuffre's August 2021 lawsuit accusing Andrew of battery and intentional infliction of emotional distress (S.D.N.Y., No. 1:21-cv-06702, before Judge Lewis A. Kaplan), alleging abuse when she was 17. It was settled in February 2022 with no admission of liability.
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft, released by the Department of Justice in February 2025 (entered as evidence in *U.S. v. Maxwell*), record Andrew as a passenger.
-- **[House Oversight Committee — Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)** and the **[DOJ Epstein files](https://www.justice.gov/epstein)** — Releases in 2025–2026 included a flight manifest showing Andrew on a May 2000 leg and emails referencing him, among them material indicating that around 2010–11, while a UK trade envoy, he forwarded confidential reports to Epstein.
+On November 23, 2010, Epstein [blind-copied Andrew on an email to David Stern](/files/EFTA00776952/) about a plan to pay two creditors of the Duchess. On November 26, 2010, Andrew [gave Epstein his arrival time at JFK airport](/files/EFTA00898698/), and Epstein said he would have him picked up. On November 30, 2010, he [forwarded the reports on his visits to Vietnam, Singapore and Hong Kong](/files/EFTA00751685/).
+
+On December 2, 2010, Andrew [asked if Epstein knew anyone for a fuel company that wanted a $200 million credit line](/files/EFTA02415338/). On March 1, 2011, he wrote, ["Call me please."](/files/EFTA01984496/) On December 20, 2012, Epstein's office [forwarded him a holiday greeting from Andrew](/files/EFTA00398863/).
+
+## Other records
+
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Andrew is named throughout the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Virginia Giuffre's underlying complaint, filed as "Jane Doe #3," alleged that Maxwell "facilitated Prince Andrew's acts of sexual abuse," and Johanna Sjoberg's deposition places Andrew at Epstein's New York mansion and describes an episode involving a puppet caricature of him.
+- **[Giuffre v. Prince Andrew: civil complaint (2021)](https://www.courtlistener.com/docket/60119368/giuffre-v-prince-andrew/)**: Giuffre's August 2021 lawsuit accusing Andrew of battery and intentional infliction of emotional distress (S.D.N.Y., No. 1:21-cv-06702, before Judge Lewis A. Kaplan), alleging abuse when she was 17. It was settled in February 2022 with no admission of liability.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft, released by the Department of Justice in February 2025 (entered as evidence in *U.S. v. Maxwell*), record Andrew as a passenger.
+- **[House Oversight Committee: Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)** and the **[DOJ Epstein files](https://www.justice.gov/epstein)**: Releases in 2025–2026 included a flight manifest showing Andrew on a May 2000 leg and emails referencing him, among them material indicating that around 2010–11, while a UK trade envoy, he forwarded confidential reports to Epstein.

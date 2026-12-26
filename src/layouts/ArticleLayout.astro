@@ -1,22 +1,18 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import SourceAttribution from '../components/SourceAttribution.astro';
 import RelatedPeople from '../components/RelatedPeople.astro';
 import ReadNext from '../components/ReadNext.astro';
-import TableOfContents from '../components/TableOfContents.astro';
 import { articleJsonLd } from '../utils/json-ld';
 import { formatDate } from '../utils/slugify';
 import type { CollectionEntry } from 'astro:content';
-import type { MarkdownHeading } from 'astro';
 
 interface Props {
   article: CollectionEntry<'articles'>;
-  headings?: MarkdownHeading[];
 }
 
-const { article, headings = [] } = Astro.props;
-const { title, publishedAt, updatedAt, source, sourceUrl, summary, people, relatedArticles, tags, image, imageCaption, imageCredit, keyTakeaways } = article.data;
+const { article } = Astro.props;
+const { title, publishedAt, updatedAt, source, sourceUrl, summary, people, relatedArticles, image, imageCaption, imageCredit, keyTakeaways } = article.data;
 
 // Load related article data for display
 const { getCollection } = await import('astro:content');
@@ -37,9 +33,6 @@ const jsonLd = articleJsonLd({
   image: article.data.image,
 });
 
-// Check if ToC should show (4+ H2/H3 headings)
-const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
-const hasToc = tocHeadings.length >= 4;
 ---
 
 <BaseLayout
@@ -51,152 +44,41 @@ const hasToc = tocHeadings.length >= 4;
   modifiedTime={updatedAt}
   jsonLd={jsonLd}
 >
-  <article>
-    <!-- Article header -->
-    <header class="bg-primary text-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6">
-        <Breadcrumbs items={[
-          { name: 'News', href: '/news' },
-          { name: title, href: `/news/${article.id}` },
-        ]} />
-      </div>
-
-      <div class="max-w-3xl mx-auto px-4 sm:px-6 pb-10">
-        <!-- Source + date -->
-        <div class="flex items-center gap-3 mb-4">
-          <span class="source-badge bg-highlight">{source}</span>
-          <time datetime={publishedAt.toISOString()} class="text-xs text-white/50 font-mono">
-            {formatDate(publishedAt)}
-          </time>
-          {updatedAt && (
-            <span class="text-xs text-white/40 font-mono">
-              Updated {formatDate(updatedAt)}
-            </span>
-          )}
-        </div>
-
-        <!-- Headline -->
-        <h1 class="text-3xl md:text-[2.75rem] font-serif font-bold leading-[1.15]">
-          {title}
-        </h1>
-      </div>
-    </header>
-
-    <!-- Hero image (if exists) -->
+  <article class="page wide">
+    <Breadcrumbs items={[{ name: 'News', href: '/news/' }, { name: title, href: `/news/${article.id}/` }]} />
+    <h1 class="story-h">{title}</h1>
+    <p class="soft" style="margin-bottom:28px">
+      <time datetime={publishedAt.toISOString()}>{formatDate(publishedAt)}</time>{updatedAt && `, updated ${formatDate(updatedAt)}`}
+    </p>
     {image && (
-      <figure class="max-w-4xl mx-auto px-4 sm:px-6 -mt-4">
-        <div class="aspect-[16/9] overflow-hidden rounded-lg bg-surface-dark">
-          <img
-            src={image}
-            alt={imageCaption || title}
-            class="w-full h-full object-cover"
-            loading="eager"
-          />
-        </div>
+      <figure class="lead-img">
+        <img src={image} alt={imageCaption || ''} fetchpriority="high" />
         {(imageCaption || imageCredit) && (
-          <figcaption class="mt-2 text-xs text-text-muted leading-relaxed">
-            {imageCaption && <span>{imageCaption}</span>}
-            {imageCaption && imageCredit && <span> — </span>}
-            {imageCredit && <span class="text-text-muted/70">{imageCredit}</span>}
-          </figcaption>
+          <figcaption>{[imageCaption, imageCredit && `Photo: ${imageCredit.replace(/^photo( by)?:?\s*/i, '')}`].filter(Boolean).join(' ')}</figcaption>
         )}
       </figure>
     )}
-
-    <!-- Article body with optional sidebar -->
-    <div class:list={[
-      'mx-auto px-4 sm:px-6 py-10',
-      hasToc ? 'max-w-5xl' : 'max-w-3xl',
-    ]}>
-      <div class:list={[
-        hasToc && 'lg:grid lg:grid-cols-[1fr_220px] lg:gap-12',
-      ]}>
-        <!-- Main content column -->
-        <div class:list={[hasToc && 'min-w-0 max-w-3xl']}>
-          {keyTakeaways.length > 0 && (
-            <div class="mb-10 border-l-4 border-accent bg-surface-dark px-6 py-5">
-              <h2 class="text-xs font-bold uppercase tracking-widest text-accent mb-3">Key Takeaways</h2>
-              <ul class="space-y-2">
-                {keyTakeaways.map((takeaway) => (
-                  <li class="flex items-start gap-2 text-sm leading-relaxed text-text-primary">
-                    <span class="text-accent mt-1 flex-shrink-0">&#9654;</span>
-                    <span>{takeaway}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-
-          <!-- Inline ToC for mobile (hidden on lg when sidebar shows) -->
-          <TableOfContents headings={headings} minHeadings={4} />
-
-          <div class="prose-article">
-            <slot />
-          </div>
-
-          <!-- Source attribution -->
-          <div class="mt-10 pt-6 border-t border-border">
-            <div class="flex items-center gap-2 text-sm text-text-muted">
-              <span class="text-xs font-semibold uppercase tracking-wider text-text-muted">Source:</span>
-              <SourceAttribution source={source} url={sourceUrl} />
-            </div>
-          </div>
-
-          <!-- Tags -->
-          {tags.length > 0 && (
-            <div class="mt-6 pt-6 border-t border-border">
-              <div class="flex flex-wrap gap-2">
-                {tags.map((tag) => (
-                  <span class="text-[11px] font-medium text-text-muted bg-surface-dark px-3 py-1 uppercase tracking-wider">
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </div>
-          )}
-
-          <!-- Related Coverage -->
-          {relatedArticleEntries.length > 0 && (
-            <div class="mt-8 pt-8 border-t-2 border-primary">
-              <h3 class="text-sm font-semibold uppercase tracking-wider text-primary mb-4">Related Coverage</h3>
-              <div class="space-y-3">
-                {relatedArticleEntries.map((related: any) => (
-                  <a
-                    href={`/news/${related.id}/`}
-                    class="block group no-underline p-4 border border-border hover:border-accent/30 transition-colors"
-                  >
-                    <div class="flex items-start justify-between gap-3">
-                      <h4 class="font-serif text-base font-bold text-primary group-hover:text-accent transition-colors leading-snug">
-                        {related.data.title}
-                      </h4>
-                      <span class="source-badge flex-shrink-0 text-[10px]">{related.data.source}</span>
-                    </div>
-                  </a>
-                ))}
-              </div>
-            </div>
-          )}
-
-          <!-- People mentioned -->
-          {people.length > 0 && (
-            <div class="mt-8">
-              <RelatedPeople slugs={people} />
-            </div>
-          )}
-
-          <!-- Read Next: smart recommendations based on shared people/tags -->
-          <ReadNext currentArticle={article} />
-        </div>
-
-        <!-- Sidebar ToC (desktop only, sticky) -->
-        {hasToc && (
-          <aside class="hidden lg:block">
-            <div class="sticky top-[74px]">
-              <TableOfContents headings={headings} minHeadings={4} sidebar={true} />
-            </div>
-          </aside>
-        )}
+    {keyTakeaways.length > 0 && (
+      <div class="prose">
+        <h2>Key points</h2>
+        <ul>{keyTakeaways.map((t) => <li>{t}</li>)}</ul>
       </div>
+    )}
+    <div class="prose">
+      <slot />
+      <p>Source: <a href={sourceUrl} target="_blank" rel="noopener noreferrer">{source}</a></p>
+    </div>
+    <div class="after">
+      <RelatedPeople slugs={people} />
+      {relatedArticleEntries.length > 0 && (
+        <section>
+          <h2>Related news</h2>
+          <ul class="rows">
+            {relatedArticleEntries.map((r: any) => <li><a href={`/news/${r.id}/`}>{r.data.title}</a></li>)}
+          </ul>
+        </section>
+      )}
+      <ReadNext currentArticle={article} />
     </div>
   </article>
 </BaseLayout>

@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "Robert Lawrence Kuhn is the creator and host of the television series Closer to Truth. A Jeffrey Epstein charity gave his foundation $150,000 in 2017 and $500,000 in 2018."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/robert-lawrence-kuhn.jpg"
+imageCredit: "Peter Getzels"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_Lawrence_Kuhn_During_Interview.png"
 sources:
   - title: "Jeffrey Epstein spent over $500,000 to fund a PBS science series (CNBC)"
     url: "https://www.cnbc.com/2019/12/12/jeffrey-epstein-funded-science-tv-episodes-a-year-before-he-arrest.html"
@@ -26,3 +30,15 @@ Yes. Robert Lawrence Kuhn is named in the released files, which list appointment
 CNBC reported in December 2019 that an Epstein charity, Gratitude America, gave the Kuhn Foundation $150,000 in 2017 and $500,000 in 2018 to support Closer to Truth, a science and philosophy series shown on PBS stations. Kuhn told CNBC that he had not known about the abuse accusations against Epstein.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold 59 emails from Kuhn to Epstein and 57 from Epstein to him, sent between August 2016 and March 2019. Many are about Kuhn's television series "Closer To Truth".
+
+On October 18, 2016, they agreed to meet at 4:30 to talk about [sleep, power laws and encryption](/files/EFTA02447408/). On February 13, 2017, Kuhn wrote to Epstein: ["Great talking. Covered lots. All fun!"](/files/EFTA00711168/)
+
+On August 1, 2017, Kuhn wrote about a new season called "Radical Breakthroughs". He said: ["The funds are received with appreciation."](/files/EFTA02641498/) The email does not give the amount. On November 27, 2017, he sent Epstein [a plan for 13 episodes](/files/EFTA00947236/) and asked for his comments.
+
+On January 7, 2018, Kuhn wrote that he had added an episode on ["your Evolutionary Dynamics program at Harvard, if you want to include"](/files/EFTA00913635/). The list now had 15 episodes, and later that month he asked Epstein to choose which two to cut. Epstein answered on January 20, 2018: ["i will review"](/files/EFTA02536567/).
+
+On March 10, 2019, Epstein asked Kuhn and [Nicole Junkermann](/people/nicole-junkermann/) if [their call was still on](/files/EFTA01030720/).

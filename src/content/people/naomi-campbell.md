@@ -1,10 +1,9 @@
 ---
 name: "Naomi Campbell"
-seoTitle: "Naomi Campbell & Epstein — Emails, Files, Post-Conviction Contact"
+seoTitle: "Is Naomi Campbell in the Epstein files?"
 seoDescription: "DOJ files released in 2026 name Naomi Campbell nearly 300 times, documenting emails and event invitations that continued after Epstein's 2008 conviction. Campbell denies any wrongdoing and says she was unaware of his crimes."
 aliases: []
 role: "Supermodel, founder of Fashion for Relief"
-image: "/images/people/naomi-campbell.jpg"
 category: "named-in-documents"
 shortBio: "British supermodel whose name appears nearly 300 times in the Epstein files released by the DOJ in 2026. Records — emails, scheduling notes and address-book entries kept by Epstein's staff — show contact over roughly 2001 to 2016, including event invitations she extended to him that continued after his 2008 conviction. Campbell has not been accused of any crime; she says she was unaware of his criminal conduct before his 2019 arrest and stands in solidarity with survivors."
 notableConnections:
@@ -12,6 +11,10 @@ notableConnections:
   - ghislaine-maxwell
 firstMentionedDate: 2020-07-08
 sensitive: false
+image: "/images/people/naomi-campbell.jpg"
+imageCredit: "Georges Biard"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Naomi_Campbell_Cannes_2018.jpg"
 sources:
   - title: "Naomi Campbell Gave Jeffrey Epstein Access to A-List Parties and Fashion Events, But He Didn't Let Her Use His Private Jet — Yahoo"
     url: "https://www.yahoo.com/entertainment/celebrity/articles/naomi-campbell-gave-jeffrey-epstein-013602188.html"
@@ -57,41 +60,27 @@ Her attorney, Martin Singer, stated: "Prior to Epstein's 2019 arrest in New York
 
 Campbell has not been accused of any criminal conduct, and reporting on the released files has noted no evidence that she had knowledge of Epstein's crimes. What is documented is that her contact with Epstein — event invitations, email exchanges and scheduling handled through his staff over roughly a decade and a half, including after his 2008 conviction — was more extensive than was publicly known before the files were released.
 
-## Evidence
+## What the emails say
 
-These documented facts come from the files released by the DOJ in 2026 and Epstein's flight logs, with our annotations connecting each to what this profile states. The records referencing Campbell are largely emails, address-book entries and scheduling notes; the passages below are documented facts from those records, not verbatim quotes.
+On September 20, 2010, [Lesley Groff](/people/lesley-groff/) [passed on a question from the New York Post](/files/EFTA02418693/). The paper had heard that Epstein represented Campbell's boyfriend. The email does not show an answer.
+
+On September 30, 2010, someone wrote to Campbell that Epstein was in Paris and ["would love to see you if you have time"](/files/EFTA00755183/). The reply, signed "N", said, "Have an event monday night hope you can come". It was [forwarded to Epstein on October 1, 2010](/files/EFTA02418936/).
+
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released files &amp; flight logs — DOJ (EFTA release)</span><span>2001–2016</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Released files · 2026 DOJ release</p>
-      <p class="ev-body"><mark class="ev-hl">Campbell's name appears in nearly 300 of the released records — largely emails, address-book entries, call sheets and scheduling notes kept by Epstein and his staff.<sup class="ev-num">1</sup></mark></p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Emails · January 2016</p>
-      <p class="ev-body"><mark class="ev-hl">Emails show Campbell unsuccessfully requested use of Epstein's private jet to travel to Miami; he declined and a charter was arranged instead.<sup class="ev-num">2</sup></mark></p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Epstein flight logs</p>
-      <p class="ev-body"><mark class="ev-hl">Campbell appears in Epstein's flight logs as a passenger.<sup class="ev-num">3</sup></mark></p>
-    </div>
-    <p class="ev-foot">Documented facts drawn from the released records. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> Named nearly 300 times — 2026 release</b><p>Per The New York Times, Campbell's name appeared in nearly 300 records, though some were duplicates — the basis for this profile's account of contact from about 2001 into the mid-2010s, including event invitations she extended after his 2008 conviction.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> 2016 jet request — January 2016</b><p>The records show Epstein declined the request. Her attorney has said Campbell "had been on Epstein's plane on a few occasions but she never observed any inappropriate conduct."</p></div>
-    <div class="ev-note"><b><span class="ev-badge">3</span> Flight logs — passenger</b><p>Campbell appears in the flight logs. She has not been accused of any crime; her attorney said that prior to Epstein's 2019 arrest she "knew nothing about his appalling criminal conduct."</p></div>
-  </div>
+  <p class="ev-from">Released files, 2026 DOJ release</p>
+  <p class="ev-body">Campbell's name appears in nearly 300 of the released records — largely emails, address-book entries, call sheets and scheduling notes kept by Epstein and his staff.</p>
+  <p class="ev-from">Emails, January 2016</p>
+  <p class="ev-body">Emails show Campbell unsuccessfully requested use of Epstein's private jet to travel to Miami; he declined and a charter was arranged instead.</p>
+  <p class="ev-from">Epstein flight logs</p>
+  <p class="ev-body">Campbell appears in Epstein's flight logs as a passenger.</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files ↗</a> · <a href="https://www.justice.gov/ag/media/1391276/dl?inline" target="_blank" rel="noopener">Epstein flight logs ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files</a>, <a href="https://www.justice.gov/ag/media/1391276/dl?inline" target="_blank" rel="noopener">Epstein flight logs</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Naomi Campbell. Inclusion in these documents is not, by itself, evidence of wrongdoing; Campbell has not been accused of any crime and has said she was unaware of Epstein's criminal conduct.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Campbell is referenced in passing in deposition testimony unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433); witnesses are asked about her by name and one uses "Naomi Campbell's birthday party" as a time marker. No allegation against Campbell attaches to these references.
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025, record Campbell as a passenger.
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — In the Justice Department's 2026 release under the Epstein Files Transparency Act, Campbell's name appears in roughly 300 records — largely emails, address-book entries, call sheets and scheduling notes kept by Epstein and his staff — documenting contact from about 2001 into the mid-2010s, including event invitations she extended after his 2008 conviction.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Campbell is referenced in passing in deposition testimony unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433); witnesses are asked about her by name and one uses "Naomi Campbell's birthday party" as a time marker. No allegation against Campbell attaches to these references.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025, record Campbell as a passenger.
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: In the Justice Department's 2026 release under the Epstein Files Transparency Act, Campbell's name appears in roughly 300 records — largely emails, address-book entries, call sheets and scheduling notes kept by Epstein and his staff — documenting contact from about 2001 into the mid-2010s, including event invitations she extended after his 2008 conviction.

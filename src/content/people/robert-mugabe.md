@@ -1,14 +1,17 @@
 ---
 name: "Robert Mugabe"
-seoTitle: "Is Robert Mugabe in the Epstein files? — Former President of Zimbabwe"
+seoTitle: "Is Robert Mugabe in the Epstein files?"
 seoDescription: "Robert Mugabe, the late Zimbabwean leader, is referenced indirectly in the Epstein files — in a 2015 Epstein email and an unverified 2017 FBI source claim."
 aliases: []
 role: "Former President of Zimbabwe (in office 1987–2017; died 2019)"
-image: "/images/people/robert-mugabe.jpg"
 category: named-in-documents
 shortBio: "Robert Gabriel Mugabe led Zimbabwe for nearly four decades, as Prime Minister from 1980 and President from 1987 until 2017. He appears in the Epstein files only indirectly — discussed in a 2015 Epstein email exchange and named in an unverified 2017 FBI source claim — with no documented meeting or interaction between the two men. He died in 2019."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/robert-mugabe.jpg"
+imageCredit: "Government of Zimbabwe, taken by Joseph Nyadzayo as Presidential Photographer"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_Mugabe_Official_Portrait_(4x5_cropped).jpg"
 sources:
   - title: "Zimbabwe's Mugabe latest former African leader to be mentioned in Epstein files — BBC News (via The Star, Kenya)"
     url: "https://www.the-star.co.ke/news/world/2026-02-05-mugabe-latest-to-be-mentioned-in-epstein-files"
@@ -25,12 +28,18 @@ Mugabe's name appears in the Epstein files only in an indirect and second-hand m
 
 The BBC and The South African also report that an FBI document dated 2017 recorded a claim, attributed to an unverified confidential human source, that Epstein acted as a "wealth manager" for Russian President Vladimir Putin and provided a similar service to Mugabe. Both outlets stress that this claim was not independently verified. The BBC further reports that a former Mugabe ally said that inaccuracies in the material suggested the information about Mugabe was fabricated.
 
+## What the emails say
+
+The files we checked hold no emails between Mugabe and Epstein. His name appears in texts that Epstein and [Sultan Ahmed Bin Sulayem](/people/sultan-ahmed-bin-sulayem/) sent each other.
+
+On October 18, 2009, Epstein sent Bin Sulayem a text about a president who had ordered a resort hotel to be taken. It says the hotel had recently hosted a summit [attended by "Robert Mugabe and others"](/files/EFTA00740781/). The text names Mugabe only as a guest there.
+
+On October 1, 2014, Bin Sulayem sent Epstein a joke with the subject ["Robert Mugabe & Racism"](/files/EFTA01749711/). It was written as if it were a speech by Mugabe. The email gives no source for it.
+
 ## Is Robert Mugabe in the Epstein files?
 
 Only indirectly. Mugabe is mentioned in the Epstein files, but the references are second-hand: he is discussed in a 2015 Epstein email exchange with Joi Ito, and he is named in an unverified 2017 FBI source claim about wealth management. According to the sources reviewed here, there is no documented evidence that Epstein and Mugabe ever met, communicated directly, or did business together — Epstein himself said in the email that he was not close to Mugabe. Being referenced in these documents is not evidence of any crime or wrongdoing, and the wealth-manager allegation was expressly described by reporters as unverified.
 
-## Documents
+## Other records
 
-Primary-source records that reference Robert Mugabe. Inclusion in these documents is not, by itself, evidence of wrongdoing; the references to Mugabe are indirect and second-hand, and the wealth-manager claim was reported as unverified.
-
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Per BBC News reporting (republished by The Star in Kenya), the DOJ release includes a 2015 email exchange in which Epstein discussed approaching Mugabe about a new Zimbabwean currency, telling Joi Ito he was not close to Mugabe but "can easily get his attention." The release also includes a 2017 FBI document recording an unverified confidential-source claim that Epstein acted as a "wealth manager" for Mugabe. There is no documented meeting or direct contact between the two men.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Per BBC News reporting (republished by The Star in Kenya), the DOJ release includes a 2015 email exchange in which Epstein discussed approaching Mugabe about a new Zimbabwean currency, telling Joi Ito he was not close to Mugabe but "can easily get his attention." The release also includes a 2017 FBI document recording an unverified confidential-source claim that Epstein acted as a "wealth manager" for Mugabe. There is no documented meeting or direct contact between the two men.

@@ -1,6 +1,6 @@
 ---
 name: "Andrew Strominger"
-seoTitle: "Is Andrew Strominger in the Epstein files? — Harvard physicist"
+seoTitle: "Is Andrew Strominger in the Epstein files?"
 seoDescription: "Andrew Strominger, a Harvard physicist, appears in released emails arranging meetings with Jeffrey Epstein between 2014 and 2018. No wrongdoing is alleged."
 aliases:
   - "Andrew E. Strominger"
@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "Andrew Strominger is a theoretical physicist at Harvard. Emails released by the Justice Department show him arranging meetings with Jeffrey Epstein from 2014 on. The Harvard Crimson named him in February 2026 among the professors whose correspondence with Epstein appears in the files."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/andrew-strominger.jpg"
+imageCredit: "Lumidek at English Wikipedia"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Andrew_Strominger_at_Harvard.jpg"
 sources:
   - title: "Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson)"
     url: "https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/"
@@ -28,3 +32,9 @@ Yes. Emails released by the Justice Department show Strominger arranging meeting
 The Harvard Crimson reported on February 11, 2026 that Harvard had widened its review of ties to Epstein. It named Strominger, Lisa Randall and George Church as professors whose correspondence appears in the newly released files. The reports cited here do not accuse him of wrongdoing.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+On April 10, 2014, [Martin Nowak](/people/martin-nowak/) [asked Strominger if he had time to meet Epstein at Harvard](/files/EFTA02108159/) on April 22 or 23, 2014. Nowak wrote: "he would love to talk to you". On April 11, 2014, Strominger [answered](/files/EFTA02108005/): "Perfect, I will be there!"
+
+On June 11, 2014, Epstein's assistant asked if he could meet Epstein at Nowak's institute at 5 pm on June 21, 2014. Strominger [answered "Yes"](/files/EFTA02104457/), and the assistant wrote back that he was confirmed.

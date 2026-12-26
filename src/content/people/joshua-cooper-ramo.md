@@ -1,15 +1,18 @@
 ---
 name: "Joshua Cooper Ramo"
-seoTitle: "Is Joshua Cooper Ramo in the Epstein files? — Author and Kissinger Associates vice chairman"
+seoTitle: "Is Joshua Cooper Ramo in the Epstein files?"
 seoDescription: "Joshua Cooper Ramo, vice chairman of Kissinger Associates, is listed in Jeffrey Epstein's calendar and in emails from 2013 on. No wrongdoing is alleged."
 aliases: []
 role: "Author; vice chairman and co-chief executive of Kissinger Associates"
-image: "/images/people/joshua-cooper-ramo.jpg"
 category: named-in-documents
 shortBio: "Joshua Cooper Ramo is an author and foreign-affairs analyst who is vice chairman and co-chief executive of Kissinger Associates. The Wall Street Journal reported in 2023 that he was listed in Jeffrey Epstein's calendar. Schedules and emails released by the Justice Department show planned meetings and correspondence from 2013 on."
 notableConnections:
   - jeffrey-epstein
 sensitive: false
+image: "/images/people/joshua-cooper-ramo.jpg"
+imageCredit: "Joi Ito"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:JoshuaRamoJI1_(cropped).jpg"
 sources:
   - title: "Jeffrey Epstein scheduled meetings with Noam Chomsky, CIA director and others: report — Global News"
     url: "https://globalnews.ca/news/9663991/jeffrey-epstein-calendar-scheduled-meetings-dates-cia-director-noam-chomsky/"
@@ -24,6 +27,14 @@ Ramo's documented appearance in connection with [Jeffrey Epstein](/people/jeffre
 Schedules released by the Justice Department list many appointments with Ramo. They include a breakfast on July 28, 2013 (EFTA00284764) and a lunch on November 8, 2013 (EFTA00284786). The files also contain emails between the two men from 2013 on. A schedule entry shows that a meeting was planned. It does not prove that it took place.
 
 The Global News report does not include a response from Ramo.
+
+## What the emails say
+
+The released files have about 320 emails from Ramo to Epstein and 250 from Epstein to Ramo, dated 2013 to 2018.
+
+On August 3, 2013, Ramo wrote that he ["Would love to join the science discussion"](/files/EFTA00966329/) after Epstein told him scientists were coming. On September 18, 2013, Epstein [asked him to a meeting with Ehud Barak](/files/EFTA00970956/). On November 23, 2014, Epstein sent Ramo [points for a talk about pay](/files/EFTA01001481/), with the line "I think 4.5 is fair".
+
+On August 2, 2015, Epstein invited him to a film set at a ranch, and Ramo [proposed lunch later that week](/files/EFTA00644879/). On July 25, 2016, Epstein wrote that he had told an adviser to the Saudi deputy crown prince that Ramo was ["the future"](/files/EFTA00823365/). On October 30, 2016, Epstein [introduced him to David Stern](/files/EFTA01739195/) because of a shared interest in China, and Ramo thanked him. On December 2, 2018, Epstein [asked Ramo if he was in New York](/files/EFTA01014692/).
 
 ## Is Joshua Cooper Ramo in the Epstein files?
 

@@ -1,6 +1,6 @@
 ---
 name: "Brian Vickers"
-seoTitle: "Is Brian Vickers in the Epstein files? — Former NASCAR driver"
+seoTitle: "Is Brian Vickers in the Epstein files?"
 seoDescription: "Brian Vickers, a former NASCAR driver, exchanged emails with Jeffrey Epstein between 2012 and 2019, according to the released files."
 aliases: []
 role: "Former NASCAR Cup Series driver; won the 2003 NASCAR Busch Series championship; drove for Red Bull Racing, Richard Childress Racing, and Michael Waltrip Racing"
@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Brian Vickers is a former NASCAR driver. Released files show emails from him to Jeffrey Epstein in 2012 and 2019. He was married to Sarah Kellen, who worked for Epstein. Vickers did not respond to Fox News's request for comment."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/brian-vickers.jpg"
+imageCredit: "Zach Catanzareti"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brian_Vickers_Martinsville_2016.jpg"
 sources:
   - title: "List of people named in the Epstein files — Wikipedia"
     url: "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files"
@@ -29,3 +33,7 @@ A May 30, 2013 email thread in the files concerns Vickers's team at the time, Mi
 Vickers was married to Sarah Kellen, a former Epstein assistant. She was named as a potential co-conspirator in Epstein's non-prosecution agreement with federal prosecutors in Florida and has not been charged. Representatives for Vickers and NASCAR did not respond to Fox News.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have about 11 emails from Vickers to Epstein. On May 21, 2012, Vickers [sent Epstein a link to a talk](/files/EFTA01987531/). He called it "a great discussion on technology and medicine" and wrote: "You will like it." On May 22, 2012, after Vickers sent him an email about bowling, Epstein [answered](/files/EFTA00543432/): "sorry this email is for biz use". Vickers wrote back: "Understood."

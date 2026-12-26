@@ -113,7 +113,7 @@ export function newsListJsonLd(
   return {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Epstein Files News — Document Releases, Investigations & Updates',
+    name: 'Epstein files news',
     description: 'Daily coverage of the Epstein Files — DOJ document releases, names revealed, congressional hearings, and criminal investigations.',
     url: 'https://epsteintransparencyact.com/news/',
     mainEntity: {
@@ -134,7 +134,7 @@ export function timelineJsonLd(
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Epstein Case Timeline — 1976 to Present',
+    name: 'Epstein case timeline, 1976 to 2026',
     itemListElement: entries.map((entry, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -148,7 +148,7 @@ export function connectionsPageJsonLd(people: { name: string; slug: string }[]) 
   return {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'The Epstein Network — Connections Between People Named in the Files',
+    name: 'Who emailed whom in the Epstein files',
     description:
       'People named in the Jeffrey Epstein files who appear on the same emails in the released documents.',
     url: 'https://epsteintransparencyact.com/connections/',

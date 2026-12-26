@@ -11,7 +11,10 @@ notableConnections:
   - donald-trump
   - pam-bondi
 firstMentionedDate: 2026-02-12
-image: "/images/people/carl-higbie.png"
+image: "/images/people/carl-higbie.jpg"
+imageCredit: "Gage Skidmore"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Higbie_by_Gage_Skidmore.jpg"
 sources:
   - title: "Newsmax host rips Trump's DOJ over Epstein redactions: 'I want somebody to go to jail' — The Hill"
     url: "https://thehill.com/media/5736235-epstein-files-doj-redactions-controversy/"

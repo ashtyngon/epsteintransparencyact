@@ -1,6 +1,6 @@
 ---
 name: "Ron Baron"
-seoTitle: "Is Ron Baron in the Epstein files? — Founder and chairman of Baron Capital"
+seoTitle: "Is Ron Baron in the Epstein files?"
 seoDescription: "Ron Baron, founder and chairman of Baron Capital, is named in the Epstein files via emails about a breakfast at Epstein's New York home."
 aliases: []
 role: "Investor; founder and chairman of Baron Capital"
@@ -23,12 +23,18 @@ Baron's name appears in the Epstein files in connection with a December 2014 bre
 
 The Philadelphia Inquirer's reporting does not include any statement, response, or comment from Ron Baron about the email exchanges or his attendance at the breakfast. No reporting reviewed for this profile alleges that Baron engaged in any wrongdoing.
 
+## What the emails say
+
+The files we checked hold no emails between Baron and Epstein. They show Epstein inviting him to a breakfast with Bill Gates in New York.
+
+On November 26, 2014, Epstein told his staff: ["lets call josh harris and ron baron again"](/files/EFTA02089272/). He wanted them at his house for breakfast on December 5 with Gates, "less than 6 people in total". On December 2, 2014, a staff email listed the guests as [Epstein, Gates, Reid Hoffman, Josh Harris and Ron Baron](/files/EFTA02088997/).
+
+On January 13, 2015, Epstein told the banker [Paul Morris](/people/paul-morris/) that he ["had a recent"](/files/EFTA01462704/) breakfast at the house with Baron, Harris and Gates. This is Epstein's own account. The files we checked hold no email from Baron about it.
+
 ## Is Ron Baron in the Epstein files?
 
 Yes. Ron Baron is named in the Epstein files in connection with emails describing a December 2014 breakfast at Epstein's New York home, and the Philadelphia Inquirer reported on January 30, 2026 that he was among those Epstein proposed to invite. In January 2015 Epstein wrote that the breakfast had taken place with Baron, Harris and Gates. The documented record consists of these email references; the available reporting does not contain a response from Baron. Being named in the Epstein files is not, by itself, evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Ron Baron. Inclusion in these documents is not, by itself, evidence of wrongdoing; no reporting reviewed for this profile alleges any wrongdoing by Baron.
-
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Per *The Philadelphia Inquirer* (Jan. 30, 2026), the DOJ release includes emails naming Baron among the intended attendees of a December 5, 2014 breakfast at Epstein's New York home, alongside Bill Gates and Josh Harris; in a January 2015 email Epstein wrote that he "had a recent breadkfst at the hosue with ron baron. josh harris, and billgates."
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Per *The Philadelphia Inquirer* (Jan. 30, 2026), the DOJ release includes emails naming Baron among the intended attendees of a December 5, 2014 breakfast at Epstein's New York home, alongside Bill Gates and Josh Harris; in a January 2015 email Epstein wrote that he "had a recent breadkfst at the hosue with ron baron. josh harris, and billgates."

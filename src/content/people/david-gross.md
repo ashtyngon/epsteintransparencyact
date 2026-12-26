@@ -1,6 +1,6 @@
 ---
 name: "David Gross"
-seoTitle: "Is David Gross in the Epstein files? — Nobel physicist"
+seoTitle: "Is David Gross in the Epstein files?"
 seoDescription: "David Gross, the Nobel physicist, is listed in the files as a participant in a 2006 physics conference that Jeffrey Epstein funded."
 aliases:
   - "David Jonathan Gross"
@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "David Gross is a theoretical physicist at UC Santa Barbara who shared the 2004 Nobel Prize in Physics. An announcement in the released files (EFTA01105830) lists David Gross among the Nobel laureates at \"Confronting Gravity\", a physics conference that Epstein funded in the U.S. Virgin Islands in March 2006. NPR reports that he was among the invitees the organizer named when pitching the event."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/david-gross.jpg"
+imageCredit: "LANL"
+imageLicense: "Attribution"
+imageSource: "https://commons.wikimedia.org/wiki/File:David_Gross_LANL.jpg"
 sources:
   - title: "Epstein paid for a conference of top scientists in 2006. His motives are now clear (NPR)"
     url: "https://www.npr.org/2026/03/09/nx-s1-5721150/epstein-paid-for-a-conference-of-top-scientists-in-2006-his-motives-are-now-clear"
@@ -24,3 +28,9 @@ Yes. An announcement in the released files (EFTA01105830) lists David Gross amon
 NPR reports that Epstein's foundation paid for the conference and that physicist Lawrence Krauss organized it. The scientists stayed at the Ritz-Carlton in St. Thomas and took a trip to Epstein's private island. The event took place before Epstein's 2008 guilty plea.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have no emails between Gross and Epstein.
+
+On June 25, 2013, Gross was on [a list of scientists that Epstein's office needed to call](/files/EFTA02134672/), with [Stephen Hawking](/people/stephen-hawking/), [Kip Thorne](/people/kip-thorne/) and others. On March 24, 2014, Epstein [invited Reid Hoffman to an event he said he was sponsoring](/files/EFTA01933518/). He offered Hoffman a place in his "one on ones" with speakers, and named Gross as one of them. Hoffman [answered](/files/EFTA01751017/): "title sounds fun."

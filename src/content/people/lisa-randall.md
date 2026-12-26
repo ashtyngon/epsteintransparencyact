@@ -1,16 +1,19 @@
 ---
 name: "Lisa Randall"
-seoTitle: "Is Lisa Randall in the Epstein files? — Harvard theoretical physicist"
+seoTitle: "Is Lisa Randall in the Epstein files?"
 seoDescription: "Lisa Randall, the Harvard theoretical physicist, exchanged emails with Jeffrey Epstein for years after his 2008 conviction. She said she deeply regrets the contact."
 aliases: []
 role: "Theoretical physicist; Frank B. Baird, Jr. Professor of Science at Harvard University"
-image: "/images/people/lisa-randall.jpg"
 category: named-in-documents
 shortBio: "Lisa Randall is a theoretical physicist and the Frank B. Baird, Jr. Professor of Science at Harvard University. Newly released documents show she maintained email and phone contact with Jeffrey Epstein for years after his 2008 conviction, briefly visited his Caribbean island, and flew on his private jet in November 2014. She has not been accused of wrongdoing and said she deeply regrets maintaining contact."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2014-11-30
 sensitive: false
+image: "/images/people/lisa-randall.jpg"
+imageCredit: "Christopher Michel"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lisa_randall_by_christopher_michel_02.jpg"
 sources:
   - title: "Harvard Professor Lisa Randall Maintained Years of Contact with Epstein, Flew on Jet — The Harvard Crimson"
     url: "https://www.thecrimson.com/article/2026/2/1/lisa-randall-epstein-ties/"
@@ -26,12 +29,20 @@ According to The Harvard Crimson, Randall's connection to [Jeffrey Epstein](/peo
 
 The Harvard Crimson reported that on November 30, 2014, Randall briefly visited Epstein's Caribbean island, traveling there by boat from St. John around noon and departing by helicopter that afternoon, before flying on Epstein's private jet from the U.S. Virgin Islands to Boston. According to the Crimson, fellow passengers on that flight included former MIT Media Lab director Joichi Ito, LinkedIn co-founder Reid Hoffman, and others. Asked about the contact, Randall stated, as quoted by The Boston Globe: "I am appalled by the crimes that were revealed and the terrible harm he caused his victims. I deeply regret maintaining contact." The Globe noted she also said she never received research funding from him.
 
+## What the emails say
+
+The released files have about 180 emails from Randall to Epstein and 195 from Epstein to Randall, dated 2009 to 2017.
+
+On October 1, 2009, Epstein [wrote to Randall and Lee Smolin about black holes](/files/EFTA01818513/) and thanked Randall for her time. On August 20, 2010, Epstein asked who the relativity expert at Harvard was, and Randall [named several people and groups](/files/EFTA02407164/).
+
+On April 17, 2011, Randall wrote: ["Good to see you. Next time I'll finish the dark matter story."](/files/EFTA00689315/) She also offered him an early copy of a book. On November 29, 2014, Randall and Epstein [planned a ferry and a flight](/files/EFTA02090268/) for the next day.
+
+On September 12, 2017, Randall asked Epstein: ["so how did your island fare in the storm?"](/files/EFTA02625289/)
+
 ## Is Lisa Randall in the Epstein files?
 
 Yes. Newly released Justice Department documents reported by The Harvard Crimson and The Boston Globe show that Lisa Randall, the Harvard theoretical physicist, exchanged emails and phone calls with Jeffrey Epstein over a span of years after his 2008 conviction, briefly visited his Caribbean island on November 30, 2014, and flew on his private jet that day. Both outlets reported that she has not been accused of any wrongdoing, that she said she never received research funding from Epstein, and that she stated she deeply regrets maintaining contact. Being named in the files is not evidence of any crime or wrongdoing; people appear in these documents in many contexts, and the documented facts here describe correspondence and contact, not any allegation against Randall.
 
-## Documents
+## Other records
 
-Primary-source records that reference Lisa Randall. Inclusion in these documents is not, by itself, evidence of wrongdoing; Randall has not been accused of any wrongdoing, said she never received research funding from Epstein, and stated she deeply regrets maintaining contact.
-
-- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)** — The Justice Department's release of investigative records includes email correspondence between Randall and Epstein spanning years after his 2008 conviction, and a flight manifest counting Randall as a passenger on the November 30, 2014 flight to Boston, as reported by The Harvard Crimson and The Boston Globe.
+- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)**: The Justice Department's release of investigative records includes email correspondence between Randall and Epstein spanning years after his 2008 conviction, and a flight manifest counting Randall as a passenger on the November 30, 2014 flight to Boston, as reported by The Harvard Crimson and The Boston Globe.

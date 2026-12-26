@@ -1,6 +1,6 @@
 ---
 name: "Doug Band"
-seoTitle: "Is Doug Band in the Epstein files? — Businessman and former counselor to Bill Clinton"
+seoTitle: "Is Doug Band in the Epstein files?"
 seoDescription: "Doug Band, a businessman and former counselor to Bill Clinton, appears in Epstein-related flight logs and documents. Being named is not evidence of wrongdoing."
 aliases: []
 role: "Businessman, co-founder of Teneo, and former counselor and aide to President Bill Clinton"
@@ -27,44 +27,34 @@ The Alligator further reported that 2005 emails "showed a discussion of a $35,00
 
 Separately, Newsweek reported (January 2, 2024) that in 2020 Band told Vanity Fair that the former president visited Epstein's island in January 2003, adding that Band said he did not accompany Clinton; a Clinton spokesperson responded that the former president had never been to the island.
 
+## What the emails say
+
+The released files have no emails between Band and Epstein. They have 2004 emails between Band and [Ghislaine Maxwell](/people/ghislaine-maxwell/).
+
+- On February 7, 2004, Maxwell wrote to Band about a man who had been ["involved w/Davos for large no of yrs"](/files/EFTA00579557/). She told Band that he "could get a good deal too".
+- On April 5, 2004, Band wrote to Maxwell: ["I never sent a check for the tailoring and insist that I do"](/files/EFTA00579069/).
+- On July 28, 2004, they wrote about meeting at the ["usual spot"](/files/EFTA00580516/) at 1 or 1:30.
+- On October 12, 2004, Band [cancelled a lunch with Maxwell](/files/EFTA02333030/) and suggested the weekend.
+- On October 13, 2004, Maxwell asked Band if [Monday night at 6 at "his house"](/files/EFTA00579282/) worked for him. The email does not say whose house.
+
 ## Is Doug Band in the Epstein files?
 
 Yes. According to The Independent Florida Alligator's reporting on documents and flight logs released by the U.S. Department of Justice, Doug Band appears in Epstein-related flight logs (more than 35 flights between 2002 and 2005, according to the Alligator) and in emails involving Ghislaine Maxwell, including a 2005 discussion of a $35,000 watch. The Alligator reported that Band did not respond to its requests for comment. Being named or appearing in these documents is not evidence of any crime or wrongdoing; people appear in this material in many contexts, including correspondence, flight logs, and passing references.
 
-## Evidence
-
-These passages come from the flight logs and emails released by the **U.S. Department of Justice**, transcribed below as reported by The Independent Florida Alligator, with our annotations tying each to what this profile states. Band did not respond to the Alligator's requests for comment.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released files — U.S. Department of Justice</span><span>2002–2005</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Epstein flight records, 2002–2005</p>
-      <p class="ev-body">The Alligator reported that the logs “<mark class="ev-hl">show Band took over 35 flights with Epstein and Maxwell from 2002 to 2005<sup class="ev-num">1</sup></mark>”.</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Ghislaine Maxwell → Doug Band, c. 2002</p>
-      <p class="ev-body">“<mark class="ev-hl">Let me know when you next go to Europe as I do have some interesting and fun friends that you could hook up with<sup class="ev-num">2</sup></mark>.”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Doug Band, on a proposed gift, 2005</p>
-      <p class="ev-body">Reacting to a $35,000 watch Epstein and Maxwell wanted to give him: “<mark class="ev-hl">If its bc he wants to buy me one then no can do<sup class="ev-num">3</sup></mark>.”</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> Flight logs — 2002–2005</b><p>The pilot manifests behind this profile's flight-log claim. The Alligator reported that on at least two of the flights Band, Epstein and Maxwell were the only listed passengers.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> Maxwell message — c. 2002</b><p>The 2002-era email from Maxwell to Band quoted in the Alligator's reporting on the released documents.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">3</span> $35,000 watch — 2005</b><p>Backs this profile's note of a 2005 discussion of an Audemars Piguet watch Epstein and Maxwell wanted to give Band. The quoted line is Band's own reaction as reported by the Alligator.</p></div>
-  </div>
+  <p class="ev-from">Epstein flight records, 2002–2005</p>
+  <p class="ev-body">The Alligator reported that the logs “show Band took over 35 flights with Epstein and Maxwell from 2002 to 2005”.</p>
+  <p class="ev-from">Ghislaine Maxwell to Doug Band, c. 2002</p>
+  <p class="ev-body">“Let me know when you next go to Europe as I do have some interesting and fun friends that you could hook up with.”</p>
+  <p class="ev-from">Doug Band, on a proposed gift, 2005</p>
+  <p class="ev-body">Reacting to a $35,000 watch Epstein and Maxwell wanted to give him: “If its bc he wants to buy me one then no can do.”</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/ag/media/1391276/dl?inline" target="_blank" rel="noopener">Epstein flight logs ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/ag/media/1391276/dl?inline" target="_blank" rel="noopener">Epstein flight logs</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Doug Band. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Band is named in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). He is listed, as "President of Teneo Holdings," among individuals identified as potentially having knowledge of the case — described in the record as having been "present on flights with Jeffrey Epstein and Ghislaine Maxwell and President Clinton" — and is referenced in deposition testimony about flight-log manifests. There is no allegation against Band in these records.
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft record Band as a passenger; The Independent Florida Alligator reported he appears on more than 35 flights between 2002 and 2005.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Band is named in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). He is listed, as "President of Teneo Holdings," among individuals identified as potentially having knowledge of the case — described in the record as having been "present on flights with Jeffrey Epstein and Ghislaine Maxwell and President Clinton" — and is referenced in deposition testimony about flight-log manifests. There is no allegation against Band in these records.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft record Band as a passenger; The Independent Florida Alligator reported he appears on more than 35 flights between 2002 and 2005.

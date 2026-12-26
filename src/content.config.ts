@@ -52,6 +52,9 @@ const people = defineCollection({
     notableConnections: z.array(z.string()).default([]),
     firstMentionedDate: optionalDate,
     image: optionalString,
+    imageCredit: optionalString,
+    imageLicense: optionalString,
+    imageSource: optionalString,
     sources: z
       .array(
         z.object({

@@ -14,8 +14,11 @@ notableConnections:
   - donald-trump
   - pam-bondi
 firstMentionedDate: 2007-06-30
-image: "/images/people/alexander-acosta.jpg"
 sensitive: false
+image: "/images/people/alexander-acosta.jpg"
+imageCredit: "US Department of Labor"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alexander_Acosta_official_portrait.jpg"
 sources:
   - title: "Perversion of Justice — Miami Herald"
     url: "https://www.miamiherald.com/news/local/article220097825.html"
@@ -145,36 +148,29 @@ What is established is that Acosta's office negotiated a deal that allowed Epste
 
 The plea deal resolved the federal investigation without charges and, in the years that followed, was widely criticized for shielding Epstein and his associates from broader federal accountability. Between 2008 and 2019, Epstein remained active among the powerful — continuing to host visitors at his properties and maintaining his social network — until the agreement's terms came under renewed public scrutiny and he was arrested on new federal charges.
 
-## Evidence
+## What the emails say
 
-These passages come from the **DOJ Office of Professional Responsibility report** (Nov. 2020) named in this profile; the annotations connect each to what this profile states.
+The files have no emails between Acosta and Epstein. They have emails between Acosta, his staff and Epstein's lawyers.
+
+On September 12, 2007, Acosta [was told of a meeting that day with Epstein's lawyers](/files/EFTA00013743/) on "the proposed resolution". On September 18, 2007, a prosecutor [asked if he could be reached the next day](/files/EFTA00215241/) "if we need final approval on an agreement".
+
+On December 26, 2007, [Jay Lefkowitz](/people/jay-lefkowitz/), a lawyer for Epstein, asked Acosta for a talk about a letter he had sent. The next day Acosta [wrote "I agree that we should talk"](/files/EFTA00214275/) and asked for times.
+
+On August 6, 2008, a prosecutor [told Acosta about a call with Epstein's lawyer Roy Black](/files/EFTA00215370/). The prosecutor wrote that Black agreed 18 months in jail was a material term of the deal. On March 21, 2011, after he had left office, Acosta [sent his former office a letter about the case](/files/EFTA00212433/). A forwarding note says he wrote it after a press inquiry.
+
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>DOJ report — Office of Professional Responsibility review</span><span>Nov. 2020</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">DOJ Office of Professional Responsibility report · Nov. 2020</p>
-      <p class="ev-body">Found Acosta exercised “<mark class="ev-hl">poor judgment<sup class="ev-num">1</sup></mark>” in resolving the matter through the agreement, but committed no professional misconduct.</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">DOJ Office of Professional Responsibility report · Nov. 2020</p>
-      <p class="ev-body">Stated it found “<mark class="ev-hl">no evidence suggesting that Epstein was such a cooperating witness or 'intelligence asset'<sup class="ev-num">2</sup></mark>.”</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> “poor judgment” — 2020</b><p>The DOJ review’s finding, restated throughout this profile: poor judgment in resolving the case through the non-prosecution agreement, but no professional misconduct, and no finding it resulted from corruption or Epstein’s wealth or status.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> “intelligence asset” finding — 2020</b><p>Bears on the reported, uncorroborated claim that Acosta was told Epstein “belonged to intelligence.” Asked directly, Acosta said “the answer is no,” and the OPR review found no evidence Epstein was an intelligence asset.</p></div>
-  </div>
+  <p class="ev-from">DOJ Office of Professional Responsibility report, Nov. 2020</p>
+  <p class="ev-body">Found Acosta exercised “poor judgment” in resolving the matter through the agreement, but committed no professional misconduct.</p>
+  <p class="ev-from">DOJ Office of Professional Responsibility report, Nov. 2020</p>
+  <p class="ev-body">Stated it found “no evidence suggesting that Epstein was such a cooperating witness or 'intelligence asset'.”</p>
 </div>
 
-<p class="ev-src">Read the original: <a href="https://www.justice.gov/opr/page/file/1336471/dl" target="_blank" rel="noopener">DOJ OPR report (Nov. 2020) ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/opr/page/file/1336471/dl" target="_blank" rel="noopener">DOJ OPR report (Nov. 2020)</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Alexander Acosta. Acosta was never accused of any crime and was not alleged to be aware of or involved in Epstein's offenses; his role was prosecutorial.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — The 2007–2008 non-prosecution agreement Acosta authorized as U.S. Attorney for the Southern District of Florida is among the exhibits unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). The signed agreement, filed as Document 1330-6, opens "on the authority of R. Alexander Acosta, United States Attorney for the Southern District of Florida" and bears his signature block.
-- **[DOJ Office of Professional Responsibility report on the 2006–2008 investigation and non-prosecution agreement (Nov. 2020)](https://www.justice.gov/opr/page/file/1336471/dl)** — Acosta is the central subject of this DOJ review of the federal handling of the Epstein case. It concluded he exercised "poor judgment" in resolving the matter through the non-prosecution agreement but committed no professional misconduct, and reported finding no evidence that Epstein was an intelligence asset.
-- **[Oversight Democrats, "The Price of Non-Prosecution" (interim staff report, May 12, 2026)](https://oversightdemocrats.house.gov/imo/media/doc/the_price_of_non-prosecution.pdf)** — A House Oversight Committee minority report arguing that the leniency of the non-prosecution agreement Acosta authorized allowed Epstein to continue and expand his trafficking operation internationally after 2008. Released with a survivor field hearing in West Palm Beach.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: The 2007–2008 non-prosecution agreement Acosta authorized as U.S. Attorney for the Southern District of Florida is among the exhibits unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). The signed agreement, filed as Document 1330-6, opens "on the authority of R. Alexander Acosta, United States Attorney for the Southern District of Florida" and bears his signature block.
+- **[DOJ Office of Professional Responsibility report on the 2006–2008 investigation and non-prosecution agreement (Nov. 2020)](https://www.justice.gov/opr/page/file/1336471/dl)**: Acosta is the central subject of this DOJ review of the federal handling of the Epstein case. It concluded he exercised "poor judgment" in resolving the matter through the non-prosecution agreement but committed no professional misconduct, and reported finding no evidence that Epstein was an intelligence asset.
+- **[Oversight Democrats, "The Price of Non-Prosecution" (interim staff report, May 12, 2026)](https://oversightdemocrats.house.gov/imo/media/doc/the_price_of_non-prosecution.pdf)**: A House Oversight Committee minority report arguing that the leniency of the non-prosecution agreement Acosta authorized allowed Epstein to continue and expand his trafficking operation internationally after 2008. Released with a survivor field hearing in West Palm Beach.

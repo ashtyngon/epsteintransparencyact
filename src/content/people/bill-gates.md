@@ -1,11 +1,10 @@
 ---
 name: "Bill Gates"
-seoTitle: "Bill Gates & Epstein — Meetings, Divorce, India Summit Withdrawal"
+seoTitle: "Is Bill Gates in the Epstein files?"
 seoDescription: "Bill Gates met Jeffrey Epstein multiple times after Epstein's 2008 conviction. Melinda French Gates pointed to the Epstein meetings among the reasons for their 2021 divorce. Gates withdrew from an India AI summit in 2026."
 aliases:
   - "William Henry Gates III"
 role: "Microsoft co-founder, philanthropist"
-image: "/images/people/bill-gates.jpg"
 category: "named-in-documents"
 shortBio: "Microsoft co-founder who met Jeffrey Epstein on multiple occasions beginning in 2011 — years after Epstein's 2008 conviction. Gates has said spending time with Epstein was a 'huge mistake' and an error in judgment, and that the contact concerned hoped-for philanthropy funding that never materialized. Melinda French Gates has said the meetings were among the things she objected to in their marriage, which ended in divorce in 2021. In February 2026, Gates withdrew from an India AI summit amid renewed scrutiny over his Epstein ties following Justice Department document releases."
 notableConnections:
@@ -14,6 +13,10 @@ notableConnections:
   - leslie-wexner
 firstMentionedDate: 2019-10-12
 sensitive: false
+image: "/images/people/bill-gates.jpg"
+imageCredit: "Bogdan Hoyaux / European Union"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg"
 sources:
   - title: "Bill Gates Met With Jeffrey Epstein Many Times, Despite His Crimes — New York Times"
     url: "https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html"
@@ -37,13 +40,13 @@ Bill Gates is the co-founder of Microsoft and was, until 2021, co-chair of the B
 
 ## Documented Meetings
 
-According to the New York Times, which reported on the relationship in October 2019, Gates met with Epstein on numerous occasions, including at least three times at Epstein's Manhattan townhouse. The first in-person meeting took place in January 2011, and the contact continued into 2013, including a dinner at Epstein's residence and a flight on Epstein's private plane that year. The relationship began roughly three years after Epstein's conviction and release from a Florida jail.
+According to the New York Times, which reported on the relationship in October 2019, Gates met with Epstein on numerous occasions, including at least three times at Epstein's Manhattan townhouse. The first in-person meeting took place in January 2011, and the contact continued in 2013, including a dinner at Epstein's residence and a flight on Epstein's private plane that year. The relationship began roughly three years after Epstein's conviction and release from a Florida jail.
 
 Gates has said the meetings concerned hoped-for funding for global health and philanthropy. In a 2021 CNN interview with Anderson Cooper, he said: "It was a huge mistake to spend time with him, to give him the credibility of being there." He added: "I had several dinners with him, you know, hoping that what he said about getting billions of philanthropy for global health through contacts that he had might emerge. When it looked like that wasn't a real thing, that relationship ended."
 
 In a 2011 email reviewed by the New York Times, written after his first meeting with Epstein, Gates told colleagues that Epstein's "lifestyle is very different and kind of intriguing although it would not work for me." A Gates spokeswoman later said the email referred to the décor of Epstein's residence and his habit of bringing acquaintances in to meet Gates, and stated that "Bill Gates regrets ever meeting with Epstein and recognizes it was an error in judgment to do so."
 
-Gates Foundation staff also explored a possible philanthropic vehicle in connection with Epstein — reporting describes discussions involving the foundation, JPMorgan and a proposed global health investment fund — but no charitable partnership ultimately resulted, and Gates's own dealings with Epstein wound down around 2014.
+Gates Foundation staff also explored a possible philanthropic vehicle in connection with Epstein — reporting describes discussions involving the foundation, JPMorgan and a proposed global health investment fund — but no charitable partnership ultimately resulted, and the released files show Gates still writing to Epstein in October 2014 and Epstein writing to Gates until March 2019.
 
 ## Melinda French Gates and the Divorce
 
@@ -61,8 +64,16 @@ In February 2026, Gates [withdrew from a scheduled appearance at an artificial i
 
 Gates has not been accused of any criminal conduct in connection with Epstein, and reporting on the released documents does not allege that he participated in or knew of Epstein's crimes. The documented facts are: he met Epstein multiple times after the 2008 conviction, Gates Foundation staff discussed possible philanthropic arrangements with Epstein, and no charitable partnership resulted. Gates has repeatedly described the association as a mistake and an error in judgment, and has denied any wrongdoing related to Epstein.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Bill Gates. Inclusion in these documents is not, by itself, evidence of wrongdoing; Gates has called meeting Epstein a serious error in judgment and has denied any wrongdoing.
+The files have about 40 emails from Gates to Epstein and about 279 from Epstein to Gates, from 2011 to 2019.
 
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The Justice Department's Epstein Files Transparency Act disclosure (the roughly 3-million-page release made in early 2026) includes correspondence between Epstein and Gates Foundation staff concerning hoped-for philanthropy. The Gates Foundation has confirmed the emails and said it ultimately pursued no collaboration with Epstein and made no payments to him. The release also contained unsent draft emails Epstein wrote to himself making claims about Gates; Gates has said those claims are false and were never sent.
+A [calendar entry from June 28, 2011](/files/EFTA00640504/) sets a meeting in Gates's office on July 15, 2011. On February 28, 2013, an aide [wrote that Gates would fly with Epstein to Palm Beach](/files/EFTA00394464/) with no security.
+
+On August 29, 2013, Epstein [sent Gates and Boris Nikolic the terms they had agreed](/files/EFTA00649520/) for Nikolic to stop working for Gates, with a "2.5 million advance". On February 1, 2014, Gates [wrote about Epstein's idea for a donor fund](/files/EFTA01936299/): "it could be a great thing". On August 31, 2014, Epstein [told Gates he could raise at least 100 billion](/files/EFTA01793404/). Gates answered: "I agree I should not use slides or even do a presentation."
+
+A [breakfast was planned for December 5, 2014](/files/EFTA02088997/) with [Reid Hoffman](/people/reid-hoffman/), [Josh Harris](/people/josh-harris/) and [Ron Baron](/people/ron-baron/). On May 24, 2017, Epstein [was still writing to Gates about a donor fund](/files/EFTA00697005/).
+
+## Other records
+
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The Justice Department's Epstein Files Transparency Act disclosure (the roughly 3-million-page release made in early 2026) includes emails between Epstein and Gates himself, and between Epstein and Gates Foundation staff, about hoped-for philanthropy. The Gates Foundation has confirmed the emails and said it ultimately pursued no collaboration with Epstein and made no payments to him. The release also contained unsent draft emails Epstein wrote to himself making claims about Gates; Gates has said those claims are false and were never sent.

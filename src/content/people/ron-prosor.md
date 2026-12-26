@@ -8,6 +8,10 @@ category: official
 shortBio: "Ron Prosor is an Israeli diplomat and former ambassador to the United Nations. His name was not found in the Justice Department's released Epstein files. A 2025 article based on separate hacked Israeli emails described his contact with the investor Peter Thiel."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/ron-prosor.jpg"
+imageCredit: "Raimond Spekking"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2443.jpg"
 sources:
   - title: "Inside the extended courtship linking Jeffrey Epstein, Peter Thiel, and Israeli officials (SF Standard)"
     url: "https://sfstandard.com/2025/11/23/extended-courtship-linking-jeffrey-epstein-peter-thiel-israeli-officials/"

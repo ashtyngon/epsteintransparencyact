@@ -1,14 +1,17 @@
 ---
 name: "Joscha Bach"
-seoTitle: "Is Joscha Bach in the Epstein files? — AI researcher and cognitive scientist"
+seoTitle: "Is Joscha Bach in the Epstein files?"
 seoDescription: "Joscha Bach, a German AI researcher and cognitive scientist, is named in the Epstein files; reporting says Epstein subsidized his MIT research and they exchanged emails."
 aliases: []
 role: "German AI researcher and cognitive scientist"
-image: "/images/people/joscha-bach.jpg"
 category: named-in-documents
 shortBio: "Joscha Bach is a German cognitive scientist and artificial-intelligence researcher known for work on cognitive architectures and AI. He is named in connection with the Jeffrey Epstein files; reporting indicates Epstein subsidized his MIT Media Lab research and that the two exchanged emails."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/joscha-bach.jpg"
+imageCredit: "Joi Ito from Cambridge, MA, USA"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joscha_Bach_(11524872763).jpg"
 sources:
   - title: "MIT scientist funded by Epstein made racist and sexist claims in private emails — The Boston Globe"
     url: "https://www.bostonglobe.com/2025/11/21/metro/epstein-emails-mit-joscha-bach/"
@@ -25,12 +28,20 @@ Bach is named in connection with the Epstein files as a cognitive scientist whos
 
 In his own public statement, "On the Jeffrey Epstein Affair," Bach wrote that respected scientists had recommended the collaboration and that he was assured Epstein was reformed, adding, "I have not met a single person from his network of academics who was aware of any instance of him breaking the law after his conviction." He said Epstein "never influenced the topics or goals of my research." Bach did not retract the 2016 emails but reframed them as a private scientific discussion, writing, "I do not believe (and have never said) that people of different races have different cognitive abilities." The Boston Globe likewise reported that Bach said his views had changed and that "race is NOT causal for differences in development."
 
+## What the emails say
+
+The released files have about 560 emails from Bach to Epstein, dated 2013 to 2019.
+
+On May 4, 2014, Bach asked for about $14,000 to bring four people over for the summer. On May 5, 2014, Epstein answered: ["I will just send you the money"](/files/EFTA00989023/). On July 9, 2014, Epstein's accountant Richard Kahn asked Epstein to approve [a $50,000 gift to MIT for Bach's expenses](/files/EFTA01196107/).
+
+On April 19, 2016, Epstein asked Bach to [meet Reid Hoffman at MIT](/files/EFTA00829231/) and wrote that Hoffman "could be very important for your future". On May 4, 2017, Bach [asked to use an apartment in New York](/files/EFTA01047201/) from May 10 to 13, 2017, and Epstein agreed.
+
+In January 2018, Bach asked for help with money. Epstein wrote ["you were sent 125k no worry"](/files/EFTA02536996/), and Bach thanked him on January 18, 2018. On August 20, 2018, Bach asked for more funds, and Epstein forwarded the request with the words ["50k gratitude"](/files/EFTA01007905/).
+
 ## Is Joscha Bach in the Epstein files?
 
-Yes. Joscha Bach is named in connection with the Jeffrey Epstein files as a cognitive scientist whose MIT Media Lab research was subsidized by Epstein. The Boston Globe reported that Epstein gave $300,000 toward that research in 2013 and 2014 and that the two exchanged emails in 2016 later released by the U.S. House Oversight Committee. Bach has publicly addressed the matter, saying he was introduced to Epstein by other academics, that Epstein did not influence his research, and that he does not hold the views attributed to the emails. Being named in the files is not evidence of any crime or wrongdoing.
+Yes. Joscha Bach is named in connection with the Jeffrey Epstein files as a cognitive scientist whose MIT Media Lab research was subsidized by Epstein. The Boston Globe reported that Epstein gave $300,000 toward that research in 2013 and 2014 and that the two exchanged emails in 2016 later released by the U.S. House Oversight Committee. The Justice Department release also has emails between them from 2013 to 2019. Bach has publicly addressed the matter, saying he was introduced to Epstein by other academics, that Epstein did not influence his research, and that he does not hold the views attributed to the emails. Being named in the files is not evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Joscha Bach. Inclusion in these documents is not, by itself, evidence of wrongdoing; Bach says he was introduced to Epstein by other academics, that Epstein did not influence his research, and that he does not hold the views attributed to the emails.
-
-- **[House Oversight Committee — Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — According to The Boston Globe, a 2016 email chain between Bach and Epstein was among the correspondence released by the House Oversight Committee in November 2025. The Globe reported the exchange contained remarks by Bach about race and gender; after it became public, the AI company Liquid AI ended its advisory relationship with him. Bach reframed the emails as a private scientific discussion and said his views have changed.
+- **[House Oversight Committee: Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)**: According to The Boston Globe, a 2016 email chain between Bach and Epstein was among the correspondence released by the House Oversight Committee in November 2025. The Globe reported the exchange contained remarks by Bach about race and gender; after it became public, the AI company Liquid AI ended its advisory relationship with him. Bach reframed the emails as a private scientific discussion and said his views have changed.

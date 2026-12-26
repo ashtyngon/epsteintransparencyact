@@ -1,6 +1,6 @@
 ---
 name: "Joe Rogan"
-seoTitle: "Joe Rogan Epstein Files — Epstein Tried to Meet Him Through Lawrence Krauss"
+seoTitle: "Is Joe Rogan in the Epstein files?"
 seoDescription: "Joe Rogan appears in Epstein files because Epstein emailed physicist Lawrence Krauss asking for an introduction. Krauss tried; Rogan declined. No direct contact with Epstein."
 aliases: []
 role: "Podcast host, comedian, UFC commentator"
@@ -24,7 +24,7 @@ sources:
 sensitive: false
 ---
 
-Joe Rogan is the host of The Joe Rogan Experience, one of the most-listened-to podcasts in the world with an estimated audience of roughly 14 million listeners per episode. He is also a comedian and longtime UFC commentator. Rogan is not an Epstein associate. He appears in the Epstein files solely because Epstein attempted — and failed — to arrange a meeting with him through an intermediary.
+Joe Rogan is the host of The Joe Rogan Experience, one of the most-listened-to podcasts in the world with an estimated audience of roughly 14 million listeners per episode. He is also a comedian and longtime UFC commentator. Rogan is not an Epstein associate. He appears in the Epstein files mainly because Epstein attempted — and failed — to arrange a meeting with him through an intermediary.
 
 ## Exactly How Rogan Appears in the Files
 
@@ -34,7 +34,7 @@ Rogan's name appears in a **September 2017 email exchange between Jeffrey Epstei
 2. **Krauss to Epstein:** Krauss replied that he would reach out to Rogan.
 3. **Krauss to Epstein (follow-up days later):** Krauss reported back that Rogan had not responded, writing that Rogan seemed "more timid than I would have thought."
 
-That is the full extent of Rogan's appearance in the Epstein files. The introduction attempt failed. No meeting between Rogan and Epstein occurred. No direct correspondence between Rogan and Epstein exists anywhere in the released documents.
+The introduction attempt failed. No meeting between Rogan and Epstein occurred. No direct correspondence between Rogan and Epstein exists anywhere in the released documents.
 
 Rogan is **not** in Epstein's black book or contact list. He does **not** appear in any flight logs. There is **no** evidence of any direct communication between Rogan and Epstein.
 
@@ -60,8 +60,16 @@ Given Rogan's perceived influence on the 2024 presidential election and his enor
 
 Rogan's approach to being named in the files — acknowledging the mention and providing full context — contrasted with that of other media personalities. British broadcaster [Piers Morgan](/people/piers-morgan), who appeared 29 times in the files, publicly disputed and refused to accept that his name was in the documents. The two responses illustrate different strategies adopted by public figures confronted with their documented proximity to Epstein's network.
 
-## Documents
+## What the emails say
 
-Primary-source records that reference Joe Rogan. Inclusion in these documents is not, by itself, evidence of wrongdoing; the only reference is a failed third-party attempt to introduce Epstein to Rogan, and no meeting or direct contact occurred.
+The released files have no emails between Rogan and Epstein. Besides the 2017 emails with Krauss, his name is in a few other files.
 
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — Rogan's sole appearance is in a September 2017 email exchange between Epstein and physicist Lawrence Krauss, released as part of the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3.5-million-page release made in January 2026). Epstein asked Krauss to introduce him to Rogan after seeing Rogan's interview with Krauss; Krauss reported back that Rogan was unresponsive. Rogan is not in Epstein's contact book or the flight logs, and no direct correspondence between the two exists in the released files.
+- On October 1, 2009, Epstein used Rogan's name in [a remark in a private email](https://www.justice.gov/epstein/files/DataSet%209/EFTA00740192.pdf).
+- In September 2017, a UFC newsletter in the files had [a fight preview by Rogan](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02366068.pdf).
+- On June 4, 2025, the FBI press office wrote that Director [Kash Patel](/people/kash-patel/) would [record an episode of Rogan's podcast](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163485.pdf).
+- In July 2025, an FBI news summary reported that [Rogan had criticized FBI leaders](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163766.pdf) over the Epstein files.
+- On July 31, 2025, an FBI news briefing [quoted Patel's interview with Rogan](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655304.pdf).
+
+## Other records
+
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: Rogan's main appearance is in a September 2017 email exchange between Epstein and physicist Lawrence Krauss, released as part of the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3.5-million-page release made in January 2026). Epstein asked Krauss to introduce him to Rogan after seeing Rogan's interview with Krauss; Krauss reported back that Rogan was unresponsive. Rogan is not in Epstein's contact book or the flight logs, and no direct correspondence between the two exists in the released files.

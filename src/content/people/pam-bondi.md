@@ -1,6 +1,6 @@
 ---
 name: "Pam Bondi"
-seoTitle: "Pam Bondi Epstein Files — AG Oversight, Hearing, Redactions"
+seoTitle: "Is Pam Bondi in the Epstein files?"
 seoDescription: "As U.S. attorney general until April 2026, Pam Bondi oversaw the Epstein-files release. Her 'on my desk' remark, the July 2025 'no client list' memo, and the redacted releases drew bipartisan criticism."
 aliases:
   - "Pamela Bondi"
@@ -13,6 +13,9 @@ notableConnections:
   - donald-trump
 firstMentionedDate: 2025-02-05
 image: "/images/people/pam-bondi.jpg"
+imageCredit: "U.S. Department of Justice"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pam_Bondi_official_portrait_(cropped)(2).jpg"
 sources:
   - title: "AG Bondi Questioned on Epstein Files — Jurist"
     url: "https://www.jurist.org/news/2026/02/ag-bondi-epstein-files/"
@@ -103,9 +106,7 @@ The Oversight Committee kept seeking her testimony after she left office. Bondi 
 
 Bondi ultimately sat for a transcribed interview, rather than a sworn deposition, on May 29, 2026. She defended the department's record, declaring that "justice and transparency in this matter have been delivered at the direction of President Trump and his administration," while conceding that the department had made "redaction errors." She told lawmakers that Blanche had overseen the process of publishing the files, and she declined to answer questions about the president's own knowledge, telling one member she was "not certain of the extent of his knowledge." Democrats objected that the interview was not recorded on video. Whether the DOJ fully complied with the Epstein Files Transparency Act has remained contested.
 
-## Documents
+## Other records
 
-Primary-source records of the releases Bondi oversaw and the congressional effort to question her.
-
-- **[DOJ — "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act" (Justice.gov)](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)** — The department's own announcement of the production Bondi's DOJ made under the Transparency Act, the release that drew bipartisan criticism over redactions and missed deadlines.
-- **[Oversight Democrats — "Ranking Member Robert Garcia Leads Oversight Democrats in Filing Pam Bondi Civil Contempt Resolution" (April 2026)](https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-leads-oversight-democrats-in-filing-pam-bondi-civil-contempt-resolution)** — The April 29, 2026 civil contempt resolution filed after Bondi skipped her subpoenaed deposition.
+- **[DOJ: "Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act" (Justice.gov)](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files)**: The department's own announcement of the production Bondi's DOJ made under the Transparency Act, the release that drew bipartisan criticism over redactions and missed deadlines.
+- **[Oversight Democrats: "Ranking Member Robert Garcia Leads Oversight Democrats in Filing Pam Bondi Civil Contempt Resolution" (April 2026)](https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-leads-oversight-democrats-in-filing-pam-bondi-civil-contempt-resolution)**: The April 29, 2026 civil contempt resolution filed after Bondi skipped her subpoenaed deposition.

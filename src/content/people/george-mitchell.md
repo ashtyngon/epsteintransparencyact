@@ -1,17 +1,20 @@
 ---
 name: "George J. Mitchell"
-seoTitle: "George Mitchell Epstein — Former Senate Majority Leader Faces Institutional Fallout"
+seoTitle: "Is George J. Mitchell in the Epstein files?"
 seoDescription: "Former U.S. Senate Majority Leader George Mitchell, named in an allegation he categorically denies, resigned from the Mitchell Institute as institutions in the U.S. and Northern Ireland moved to remove his name."
 aliases:
   - "George Mitchell"
   - "Senator George Mitchell"
 role: "Former U.S. Senate Majority Leader, diplomat"
-image: "/images/people/george-mitchell.jpg"
 category: "named-in-documents"
 shortBio: "Former U.S. Senate Majority Leader and diplomat who brokered the Good Friday Agreement. In early February 2026 he faced institutional fallout after his name surfaced in released Epstein records, which included an allegation by Virginia Giuffre that he has categorically denied; he has not been charged."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-02-06
+image: "/images/people/george-mitchell.jpg"
+imageCredit: "Unknown photographer"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_John_Mitchell.jpg"
 sources:
   - title: "George Mitchell says he 'declined or deflected' meeting Epstein amid renewed Giuffre allegation — The Irish Times"
     url: "https://www.irishtimes.com/crime-law/2026/02/04/george-mitchell-says-he-declined-or-deflected-meeting-epstein-amid-renewed-giuffre-allegation/"
@@ -44,10 +47,18 @@ In early February 2026, Mitchell resigned as honorary chair of the Mitchell Inst
 
 The institutional response extended across the Atlantic. Queen's University Belfast in Northern Ireland removed Mitchell's name from the Institute for Global Peace, Security and Justice and removed a bronze bust of him from campus. The US-Ireland Alliance, a nonprofit that administers a prestigious academic exchange scholarship named in his honor, said it would remove his name from the George J. Mitchell Scholarship Program. The breadth of the response — spanning Maine, Northern Ireland, and the U.S.–Ireland community — reflected both the scope of Mitchell's legacy and the gravity of the disclosures, which he disputes.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference George Mitchell. Inclusion in these documents is not, by itself, evidence of wrongdoing; Mitchell has categorically denied the allegation against him, has never been charged, and the claim has not been tested at trial.
+The released files have no emails between Mitchell and Epstein. About 145 emails mention Mitchell, mostly messages between Epstein and his office.
 
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Mitchell is named in records unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). A Maxwell filing notes that Virginia Giuffre's witness list added "Senators George Mitchell, Bill Richardson and Les Wexner," and Giuffre's own deposition transcript names Mitchell as a person to whom she alleged she was trafficked. Mitchell denies ever meeting or having any contact with Giuffre and attributes the claim to mistaken identity.
-- **[House Oversight Committee — additional Epstein estate documents](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)** — Epstein's so-called "birthday book," released among the estate documents, includes a 2003 letter believed to be signed by Mitchell, written years before Epstein's 2008 conviction. Mitchell's spokesman has said he stands by his prior statements and had no knowledge of Epstein's conduct involving underage girls.
-- **[DOJ Epstein Files (full release)](https://www.justice.gov/epstein)** — The released Justice Department records include email correspondence in which Epstein's staff sought to arrange meetings with Mitchell after Epstein's 2008 conviction, as reported by the Bangor Daily News; Mitchell's spokesman said all such invitations were "declined or deflected."
+- On August 13, 2010, an assistant told Epstein that [Mitchell had called](/files/EFTA02407975/) and wanted him to call back.
+- On September 11, 2011, [Lesley Groff](/people/lesley-groff/) told Epstein that Mitchell had left a message and ["could come by to see you"](/files/EFTA01855541/) the next day. Epstein said yes. On September 12 she wrote that [the senator was due at 4:30](/files/EFTA01854027/). The emails do not show whether the visit took place.
+- On February 13, 2013, Mitchell [declined a lunch](/files/EFTA01906704/) with Epstein and [Bill Gates](/people/bill-gates/) because of a board meeting in Florida.
+- On September 24, 2013, Epstein told a banker at Deutsche Bank that Mitchell was ["a very very close friend"](/files/EFTA00872474/).
+- On September 22, 2015, Epstein asked his office to [invite Mitchell for coffee](/files/EFTA00339490/).
+
+## Other records
+
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Mitchell is named in records unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). A Maxwell filing notes that Virginia Giuffre's witness list added "Senators George Mitchell, Bill Richardson and Les Wexner," and Giuffre's own deposition transcript names Mitchell as a person to whom she alleged she was trafficked. Mitchell denies ever meeting or having any contact with Giuffre and attributes the claim to mistaken identity.
+- **[House Oversight Committee: additional Epstein estate documents](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)**: Epstein's so-called "birthday book," released among the estate documents, includes a 2003 letter believed to be signed by Mitchell, written years before Epstein's 2008 conviction. Mitchell's spokesman has said he stands by his prior statements and had no knowledge of Epstein's conduct involving underage girls.
+- **[DOJ Epstein Files (full release)](https://www.justice.gov/epstein)**: The released Justice Department records include email correspondence in which Epstein's staff sought to arrange meetings with Mitchell after Epstein's 2008 conviction, as reported by the Bangor Daily News; Mitchell's spokesman said all such invitations were "declined or deflected."

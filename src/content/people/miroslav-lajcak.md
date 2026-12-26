@@ -1,16 +1,19 @@
 ---
 name: "Miroslav Lajčák"
-seoTitle: "Miroslav Lajčák Epstein — Slovak National Security Adviser Resigns"
+seoTitle: "Is Miroslav Lajčák in the Epstein files?"
 seoDescription: "Miroslav Lajčák, Slovakia's national security adviser, resigned in January 2026 after emails surfaced in which he and Jeffrey Epstein bantered about young women."
 aliases:
   - "Miroslav Lajcak"
 role: "Former National Security Adviser to Slovakia's Prime Minister"
-image: "/images/people/miroslav-lajcak.jpg"
 category: "named-in-documents"
 shortBio: "Slovak diplomat and former national security adviser to Prime Minister Robert Fico who resigned in January 2026 after the release of emails in which he and Jeffrey Epstein appeared to banter about young women."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-31
+image: "/images/people/miroslav-lajcak.jpg"
+imageCredit: "Philippe Buissin, European Union"
+imageLicense: "European Parliament"
+imageSource: "https://commons.wikimedia.org/wiki/File:AFET_Committee_-_Miroslav_Laj%C4%8D%C3%A1k_(cropped).jpg"
 sources:
   - title: "Epstein Files: Names, Firings, Resignations and Fallout — New York Times"
     url: "https://www.nytimes.com/interactive/2026/us/epstein-files-names-fired-resigned-fallout.html"
@@ -31,8 +34,6 @@ Lajčák stepped down as national security adviser to Prime Minister Fico on Jan
 
 Lajčák's case illustrated the international scope of Epstein's network, which extended into central European security and diplomatic circles in addition to the more heavily covered connections in Western Europe and the United States. His resignation from a national security post — a role with access to sensitive governmental intelligence and policy — underscored the particular concern raised when individuals documented in close contact with Epstein held positions of security responsibility.
 
-## Documents
+## Other records
 
-Primary-source records that reference Miroslav Lajčák. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The Department of Justice's January 2026 release of Epstein records includes the email correspondence between Lajčák and Epstein that prompted his resignation as Slovakia's national security adviser on January 31, 2026. The New York Times documented his appearance among the names surfaced in the released files.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The Department of Justice's January 2026 release of Epstein records includes the email correspondence between Lajčák and Epstein that prompted his resignation as Slovakia's national security adviser on January 31, 2026. The New York Times documented his appearance among the names surfaced in the released files.

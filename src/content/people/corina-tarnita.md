@@ -1,6 +1,6 @@
 ---
 name: "Corina Tarnita"
-seoTitle: "Is Corina Tarnita in the Epstein files? — Princeton biologist"
+seoTitle: "Is Corina Tarnita in the Epstein files?"
 seoDescription: "Corina Tarnita, a Princeton professor, exchanged emails with Jeffrey Epstein from 2008 to 2012. She says she wishes she had never known him."
 aliases:
   - "Corina E. Tarnita"
@@ -10,6 +10,10 @@ category: named-in-documents
 shortBio: "Corina Tarnita is a professor of ecology and evolutionary biology at Princeton. Released files show she exchanged emails with Jeffrey Epstein from 2008 to 2012, first as a Ph.D. student at Harvard. She says she never saw him behave inappropriately and wishes she had never known him."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/corina-tarnita.jpg"
+imageCredit: "NBeale"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:CorinaTarnitaJun08.jpg"
 sources:
   - title: "List of people named in the Epstein files — Wikipedia"
     url: "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files"
@@ -31,3 +35,11 @@ In April 2009 she passed on bank details for two payments from Epstein, one of $
 Tarnita said she never saw Epstein "behave inappropriately" and that she met him only in the company of senior scientists. "I wish I had never known him," she wrote. The Princetonian reported that nothing in the files shows she knew of or took part in his crimes.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have about 62 emails from Tarnita to Epstein and about 56 from Epstein to her.
+
+In April 2009 Tarnita [asked Epstein who should get wire transfer details](/files/EFTA01827742/). Epstein answered: "rich in my office". On September 1, 2009, she [told him about a lunch with directors of Microsoft Research](/files/EFTA00653636/). On December 14, 2009, she [told him the Society of Fellows had accepted her](/files/EFTA00743589/) and wrote: "thank you so much for your advice".
+
+On February 14, 2011, she [wrote to him](/files/EFTA02000372/): "these people you bring together are amazing.." On December 16, 2011, she [wrote](/files/EFTA01846278/): "princeton officially wants me!" On March 29, 2012, she [agreed to meet him in Cambridge](/files/EFTA02172776/) on April 15, 2012.

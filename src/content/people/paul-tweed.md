@@ -1,6 +1,6 @@
 ---
 name: "Paul Tweed"
-seoTitle: "Is Paul Tweed in the Epstein files? — Defamation lawyer"
+seoTitle: "Is Paul Tweed in the Epstein files?"
 seoDescription: "Paul Tweed is a Northern Irish defamation lawyer reported to have been engaged in 2011 to challenge media descriptions of Jeffrey Epstein."
 aliases: []
 role: "Northern Irish defamation and media lawyer"
@@ -23,12 +23,16 @@ Byline Times reported on 4 February 2026, in an article by Iain Overton, that Tw
 
 Byline Times reported that when questioned, Tweed downplayed his involvement, saying he gave "limited advice," never met Epstein, and that his contact amounted to "an exchange of emails and phone calls" before he walked away after a few months. Tweed told Byline Times: "I most certainly did not seek to 'deter or manage media scrutiny'." Being named in connection with the Epstein files is not evidence of any crime or wrongdoing.
 
+## What the emails say
+
+The released files hold about 93 emails from Tweed to Epstein and 96 from Epstein to Tweed, from March to September 2011. On March 11, 2011, Tweed [suggested a letter to the Daily Telegraph asking for a correction](/files/EFTA02008761/). On March 14, 2011, Epstein asked him to pass on a statement [in a "non- fingerprint way"](/files/EFTA01838655/). On April 6, 2011, Tweed wrote that they [had the option to put the Mail on notice](/files/EFTA01792078/).
+
+On May 2, 2011, Tweed [approved a draft letter](/files/EFTA00628676/). On May 6, 2011, he proposed an email about Vanity Fair, and Epstein [answered "lets not"](/files/EFTA01867240/). On July 8, 2011, Tweed wrote that he had passed Epstein's details to ["our contact in the MET"](/files/EFTA02015394/). On September 23, 2011, he [sent three unpaid bills and offered 50% off](/files/EFTA00720159/) if Epstein paid the rest.
+
 ## Is Paul Tweed in the Epstein files?
 
 Byline Times reported that Tweed was engaged in 2011 to contest media descriptions of Epstein and corresponded with him over a matter of months. Tweed has said he provided only limited advice, never met Epstein, and did not seek to manage media scrutiny. Inclusion here reflects documented reporting of a professional engagement and does not imply any wrongdoing. See the sources above for the specific context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Paul Tweed. Inclusion in these documents is not, by itself, evidence of wrongdoing; Tweed has said he gave only limited advice, never met Epstein, and did not seek to manage media scrutiny.
-
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Per Byline Times (February 4, 2026), which cites the Justice Department release, the files include 2011 correspondence and invoices between Tweed's then-firm and Epstein, totalling £25,254, relating to letters his firm sent to publications including *Tatler* and *The Telegraph* contesting descriptions of Epstein — among them an email in which Tweed said he had "put some timely pressure on the Telegraph in particular."
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Per Byline Times (February 4, 2026), which cites the Justice Department release, the files include 2011 correspondence and invoices between Tweed's then-firm and Epstein, totalling £25,254, relating to letters his firm sent to publications including *Tatler* and *The Telegraph* contesting descriptions of Epstein — among them an email in which Tweed said he had "put some timely pressure on the Telegraph in particular."

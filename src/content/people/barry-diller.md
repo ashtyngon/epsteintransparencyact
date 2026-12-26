@@ -1,6 +1,6 @@
 ---
 name: "Barry Diller"
-seoTitle: "Is Barry Diller in the Epstein files? — Chairman of IAC"
+seoTitle: "Is Barry Diller in the Epstein files?"
 seoDescription: "Barry Diller is named in a 2003 message to Ghislaine Maxwell about a hike on Jeffrey Epstein's island. He says he went to see the architecture."
 aliases: []
 role: "Chairman and senior executive of People Inc. (formerly IAC) and Expedia Group; former chairman of Paramount Pictures and Fox Inc."
@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Barry Diller is the chairman of IAC and Expedia Group. A 2003 message to Ghislaine Maxwell in the released files says he would like to hike on Jeffrey Epstein's island. Diller said in February 2026 that he went there to see the architecture."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/barry-diller.jpg"
+imageCredit: "David Shankbone"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Barry_Diller_Shankbone_Metropolitan_Opera_2009.jpg"
 sources:
   - title: "Inside Jeffrey Epstein's Hollywood: The Stars, Moguls, Directors, and Fixers in His Orbit (The Hollywood Reporter)"
     url: "https://www.hollywoodreporter.com/news/general-news/jeffrey-epstein-hollywood-orbit-1236508954/"
@@ -23,3 +27,9 @@ Yes. A message to Ghislaine Maxwell dated November 26, 2003 says that Diller "wo
 Diller told Page Six Hollywood on February 12, 2026: "I am probably the only one who went to the island to see the architecture rather than the inhabitants." The message was written before the first police investigation of Epstein, which began in 2005.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have no emails between Diller and Epstein. Other people mention him.
+
+On February 25, 2013, [Peggy Siegal](/people/peggy-siegal/) [told Epstein about "Barry Diller's lunch"](/files/EFTA01763702/) during Oscars weekend. On August 13, 2014, Epstein [emailed himself a list titled "billionaire"](/files/EFTA01980504/) with Diller's surname on it. On August 17, 2014, he [sent Bill Gates a list of rich people with Diller on it](/files/EFTA00995604/) and asked: "who do you know and like?"

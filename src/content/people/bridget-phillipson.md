@@ -5,12 +5,15 @@ seoDescription: "No. Bridget Phillipson, the UK Labour Party chair, is not named
 aliases:
   - "Secretary Phillipson"
 role: "UK Minister for Women and Equalities and Labour Party chair; former Education Secretary (2024–2026)"
-image: "/images/people/bridget-phillipson.jpg"
 category: "official"
 shortBio: "Bridget Phillipson is a British politician, chair of the Labour Party and Minister for Women and Equalities. She is not named in the Epstein files. She is listed because she commented on them in February 2026, when she was Education Secretary."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30
+image: "/images/people/bridget-phillipson.jpg"
+imageCredit: "House of Commons"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Bridget_Phillipson_MP,_2026_(cropped).jpg"
 sources:
   - title: "Bridget Phillipson calls on Royal Family to cooperate with US Epstein investigation — LBC"
     url: "https://www.lbc.co.uk/article/bridget-phillipson-royal-family-epstein-investigation-5HjdRqB_2/"

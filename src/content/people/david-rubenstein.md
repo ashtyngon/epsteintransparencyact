@@ -1,6 +1,6 @@
 ---
 name: "David Rubenstein"
-seoTitle: "David Rubenstein Epstein Files — Orioles Owner Named"
+seoTitle: "Is David Rubenstein in the Epstein files?"
 seoDescription: "Carlyle Group billionaire and Baltimore Orioles owner named in Epstein documents with meetings dating to 2010, after conviction."
 aliases: []
 role: "Co-founder of Carlyle Group, Owner of the Baltimore Orioles"
@@ -10,6 +10,9 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-02-12
 image: "/images/people/david-rubenstein.jpg"
+imageCredit: "Fuzheado"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:NBF2024-david-rubenstein_(cropped).jpg"
 sources:
   - title: "Orioles Owner Named in Epstein Files — NBC News"
     url: "https://www.nbcnews.com/politics/congress/house-bill-force-release-epstein-files-bipartisan-vote-rcna244301"
@@ -42,8 +45,14 @@ As of February 2026, Rubenstein has not made a detailed public statement address
 
 Rubenstein's appearance in the files placed him among a growing number of prominent business and political figures whose names surfaced in the document releases. His case illustrates the breadth of Epstein's network across finance, philanthropy, and institutional power — and the ongoing questions about what the connections documented in these files represent.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference David Rubenstein. Inclusion in these documents is not, by itself, evidence of wrongdoing.
+The files have 6 emails from Rubenstein to Epstein and 11 from Epstein to him, all from November 2012.
 
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — Rubenstein appears in records released under the Epstein Transparency Act in February 2026, which the Washington Post and CBS News reported as showing scheduled meetings and communications with Jeffrey Epstein, with the earliest documented contact dating to approximately 2010. Rubenstein's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.
+In October 2011 Epstein and [Boris Nikolic](/people/boris-nikolic/) [planned a Monday meeting with Rubenstein](/files/EFTA00921738/). On November 12, 2012, Epstein wrote "nice meeting you finally" and suggested that Rubenstein see [Ehud Barak](/people/ehud-barak/) in Washington. Rubenstein [answered](/files/EFTA00947391/): "Enjoyed the chance to meet you as well." He added: "I really like ehud". Epstein [wrote back](/files/EFTA00947426/): "i think you would both benefit". On November 26, 2012, Epstein [said he would be in Oslo](/files/EFTA00876306/), "so it will just be the two of you".
+
+Epstein's [plan for the April 2013 Milken conference](/files/EFTA00391611/) lists talks with Rubenstein and [Tony Blair](/people/tony-blair/). On September 21, 2013, Nikolic [sent Epstein a note from Rubenstein](/files/EFTA00971098/). In it Rubenstein thanked Nikolic for making it possible for "bill" to do an interview.
+
+## Other records
+
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: Rubenstein appears in records released under the Epstein Transparency Act in February 2026, which the Washington Post and CBS News reported as showing scheduled meetings and communications with Jeffrey Epstein, with the earliest documented contact dating to approximately 2010. Rubenstein's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.

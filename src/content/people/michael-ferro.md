@@ -1,6 +1,6 @@
 ---
 name: "Michael Ferro"
-seoTitle: "Michael Ferro Epstein — Tribune Media Mogul Connection"
+seoTitle: "Is Michael Ferro in the Epstein files?"
 seoDescription: "Former Chicago Tribune and Sun-Times chairman Michael Ferro canceled a last-minute Epstein meeting. Emails revealed in February 2026 Epstein files."
 aliases:
   - "Michael W. Ferro Jr."
@@ -35,8 +35,10 @@ Ferro's appearance in the files came during the same week that brought other med
 
 The Ferro revelation was reported alongside a wave of disclosures affecting executives across finance, politics, and academia. The January 30, 2026 DOJ release contained approximately 3 million pages of documents, triggering resignations at Goldman Sachs, DP World, and multiple universities. Deputy Attorney General Todd Blanche accused some congressional members of naming "completely random people" with no actual Epstein ties during floor speeches, highlighting the difficulty of distinguishing meaningful connections from incidental mentions in a dataset of this scale.
 
-## Documents
+## What the emails say
 
-Primary-source records that reference Michael Ferro. Inclusion in these documents is not, by itself, evidence of wrongdoing; the reporting indicates Ferro canceled the planned meeting with Epstein.
+On April 8, 2019, Epstein [asked Thomas Pritzker about Michael Ferro](/files/EFTA01033312/). The same day a man [introduced Ferro to Epstein by email](https://www.justice.gov/epstein/files/DataSet%209/EFTA01033338.pdf) and said the two had similar ideas. On April 11, 2019, Epstein asked Ferro if he was free on Sunday afternoon or Monday. Ferro [answered "Sure"](/files/EFTA00493751/). On April 15, 2019, Ferro's assistant wrote that he [had been called out of town and could not meet that week](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02282569.pdf).
 
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The Department of Justice's January 30, 2026 release of Epstein records includes the email correspondence referencing Ferro, in which a planned meeting with Epstein was arranged and which Ferro, according to the Chicago Tribune, canceled "at the last minute." The Chicago Tribune (Feb. 13, 2026) and Axios reported his appearance in the released documents.
+## Other records
+
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The Department of Justice's January 30, 2026 release of Epstein records includes the email correspondence referencing Ferro, in which a planned meeting with Epstein was arranged and which Ferro, according to the Chicago Tribune, canceled "at the last minute." The Chicago Tribune (Feb. 13, 2026) and Axios reported his appearance in the released documents.

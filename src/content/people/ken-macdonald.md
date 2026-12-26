@@ -1,6 +1,6 @@
 ---
 name: "Ken Macdonald"
-seoTitle: "Is Ken Macdonald in the Epstein files? — Former UK Director of Public Prosecutions"
+seoTitle: "Is Ken Macdonald in the Epstein files?"
 seoDescription: "Ken Macdonald, a former UK chief prosecutor, was paid to advise an associate of Jeffrey Epstein in 2012. He says his conduct was not unethical."
 aliases:
   - "Lord Macdonald"
@@ -30,3 +30,11 @@ In a note to Abdulhak, Epstein set out what he said Macdonald had told him about
 Macdonald said he never met Epstein in person. He said he took part "to try and secure" the suspect's return to face trial, and that he later went to Yemen to try to persuade him to go back. He said his conduct "was in no way unethical".
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+On June 4, 2012, Epstein asked Ian Osborne for Macdonald's number. Osborne said he would [call Macdonald first "and explain who you are"](/files/EFTA00715931/). On June 5, 2012, Macdonald [agreed to a call](/files/EFTA00647273/) after being told there was a matter he was "well placed to advise on".
+
+An email from June 6, 2012 gives [a fee of 20,000 pounds plus travel](/files/EFTA00936442/) for Macdonald to prepare for and attend a meeting in Paris. That email was forwarded to Epstein.
+
+On December 12, 2012, Macdonald was sent [contact details for the Oslo Centre](/files/EFTA00950268/), a peace and human rights group, ahead of another meeting in Paris. That email was also forwarded to Epstein.

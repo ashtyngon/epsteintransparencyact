@@ -1,6 +1,6 @@
 ---
 name: "Richard Branson"
-seoTitle: "Richard Branson Epstein — Necker Island, Nobel Connection"
+seoTitle: "Is Richard Branson in the Epstein files?"
 seoDescription: "Epstein visited Richard Branson's Necker Island and used his Nobel Prize Committee chairman connection to reach out to the Virgin Group founder."
 aliases:
   - "Sir Richard Branson"
@@ -11,6 +11,9 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2019-08-14
 image: "/images/people/richard-branson.jpg"
+imageCredit: "U.S. Department of State from United States"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Branson_Addresses_the_Our_Ocean_Conference_2015_in_Valpara%C3%ADso_(21783214958)_(cropped).jpg"
 sources:
   - title: "Epstein Used Nobel Prize Access to Lure Elite Network, Files Show — The Independent"
     url: "https://www.independent.co.uk/news/world/americas/jeffrey-epstein-steve-bannon-norway-donald-trump-larry-summers-b2920430.html"
@@ -59,35 +62,24 @@ A spokesperson for Branson said, "Richard believes that Epstein's actions were a
 
 Branson's appearance in the Epstein files has been cited as an illustration of how Epstein cultivated relationships with prominent figures, in part by advertising access to prestigious institutions and individuals. The Nobel committee connection, in particular, has been highlighted in reporting as an example of Epstein leveraging one high-status relationship to engage others. As with other public figures named in the files, being mentioned is not itself evidence of involvement in or knowledge of Epstein's crimes.
 
-## Evidence
+## What the emails say
 
-This passage comes from the files released under the **Epstein Files Transparency Act** (published by the U.S. Department of Justice), transcribed below as reported in the coverage cited here, with our annotations tying it to what this profile states. A Virgin spokesperson's account of the exchange appears in the annotations.
+The released files hold about 58 emails from Branson to Epstein and 110 from Epstein to Branson, from 2011 to 2017. On January 7, 2011, Epstein told [Peter Mandelson](/people/peter-mandelson/) that he [had breakfast with Branson](/files/EFTA01832499/). In August 2011 Epstein [offered Branson construction equipment from his island](/files/EFTA02036845/). On March 7, 2012, Branson [thanked him and asked what equipment he had](/files/EFTA01840161/).
+
+On April 11, 2013, Epstein was told that Branson [could not visit his island but invited him to lunch](/files/EFTA01895914/). On April 14, 2013, Epstein [thanked Branson for the lunch](/files/EFTA01896457/). On November 14, 2013, Branson [thanked Epstein for "your incredible generosity"](/files/EFTA00976178/). On March 6, 2014, Epstein [offered a meeting with Thorbjorn Jagland](/files/EFTA00985703/). On September 11, 2017, Epstein offered a helicopter. Branson [answered, "That's really kind of you"](/files/EFTA02402446/), and passed the offer to his team.
+
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released files — U.S. Department of Justice (EFTA)</span><span>2013</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Jeffrey Epstein → Richard Branson · 2013</p>
-      <p class="ev-body">Epstein writes that Nobel Committee head Thorbjorn Jagland would be staying with him in September, adding: “<mark class="ev-hl">if you are there, you might find him interesting<sup class="ev-num">1</sup></mark>.”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Richard Branson → Jeffrey Epstein · 2013</p>
-      <p class="ev-body">Branson replies that he would love to see Epstein “<mark class="ev-hl">as long as you bring your harem!<sup class="ev-num">2</sup></mark>”</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> Nobel invitation — 2013</b><p>Backs this profile's central claim that Epstein invoked his connection to Thorbjorn Jagland, head of the Norwegian Nobel Committee, in correspondence with Branson — the pattern the reporting describes of Epstein using the Nobel organization as a social credential.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> "bring your harem" — 2013</b><p>Branson's quoted reply. A Virgin Group spokesperson said the word "harem" had originally been used by Epstein to refer to three adult women on his staff and that Branson had, regrettably, echoed that language. Branson's spokesperson says his contact with Epstein was limited and that he had no knowledge of Epstein's crimes.</p></div>
-  </div>
+  <p class="ev-from">Jeffrey Epstein to Richard Branson, 2013</p>
+  <p class="ev-body">Epstein writes that Nobel Committee head Thorbjorn Jagland would be staying with him in September, adding: “if you are there, you might find him interesting.”</p>
+  <p class="ev-from">Richard Branson to Jeffrey Epstein, 2013</p>
+  <p class="ev-body">Branson replies that he would love to see Epstein “as long as you bring your harem!”</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files (EFTA release portal) ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files (EFTA release portal)</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Richard Branson. Inclusion in these documents is not, by itself, evidence of wrongdoing; Branson has not been accused of any crime, and his representatives say his contact with Epstein was limited.
-
-- **[Epstein's contact book ("black book")](https://www.justice.gov/ag/media/1391321/dl?inline)** — Branson is listed in the redacted contact directory seized from Epstein. A listing in this book reflects a contact entry only and carries no allegation.
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Among the records the Department of Justice released under the Epstein Files Transparency Act is a 2013 email exchange in which Epstein offered to introduce Branson to Nobel Committee chair Thorbjørn Jagland and Branson replied that he would love to see Epstein "as long as you bring your harem!" — language a Virgin spokesperson said Branson regrettably echoed from Epstein's own reference to three adult women on his staff.
+- **[Epstein's contact book ("black book")](https://www.justice.gov/ag/media/1391321/dl?inline)**: Branson is listed in the redacted contact directory seized from Epstein. A listing in this book reflects a contact entry only and carries no allegation.
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Among the records the Department of Justice released under the Epstein Files Transparency Act is a 2013 email exchange in which Epstein offered to introduce Branson to Nobel Committee chair Thorbjørn Jagland and Branson replied that he would love to see Epstein "as long as you bring your harem!" — language a Virgin spokesperson said Branson regrettably echoed from Epstein's own reference to three adult women on his staff.

@@ -1,6 +1,6 @@
 ---
 name: "Howard Lutnick"
-seoTitle: "Howard Lutnick Epstein Files — Commerce Secretary's Documented Contacts"
+seoTitle: "Is Howard Lutnick in the Epstein files?"
 seoDescription: "Commerce Secretary Howard Lutnick's name surfaced in Epstein files released under the Transparency Act. GOP senators view his contacts as a political liability."
 aliases:
   - "Secretary Lutnick"
@@ -13,6 +13,9 @@ notableConnections:
   - ghislaine-maxwell
 firstMentionedDate: 2026-02-15
 image: "/images/people/howard-lutnick.jpg"
+imageCredit: "Daniel Torok"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg"
 sources:
   - title: "GOP Senators View Lutnick's Epstein Contacts as Political Liability — The Hill"
     url: "https://thehill.com/homenews/senate/5738208-republican-senators-lutnick-epstein/"
@@ -23,7 +26,7 @@ sensitive: false
 
 Howard Lutnick is the U.S. Commerce Secretary and CEO of **Cantor Fitzgerald**, the financial services firm. He was confirmed to the cabinet in early 2025 as one of President [Donald Trump](/people/donald-trump)'s most influential economic advisers.
 
-Lutnick's name surfaced in files released under the [Epstein Transparency Act](/news/epstein-transparency-act-signed-into-law). The specific nature and timing of his contacts with [Jeffrey Epstein](/people/jeffrey-epstein) have not been publicly detailed in the released documents.
+Lutnick's name surfaced in files released under the [Epstein Transparency Act](/news/epstein-transparency-act-signed-into-law). The files show contacts with [Jeffrey Epstein](/people/jeffrey-epstein) between 2009 and 2013, including a planned meeting for drinks in 2011, and an email exchange in 2018.
 
 ## GOP Concerns
 
@@ -37,8 +40,15 @@ Lutnick's situation follows a pattern of high-profile departures triggered by th
 
 Lutnick oversees trade policy, business regulation, and economic strategy as Commerce Secretary. His role gives him significant influence over the Trump administration's economic decisions.
 
-## Documents
+## What the emails say
 
-Primary-source records that reference Howard Lutnick. Inclusion in these documents is not, by itself, evidence of wrongdoing; Lutnick has said his contacts with Epstein were "meaningless and inconsequential" and that he never witnessed illegal conduct.
+The released files have 2 emails from Lutnick to Epstein, both from December 20, 2012. About 110 other emails mention his name.
 
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Email correspondence released by the Department of Justice under the Epstein Files Transparency Act includes exchanges involving Lutnick. As reported by Fortune (Jan. 30, 2026) and PBS NewsHour, the records show Epstein invited Lutnick to his Caribbean island for a 2012 family lunch and document other contacts, including a 2011 meeting and a 2018 email exchange regarding a company (Adfin Solutions) in which both held stock. Lutnick acknowledged the meetings and emails after the documents were released, while describing the relationship as inconsequential.
+- On October 19, 2009, Epstein was told that Lutnick ["would like to speak to you"](/files/EFTA02438886/). One of Lutnick's employees had asked for Epstein's number.
+- Epstein's schedule for May 1, 2011 lists [an appointment with Lutnick for drinks](/files/EFTA00434346/) at 5pm.
+- On December 24, 2012, Epstein asked his office to send Lutnick an attachment with the note ["nice seeing you"](/files/EFTA00398744/).
+- On January 8, 2013, Epstein's office [sent the attachment to Lutnick](/files/EFTA02151254/). The answer was: "Thanks, happy new year!"
+
+## Other records
+
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Email correspondence released by the Department of Justice under the Epstein Files Transparency Act includes exchanges involving Lutnick. As reported by Fortune (Jan. 30, 2026) and PBS NewsHour, the records show Epstein invited Lutnick to his Caribbean island for a 2012 family lunch and document other contacts, including a 2011 meeting and a 2018 email exchange regarding a company (Adfin Solutions) in which both held stock. Lutnick acknowledged the meetings and emails after the documents were released, while describing the relationship as inconsequential.

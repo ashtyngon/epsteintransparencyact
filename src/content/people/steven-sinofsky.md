@@ -1,15 +1,18 @@
 ---
 name: "Steven Sinofsky"
-seoTitle: "Steven Sinofsky & Epstein Files — Former Microsoft Executive"
+seoTitle: "Is Steven Sinofsky in the Epstein files?"
 seoDescription: "Steven Sinofsky, former Microsoft executive, had undisclosed ties to Jeffrey Epstein revealed in 2026 document releases from his time at Microsoft."
 aliases: []
 role: "Former Microsoft executive, venture capitalist"
-image: "/images/people/steven-sinofsky.jpg"
 category: "named-in-documents"
 shortBio: "Former president of the Windows division at Microsoft who left the company in 2012. Epstein files revealed that Sinofsky recruited Epstein to help negotiate his exit from Microsoft, for which Epstein collected a $1 million fee on a $14 million exit package. Sinofsky maintained contact with Epstein through at least 2017. He later became a board partner at Andreessen Horowitz."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30
+image: "/images/people/steven-sinofsky.jpg"
+imageCredit: "fukapon"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:7_by_Steven_Sinofsky.jpg"
 sources:
   - title: "Steven Sinofsky sought Epstein's advice on exiting Microsoft — The Register"
     url: "https://www.theregister.com/2026/02/02/microsoft_sinofsky_epstein/"
@@ -26,44 +29,34 @@ Sinofsky's name surfaced in connection with the 2026 releases of Epstein-related
 
 Both The Register and Fortune emphasized that the documents do not implicate Sinofsky in any criminal conduct. The Register stated plainly that "there's no suggestion of criminal behavior by Sinofsky," and Fortune wrote that he "hasn't been charged with any crime, nor accused of any wrongdoing." When approached for comment, Sinofsky declined to respond to Fortune; Fortune additionally reported that a16z did not respond to its request for comment and that Microsoft declined to comment.
 
+## What the emails say
+
+The files we checked hold 634 emails from Sinofsky to Epstein and 549 from Epstein to him, sent between November 2012 and February 2018. Many are about the terms on which he left Microsoft.
+
+On November 21, 2012, Epstein wrote: ["Push on 20 do not fold"](/files/EFTA02723303/). On December 27, 2012, he suggested telling Microsoft that Sinofsky was ["willing to lie dormant for 15 months for 20million"](/files/EFTA00951013/). Sinofsky answered: "I agree." The lawyer [Jay Lefkowitz](/people/jay-lefkowitz/) also worked on the agreement and [sent it to Epstein in April 2013](/files/EFTA00682020/).
+
+On June 6, 2013, Sinofsky objected to a term that would stop him from talking about Microsoft: ["I just can't have that."](/files/EFTA01970689/) On July 2, 2013, Epstein wrote: ["no rush ,, but here is an invoice"](/files/EFTA00964246/). On August 30, 2013, he asked if Sinofsky would pay it ["when you get paid in sept?"](/files/EFTA01957957/) In September 2013 Sinofsky wrote that [he had set up the payment](/files/EFTA01956045/). The emails do not give the amount.
+
+On July 10, 2013, [David Stern](/people/david-stern-advisor/) asked Sinofsky to meet about ideas with "The Duke" involved. Sinofsky asked Epstein: ["Do I do this?"](/files/EFTA01756014/) In October 2015 [Ehud Barak](/people/ehud-barak/) wrote to Sinofsky that he had [asked Epstein to introduce them](/files/EFTA00714321/).
+
 ## Is Steven Sinofsky in the Epstein files?
 
 Yes — Steven Sinofsky appears in the 2026 Epstein document releases, primarily through emails concerning his 2012–2013 departure from Microsoft. Reporting by The Register (February 2, 2026) and Fortune (March 10 and March 12, 2026) describes Sinofsky consulting Epstein for advice on his exit negotiation, Epstein offering and being paid a $1 million fee around the time Sinofsky secured an approximately $14 million package, and contact continuing in a personal capacity until at least late 2017. The reporting stresses that he has not been charged with or accused of any wrongdoing, and his connection as documented is financial and advisory rather than involving the criminal allegations central to the Epstein case. Sinofsky declined to comment to Fortune.
 
-## Evidence
-
-These passages come from the Epstein email correspondence released by the **House Oversight Committee** and the broader DOJ files, transcribed below as reported by The Register and Fortune, with our annotations tying each to what this profile states. The reporting stresses Sinofsky has not been charged with or accused of any wrongdoing; he declined to comment to Fortune.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released correspondence — U.S. House Oversight Committee</span><span>Epstein records · 2026</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Jeffrey Epstein → Steven Sinofsky · 2013</p>
-      <p class="ev-body">On the exit negotiation, Epstein urges him to hold out: “<mark class="ev-hl">Just repeat 20. Do not let [them] talk you down.<sup class="ev-num">1</sup></mark>”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Jeffrey Epstein → Steven Sinofsky · 3 April 2013</p>
-      <p class="ev-body">Offering to handle the exit for a fee: “<mark class="ev-hl">I will charge you a one million dollar fee<sup class="ev-num">2</sup></mark>.”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Records re: wire transfer · 16 September 2013</p>
-      <p class="ev-body">A $1 million wire to Epstein is confirmed: “<mark class="ev-hl">Confirming $1,000,000<sup class="ev-num">3</sup></mark>.”</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> "Just repeat 20" — 2013</b><p>Backs this profile's account, per The Register, that Sinofsky turned to Epstein for advice on his Microsoft exit and Epstein repeatedly urged him to hold out for a larger sum.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> "one million dollar fee" — 2013</b><p>The April 3, 2013 message quoted by Fortune in which Epstein offered to handle the exit for a fee — the basis for this profile's $1 million fee claim around Sinofsky's ~$14 million package.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">3</span> "Confirming $1,000,000" — 2013</b><p>The September 16, 2013 record Fortune described as confirming the $1 million wire to Epstein. The Register stated "there's no suggestion of criminal behavior by Sinofsky."</p></div>
-  </div>
+  <p class="ev-from">Jeffrey Epstein to Steven Sinofsky, 2013</p>
+  <p class="ev-body">On the exit negotiation, Epstein urges him to hold out: “Just repeat 20. Do not let [them] talk you down.”</p>
+  <p class="ev-from">Jeffrey Epstein to Steven Sinofsky, 3 April 2013</p>
+  <p class="ev-body">Offering to handle the exit for a fee: “I will charge you a one million dollar fee.”</p>
+  <p class="ev-from">Records re: wire transfer, 16 September 2013</p>
+  <p class="ev-body">A $1 million wire to Epstein is confirmed: “Confirming $1,000,000.”</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising" target="_blank" rel="noopener">House Oversight Committee release ↗</a> · <a href="https://zeteo.com/p/epstein-26000-emails-read-search-trump-summers-thiel" target="_blank" rel="noopener">Zeteo searchable copy ↗</a></p>
+<p class="ev-src">Sources: <a href="https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising" target="_blank" rel="noopener">House Oversight Committee release</a>, <a href="https://zeteo.com/p/epstein-26000-emails-read-search-trump-summers-thiel" target="_blank" rel="noopener">Zeteo searchable copy</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that reference Steven Sinofsky. Inclusion in these documents is not, by itself, evidence of wrongdoing; the reporting stresses that Sinofsky has not been charged with or accused of any wrongdoing.
-
-- **[House Oversight Committee — Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — Sinofsky appears in Epstein's email correspondence among the records made public in the 2025–2026 disclosures. As reported by The Register and Fortune, the emails — concerning his 2012–2013 departure from Microsoft — show Sinofsky seeking Epstein's advice on his exit negotiation, Epstein offering a "one million dollar fee," and a $1 million wire later confirmed; Fortune cited more than 1,400 emails and mentions of Sinofsky and reported contact continuing until at least late 2017.
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — The Sinofsky correspondence forms part of the broader body of Epstein records released by the U.S. Department of Justice under the Epstein Files Transparency Act.
+- **[House Oversight Committee: Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)**: Sinofsky appears in Epstein's email correspondence among the records made public in the 2025–2026 disclosures. As reported by The Register and Fortune, the emails — concerning his 2012–2013 departure from Microsoft — show Sinofsky seeking Epstein's advice on his exit negotiation, Epstein offering a "one million dollar fee," and a $1 million wire later confirmed; Fortune cited more than 1,400 emails and mentions of Sinofsky and reported contact continuing until at least late 2017.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: The Sinofsky correspondence forms part of the broader body of Epstein records released by the U.S. Department of Justice under the Epstein Files Transparency Act.

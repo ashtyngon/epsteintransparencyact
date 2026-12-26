@@ -1,11 +1,10 @@
 ---
 name: "Glenn Dubin"
-seoTitle: "Glenn Dubin & Epstein — Hedge Fund, Family Ties, Allegations"
+seoTitle: "Is Glenn Dubin in the Epstein files?"
 seoDescription: "Billionaire hedge fund manager Glenn Dubin had a decades-long relationship with Jeffrey Epstein. Virginia Giuffre alleged she was directed to have sex with Dubin; he categorically denied it and was never charged."
 aliases:
   - "Glenn R. Dubin"
 role: "Billionaire hedge fund manager, co-founder of Highbridge Capital Management"
-image: "/images/people/glenn-dubin.jpg"
 category: "named-in-documents"
 shortBio: "Co-founder of Highbridge Capital Management who had a decades-long relationship with Jeffrey Epstein. His wife, Dr. Eva Andersson-Dubin, dated Epstein in the 1980s before marrying Dubin, and Epstein was godfather to the couple's children. Virginia Giuffre testified in a deposition that Epstein and Ghislaine Maxwell directed her to have sexual contact with Dubin — an allegation he and his wife categorically denied. Dubin has never been charged with any crime."
 notableConnections:
@@ -14,6 +13,10 @@ notableConnections:
   - virginia-giuffre
 firstMentionedDate: 2015-01-02
 sensitive: true
+image: "/images/people/glenn-dubin.jpg"
+imageCredit: "Psmckiernan"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:GlennDubin.jpg"
 sources:
   - title: "Jeffrey Epstein's Web of Associates — New York Times"
     url: "https://www.nytimes.com/2019/07/22/us/politics/jeffrey-epstein-associates.html"
@@ -49,8 +52,18 @@ The Dubins were part of Epstein's social circle. According to flight records, th
 
 Dubin has never been charged with any crime, and he and his wife have categorically denied Virginia Giuffre's allegations. What is documented is a decades-long relationship with Epstein that included Andersson-Dubin's prior relationship with him, his role as godfather to the couple's children, flights on Epstein's aircraft, and contact that continued after Epstein's 2008 conviction. Giuffre's allegations against Dubin were made in deposition testimony but have not been tested at trial, and reporting on the unsealed records noted no direct corroborating evidence in the court file.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Glenn Dubin. Inclusion in these documents is not, by itself, evidence of wrongdoing; Dubin has categorically denied the allegations against him and has never been charged.
+The released files have about 140 emails from Dubin to Epstein and about 205 from Epstein to Dubin, from September 2006 to November 2018. Most of the emails listed here are about money that Epstein wanted to get out of a fund.
 
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Dubin is named in records unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). In her deposition, Virginia Giuffre testified that "Ghislaine told me to go to Glenn Dubin and give him a massage," and a filing states that Giuffre "implicated... Glen Dubin, as someone who was involved in Defendant and Epstein's sex trafficking ring." The records also reference Maxwell's friendship with Dubin's wife, Eva Dubin, and testimony by the Dubins' former butler. Dubin's representatives have called the claims "categorically false."
+- On February 14, 2007, Dubin advised Epstein: ["you should put in a redemption and move on"](/files/EFTA02040105/).
+- On July 6, 2009, Epstein asked Dubin's advice on [whether to sue over an unpaid debt](/files/EFTA01828091/).
+- On October 27, 2009, Epstein wrote to Dubin about a ["full redemption,( 143 million )"](/files/EFTA00767801/) that he did not get.
+- On November 30, 2009, Epstein told Dubin that [the court had given him permission](/files/EFTA00887464/) and that he would see him on Thursday.
+- On March 19, 2012, Dubin passed on a message that Epstein's money was ["absolutely still good but the portfolio is a rats nest"](/files/EFTA02363180/).
+- On May 4, 2015, Epstein [invited Dubin and his wife to dinner](/files/EFTA02502432/). Dubin asked: "What time??"
+- On October 27, 2015, they wrote about [the taxes on a sale](/files/EFTA01782217/).
+
+## Other records
+
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Dubin is named in records unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). In her deposition, Virginia Giuffre testified that "Ghislaine told me to go to Glenn Dubin and give him a massage," and a filing states that Giuffre "implicated... Glen Dubin, as someone who was involved in Defendant and Epstein's sex trafficking ring." The records also reference Maxwell's friendship with Dubin's wife, Eva Dubin, and testimony by the Dubins' former butler. Dubin's representatives have called the claims "categorically false."

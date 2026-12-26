@@ -1,15 +1,18 @@
 ---
 name: "Kevin Rudd"
-seoTitle: "Is Kevin Rudd in the Epstein files? — Former Prime Minister of Australia and Ambassador to the US"
+seoTitle: "Is Kevin Rudd in the Epstein files?"
 seoDescription: "Kevin Rudd, former Australian PM and Ambassador to the US, is named in Epstein documents released in 2026. Rudd's office denies any meeting, correspondence or relationship."
 aliases: []
 role: "Former Prime Minister of Australia; Australian Ambassador to the United States (2023–2026)"
-image: "/images/people/kevin-rudd.jpg"
 category: official
 shortBio: "Kevin Rudd is a former Prime Minister of Australia (2007–2010 and 2013) who served as Australia's Ambassador to the United States from 2023 to 2026. His name appears in Epstein-related documents released by the US Justice Department in 2026, including emails and a meeting schedule in which Epstein and associates referenced him. Rudd's office has denied that he ever met, corresponded with, or visited Epstein, and says attempted introductions by mutual acquaintances never took place."
 notableConnections:
   - jeffrey-epstein
 sensitive: false
+image: "/images/people/kevin-rudd.jpg"
+imageCredit: "Department of Foreign Affairs and Trade"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kevin_Michael_Rudd_HOM_2023_Portrait_(3x4_cropped).jpg"
 sources:
   - title: "'No records of this meeting': Rudd denies meeting Epstein at NYC home — SBS News"
     url: "https://www.sbs.com.au/news/article/no-records-of-this-meeting-rudd-denies-meeting-epstein-at-nyc-home/duasb4or9"
@@ -27,43 +30,31 @@ Rudd's name appears in a tranche of documents released by the US Department of J
 
 Rudd, through his office, has denied any meeting or relationship with Epstein. His spokesperson told SBS News: "Our office has no records of this meeting, and the published documents gave no indication about who was involved in organising it. In any case, they were unsuccessful in arranging the introduction." The office added: "Most references to Dr Rudd in these latest documents mention him in passing. Others indicate there were attempts by mutual acquaintances of Jeffrey Epstein to introduce him to Dr Rudd. No introduction ever took place, and there is no evidence of any direct contact between Jeffrey Epstein and either Dr Rudd or his office." The Nightly reported that Rudd "reiterates his previous statements that he has never corresponded with Jeffrey Epstein or ever visited any of Jeffrey Epstein's houses," and that his legal team is prepared to take action against any defamatory claims asserting a personal relationship between Rudd and Epstein.
 
+## What the emails say
+
+The released files have no emails between Rudd and Epstein. Rudd's name is in emails between other people.
+
+On September 27, 2010, Epstein was sent [an article on Rudd's speech to the United Nations](/files/EFTA00754917/). On January 21, 2014, Epstein told Lawrence Summers that for a meeting on January 24, 2014, ["kevin rudd will also be on the phone"](/files/EFTA00982236/). On June 6, 2014, Epstein asked for different food, ["as now kevin rudd is also coming"](/files/EFTA00368218/).
+
+On June 27, 2018, Thomas Pritzker sent Epstein [a file about China with Rudd's name in the title](/files/EFTA00882808/). None of these files has a reply from Rudd.
+
 ## Is Kevin Rudd in the Epstein files?
 
 Yes. Kevin Rudd's name appears in documents released by the US Department of Justice in 2026, including emails, a meeting schedule, and messages in which Jeffrey Epstein and associates referenced him — most often, according to SBS News, "in passing" or in connection with attempted introductions by mutual acquaintances. Rudd's office has stated that no such introduction or meeting took place and that he never corresponded with or visited Epstein. Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, scheduling, contact references, or third-party messages — and Rudd has denied any direct contact or relationship. See the sources above for the documented context and Rudd's full response.
 
-## Evidence
-
-These passages come from the documents released by the **U.S. Department of Justice** in 2026 (emails and a meeting schedule), transcribed below as reported by SBS News and The Nightly, with our annotations tying each to what this profile states. Rudd's office disputes that any meeting or contact took place — that response appears in the annotations.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released files — U.S. Department of Justice</span><span>2026</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Epstein meeting schedule, 2014</p>
-      <p class="ev-body">A meeting with Rudd was scheduled for “<mark class="ev-hl">Sunday, 8 June 2014 at 4.30pm<sup class="ev-num">1</sup></mark>.”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Jeffrey Epstein → assistant, 6 June 2014</p>
-      <p class="ev-body">Epstein instructs his assistant to arrange “<mark class="ev-hl">non-vegetarian food, as now Kevin Rudd is also coming<sup class="ev-num">2</sup></mark>.”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Jeffrey Epstein → contact, September 2015</p>
-      <p class="ev-body">Epstein describes Rudd to a contact as the “<mark class="ev-hl">former prime minister of australia<sup class="ev-num">3</sup></mark>.”</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> Scheduled meeting — 2014</b><p>The meeting-schedule entry behind this profile's statement that the files include a schedule entry referencing Rudd. SBS News noted there is no evidence the meeting took place; Rudd's office says it has "no records of this meeting" and that the introduction was "unsuccessful."</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> "Kevin Rudd is also coming" — 2014</b><p>The 6 June 2014 email reported by The Nightly, cited here as an attempted introduction by mutual acquaintances. Rudd's office says: "No introduction ever took place, and there is no evidence of any direct contact."</p></div>
-    <div class="ev-note"><b><span class="ev-badge">3</span> "former prime minister of australia" — 2015</b><p>The September 2015 reference described by The Nightly. Per SBS News, most references to Rudd in the files mention him "in passing." Rudd has stated he never corresponded with or visited Epstein.</p></div>
-  </div>
+  <p class="ev-from">Epstein meeting schedule, 2014</p>
+  <p class="ev-body">A meeting with Rudd was scheduled for “Sunday, 8 June 2014 at 4.30pm.”</p>
+  <p class="ev-from">Jeffrey Epstein to assistant, 6 June 2014</p>
+  <p class="ev-body">Epstein instructs his assistant to arrange “non-vegetarian food, as now Kevin Rudd is also coming.”</p>
+  <p class="ev-from">Jeffrey Epstein to contact, September 2015</p>
+  <p class="ev-body">Epstein describes Rudd to a contact as the “former prime minister of australia.”</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files release ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files release</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that reference Kevin Rudd. Inclusion in these documents is not, by itself, evidence of wrongdoing; Rudd's office has denied that he ever met, corresponded with, or visited Epstein, and says attempted introductions by mutual acquaintances never took place.
-
-- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)** — The Justice Department's release of more than 3 million pages of investigative records (January 30, 2026) includes emails in which Epstein and associates reference Rudd, among them a June 2014 message to an assistant adding "kevin rudd is also coming" and a note describing him as the "former prime minister of australia," plus a schedule entry for a meeting that, per the reporting, there is no evidence took place.
+- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)**: The Justice Department's release of more than 3 million pages of investigative records (January 30, 2026) includes emails in which Epstein and associates reference Rudd, among them a June 2014 message to an assistant adding "kevin rudd is also coming" and a note describing him as the "former prime minister of australia," plus a schedule entry for a meeting that, per the reporting, there is no evidence took place.

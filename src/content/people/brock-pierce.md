@@ -1,14 +1,17 @@
 ---
 name: "Brock Pierce"
-seoTitle: "Is Brock Pierce in the Epstein files? — Cryptocurrency entrepreneur and Tether co-founder"
+seoTitle: "Is Brock Pierce in the Epstein files?"
 seoDescription: "Brock Pierce, a cryptocurrency entrepreneur and Tether co-founder, appears in DOJ Epstein file emails reported in 2026 over crypto investments including Coinbase."
 aliases: []
 role: "Cryptocurrency entrepreneur; co-founder of Tether and Block.one; former child actor; 2020 US presidential candidate"
-image: "/images/people/brock-pierce.jpg"
 category: named-in-documents
 shortBio: "Brock Pierce is a cryptocurrency entrepreneur, a co-founder of Tether and Block.one, a former child actor, and a 2020 independent US presidential candidate. In February 2026, news outlets reported that newly released US Department of Justice files on Jeffrey Epstein included emails between Pierce and Epstein about crypto investments. He has not been accused of wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/brock-pierce.jpg"
+imageCredit: "DavidCLeePhotography"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brock_Pierce.jpg"
 sources:
   - title: "Epstein's crypto ties: Documents reveal early Coinbase investment, links to early Bitcoiners — Fortune"
     url: "https://fortune.com/2026/02/06/jeffrey-epstein-files-coinbase-blockstream-michael-saylor-brock-pierce/"
@@ -27,14 +30,22 @@ In February 2026, several outlets reported that emails between Pierce and [Jeffr
 
 On August 29, 2012 Pierce told Epstein by email that he was in Moscow and would travel on to Kiev and Odessa. Epstein replied: "take photos and find me a present" (EFTA00713635). *Protos* reported that Pierce later emailed Epstein photographs of a Ukrainian woman, writing that "Ukraine is now my favorite country." Regarding any response, *Fortune* reported that Pierce, who left Blockchain Capital in 2017, "did not immediately respond to a request for comment," and *Protos* said it reached out to Pierce for comment without a published reply. A Blockchain Capital spokesperson told *Fortune* that "Mr. Epstein has never been an investor in any Blockchain Capital fund." *Fortune* stated that "neither Pierce, Blockchain Capital, nor Coinbase have been linked to any wrongdoing with Epstein."
 
+## What the emails say
+
+The files have about 330 emails each way between Pierce and Epstein, from 2011 to 2019.
+
+On December 24, 2010, [Al Seckel](/people/al-seckel/) [told Epstein about "my good friend Brock Pierce"](/files/EFTA00901408/) and his work in virtual currency. Seckel said it would be interesting to explore the field with him. On January 17, 2011, Pierce [thanked Epstein for having him](/files/EFTA00661378/). On June 2, 2014, he [asked Andrew Farkas for a meeting](/files/EFTA02396513/) after Epstein introduced them.
+
+On November 28, 2016, Epstein [wrote to Pierce about a "one on one" with the Russian ambassador](/files/EFTA01060291/), [Vitaly Churkin](/people/vitaly-churkin/), who would be at Epstein's house that week. In February 2017 Pierce [sent Epstein an update on Coinbase](/files/EFTA01054211/): "Good update!"
+
+On March 11, 2019, Pierce [suggested a loan against the gain on Epstein's Coinbase investment](/files/EFTA01030616/). He gave the figures as "$3M invested, $15M realized".
+
 ## Is Brock Pierce in the Epstein files?
 
 Yes. In February 2026, *Fortune*, *CoinDesk*, and *Protos* reported that emails between Brock Pierce and Jeffrey Epstein — concerning cryptocurrency investments, including Epstein's 2014 investment in Coinbase — appeared in newly released US Department of Justice records. The reporting describes a documented correspondence and advisory relationship; *Fortune* noted that Pierce has not been linked to any wrongdoing in connection with Epstein, and Pierce had not publicly responded to requests for comment as of those reports.
 
 Being named in or appearing in the files is **not** evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, flight logs, contact books, scheduling, photographs, or passing references. See the sources above for the specific, documented context, and the note at the bottom of this page.
 
-## Documents
+## Other records
 
-Primary-source records that reference Brock Pierce. Inclusion in these documents is not, by itself, evidence of wrongdoing; *Fortune* reported that Pierce has not been linked to any wrongdoing in connection with Epstein.
-
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Newly released Justice Department records reported in February 2026 by *Fortune*, *CoinDesk*, and *Protos* include email correspondence between Pierce and Epstein about cryptocurrency investments — among them a December 2, 2014 message in which Pierce described a Coinbase funding round to Epstein as "the most platinum-plated deal in the space."
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Newly released Justice Department records reported in February 2026 by *Fortune*, *CoinDesk*, and *Protos* include email correspondence between Pierce and Epstein about cryptocurrency investments — among them a December 2, 2014 message in which Pierce described a Coinbase funding round to Epstein as "the most platinum-plated deal in the space."

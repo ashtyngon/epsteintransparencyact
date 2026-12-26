@@ -1,6 +1,6 @@
 ---
 name: "Ghislaine Maxwell"
-seoTitle: "Ghislaine Maxwell Epstein Conviction — 20 Years for Trafficking"
+seoTitle: "Is Ghislaine Maxwell in the Epstein files?"
 seoDescription: "Epstein's partner convicted on 5 counts of sex trafficking. Recruited Virginia Giuffre at Mar-a-Lago. Serving 20 years at FPC Bryan, Texas."
 aliases:
   - "Maxwell"
@@ -17,8 +17,11 @@ notableConnections:
   - bill-clinton
   - donald-trump
 firstMentionedDate: 2015-01-01
-image: "/images/people/ghislaine-maxwell.jpg"
 sensitive: false
+image: "/images/people/ghislaine-maxwell.jpg"
+imageCredit: "Federal Bureau of Prisons"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ghislaine_Maxwell_MDC_mug_shot.webp"
 sources:
   - title: "Ghislaine Maxwell Guilty of Sex Trafficking — New York Times"
     url: "https://www.nytimes.com/2021/12/29/nyregion/ghislaine-maxwell-verdict.html"
@@ -141,10 +144,19 @@ The Maxwell trial established — through sworn testimony, corroborating evidenc
 
 Ghislaine Maxwell was that partner. The jury concluded that she was not a passive bystander, not a victim of Epstein's manipulation, and not merely aware of the abuse. She was a participant and a co-conspirator who played an indispensable role in one of the most extensive sex trafficking operations ever prosecuted in the United States.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Ghislaine Maxwell, the only person tried and convicted for her role in Epstein's trafficking operation.
+The released files have about 1,510 emails from Maxwell to Epstein and about 1,470 from Epstein to Maxwell. About 3,700 other emails mention her name or are between her and other people.
 
-- **[United States v. Ghislaine Maxwell — criminal court records (S.D.N.Y., 20-cr-330)](https://www.justice.gov/epstein/doj-disclosures/court-records-united-states-v-maxwell-no-120-cr-00330-sdny-2020)** — The full record of the criminal prosecution in which Maxwell was convicted in December 2021 on five counts, including sex trafficking of a minor, and sentenced to 20 years. Four accusers testified, and the flight logs and Epstein's pilots' testimony were entered as evidence.
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Maxwell is the named defendant in this civil defamation case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Her own 2016 deposition, accuser depositions, and thousands of pages of exhibits were unsealed beginning in January 2024, providing among the most detailed accounts of Epstein's operation in any proceeding.
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025 and previously entered as evidence at her trial, record Maxwell as one of the most frequent passengers.
+- On April 9, 2003, [Sergey Brin](/people/sergey-brin/) gave Maxwell [his dates in New York](/files/EFTA00578854/), after she invited him to dinner at Epstein's house.
+- On April 12, 2003, Maxwell asked [Casey Wasserman](/people/casey-wasserman/) if she could [fly back to New York with him](/files/EFTA00578886/) from Los Angeles.
+- On May 10, 2010, after Epstein's 2008 guilty plea, Maxwell sent Epstein [the prices that Jean Pigozzi gave](/files/EFTA00758968/) for land in France and an island in Panama. She wrote: "You wouldn't like Panama place.."
+- On December 1, 2012, [Richard Kahn](/people/richard-kahn/) told Epstein that $32,000 was left over. Epstein answered: ["send to ghislaine charity"](/files/EFTA00948864/).
+- On January 11, 2015, Epstein sent Maxwell [an email from Alan Dershowitz](/files/EFTA00866925/). Dershowitz wrote that he was planning articles about "false charges" in court papers.
+- On September 21, 2015, a manager at Deutsche Bank [invited Maxwell to the preview day](/files/EFTA01474676/) of the Frieze London art fair.
+
+## Other records
+
+- **[United States v. Ghislaine Maxwell: criminal court records (S.D.N.Y., 20-cr-330)](https://www.justice.gov/epstein/doj-disclosures/court-records-united-states-v-maxwell-no-120-cr-00330-sdny-2020)**: The full record of the criminal prosecution in which Maxwell was convicted in December 2021 on five counts, including sex trafficking of a minor, and sentenced to 20 years. Four accusers testified, and the flight logs and Epstein's pilots' testimony were entered as evidence.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Maxwell is the named defendant in this civil defamation case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Her own 2016 deposition, accuser depositions, and thousands of pages of exhibits were unsealed beginning in January 2024, providing among the most detailed accounts of Epstein's operation in any proceeding.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025 and previously entered as evidence at her trial, record Maxwell as one of the most frequent passengers.

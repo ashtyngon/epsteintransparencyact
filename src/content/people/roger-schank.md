@@ -1,6 +1,6 @@
 ---
 name: "Roger Schank"
-seoTitle: "Is Roger Schank in the Epstein files? — AI and cognitive-science pioneer"
+seoTitle: "Is Roger Schank in the Epstein files?"
 seoDescription: "Roger Schank (1946–2023), an artificial intelligence researcher, exchanged hundreds of emails with Jeffrey Epstein after Epstein's 2008 conviction and defended him."
 aliases: []
 role: "American AI and cognitive-science pioneer (1946–2023)"
@@ -25,12 +25,22 @@ The Pittsburgh Post-Gazette reported in March 2026 that Schank is named in more 
 
 The newspaper found that the two men exchanged hundreds of emails between 2009 and 2015, after Epstein's 2008 conviction. It reported that in them they used racial and ethnic slurs and disparaged the intelligence of Black people and women. In November 2009 Schank told Epstein that he had "suffered injustice." In 2019 he told Slate that Epstein "was actually not a bad guy." Schank died in 2023, before the emails were released. The reports do not accuse him of taking part in Epstein's crimes.
 
+## What the emails say
+
+The files we checked hold 673 emails from Schank to Epstein and 349 from Epstein to him. The first are from April 2009 and the last from April 2017.
+
+On November 6, 2009, Epstein edited a text by Schank and called it "whiny". He wrote: ["tell them what is right"](/files/EFTA01821931/). On October 28, 2011, Epstein's office asked Schank to join him and [Mark Tramo](/people/mark-tramo/) [at Epstein's New York home](/files/EFTA02180282/).
+
+On July 15, 2012, Schank asked if it was fine to accept an invitation [to speak in Riyadh](/files/EFTA01877005/). Epstein said yes. On March 7, 2013, Schank told Epstein he had asked an expert to look into ["getting your good sites listed over your bad sites"](/files/EFTA01903358/).
+
+On May 7, 2014, Schank asked Epstein's office for [Leon Botstein](/people/leon-botstein/)'s email address. Epstein told [Lesley Groff](/people/lesley-groff/): ["ignore"](/files/EFTA01926261/).
+
+In April 2017 [Marc Hauser](/people/marc-hauser/) wrote to Schank that the two had met ["at Jeffrey Epstein's house in Florida"](/files/EFTA01049553/). Schank asked Epstein why they had been talking to Hauser. Epstein answered: "Smart".
+
 ## Is Roger Schank in the Epstein files?
 
 Yes. Roger Schank is named in more than 1,600 released documents, according to the Pittsburgh Post-Gazette. They include hundreds of emails between him and Epstein from 2009 to 2015. Being named in these documents is not, by itself, evidence of any crime.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Roger Schank. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — The Pittsburgh Post-Gazette (March 1, 2026) reported that the DOJ release contains more than 1,600 documents that name Schank, including hundreds of emails between him and Epstein from 2009 to 2015.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: The Pittsburgh Post-Gazette (March 1, 2026) reported that the DOJ release contains more than 1,600 documents that name Schank, including hundreds of emails between him and Epstein from 2009 to 2015.

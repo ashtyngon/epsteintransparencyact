@@ -1,14 +1,17 @@
 ---
 name: "William Burns"
-seoTitle: "Is William Burns in the Epstein files? — CIA Director (2021–2025); former Deputy Secretary of State"
+seoTitle: "Is William Burns in the Epstein files?"
 seoDescription: "William Burns, CIA Director (2021–2025) and former Deputy Secretary of State, was reported by the WSJ to have three scheduled 2014 meetings with Jeffrey Epstein."
 aliases: []
 role: "CIA Director (2021–2025); former Deputy Secretary of State; career diplomat"
-image: "/images/people/william-burns.jpg"
 category: official
 shortBio: "William Joseph Burns (born 1956) is an American career diplomat who served as Director of the CIA from 2021 to 2025 and as U.S. Deputy Secretary of State from 2011 to 2014. The Wall Street Journal reported in 2023 that scheduling documents showed three meetings with Jeffrey Epstein in 2014; a CIA spokesperson said Burns had no relationship with Epstein."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/william-burns.jpg"
+imageCredit: "CIA, Central Intelligence Agency"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:CIA_Director_Burns.jpg"
 sources:
   - title: "Epstein Calendar Reveals Meetings With Noam Chomsky and Former CIA Chief William Burns — The Daily Beast"
     url: "https://www.thedailybeast.com/epstein-calendar-reveals-meetings-with-noam-chomsky-and-former-cia-chief-william-burns/"
@@ -27,12 +30,20 @@ The Daily Beast reported a statement from a CIA spokesperson that Burns "did not
 
 Emails in the Justice Department release add to this. On September 2, 2014 Epstein's assistant wrote that he was having "Peter Thiel and possibly Bill Burns for lunch" at his New York home on September 13 and 14 (document EFTA00363687). On September 30, 2014 Thiel sent an email to Burns and Epstein (EFTA02339235).
 
+## What the emails say
+
+The files we checked hold 19 emails from Burns to Epstein and 25 from Epstein to him, sent between September 27 and December 31, 2014.
+
+On August 22, 2014, Epstein told [Peter Thiel](/people/peter-thiel/) that Burns was the ["best and most respected diplomat in the admin"](/files/EFTA02352337/) and offered to set up a meeting. On September 27, 2014, Epstein asked if he could give Burns's email address to Thiel and [Reid Hoffman](/people/reid-hoffman/). Burns answered: ["That would be fine."](/files/EFTA00665346/) On September 30, 2014, Burns wrote to both men: ["many thanks for making introduction"](/files/EFTA00869237/).
+
+On October 7, 2014, Epstein offered him [meetings on October 14](/files/EFTA00997572/). That day Burns wrote that he had ["never received email re Thursday"](/files/EFTA02591060/) and asked what Epstein had in mind.
+
+On December 3, 2014, Epstein asked if he wanted [dinner that night with Woody Allen](/files/EFTA01001712/). On December 31, 2014, he suggested [meeting in the week of January 21, 2015](/files/EFTA00867682/). The files we checked do not show an answer to either.
+
 ## Is William Burns in the Epstein files?
 
 Yes. According to The Wall Street Journal's 2023 reporting, as summarized by The Daily Beast, scheduling documents associated with Jeffrey Epstein listed three meetings arranged with William Burns in 2014, when Burns was U.S. Deputy Secretary of State. A CIA spokesperson said Burns had no relationship with Epstein and knew him only as someone introduced as a financial-services expert. The reporting noted it could not confirm that all the scheduled meetings actually took place. Appearing in scheduling documents or being named in materials connected to the Epstein files is not, by itself, evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that reference William Burns. Appearing in scheduling documents is not, by itself, evidence of wrongdoing; a CIA spokesperson said Burns had no relationship with Epstein, and Burns has not been charged with any crime.
-
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — As reported by The Wall Street Journal (2023) and The Daily Beast, scheduling and calendar documents associated with Epstein listed three 2014 meetings with Burns — a lunch in August 2014 and two evening appointments in September 2014 at Epstein's Manhattan townhouse — while Burns was Deputy Secretary of State. The reporting could not confirm that all the scheduled meetings took place, and a CIA spokesperson said Burns and Epstein "had no relationship."
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: As reported by The Wall Street Journal (2023) and The Daily Beast, scheduling and calendar documents associated with Epstein listed three 2014 meetings with Burns — a lunch in August 2014 and two evening appointments in September 2014 at Epstein's Manhattan townhouse — while Burns was Deputy Secretary of State. The reporting could not confirm that all the scheduled meetings took place, and a CIA spokesperson said Burns and Epstein "had no relationship."

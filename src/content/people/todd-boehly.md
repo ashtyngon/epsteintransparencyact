@@ -1,6 +1,6 @@
 ---
 name: "Todd Boehly"
-seoTitle: "Is Todd Boehly in the Epstein files? — former Chelsea F.C. chairman and Eldridge Industries co-founder"
+seoTitle: "Is Todd Boehly in the Epstein files?"
 seoDescription: "Todd Boehly, former chairman of Chelsea F.C. and co-founder of Eldridge Industries, appears in the Epstein files via 2011 emails that arranged business meetings."
 aliases: []
 role: "Investor; former chairman and co-owner of Chelsea F.C.; co-founder and CEO of Eldridge Industries; former president of Guggenheim Partners"
@@ -25,13 +25,19 @@ According to reporting on the released files, emails from 2011 showed that [Jeff
 
 The Journal reported that the 2011 correspondence connected Boehly to a proposed financial deal involving Allied Irish Banks (AIB), describing emails in which an associate, David Mitchell, instructed Epstein to "call Boehly" and that on September 7, 2011, Mitchell emailed Boehly to arrange a meeting with Mandelson; the outlet noted that mid-September emails showed assistants from Epstein's and Boehly's offices coordinating meeting times, though it did not confirm a meeting took place. The Journal stated that "Peter Mandelson, Todd Boehly, Guggenheim Partners and David Mitchell have been contacted for comment." Neither that report nor the Front Office Sports article included any statement or response from Boehly or his representatives.
 
+## What the emails say
+
+The files we checked hold no emails that Boehly and Epstein sent straight to each other. Another 56 emails name him, and most were written by [David Mitchell](/people/david-mitchell/) or by Epstein's staff in 2011.
+
+In January 2011 Mitchell set up a meeting for Epstein on a Tuesday, and named [Todd Boehly](/files/EFTA00901974/). On April 1, 2011, [Lesley Groff](/people/lesley-groff/) told Epstein that Boehly [had not answered a call](https://www.justice.gov/epstein/files/DataSet%209/EFTA00654370.pdf) and that she had asked his office to call back.
+
+On September 12, 2011, Mitchell asked Epstein to meet with Boehly about [a deal with an Irish bank and about Peter Mandelson](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01854183.pdf). He also [introduced Epstein to Boehly's assistant](https://www.justice.gov/epstein/files/DataSet%209/EFTA00428417.pdf). Groff then set up [a conference call for noon on September 19, 2011](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02544990.pdf). The files we checked do not show what was said or whether a deal followed.
+
 ## Is Todd Boehly in the Epstein files?
 
 Yes. According to reporting by Front Office Sports and The Journal, Todd Boehly appears in the files through 2011 emails in which Epstein arranged business meetings involving Boehly, then a Guggenheim Partners managing partner, in connection with a proposed financial deal and a bid to buy the Silverstone racetrack. Being named in the files is not evidence of any crime or wrongdoing. The documented context here is business correspondence and meeting arrangements; based on the sources reviewed, no allegation of misconduct has been reported against Boehly, and no response from him was reported.
 
-## Documents
+## Other records
 
-Primary-source records that reference Todd Boehly. Inclusion in these documents is not, by itself, evidence of wrongdoing; the documented context is business correspondence, and no allegation of misconduct has been reported against Boehly.
-
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — Emails from 2011 in the Justice Department release concern meetings with Boehly, then at Guggenheim Partners. Front Office Sports and The Journal reported on them. They relate to a proposed Allied Irish Banks deal and a consortium bid for the Silverstone racetrack.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: Emails from 2011 in the Justice Department release concern meetings with Boehly, then at Guggenheim Partners. Front Office Sports and The Journal reported on them. They relate to a proposed Allied Irish Banks deal and a consortium bid for the Silverstone racetrack.
 

@@ -1,18 +1,21 @@
 ---
 name: "Princess Sofia of Sweden"
-seoTitle: "Is Princess Sofia of Sweden in the Epstein files? — Swedish princess, Duchess of Värmland"
+seoTitle: "Is Princess Sofia of Sweden in the Epstein files?"
 seoDescription: "Princess Sofia of Sweden, wife of Prince Carl Philip, is reported to have met Jeffrey Epstein a few times around 2005, before joining the royal family."
 aliases:
   - "Princess Sofia, Duchess of Värmland"
   - "Sofia Hellqvist"
   - "Sofia Kristina Hellqvist"
 role: "Swedish princess, Duchess of Värmland"
-image: "/images/people/princess-sofia-of-sweden.jpg"
 category: official
 shortBio: "Princess Sofia of Sweden, born Sofia Hellqvist, is the wife of Prince Carl Philip and a member of the Swedish royal family. Swedish reporting in 2025 surfaced 2005 emails indicating she met Jeffrey Epstein on a few social occasions before her marriage; the Royal Court says she declined an invitation to his island and had no further contact with him."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2005-12
+image: "/images/people/princess-sofia-of-sweden.jpg"
+imageCredit: "Frankie Fouganthin"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Princess_Sofia,_Holocaust_Remembrance_Day_2016_(cropped).jpg"
 sources:
   - title: "Princess Sofia of Sweden met Jeffrey Epstein a few times but denies any ties, palace says — Fox News"
     url: "https://www.foxnews.com/entertainment/princess-sofia-sweden-met-jeffrey-epstein-few-times-denies-ties-palace-says"

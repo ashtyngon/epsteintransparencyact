@@ -1,15 +1,18 @@
 ---
 name: "Raul Torrez"
-seoTitle: "Raul Torrez & Epstein Files — New Mexico Attorney General"
+seoTitle: "Is Raul Torrez in the Epstein files?"
 seoDescription: "New Mexico Attorney General Raul Torrez is involved in the state-level Epstein investigation related to Zorro Ranch."
 aliases: []
 role: "Attorney General of New Mexico"
-image: "/images/people/raul-torrez.jpg"
 category: "official"
 shortBio: "New Mexico Attorney General who has been involved in the state-level investigation into Jeffrey Epstein's activities at Zorro Ranch, his sprawling property near Stanley, New Mexico. Torrez has pursued accountability for Epstein-related crimes that fell within New Mexico's jurisdiction."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30
+image: "/images/people/raul-torrez.jpg"
+imageCredit: "LandofEnchantment Pics"
+imageLicense: "CC0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Torrez_(cropped).jpg"
 sources:
   - title: "New Mexico attorney general reopens investigation into Epstein's Zorro Ranch — Santa Fe New Mexican"
     url: "https://www.santafenewmexican.com/news/local_news/new-mexico-attorney-general-reopens-investigation-into-epsteins-zorro-ranch/article_8de923e3-77ed-4478-97e5-f19468d1f4f4.html"

@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Walter Cronkite was the anchor of the CBS Evening News from 1962 to 1981 and died in 2009. He appears in a photograph with Jeffrey Epstein and is listed in Epstein's flight logs."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/walter-cronkite.jpg"
+imageCredit: "Bernard Gotfryd"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Walter_Cronkite_November_1983_gtfy.00866_(cropped).jpg"
 sources:
   - title: "Photos and documents from the latest Epstein file release (PBS NewsHour)"
     url: "https://www.pbs.org/newshour/politics/see-photos-and-documents-from-the-latest-epstein-file-release"
@@ -25,3 +29,11 @@ Yes. Walter Cronkite appears in an undated photograph with Jeffrey Epstein that 
 His name is also in flight logs that the House Oversight Committee released on 17 October 2025. UNILAD reported that he was listed as a passenger on Epstein's jet with seven other people, including Epstein. Neither report accuses him of wrongdoing.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold no emails between Cronkite and Epstein. His name appears in messages and texts by other people.
+
+On July 24, 2009, a week after Cronkite died, [Peggy Siegal](/people/peggy-siegal/) told Epstein she was sad about him and had once [stayed at his home on Martha's Vineyard](https://www.justice.gov/epstein/files/DataSet%209/EFTA00773000.pdf).
+
+The other mentions are in passing. In November 2010 a Classmates.com newsletter in Epstein's inbox listed him [among famous birthdays](https://www.justice.gov/epstein/files/DataSet%209/EFTA00779827.pdf). In May 2016 a newsletter by Gregory Brown said he was [born in Saint Joseph, Missouri](https://www.justice.gov/epstein/files/DataSet%209/EFTA00695057.pdf). An essay by one of the founders of the Yippies recalls [his television report on the group in 1968](https://www.justice.gov/epstein/files/DataSet%209/EFTA01112800.pdf).

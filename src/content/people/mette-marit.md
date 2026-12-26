@@ -6,11 +6,14 @@ aliases:
   - "Crown Princess Mette-Marit of Norway"
   - "Mette-Marit Tjessem Høiby"
 role: "Queen of Norway (since August 2026); former Crown Princess"
-image: "/images/people/mette-marit.jpg"
 category: official
 shortBio: "Mette-Marit is Queen of Norway, the wife of King Haakon VIII. Released emails show that she was in contact with Jeffrey Epstein from 2011 to 2014, when she was crown princess. She has said she deeply regrets the friendship."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/mette-marit.jpg"
+imageCredit: "Frankie Fouganthin"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mette-Marit_av_Norge.jpg"
 sources:
   - title: "Crown Princess Mette-Marit Issues \"Deep Apology\" for Her Friendship With Jeffrey Epstein — Marie Claire"
     url: "https://www.marieclaire.com/celebrity/royals/crown-princess-mette-marit-epstein-apology/"
@@ -33,12 +36,16 @@ In an interview with the Norwegian broadcaster NRK in March 2026, she said that 
 
 According to Marie Claire (February 6, 2026), the Norwegian royal household issued a statement that said: "We understand the strong reactions people have to what has emerged in recent days. The Crown Princess strongly disavows Epstein's abuse and criminal acts. She is very sorry for not having understood early enough what kind of person he was." In her own statement, reported by the same outlet, Mette-Marit said: "I would like to express my deepest regret for my friendship with Jeffrey Epstein," and added that "some of the content of the messages between Epstein and me does not represent the person I want to be."
 
+## What the emails say
+
+On November 13, 2013, [Boris Nikolic](/people/boris-nikolic/) sent Epstein [a Hello magazine article about Mette-Marit](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02373909.pdf). The program of the amfAR gala in New York on June 10, 2014 [names her as an honoree](https://www.justice.gov/epstein/files/DataSet%209/EFTA01204217.pdf).
+
+In December 2019 a Norwegian journalist [asked the FBI if it had been in contact with Norway about Epstein or Mette-Marit](https://www.justice.gov/epstein/files/DataSet%209/EFTA00148002.pdf). An FBI email of December 3, 2019 says its case team [knew of no link to Norway](https://www.justice.gov/epstein/files/DataSet%209/EFTA00147996.pdf).
+
 ## Is Mette-Marit in the Epstein files?
 
 Yes. Released emails show that Mette-Marit was in contact with Jeffrey Epstein from 2011 to 2014 and stayed at his Palm Beach home in 2013, when she was crown princess. In February 2026 she expressed her "deepest regret" for the friendship. In November 2026 she declined an interview with Norway's commission on the Epstein case after the Prime Minister's Office advised her not to take part. Being named in the files is not evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Mette-Marit. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The Department of Justice's January 2026 release contains emails between Mette-Marit and Epstein from 2011 to 2014.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The Department of Justice's January 2026 release contains emails between Mette-Marit and Epstein from 2011 to 2014.

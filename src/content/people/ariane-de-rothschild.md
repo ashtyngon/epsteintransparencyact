@@ -1,14 +1,17 @@
 ---
 name: "Ariane de Rothschild"
-seoTitle: "Is Ariane de Rothschild in the Epstein files? — CEO of the Edmond de Rothschild Group"
+seoTitle: "Is Ariane de Rothschild in the Epstein files?"
 seoDescription: "Ariane de Rothschild, CEO of the Edmond de Rothschild Group, appears in reporting on Epstein-related documents describing correspondence and meetings from 2013 to 2019."
 aliases: []
 role: "Banking executive; CEO of the Edmond de Rothschild Group"
-image: "/images/people/ariane-de-rothschild.jpg"
 category: associate
 shortBio: "Ariane de Rothschild is a French banker and CEO of the Edmond de Rothschild Group. Reuters reported in February 2026 that released files show she corresponded dozens of times with Jeffrey Epstein and agreed to multiple meetings over about five years. The bank says Epstein was a business acquaintance and that she had no knowledge of his conduct. Being named is not evidence of wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/ariane-de-rothschild.jpg"
+imageCredit: "Drewcents Drewcents"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ariane_de_Rothschild_(cropped).jpg"
 sources:
   - title: "Epstein files show Swiss bank CEO de Rothschild kept up years-long personal contact with financier — Reuters (via Yahoo)"
     url: "https://www.yahoo.com/news/articles/epstein-files-show-swiss-bank-104335410.html"
@@ -31,12 +34,20 @@ In response, a bank spokesperson told Reuters that Epstein "was a business acqua
 
 On March 20, 2026 French investigators searched the bank's Paris offices in a preliminary corruption investigation of Fabrice Aidan, a former diplomat who worked at the bank from 2014 to 2016, FStech reported, citing Reuters. Aidan denies wrongdoing. A source close to the bank said it was cooperating fully. The report does not name de Rothschild as a target of the investigation.
 
+## What the emails say
+
+The files have about 1,250 emails from de Rothschild to Epstein and about 2,600 from Epstein to her, from 2013 to 2019.
+
+On September 17, 2013, Epstein [invited her to join him and Woody Allen](/files/EFTA00970835/) at [Jeff Koons](/people/jeff-koons/)'s studio. On October 7, 2013, she [agreed with Epstein that it was a good idea for Larry Summers to set up an "advisory firm"](/files/EFTA01952583/). She said this was how she wished to work with Summers. On January 24, 2014, she [offered her house for a dinner with Ehud Barak](/files/EFTA01940095/).
+
+On September 13, 2014, she [forwarded Epstein a note from Kathryn Ruemmler](/files/EFTA00625917/), who thanked her for a first meeting. On April 3, 2015, Epstein [told her that her board needed](/files/EFTA00860555/) "finance people , not politicians". On July 5, 2015, she [wrote to him](/files/EFTA00689670/): "really thank you so much for your help and time". On October 30, 2015, she [told him about deals her bank planned in Asia](/files/EFTA02367069/).
+
+On March 20, 2019, Epstein [wrote to her](/files/EFTA01035461/): "its been much much too long".
+
 ## Is Ariane de Rothschild in the Epstein files?
 
 Yes. Reuters reported in February 2026 that the released files show dozens of messages between Ariane de Rothschild and Epstein and multiple planned meetings. The bank has said Epstein was a business acquaintance from 2013 to 2019, that de Rothschild had no knowledge of his conduct, and that she condemns his crimes. Being named in these documents is not evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that reference Ariane de Rothschild. Inclusion in these documents is not, by itself, evidence of wrongdoing; the bank says Epstein was a business acquaintance, that she had no knowledge of his conduct, and that she condemns his crimes.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The documents showing de Rothschild's correspondence with Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (released on January 30, 2026). As reported by Reuters, the records show she corresponded dozens of times and agreed to multiple meetings over about five years before Epstein's 2019 arrest, including exchanges arranging meetings at his homes in New York and Paris. Reuters noted the documents do not appear to contain any sign of criminal wrongdoing.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The documents showing de Rothschild's correspondence with Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (released on January 30, 2026). As reported by Reuters, the records show she corresponded dozens of times and agreed to multiple meetings over about five years before Epstein's 2019 arrest, including exchanges arranging meetings at his homes in New York and Paris. Reuters noted the documents do not appear to contain any sign of criminal wrongdoing.

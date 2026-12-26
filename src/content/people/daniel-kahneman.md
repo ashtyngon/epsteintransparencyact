@@ -1,6 +1,6 @@
 ---
 name: "Daniel Kahneman"
-seoTitle: "Is Daniel Kahneman in the Epstein files? — Psychologist and Nobel laureate"
+seoTitle: "Is Daniel Kahneman in the Epstein files?"
 seoDescription: "Daniel Kahneman, the Nobel-winning psychologist, corresponded and met with Jeffrey Epstein from 2011. He died in 2024."
 aliases: []
 role: "Psychologist; Nobel Memorial Prize in Economic Sciences laureate (2002); Princeton University emeritus professor; author of Thinking, Fast and Slow (deceased 2024)"
@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Daniel Kahneman was a psychologist at Princeton who won the Nobel Memorial Prize in Economic Sciences in 2002. Princeton Alumni Weekly reported that he corresponded and met with Jeffrey Epstein over seven years starting in 2011. He died in March 2024."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/daniel-kahneman.jpg"
+imageCredit: "nrkbeta"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg"
 sources:
   - title: "Epstein files show Princeton academics named in newly released documents (Princeton Alumni Weekly)"
     url: "https://paw.princeton.edu/article/professor-corina-tarnita-epstein-files-i-wish-i-had-never-known-him"
@@ -23,3 +27,11 @@ Yes. Princeton Alumni Weekly reported in 2026 that Kahneman "corresponded and me
 Epstein's schedule for February 1, 2018 lists a lunch with Kahneman, Woody Allen and Soon-Yi Previn (EFTA00285523). The magazine does not accuse Kahneman of wrongdoing. He died in March 2024.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have 6 emails each way between Kahneman and Epstein, all from 2011.
+
+On July 26, 2011, Epstein wrote that he was working on "a gigantic transaction" and that Kahneman might play a role. On August 16, 2011, Kahneman [told John Brockman it would be interesting but "would put me in conflict"](/files/EFTA00714164/). He wrote: "Can't work with financial organizations." Brockman forwarded this to Epstein.
+
+On September 10, 2011, Kahneman [apologized to Epstein for a late reply](/files/EFTA01857167/). Epstein answered: "it is not for me. it would be Gates". On September 11, 2011, Kahneman [sent Epstein a brochure](/files/EFTA00919300/) from two people who worked in data consulting.

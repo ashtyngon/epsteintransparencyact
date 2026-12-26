@@ -1,6 +1,6 @@
 ---
 name: "Alan Dershowitz"
-seoTitle: "Alan Dershowitz Epstein Connection — Attorney Role"
+seoTitle: "Is Alan Dershowitz in the Epstein files?"
 seoDescription: "Harvard Law professor who defended Epstein in 2008 plea deal and was accused by Virginia Giuffre. She recanted in 2024 settlement."
 aliases:
   - "Professor Dershowitz"
@@ -14,8 +14,11 @@ notableConnections:
   - virginia-giuffre
   - alexander-acosta
 firstMentionedDate: 2005-01-01
-image: "/images/people/alan-dershowitz.jpg"
 sensitive: true
+image: "/images/people/alan-dershowitz.jpg"
+imageCredit: "news.flcourts.gov"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alan_Dershowitz_in_2024_(cropped).jpg"
 sources:
   - title: "Alan Dershowitz, Devil's Advocate — The New Yorker"
     url: "https://www.newyorker.com/magazine/2019/08/05/alan-dershowitz-devils-advocate"
@@ -83,6 +86,16 @@ This dual role has drawn criticism from legal ethics scholars and journalists. H
 
 Dershowitz has countered that his willingness to speak publicly — rather than hide behind legal counsel — demonstrated his confidence in his innocence.
 
+## What the emails say
+
+The files have about 20 emails from Dershowitz to Epstein and about 40 from Epstein to him.
+
+On March 27, 2009, Dershowitz [thanked an official for being willing to call the sheriff](/files/EFTA00013605/) and say that the official's office would take no position on how the sheriff handled Epstein's sentence. Dershowitz asked to put off the call for a while.
+
+On October 1, 2009, the two sides [argued about legal fees](/files/EFTA00740185/). Epstein's side said Dershowitz had been paid $3,935,613.40 and overpaid. Dershowitz said he was "still owed well over $100,000".
+
+On January 11, 2015, Dershowitz [told Epstein he was working on](/files/EFTA00866925/) "several possible articles about the unfairness of the legal process". Epstein forwarded the email to Ghislaine Maxwell. On February 18, 2015, Dershowitz [sent Epstein his lawyer's second bill in a federal case](/files/EFTA01183077/) and asked for a check for the amount. On October 8, 2015, he [wrote "JE must decide this morning"](/files/EFTA00637591/) about a common interest agreement.
+
 ## Documents Released Under the Transparency Act
 
 Dershowitz's name appears extensively in the documents released under the Epstein Transparency Act and in the previously unsealed Giuffre v. Maxwell civil documents. The references include Giuffre's deposition testimony, Maxwell's deposition references, flight logs, and correspondence.
@@ -97,9 +110,7 @@ What is established is that Dershowitz was part of the legal team that secured a
 
 The 2024 recantation by Giuffre distinguished Dershowitz from other individuals she named. For Dershowitz, the settlement provided what he called vindication. For observers of the case, it illustrated the complexity of accountability in a network where victims' memories span years of trauma and the identifications of specific individuals, however sincere, may not always be accurate.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Alan Dershowitz. Inclusion in these documents is not, by itself, evidence of wrongdoing; Dershowitz denied Giuffre's allegations for a decade, and Giuffre's legal team acknowledged in their 2024 settlement that the allegations may have been "mistaken."
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Dershowitz is named throughout the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), appearing in two capacities: as the lawyer described as helping negotiate Epstein's 2008 non-prosecution agreement, and as a person Giuffre named in the related litigation. The filings reference his motion to intervene, the resulting defamation dispute, and deposition testimony — including Johanna Sjoberg's deposition, in which she answered "Absolutely not" when asked whether she had a sexual encounter with him.
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025, record Dershowitz as a passenger. He has confirmed flying on the plane and said the trips were for legitimate professional and social purposes.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Dershowitz is named throughout the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), appearing in two capacities: as the lawyer described as helping negotiate Epstein's 2008 non-prosecution agreement, and as a person Giuffre named in the related litigation. The filings reference his motion to intervene, the resulting defamation dispute, and deposition testimony — including Johanna Sjoberg's deposition, in which she answered "Absolutely not" when asked whether she had a sexual encounter with him.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025, record Dershowitz as a passenger. He has confirmed flying on the plane and said the trips were for legitimate professional and social purposes.

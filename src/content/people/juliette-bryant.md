@@ -1,6 +1,6 @@
 ---
 name: "Juliette Bryant"
-seoTitle: "Juliette Bryant — Epstein Accuser & Survivor"
+seoTitle: "Juliette Bryant and the Epstein case"
 seoDescription: "Juliette Bryant is a South African model who has publicly accused Jeffrey Epstein of sexual assault and spoken about her experiences as a survivor."
 aliases: []
 role: "Epstein accuser and survivor, former model"

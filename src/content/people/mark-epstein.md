@@ -1,6 +1,6 @@
 ---
 name: "Mark Epstein"
-seoTitle: "Mark Epstein & Epstein Files — Jeffrey Epstein's Brother"
+seoTitle: "Is Mark Epstein in the Epstein files?"
 seoDescription: "Mark Epstein is Jeffrey Epstein's younger brother, a New York real estate developer who has publicly questioned the official ruling that his brother died by suicide."
 aliases:
   - "Mark Lawrence Epstein"
@@ -30,6 +30,16 @@ Mark Epstein is best known publicly for questioning the official account of his 
 
 He has continued to raise these doubts in interviews. Newsweek reported that in July 2025 Mark Epstein gave an interview to the BBC program *Newsnight*, where he argued that his brother did not take his own life in jail in 2019, and that he repeated those doubts in a separate interview with Al Arabiya English. In the same Newsweek account, Mark Epstein described his last conversation with his brother as occurring the night before Jeffrey Epstein's July 2019 arrest, calling it "just a normal brother-to-brother you know 'what's new?' kind of telephone call and he was fine," and said, "I did not speak to Jeffrey after he was arrested. While he was in jail, I didn't speak to him." These official rulings stand notwithstanding his public statements, and the sources reviewed here do not establish that his doubts have changed the formal cause-of-death determination.
 
+## What the emails say
+
+The released files have about 430 emails from Jeffrey Epstein to Mark Epstein and 18 from Mark Epstein to Jeffrey, dated 2009 to 2019.
+
+On August 20, 2009, Lesley Groff told Jeffrey Epstein that [his brother wanted a call immediately](/files/EFTA02441295/). On February 13, 2014, Groff wrote that Mark Epstein had [a glass package for Jeffrey](/files/EFTA01936728/) that needed to be picked up.
+
+On November 8, 2018, Mark Epstein asked his brother for a donation to an orchestra seminar and offered him concert seats. Jeffrey Epstein sent the request on with the words ["gratitude 25k"](/files/EFTA02616009/).
+
+On August 16, 2019, six days after Jeffrey Epstein's death, a security company wrote that it had spoken with Mark Epstein. The email says he recalled a link to a video of [a "mock interview" between his brother and Steve Bannon](/files/EFTA00037236/), which he could no longer find.
+
 ## Is Mark Epstein in the Epstein files?
 
-In reporting on the people named in the Epstein files, Mark Epstein is not listed as a named individual in the main compilation. He appears only in an index of personal connections, where he is identified simply as Jeffrey Epstein's brother, and is otherwise referenced in another person's entry only in connection with the Manhattan building owned by him and managed by his brother. He is not described there as a client, associate, or participant in the conduct at the center of the Epstein investigations. His public relevance derives from his family relationship to Jeffrey Epstein and from his role as a vocal critic of the official conclusion that his brother died by suicide, as described in the sources above. The materials reviewed for this profile do not contain allegations of wrongdoing against Mark Epstein.
+Yes. The files released by the Justice Department have several hundred emails between the two brothers, dated 2009 to 2019. Mark Epstein is not described there as a client, associate, or participant in the conduct at the center of the Epstein investigations. His public relevance derives from his family relationship to Jeffrey Epstein and from his role as a vocal critic of the official conclusion that his brother died by suicide, as described in the sources above. The materials reviewed for this profile do not contain allegations of wrongdoing against Mark Epstein.

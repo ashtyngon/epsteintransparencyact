@@ -1,14 +1,17 @@
 ---
 name: "Brett Ratner"
-seoTitle: "Is Brett Ratner in the Epstein files? — Film director and producer"
+seoTitle: "Is Brett Ratner in the Epstein files?"
 seoDescription: "Brett Ratner appears in photographs released as part of the Epstein files. He says he did not know Jeffrey Epstein. He is not accused of wrongdoing."
 aliases: []
 role: "Film director and producer"
-image: "/images/people/brett-ratner.jpg"
 category: named-in-documents
 shortBio: "Brett Ratner is an American film director and producer known for the Rush Hour series and X-Men: The Last Stand. He is connected to the Epstein record through photographs released in the Epstein files showing him with Jeffrey Epstein. He has said he did not have a personal relationship with Epstein and is not accused of wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/brett-ratner.jpg"
+imageCredit: "David Shankbone"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brett_Ratner_2012_Shankbone.JPG"
 sources:
   - title: "Brett Ratner responds to DOJ Epstein files photo release controversy — Fox News"
     url: "https://www.foxnews.com/entertainment/brett-ratner-calls-speculation-over-his-epstein-photo-crazy-horrible"
@@ -25,14 +28,20 @@ Ratner's connection to the Jeffrey Epstein record stems from photographs release
 
 Ratner has publicly disputed any relationship with Epstein. He told Fox News Digital that the photograph was taken roughly 20 years ago at an event he attended with the woman, whom he described as his fiancée at the time: "We went to an event, and we were sitting on the couch, and the photo was taken at that event." He added, "I didn't have a personal relationship with him. I didn't know him," and called the speculation "crazy" and "horrible." Deadline reported that "there is no suggestion that his inclusion in the Epstein files means Ratner was aware of the financier's wrongdoing."
 
+## What the emails say
+
+The files have no emails between Ratner and Epstein. Other people wrote about him.
+
+On March 4, 2009, Epstein [told Ghislaine Maxwell that Bobby Kotick was with Ratner](/files/EFTA00748557/). On December 16, 2010, [Lesley Groff](/people/lesley-groff/) [told Epstein that the phone numbers he had given for Ratner did not work](/files/EFTA01830415/). She said she would email again.
+
+On November 1, 2017, Epstein [wrote to Michael Wolff](/files/EFTA00967211/): "brett ratner next". On November 3, 2018, [Faith Kates](/people/faith-kates/) [asked Epstein to call her "with Brett Ratner"](/files/EFTA01017685/). Epstein [answered the next day](/files/EFTA01017667/) that he had been asleep and "would love to talk with brett".
+
 ## Is Brett Ratner in the Epstein files?
 
 Brett Ratner appears in the public Epstein record through photographs released by the Justice Department in early 2026 that show him with Jeffrey Epstein, Epstein associate Jean-Luc Brunel, and unidentified women, as documented by Fox News and Deadline. Ratner has said he did not know Epstein and did not have a personal relationship with him, and reporting notes there is no suggestion his inclusion means he was aware of Epstein's wrongdoing.
 
 Being named or appearing in connection with the files is **not** evidence of any crime or wrongdoing. People appear in this record in many contexts — flight logs, correspondence, contact books, scheduling, photographs, or passing references. See the sources above for the specific, documented context, and the note at the bottom of this page.
 
-## Documents
+## Other records
 
-Primary-source records that reference Brett Ratner. Inclusion in these documents is not, by itself, evidence of wrongdoing; Ratner has said he did not know Epstein and had no personal relationship with him, and reporting notes there is no suggestion his inclusion means he was aware of Epstein's wrongdoing.
-
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — A batch of Epstein records released by the Justice Department in early 2026 included a photograph showing Ratner with his arm around an unidentified woman seated next to Epstein, per Fox News and Deadline. Ratner says the photo was taken roughly 20 years ago at an event he attended with his then-fiancée.
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: A batch of Epstein records released by the Justice Department in early 2026 included a photograph showing Ratner with his arm around an unidentified woman seated next to Epstein, per Fox News and Deadline. Ratner says the photo was taken roughly 20 years ago at an event he attended with his then-fiancée.

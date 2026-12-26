@@ -1,14 +1,17 @@
 ---
 name: "Michael Wolff"
-seoTitle: "Is Michael Wolff in the Epstein files? — American journalist and author"
+seoTitle: "Is Michael Wolff in the Epstein files?"
 seoDescription: "Michael Wolff, the journalist and author of 'Fire and Fury,' corresponded with Jeffrey Epstein and recorded interviews with him; emails were released by Congress in 2025."
 aliases: []
 role: "American journalist and author"
-image: "/images/people/michael-wolff.jpg"
 category: named-in-documents
 shortBio: "Michael Wolff is an American journalist and author best known for 'Fire and Fury: Inside the Trump White House.' He corresponded with Jeffrey Epstein and has said he recorded roughly 100 hours of interviews with him; House Oversight Committee Democrats released emails between the two in November 2025."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/michael-wolff.jpg"
+imageCredit: "SWinxy"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Michael_Wolff_-_NYC_Trump_court_trial_2024-05-28_264_(cropped).jpg"
 sources:
   - title: "Jeffrey Epstein said Trump 'knew about the girls' in 2019 email to author Michael Wolff, House Democrats allege — CBS News"
     url: "https://www.cbsnews.com/news/jeffrey-epstein-donald-trump-emails-house-oversight/"
@@ -27,12 +30,18 @@ On November 12, 2025, House Oversight Committee Democrats released emails exchan
 
 Writing for The Daily Beast, Wolff defended his contact with Epstein as part of his journalistic method, saying, "I am a writer who manages to make relationships that let me tell a story in the ways that The New York Times or other very reputable journalistic organizations are unable to tell." He described his emails as embarrassing in hindsight but said, "I have no regrets at all. I would do it exactly the same," and referenced having "more than 90 hours of tapes" of Epstein, including recordings made at Epstein's Manhattan townhouse (The Daily Beast).
 
+## What the emails say
+
+The released files hold about 1,022 emails from Wolff to Epstein and 1,006 from Epstein to Wolff, from 2009 to 2019. On December 1, 2009, Wolff [thanked Epstein for calling and wrote, "Eager to see you soon"](/files/EFTA02433459/). On October 4, 2011, Epstein [asked Wolff and Ian Osborne for advice on "redoing the pages"](/files/EFTA00921908/). On April 9, 2017, Wolff asked if Epstein was also giving his tips to other reporters. Epstein [answered "never"](/files/EFTA01050108/).
+
+On January 5, 2018, Epstein asked, ["am i mentioned in the book?"](/files/EFTA00916678/) On January 7, 2018, Wolff [advised Epstein on what to say to a man who might talk about "bringing down Trump"](/files/EFTA00913606/). On May 19, 2018, after Epstein connected them, Wolff [asked Ken Starr for help with a book on the legal case against Trump](/files/EFTA02661102/).
+
+On December 3, 2018, Wolff [told Epstein to set up "a war room"](/files/EFTA02612537/) with people to coordinate decisions and deal with the media. On February 27, 2019, Epstein [asked Wolff how to get his side to the public](/files/EFTA01032312/).
+
 ## Is Michael Wolff in the Epstein files?
 
 Yes. Michael Wolff corresponded with Jeffrey Epstein, and emails between the two were released by House Oversight Committee Democrats in November 2025, as reported by CBS News and ABC News. Wolff has also publicly said he recorded roughly 100 hours of interviews with Epstein, which he has described as journalistic source material. Being named in, or connected to, these documents is not evidence of any crime or wrongdoing. People appear in this material in many contexts — correspondence, interviews, flight logs, contact books, scheduling, photographs, or passing references. See the sources above for the specific documented context and Wolff's own account.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Michael Wolff. Inclusion in these documents is not, by itself, evidence of wrongdoing; Wolff has described his contact with Epstein as journalistic source-gathering.
-
-- **[House Oversight Committee (Democrats): Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — This November 12, 2025 release contains the email correspondence between Wolff and Epstein, including a December 15, 2015 exchange in which Wolff warned Epstein about a potential CNN question regarding Trump, and a January 31, 2019 email from Epstein to Wolff. CBS News and ABC News reported on these emails.
+- **[House Oversight Committee (Democrats): Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)**: This November 12, 2025 release contains the email correspondence between Wolff and Epstein, including a December 15, 2015 exchange in which Wolff warned Epstein about a potential CNN question regarding Trump, and a January 31, 2019 email from Epstein to Wolff. CBS News and ABC News reported on these emails.

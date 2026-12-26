@@ -1,17 +1,20 @@
 ---
 name: "Pramila Jayapal"
-seoTitle: "Pramila Jayapal & Epstein Files — Congressional Transparency Advocate"
+seoTitle: "Is Pramila Jayapal in the Epstein files?"
 seoDescription: "Rep. Pramila Jayapal (D-WA) co-authored a congressional letter demanding DOJ transparency on the Epstein case."
 aliases:
   - "Rep. Jayapal"
   - "Representative Jayapal"
 role: "U.S. Representative (D-WA)"
-image: "/images/people/pramila-jayapal.jpg"
 category: "official"
 shortBio: "Democratic congresswoman from Washington state who co-authored a letter to the Department of Justice in March 2026 demanding five steps on the Epstein files, including fully unredacted access for members of Congress and an end to the monitoring of their searches. Jayapal is a former chair of the Congressional Progressive Caucus."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30
+image: "/images/people/pramila-jayapal.jpg"
+imageCredit: "Nate Gowdy Photography"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pramila_Jayapal,_official_portrait,_116th_Congress.jpg"
 sources:
   - title: "Judiciary, Oversight Democrats Demand DOJ Take 5 Steps Toward Epstein File Transparency — Office of Rep. Pramila Jayapal"
     url: "https://jayapal.house.gov/2026/03/23/judiciary-oversight-democrats-demand-doj-take-5-steps-toward-epstein-file-transparency/"

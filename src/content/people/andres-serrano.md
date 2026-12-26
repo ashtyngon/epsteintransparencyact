@@ -1,14 +1,17 @@
 ---
 name: "Andres Serrano"
-seoTitle: "Is Andres Serrano in the Epstein files? — American artist and photographer"
+seoTitle: "Is Andres Serrano in the Epstein files?"
 seoDescription: "Andres Serrano is an American artist who photographed Jeffrey Epstein in 2019; the 2025 Epstein files release also included a 2016 email exchange between them."
 aliases: []
 role: "American artist and photographer"
-image: "/images/people/andres-serrano.jpg"
 category: named-in-documents
 shortBio: "Andres Serrano is an American photographer and artist, best known for the 1987 work Piss Christ. He photographed Jeffrey Epstein in 2019, months before Epstein's death, and a 2016 email exchange between the two was included in the Epstein files released by the U.S. House Oversight Committee in November 2025."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/andres-serrano.jpg"
+imageCredit: "Jindřich Nosek (NoJin)"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Andres_Serrano_(2023).jpg"
 sources:
   - title: "Artist Andres Serrano Discussed Trump in Emails With Jeffrey Epstein — Hyperallergic"
     url: "https://hyperallergic.com/artist-andres-serrano-discussed-trump-in-emails-with-jeffrey-epstein/"
@@ -25,12 +28,20 @@ According to Reuters (republished by Yahoo News), Serrano photographed Epstein a
 
 Hyperallergic reported that the trove of Epstein-related documents released by the U.S. House Oversight Committee in November 2025 included an October 10, 2016 email in which Serrano discussed his voting intentions with Epstein, writing that he had been "prepared to vote against Trump for all the right reasons" but might give him a "sympathy vote." Hyperallergic noted that Serrano did not provide comment to the publication through his publicist or direct contact attempts.
 
+## What the emails say
+
+The files have about 55 emails from Serrano to Epstein and about 27 from Epstein to him, from 2012 to 2018.
+
+On May 5, 2012, Serrano [wrote to Epstein](/files/EFTA01988277/): "We want to see your house!" On May 24, 2012, before a trip to Cuba, Epstein said a search on Serrano ["raised some religious issues"](/files/EFTA00647600/). Serrano answered: "I'm Christian though".
+
+On April 10, 2014, Serrano [offered Epstein six portraits for his dining room](/files/EFTA00986792/) for $100,000, half the gallery price. He also thanked Epstein for introducing him to "Mr. Black".
+
+On September 18, 2015, Serrano [asked if Epstein could arrange for him to meet the Pope](/files/EFTA00845732/). Epstein replied: "the list is now full, ill ask". On June 4, 2018, Epstein [agreed to trade a wooden object from his house for photographs](/files/EFTA01039957/).
+
 ## Is Andres Serrano in the Epstein files?
 
 Yes. According to Hyperallergic, the Epstein files released by the U.S. House Oversight Committee in November 2025 included an October 10, 2016 email exchange between Serrano and Jeffrey Epstein. Separately, as reported by Reuters, Serrano photographed Epstein in 2019, roughly four months before Epstein's death, in connection with a long-running arrangement involving a Madonna statue. Being named in the files or having corresponded with Epstein is not, by itself, evidence of any crime or wrongdoing.
 
-## Documents
+## Other records
 
-Primary-source records that reference Andres Serrano. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[House Oversight Committee — Epstein email correspondence (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — As reported by Hyperallergic, this release included an October 10, 2016 email in which Serrano discussed his voting intentions with Epstein, writing that he had been "prepared to vote against Trump for all the right reasons" but might give him a "sympathy vote."
+- **[House Oversight Committee: Epstein email correspondence (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)**: As reported by Hyperallergic, this release included an October 10, 2016 email in which Serrano discussed his voting intentions with Epstein, writing that he had been "prepared to vote against Trump for all the right reasons" but might give him a "sympathy vote."

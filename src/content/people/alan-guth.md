@@ -1,6 +1,6 @@
 ---
 name: "Alan Guth"
-seoTitle: "Is Alan Guth in the Epstein files? — MIT physicist"
+seoTitle: "Is Alan Guth in the Epstein files?"
 seoDescription: "Alan Guth, the MIT physicist, attended a 2006 physics conference in the U.S. Virgin Islands that Jeffrey Epstein funded. He is not accused of wrongdoing."
 aliases:
   - "Alan Harvey Guth"
@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "Alan Guth is a theoretical physicist at MIT who first proposed the theory of cosmic inflation. Guth attended the \"Confronting Gravity\" conference that Epstein funded in the U.S. Virgin Islands in March 2006. He told NPR it was \"an excellent conference\" and did not remember Epstein as much of a presence there."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/alan-guth.jpg"
+imageCredit: "Betsy Devine aka Betsythedevine"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:AlanGuthCambridge.jpg"
 sources:
   - title: "Epstein paid for a conference of top scientists in 2006. His motives are now clear (NPR)"
     url: "https://www.npr.org/2026/03/09/nx-s1-5721150/epstein-paid-for-a-conference-of-top-scientists-in-2006-his-motives-are-now-clear"
@@ -24,3 +28,9 @@ Yes. Guth attended the "Confronting Gravity" conference that Epstein funded in t
 NPR reports that Epstein's foundation paid for the conference and that physicist Lawrence Krauss organized it. The scientists stayed at the Ritz-Carlton in St. Thomas and took a trip to Epstein's private island. The event took place before Epstein's 2008 guilty plea.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have no emails between Guth and Epstein. His name comes up in emails about a science meeting in 2010.
+
+On September 16, 2010, [Lawrence Krauss](/people/lawrence-krauss/) [asked for Epstein to be told he was "waiting to hear from alan guth"](/files/EFTA02419352/). On September 22, 2010, Krauss [wrote to Epstein](/files/EFTA02419836/): "alan guth just said yes". Krauss's [draft agenda of September 28, 2010](/files/EFTA02418459/) lists Guth for a talk on cosmic origins and [Richard Dawkins](/people/richard-dawkins/) for one on evolution. On October 24, 2010, Epstein forwarded the agenda and asked for "a bio on each one".

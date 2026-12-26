@@ -1,16 +1,19 @@
 ---
 name: "Mehmet Oz"
-seoTitle: "Is Mehmet Oz in the Epstein files? — Administrator of the Centers for Medicare & Medicaid Services"
+seoTitle: "Is Mehmet Oz in the Epstein files?"
 seoDescription: "Mehmet Oz, CMS Administrator and former TV physician, appears in Epstein documents via a 2004 travel record and event invitations. No wrongdoing alleged."
 aliases:
   - "Dr. Oz"
 role: "Administrator of the Centers for Medicare & Medicaid Services; cardiothoracic surgeon and former television physician"
-image: "/images/people/mehmet-oz.jpg"
 category: official
 shortBio: "Mehmet Oz is a cardiothoracic surgeon and former host of 'The Dr. Oz Show' who became the 17th Administrator of the Centers for Medicare & Medicaid Services in April 2025. His name appears in released Epstein documents through a 2004 travel-expense record and event invitations; he has not been accused of any wrongdoing."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2016-02-01
+image: "/images/people/mehmet-oz.jpg"
+imageCredit: "United States Centers for Medicare and Medicaid"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:CMS_Admin_Dr_Mehmet_Oz.png"
 sources:
   - title: "Bill Gates, Elon Musk among big names in Epstein files. Here's what the latest documents show. — CBS News"
     url: "https://www.cbsnews.com/news/bill-gates-elon-musk-epstein-files-what-documents-show/"
@@ -27,12 +30,16 @@ Oz's name appears in records released as part of the Jeffrey Epstein files. CBS 
 
 Newsweek further reported that on February 1, 2016, Oz and his wife, Lisa Oz, sent Epstein an email with the subject line "Mehmet & Lisa Oz's Valentine's Celebration," which contained a link to what appeared to be a card sent by the e-card service Paperless Post. CBS News reported that Oz also sent Epstein an email in 2016, but that the message is redacted. CBS News noted that CMS did not immediately respond to a request for comment.
 
+## What the emails say
+
+On November 6, 2013, John Catsimatidis sent Epstein [a lunch invitation that lists Oz as a special guest](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01950038.pdf). A sponsor list for the 2014 Hasty Pudding gala [names Oz in the $25,000 group and Epstein's foundation at $50,000](https://www.justice.gov/epstein/files/DataSet%209/EFTA00313306.pdf).
+
+On October 12, 2014, Dean Ornish [invited Epstein to a talk with Oz in New York on October 17](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02590951.pdf). On October 15, 2014, Epstein [said he could not come](https://www.justice.gov/epstein/files/DataSet%209/EFTA00998832.pdf). An email from Oz dated January 1, 2016 [shows only an email address and his name](/files/EFTA02476629/). No email from Epstein to Oz was found.
+
 ## Is Mehmet Oz in the Epstein files?
 
 Yes. Mehmet Oz, the CMS Administrator and former television physician, is named in documents released as part of the Epstein files, primarily through a 2004 travel-expense record and event invitations dated 2014 and 2016, as reported by CBS News and Newsweek. Being named in the files is not evidence of any crime or wrongdoing. Newsweek reported that "Oz has not been accused of any wrongdoing, and appearing in the Epstein files does not imply wrongdoing or criminal behaviour." People appear in these documents in many contexts — correspondence, invitations, scheduling, and transactional records among them. See the sources below for the specific, documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Mehmet Oz. Inclusion in these documents is not, by itself, evidence of wrongdoing; Newsweek reported that Oz has not been accused of any wrongdoing.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The Department of Justice's release of Epstein records includes the items that reference Oz: a 2004 transaction record showing Epstein paid $1,592 to Shoppers Travel, Inc. for travel for Oz; a 2014 email invitation (from physician Dean Ornish) to an event with Oz that Epstein said he could not attend; and a February 1, 2016 email from Mehmet and Lisa Oz containing a Valentine's e-card link. CBS News and Newsweek reported these records from the DOJ release.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The Department of Justice's release of Epstein records includes the items that reference Oz: a 2004 transaction record showing Epstein paid $1,592 to Shoppers Travel, Inc. for travel for Oz; a 2014 email invitation (from physician Dean Ornish) to an event with Oz that Epstein said he could not attend; and a February 1, 2016 email from Mehmet and Lisa Oz containing a Valentine's e-card link. CBS News and Newsweek reported these records from the DOJ release.

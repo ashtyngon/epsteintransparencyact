@@ -10,6 +10,10 @@ category: named-in-documents
 shortBio: "Michael Jackson was an American singer who died in 2009. He appears in photographs in the released files, including one with Jeffrey Epstein. A former bodyguard said it was taken when Jackson was viewing houses in Palm Beach in 2003."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/michael-jackson.jpg"
+imageCredit: "Matthew Rolston; Distributed by Epic Records"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg"
 sources:
   - title: "Michael Jackson and Jeffrey Epstein: Photos, Testimony and More Reveal Their Ties (Variety)"
     url: "https://variety.com/2026/film/news/michael-jackson-jeffrey-epstein-photos-leaving-neverland-1236734561/"

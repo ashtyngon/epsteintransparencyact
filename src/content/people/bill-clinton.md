@@ -1,6 +1,6 @@
 ---
 name: "Bill Clinton"
-seoTitle: "Bill Clinton Epstein Flight Logs — 26 Flights, How Many Trips, Island Visits"
+seoTitle: "Is Bill Clinton in the Epstein files?"
 seoDescription: "Bill Clinton appeared on Epstein flight logs as a passenger on 26 flight legs across six trips (2002–2003), including a 2002 Africa trip. No flight logs place him on flights to Epstein's island, which he denies visiting. Full sourced breakdown."
 aliases:
   - "President Clinton"
@@ -15,6 +15,9 @@ notableConnections:
   - alan-dershowitz
 firstMentionedDate: 2002-01-01
 image: "/images/people/bill-clinton.jpg"
+imageCredit: "Bob McNeely, The White House"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg"
 sources:
   - title: "Jeffrey Epstein: International Moneyman of Mystery — New York Magazine"
     url: "https://nymag.com/nymetro/news/people/n_7912/"
@@ -174,9 +177,15 @@ What is established is that Clinton had multi-year documented contact with Epste
 
 The federal investigative files that might provide further clarity on the broader case have been released only in part and with redactions. The Epstein Transparency Act may eventually provide a fuller picture. Until then, the documented record establishes association, not criminal conduct.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Bill Clinton. Inclusion in these documents is not, by itself, evidence of wrongdoing; no accuser has alleged misconduct by Clinton, and he has said he knew nothing of Epstein's crimes.
+Clinton's name is in about 500 of the released emails. None was sent by him to Epstein or by Epstein to him.
 
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Clinton is referenced in multiple documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Johanna Sjoberg's deposition relays Epstein's remark that "Clinton likes them young, referring to girls," while noting she did not meet Clinton; Ghislaine Maxwell's deposition characterized Giuffre's 2011 comments about Clinton as among the "obvious lies"; and Clinton is listed as a potential witness in the plaintiff's Rule 26 disclosures. No filing accuses Clinton of any wrongdoing.
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025, record Clinton as a passenger. FactCheck.org's count of the logs found his name on 26 flight legs across six trips in 2002–2003; the logs do not place him on any flight to Epstein's island.
+On January 28, 2010, [Boris Nikolic](/people/boris-nikolic/) [wrote to Epstein](/files/EFTA00744787/): "Met your friend bill clinton yesterday". On July 20, 2010, Nikolic [told Epstein that many of his friends were at the Life Ball](/files/EFTA00737899/) in Vienna, and named Clinton. On January 29, 2011, Epstein [offered to find out if Clinton and others were in town](/files/EFTA00648294/).
+
+In May 2012 [Brock Pierce](/people/brock-pierce/) [told Epstein he had to follow Clinton on stage](/files/EFTA01883726/) at the Milken conference. In March 2014 someone working on Epstein's search results [reported on pushing down news stories](/files/EFTA00688920/). A Daily Mail story on flight logs that named Clinton and [Prince Andrew](/people/prince-andrew/) was in the alert they were working from.
+
+## Other records
+
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Clinton is referenced in multiple documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Johanna Sjoberg's deposition relays Epstein's remark that "Clinton likes them young, referring to girls," while noting she did not meet Clinton; Ghislaine Maxwell's deposition characterized Giuffre's 2011 comments about Clinton as among the "obvious lies"; and Clinton is listed as a potential witness in the plaintiff's Rule 26 disclosures. No filing accuses Clinton of any wrongdoing.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025, record Clinton as a passenger. FactCheck.org's count of the logs found his name on 26 flight legs across six trips in 2002–2003; the logs do not place him on any flight to Epstein's island.

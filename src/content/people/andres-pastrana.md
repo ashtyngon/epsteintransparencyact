@@ -1,16 +1,19 @@
 ---
 name: "Andrés Pastrana"
-seoTitle: "Is Andrés Pastrana in the Epstein files? — Former President of Colombia"
+seoTitle: "Is Andrés Pastrana in the Epstein files?"
 seoDescription: "Andrés Pastrana, President of Colombia 1998–2002, was named on a 2003 register of Epstein's aircraft. He acknowledged a Bahamas stop-over en route to Cuba."
 aliases:
   - "Andrés Pastrana Arango"
 role: "Former President of Colombia (1998–2002)"
-image: "/images/people/andres-pastrana.jpg"
 category: official
 shortBio: "Andrés Pastrana Arango, President of Colombia from 1998 to 2002, was named on a 2003 register of the flight logbook of Jeffrey Epstein's private aircraft. He acknowledged appearing in the registry on a flight to Nassau, Bahamas, that he described as a stop-over with a final destination of Havana, Cuba. Being named is not evidence of wrongdoing."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2003-01-01
+image: "/images/people/andres-pastrana.jpg"
+imageCredit: "U.S. Department of Defense"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Andres_Pastrana_Arango_(2001).jpg"
 sources:
   - title: "Colombia's former president admits having flown on Jeffrey Epstein's 'Lolita Jet' — Colombia Reports"
     url: "https://colombiareports.com/colombias-former-president-on-jeffrey-epsteins-lolita-jet-flight-logbook/"
@@ -27,12 +30,16 @@ Pastrana's name appears in connection with Jeffrey Epstein through a 2003 regist
 
 The matter resurfaced after the U.S. Justice Department released materials related to Epstein. Colombia Reports (December 22, 2025) described the release of an image and a witness statement attributed to Ghislaine Maxwell, and reported that Pastrana "was first linked to criminal investigations in 2019 when leaked documents showed flight logs that put Pastrana on Epstein's private aircraft in 2003." According to that report, Pastrana responded to the renewed scrutiny by attacking Colombian President Gustavo Petro rather than addressing the allegations directly, stating: "I am not intimidated by a pedophile, [Gustavo Petro], who surrounds himself with child rapists."
 
+## What the emails say
+
+The files have no emails between Pastrana and Epstein. They have messages from him to [Ghislaine Maxwell](/people/ghislaine-maxwell/).
+
+On March 19, 2004, Pastrana [told Maxwell he would arrive from Madrid](/files/EFTA02332677/) at 1:50 pm on Monday, March 22, 2004. He wrote: "Once again thank you very much and let me know." A [second message](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02332687.pdf) gives his flight to Newark and asks if she got his emails.
+
 ## Is Andrés Pastrana in the Epstein files?
 
 Yes. According to Colombia Reports, Andrés Pastrana — President of Colombia from 1998 to 2002 — was named on a 2003 register of the flight logbook of Jeffrey Epstein's private aircraft, and the matter drew renewed attention after U.S. Justice Department materials were released in 2025. Pastrana has acknowledged that he appeared in the registry on a flight to Nassau, Bahamas, which he described as a stop-over with a final destination of Havana, Cuba, and has denied any knowledge of abuse. Being named in these documents is not evidence of any crime or wrongdoing; people appear in such records in many contexts, including flight logs and passing references. See the sources above for the documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Andrés Pastrana. Inclusion in these documents is not, by itself, evidence of wrongdoing; Pastrana has acknowledged the flight and denied any knowledge of abuse.
-
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot flight manifests for Epstein's aircraft, released by the DOJ in February 2025, contain the 2003 logbook register on which Pastrana's name appears. Pastrana has publicly confirmed appearing in the registry, describing the flight to Nassau, Bahamas, as a stop-over with a final destination of Havana, Cuba.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot flight manifests for Epstein's aircraft, released by the DOJ in February 2025, contain the 2003 logbook register on which Pastrana's name appears. Pastrana has publicly confirmed appearing in the registry, describing the flight to Nassau, Bahamas, as a stop-over with a final destination of Havana, Cuba.

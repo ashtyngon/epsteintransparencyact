@@ -1,14 +1,17 @@
 ---
 name: "Nathan Wolfe"
-seoTitle: "Is Nathan Wolfe in the Epstein files? — Virologist"
+seoTitle: "Is Nathan Wolfe in the Epstein files?"
 seoDescription: "Virologist Nathan Wolfe's name appears 589 times in the released Epstein files; reporting documents 2008–2013 correspondence. He denies wrongdoing."
 aliases: []
 role: "American virologist; founder of Global Viral and Metabiota"
-image: "/images/people/nathan-wolfe.jpg"
 category: named-in-documents
 shortBio: "American virologist known for pandemic-forecasting work, founder of the Global Viral Forecasting Initiative and Metabiota, and a former Stanford visiting professor. His name appears 589 times in the released Epstein files; reporting documents friendly correspondence with Jeffrey Epstein from 2008 to 2013, including a request for research funding. Wolfe has denied any wrongdoing and said he never received funding from Epstein."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/nathan-wolfe.jpg"
+imageCredit: "David Shankbone"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nathan_Wolfe_2011_Shankbone.JPG"
 sources:
   - title: "Former Stanford professor Nathan Wolfe '92 planned sexual behavior research, described interns with Epstein — The Stanford Daily"
     url: "https://stanforddaily.com/2026/02/03/former-stanford-professor-nathan-wolfe-92-planned-sexual-behavior-research-described-interns-with-epstein/"
@@ -25,39 +28,27 @@ The Stanford Daily reported on February 3, 2026 that Wolfe's full name appears 5
 
 In a statement reported by The Stanford Daily on February 5, 2026, Wolfe denied any wrongdoing, said the research project was never pursued and that he never received funding from Epstein, and stated that he met Epstein professionally at his New York and Palm Beach homes but never visited his island or flew on his plane. He acknowledged "overfamiliarity and poor judgment" in the correspondence and said, "I never witnessed or participated in any misconduct or inappropriate behavior," adding, "I deeply regret having had any association with someone responsible for such widespread abuse and suffering."
 
+## What the emails say
+
+The released files hold about 103 emails from Wolfe to Epstein and 56 from Epstein to Wolfe, from 2009 to 2014. On November 4, 2009, Wolfe wrote that it would be great to [meet and "plot some cool science"](/files/EFTA00768187/). On December 19, 2009, he [planned a visit to Epstein in Florida from January 2 to 4, 2010](/files/EFTA00887670/). Epstein offered an apartment and a car.
+
+On December 5, 2010, Epstein [sent Prince Andrew an email with only the name "Nathan Wolfe"](/files/EFTA01830032/). On October 11, 2011, [Wolfe's book party was on Epstein's schedule](/files/EFTA02544520/). On November 9, 2011, Wolfe asked Epstein, if he was in Africa, to ["put in a good word for me with the presidents"](/files/EFTA00719929/). Wolfe wrote that his team wanted to sell data and services on biological threats. Epstein's schedule for April 4, 2013 [lists Wolfe at 4:30](/files/EFTA02520776/).
+
 ## Is Nathan Wolfe in the Epstein files?
 
 Yes. As reported by The Stanford Daily on February 3, 2026, virologist Nathan Wolfe's full name appears 589 times in the released Epstein files, which include friendly correspondence between Wolfe and Jeffrey Epstein from 2008 to 2013 and a request for research funding. Wolfe has publicly denied any wrongdoing, said he never received funding from Epstein, and expressed regret over the association. Being named in the files is not evidence of any crime or wrongdoing; people appear in these documents in many contexts, including correspondence and funding solicitations. See the sources above for the documented details.
 
-## Evidence
-
-These passages come from the Epstein files released by the **U.S. Department of Justice**, as reviewed by The Stanford Daily, with our annotations connecting each to the claims this profile makes. Read the originals via the link beneath the panel.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released files — U.S. Department of Justice</span><span>2008–2013</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">File-wide reference, 2008–2013</p>
-      <p class="ev-body"><mark class="ev-hl">Wolfe's full name appears 589 times in the released files<sup class="ev-num">1</sup></mark>, in friendly correspondence with Epstein from 2008 to 2013 — including a December 2010 dinner invitation.</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Nathan Wolfe → Jeffrey Epstein, May 2013</p>
-      <p class="ev-body">Wolfe proposed a study linking “<mark class="ev-hl">sexual behavior and microbial diversity<sup class="ev-num">2</sup></mark>” — a project he referred to as a “<mark class="ev-hl">horny virus hypothesis<sup class="ev-num">3</sup></mark>” — explicitly raising Epstein's potential funding for it.</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. This is a text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> 589 mentions — 2008–2013</b><p>The Stanford Daily reported this count and described the correspondence as friendly; it postdated Epstein's 2008 guilty plea. Wolfe acknowledged "overfamiliarity and poor judgment."</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> "sexual behavior and microbial diversity" — May 2013</b><p>The research proposal this profile describes. Wolfe says the project was never pursued and that he never received funding from Epstein.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">3</span> "horny virus hypothesis" — May 2013</b><p>Wolfe's own term for the same proposed study, as cited in this profile. He has denied any wrongdoing and said he "never witnessed or participated in any misconduct."</p></div>
-  </div>
+  <p class="ev-from">File-wide reference, 2008–2013</p>
+  <p class="ev-body">Wolfe's full name appears 589 times in the released files, in friendly correspondence with Epstein from 2008 to 2013 — including a December 2010 dinner invitation.</p>
+  <p class="ev-from">Nathan Wolfe to Jeffrey Epstein, May 2013</p>
+  <p class="ev-body">Wolfe proposed a study linking “sexual behavior and microbial diversity” — a project he referred to as a “horny virus hypothesis” — explicitly raising Epstein's potential funding for it.</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files (EFTA release portal) ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files (EFTA release portal)</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Nathan Wolfe. Inclusion in these documents is not, by itself, evidence of wrongdoing; Wolfe has denied any wrongdoing, said he never received funding from Epstein, and expressed regret over the association.
-
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — As reported by The Stanford Daily (February 3, 2026), Wolfe's full name appears 589 times in the files released by the Justice Department, which include friendly correspondence with Epstein from 2008 to 2013 — among them a December 2010 dinner invitation and a May 2013 message proposing a study on "sexual behavior and microbial diversity" that raised Epstein's potential funding.
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: As reported by The Stanford Daily (February 3, 2026), Wolfe's full name appears 589 times in the files released by the Justice Department, which include friendly correspondence with Epstein from 2008 to 2013 — among them a December 2010 dinner invitation and a May 2013 message proposing a study on "sexual behavior and microbial diversity" that raised Epstein's potential funding.

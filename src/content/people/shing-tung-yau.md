@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "Shing-Tung Yau is a mathematician at Tsinghua University and a former Harvard professor who won the Fields Medal in 1982. Released emails show that he and Jeffrey Epstein discussed a proposed Tsinghua site in Boston in 2016 and 2017."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/shing-tung-yau.jpg"
+imageCredit: "Academia Sinica"
+imageLicense: "Attribution"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E4%B8%98%E6%88%90%E6%A1%90_Shing-Tung_Yau.jpg"
 sources:
   - title: "Jeffrey Epstein, Gerald Chan Coordinated on Proposed Tsinghua University Campus in Boston (The Harvard Crimson)"
     url: "https://www.thecrimson.com/article/2026/1/31/epstein-chan-proposed-tsinghua-campus/"
@@ -28,3 +32,13 @@ Yes. Shing-Tung Yau is named in the released files. The Harvard Crimson reported
 The Crimson reported that Yau had met Epstein as early as 2011. Yau said that his only interaction with Epstein came through the Harvard mathematician Martin Nowak and that he "did not know his background whatsoever".
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold 7 emails from Yau to Epstein and 10 from Epstein to him, sent between September 2015 and November 2016. [Martin Nowak](/people/martin-nowak/) had sent Epstein [Yau's phone number in February 2011](/files/EFTA00666083/).
+
+On September 28, 2015, Epstein asked Yau if experts named in ["your acupuncture proposal"](/files/EFTA00845026/) ever came to New York. On October 24, 2015, Yau sent him details of [an office building for sale in Cambridge, Massachusetts](/files/EFTA02362328/). Two days later Epstein told Yau and Nowak that the real estate was ["the tail"](/files/EFTA00842464/) and that they should first plan the scientists.
+
+On May 8, 2016, Epstein wrote to Yau: ["very good breakfast. good initial exchange of ideas"](/files/EFTA00828096/). In November 2016 Yau wrote to Epstein about a meeting with [Gerald Chan](/people/gerald-chan/). He said Chan [could probably meet only on December 10](/files/EFTA01060525/).
+
+On May 6, 2019, Nowak wrote to Yau that Epstein ["would be happy to visit China"](/files/EFTA00494167/). He asked Yau and [Lesley Groff](/people/lesley-groff/) [to be in touch about it](/files/EFTA02285022/). These emails do not show that a trip took place.

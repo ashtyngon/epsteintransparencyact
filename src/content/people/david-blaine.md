@@ -1,14 +1,17 @@
 ---
 name: "David Blaine"
-seoTitle: "Is David Blaine in the Epstein files? — Magician and endurance performer"
-seoDescription: "David Blaine, the magician and endurance performer, appears in the Epstein files through years-long correspondence and dinners with Jeffrey Epstein (2012–2016)."
+seoTitle: "Is David Blaine in the Epstein files?"
+seoDescription: "David Blaine, the magician and endurance performer, appears in the Epstein files through emails and dinners with Jeffrey Epstein from 2012 to 2017."
 aliases: []
 role: "Magician and endurance performer"
-image: "/images/people/david-blaine.jpg"
 category: named-in-documents
-shortBio: "David Blaine is an American illusionist and endurance performer. The Epstein files show years-long correspondence and regular dinners with Jeffrey Epstein between 2012 and 2016, and a 2015 letter of support Blaine agreed to write for a woman's U.S. visa application at Epstein's request."
+shortBio: "David Blaine is an American illusionist and endurance performer. The Epstein files show correspondence with Jeffrey Epstein from 2012 to 2017, dinners, and a 2015 letter of support Blaine agreed to write for a woman's U.S. visa application at Epstein's request."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/david-blaine.jpg"
+imageCredit: "David Shankbone"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:David_Blaine_by_David_Shankbone.jpg"
 sources:
   - title: "‘Is your French girl in town?’: Epstein files reveal financier's relationship with David Blaine — The Irish Times"
     url: "https://www.irishtimes.com/world/us/2026/02/13/is-your-french-girl-in-town-epstein-files-reveal-financiers-relationship-with-david-blaine/"
@@ -25,12 +28,18 @@ Blaine is named in the Jeffrey Epstein files. The released files showed a years-
 
 The Irish Times reported that Blaine "did not respond to requests for comment." Both the Irish Times and IBTimes UK note that being named in the files is not an indication of wrongdoing, and IBTimes UK states that "neither Blaine nor Copperfield has ever been charged with any crime related to Epstein."
 
+## What the emails say
+
+The files have about 80 emails from Blaine to Epstein and about 130 from Epstein to him.
+
+On October 20, 2012, Blaine [answered "Sounds great"](/files/EFTA02156845/) to a dinner with [Woody Allen](/people/woody-allen/). On April 4, 2013, Epstein [told Soon-Yi Previn that Blaine wanted to do "the goldfish trick"](/files/EFTA01898682/) for Woody Allen that night and film it. On September 2, 2013, Epstein [invited him to come when Jeff Koons would be there](/files/EFTA00969443/).
+
+On March 21, 2014, Epstein [told him "ok with gates"](/files/EFTA02724856/). Blaine answered: "You're the best". On September 18, 2014, Epstein [told him that Peter Thiel was coming on Sunday](/files/EFTA00869495/). On March 18, 2015, he [asked Blaine to bring magicians to a dinner](/files/EFTA00861898/). On November 1, 2017, Epstein [wrote to him](/files/EFTA00967927/): "I'm there If you need anything".
+
 ## Is David Blaine in the Epstein files?
 
 Yes. David Blaine is named in the Epstein files. According to reporting by the Irish Times and IBTimes UK, the released records show a years-long correspondence and regular dinners with Jeffrey Epstein between 2012 and 2016, and a May 2015 letter Blaine agreed to write supporting a woman's U.S. visa application at Epstein's request. Being named in the files is not evidence of any crime or wrongdoing; the cited reporting states that Blaine has not been charged with any crime related to Epstein, and the Irish Times reported that he did not respond to requests for comment.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference David Blaine. Inclusion in these documents is not, by itself, evidence of wrongdoing; Blaine has not been charged with any crime related to Epstein.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — Blaine appears in email correspondence among the files released by the U.S. Department of Justice. As reported by the Irish Times (Feb. 2026), the correspondence runs from 2012 to 2016 and includes a May 2015 exchange in which Epstein asked Blaine to write a support letter for a woman's U.S. visa application, which Blaine agreed to do. Blaine's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: Blaine appears in email correspondence among the files released by the U.S. Department of Justice. As reported by the Irish Times (Feb. 2026), the correspondence runs from 2012 to 2016 and includes a May 2015 exchange in which Epstein asked Blaine to write a support letter for a woman's U.S. visa application, which Blaine agreed to do. Blaine's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.

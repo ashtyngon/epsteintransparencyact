@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Mariette DiChristina is dean of the College of Communication at Boston University and a former editor-in-chief of Scientific American. In September 2014 she invited Jeffrey Epstein to an editorial meeting at the magazine."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/mariette-dichristina.jpg"
+imageCredit: "World Economic Forum"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mariette_DiChristina_2017.jpg"
 sources:
   - title: "BU dean, then-head of Scientific American, emails and appears to meet with sex offender Epstein (WBUR)"
     url: "https://www.wbur.org/news/2026/02/05/boston-university-mariette-dichristina-jeffrey-epstein-files"
@@ -23,3 +27,11 @@ Yes. Mariette DiChristina is named in the released files. WBUR reported on 5 Feb
 A Boston University spokesperson told WBUR that part of her job at the magazine was to "talk to people who reached out to the publication and expressed interest in science." DiChristina did not immediately respond to WBUR. The station said she "hasn't been implicated in any criminal wrongdoing."
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+In July 2014, Epstein's office and DiChristina, then editor in chief of Scientific American, [arranged a call](/files/EFTA02101614/). On July 29, 2014, DiChristina thanked Epstein for his time and wrote that she was ["inspired to help him"](/files/EFTA02716301/).
+
+On August 11, 2014, DiChristina [suggested September 29, 2014](/files/EFTA01977867/) as a day for Epstein to be a guest editor of the magazine's website.
+
+On October 20, 2014, Epstein's office wrote that he would like to interview [three people DiChristina had suggested](/files/EFTA02092808/). DiChristina answered that she would [write to all three herself](/files/EFTA02093565/).

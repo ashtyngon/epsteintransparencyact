@@ -1,14 +1,17 @@
 ---
 name: "Karim Wade"
-seoTitle: "Is Karim Wade in the Epstein files? — Senegalese politician and former minister"
+seoTitle: "Is Karim Wade in the Epstein files?"
 seoDescription: "Karim Wade, son of former Senegalese president Abdoulaye Wade, is named in reporting on the Epstein files over Epstein's role in lobbying for his release."
 aliases: []
 role: "Senegalese politician and former government minister"
-image: "/images/people/karim-wade.jpg"
 category: official
 shortBio: "Karim Wade is a Senegalese politician and the son of former president Abdoulaye Wade. Reporting on the Epstein files describes how Jeffrey Epstein helped finance a US lobbying campaign aimed at securing Wade's release after a 2015 corruption conviction in Senegal."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/karim-wade.jpg"
+imageCredit: "Karim Wade"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait3_(cropped).JPG"
 sources:
   - title: "Epstein Made Efforts to Free the Son of Senegal's Former President After Corruption Conviction — OCCRP"
     url: "https://www.occrp.org/en/scoop/epstein-made-efforts-to-free-the-son-of-senegals-former-president-after-corruption-conviction"
@@ -25,14 +28,20 @@ According to an investigation by the Organized Crime and Corruption Reporting Pr
 
 OCCRP and AFP report that after Wade's corruption conviction, Epstein helped finance lobbying efforts in the United States aimed at securing his release. According to OCCRP, a representative for Wade wrote to Epstein in September 2015 that the "Total cost for 3 months would be 100,000 USD," and an invoice from Wade's lawyer billed Epstein's Southern Trust Company $500,000 for legal-related fees. AFP reports that Epstein covered at least $50,000 in fees for the US lobbying firm Nelson Mullins, whose partner Robert Crowe kept Epstein updated on efforts to pressure Senegalese president Macky Sall. OCCRP states that it sent questions to the email address Wade had used in his correspondence with Epstein but did not receive a response, and AFP reports that Wade's lawyer, Mohamed Seydou Diagne, "did not consider it useful to comment" when contacted.
 
+## What the emails say
+
+The released files have about 40 emails from Wade to Epstein and 150 from Epstein to Wade. Most are from 2010 and 2011.
+
+On November 15, 2010, Wade wrote that he was ["very happy to meet you"](/files/EFTA00751816/). On November 17, 2010, Epstein [suggested making Senegal a base for banking and internet servers](/files/EFTA00899072/). On December 4, 2010, Epstein wrote that he was [with Prince Andrew at his house in New York](/files/EFTA00899529/) and that they were talking about opportunities in Africa.
+
+On April 13, 2011, Epstein [confirmed a meeting with Jes Staley](/files/EFTA00708368/) of JPMorgan, and Wade agreed. On June 6, 2011, Epstein's office and Wade [discussed meeting in Paris](/files/EFTA00562266/) that week. In January 2012, Epstein's office invited Wade to dinner at Epstein's apartment. Wade answered on January 12, 2012 that he [could not attend](/files/EFTA01849239/).
+
 ## Is Karim Wade in the Epstein files?
 
 Yes. According to reporting by OCCRP and Agence France-Presse based on emails released by the US Justice Department, Karim Wade appears in the Epstein files in correspondence describing a relationship with Jeffrey Epstein and Epstein's involvement in financing a US lobbying campaign to seek Wade's release after his 2015 corruption conviction in Senegal. Wade did not respond to OCCRP's questions, and his lawyer declined to comment to AFP.
 
 Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, flight logs, contact books, scheduling, photographs, or passing references. See the sources above for the specific, documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Karim Wade. Inclusion in these documents is not, by itself, evidence of wrongdoing; Wade did not respond to OCCRP's questions and his lawyer declined to comment to AFP.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — According to the Organized Crime and Corruption Reporting Project (OCCRP) and Agence France-Presse, emails released by the U.S. Justice Department trace a relationship between Epstein and Wade beginning in late 2010 and describe Epstein helping to finance a U.S. lobbying campaign to seek Wade's release after his 2015 Senegalese corruption conviction. The reporting cites a September 2015 message putting the "Total cost for 3 months" at "100,000 USD" and Epstein covering fees for the lobbying firm Nelson Mullins.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: According to the Organized Crime and Corruption Reporting Project (OCCRP) and Agence France-Presse, emails released by the U.S. Justice Department trace a relationship between Epstein and Wade beginning in late 2010 and describe Epstein helping to finance a U.S. lobbying campaign to seek Wade's release after his 2015 Senegalese corruption conviction. The reporting cites a September 2015 message putting the "Total cost for 3 months" at "100,000 USD" and Epstein covering fees for the lobbying firm Nelson Mullins.

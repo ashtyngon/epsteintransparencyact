@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Lee Smolin is a theoretical physicist and a founding member of the Perimeter Institute in Waterloo, Ontario. CBC News reported that the released files show him in contact with Jeffrey Epstein until at least 2013."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/lee-smolin.jpg"
+imageCredit: "Lumidek at English Wikipedia"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lee_Smolin_At_Harvard_(cropped_version_1).jpg"
 sources:
   - title: "Canadian physics professor steps back from job over Epstein questions (CBC News)"
     url: "https://www.cbc.ca/news/investigates/lee-smolin-perimeter-institute-epstein-files-9.7087789"
@@ -27,3 +31,11 @@ Smolin has said that Epstein gave him research funding from around 1999 to 2001.
 In February 2026 the Perimeter Institute said Smolin had agreed, at its request, to pause his working relationship with the institute while it reviewed the matter. The reports do not accuse him of a crime.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The released files have 30 emails from Smolin to Epstein and 21 from Epstein to Smolin.
+
+On September 26, 2009, Smolin wrote: ["I hear that you are out and living there at home"](/files/EFTA02437473/). Epstein [offered to fly Smolin and family to Florida](/files/EFTA01818077/) for a weekend. On January 11, 2011, Smolin sent Epstein a paper and said he hoped to see him the next week. Epstein [forwarded the paper to Jes Staley](/files/EFTA00901817/) of JPMorgan.
+
+On March 16, 2013, Epstein [asked Smolin](/files/EFTA00956126/): "did you fix your schedule yet?" On April 16, 2014, a person planning articles about Epstein asked him which scientists he had recently given money to, and [named Smolin as a possible example](/files/EFTA01927279/).

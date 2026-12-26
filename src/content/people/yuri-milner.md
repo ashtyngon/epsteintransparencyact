@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "Yuri Milner is a technology investor and co-founder of the Breakthrough Prize. His spokesperson said he visited Jeffrey Epstein's homes in New York and Paris in August and September 2011 and did not then know of Epstein's conviction."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/yuri-milner.jpg"
+imageCredit: "TechCrunch"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yuri_Milner_in_2017_(cropped).jpg"
 sources:
   - title: "Inside Jeffrey Epstein's Silicon Valley network (SF Standard)"
     url: "https://sfstandard.com/2026/02/03/jeffrey-epstein-s-silicon-valley-network/"
@@ -28,3 +32,13 @@ Yes. Yuri Milner is named in the released files. On 25 August 2011 Jeffrey Epste
 The San Francisco Standard reported that in 2013 the investor Boris Nikolic invited Epstein to join him at a Breakthrough Prize event at Milner's home in California. Milner's spokesperson said Epstein was not invited and did not attend.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold no emails between Milner and Epstein. Another 110 emails name him. Many are about a healthcare fund that [Boris Nikolic](/people/boris-nikolic/) planned with Milner.
+
+On October 27, 2013, Milner answered Nikolic about a draft plan for the fund. Nikolic sent the answer to Epstein and wrote: ["I think we are back in a game."](/files/EFTA01951152/)
+
+On December 3, 2013, Epstein told [Greg Wyler](/people/greg-wyler/) that he would probably be ["at the yuri milner event"](/files/EFTA01947374/). The email does not show that he went.
+
+On April 17, 2014, Nikolic asked Epstein for advice before a call with Milner. Epstein wrote him a list of points, one of which was: ["I relied on your word."](/files/EFTA00718157/) On April 20, 2014, someone on Milner's side wrote to Nikolic about ["our decision to not proceed with a healthcare fund"](/files/EFTA00988435/). The email said they had never encouraged him to leave his job. Epstein then sent Nikolic [a draft answer](/files/EFTA00988442/).

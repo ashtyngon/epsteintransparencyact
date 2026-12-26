@@ -6,9 +6,13 @@ aliases:
   - "Marc D. Hauser"
 role: "Former Harvard Professor of Psychology; evolutionary psychologist known for research on moral cognition and animal cognition"
 category: named-in-documents
-shortBio: "Marc Hauser is a former Harvard psychology professor. Harvard records and released emails show that he was in contact with Jeffrey Epstein between 2003 and 2012."
+shortBio: "Marc Hauser is a former Harvard psychology professor. Harvard records and released emails show that he was in contact with Jeffrey Epstein between 2003 and 2016."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/marc-hauser.jpg"
+imageCredit: "Dan Lurie from New York"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marc_Hauser,_2008_(cropped).jpg"
 sources:
   - title: "Harvard Promised a 'Full' Review of Its Epstein Ties. Its Own Files Reveal What It Left Out (The Harvard Crimson)"
     url: "https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/"
@@ -26,3 +30,13 @@ Yes. Marc Hauser is named in the released files. The Harvard Crimson reported in
 Emails in the Justice Department release show later contact. In October 2009, after Epstein had left jail in Florida, a request was made for Hauser to visit him (document EFTA00771020). An email from July 2011 (EFTA02037023) is also in the release.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The released files have about 145 emails from Hauser to Epstein and 45 from Epstein to Hauser, dated 2009 to 2016.
+
+On May 11, 2009, Hauser sent papers that he said had come about "thanks to your help". Epstein [suggested meeting in Palm Beach](/files/EFTA01827798/). On August 25, 2010, the literary agent John Brockman [told Epstein that Hauser seemed to need money](/files/EFTA00758146/).
+
+On January 31, 2011, Hauser wrote to Epstein: ["they dropped the plagiarism case"](/files/EFTA01832947/). On July 23, 2011, he told Epstein about ["my decision to step down"](/files/EFTA01860057/) and thanked him for his thoughts.
+
+On September 15, 2011, Hauser [asked for money for a school pilot project](/files/EFTA01857101/) on Cape Cod. On October 19, 2011, he [asked if Epstein would invest in a pet technology company](/files/EFTA02036124/).

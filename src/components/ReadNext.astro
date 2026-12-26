@@ -53,30 +53,12 @@ const toShow = topScored.length >= 3 ? topScored.map((s) => s.article) : fallbac
 ---
 
 {toShow.length > 0 && (
-  <aside class="mt-12 pt-8 border-t-4 border-accent bg-surface-dark -mx-4 sm:-mx-6 px-4 sm:px-6 py-8">
-    <div class="max-w-3xl mx-auto">
-      <h2 class="text-sm font-bold uppercase tracking-widest text-accent mb-1">Read Next</h2>
-      <p class="text-xs text-text-muted mb-6">Related coverage on people, tags, and events in this story</p>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {toShow.map((a) => (
-          <a
-            href={`/news/${a.id}/`}
-            class="group block p-4 border border-border hover:border-accent hover:bg-surface transition-colors no-underline"
-          >
-            <div class="flex items-center gap-2 mb-2">
-              <span class="source-badge text-[10px]">{a.data.source}</span>
-              <span class="text-xs text-text-muted font-mono">{formatDateShort(a.data.publishedAt)}</span>
-            </div>
-            <h3 class="font-serif text-base font-bold text-primary group-hover:text-accent transition-colors leading-snug">
-              {a.data.title}
-            </h3>
-            <p class="text-xs text-text-muted leading-relaxed line-clamp-2 mt-2">
-              {a.data.summary}
-            </p>
-          </a>
-        ))}
-      </div>
-    </div>
-  </aside>
+  <section>
+    <h2>More news</h2>
+    <ul class="rows">
+      {toShow.map((a) => (
+        <li><span class="soft">{formatDateShort(a.data.publishedAt)}</span><a href={`/news/${a.id}/`}>{a.data.title}</a></li>
+      ))}
+    </ul>
+  </section>
 )}

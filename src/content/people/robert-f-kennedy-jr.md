@@ -1,15 +1,18 @@
 ---
 name: "Robert F. Kennedy Jr."
-seoTitle: "Is Robert F. Kennedy Jr. in the Epstein files? — U.S. Secretary of Health and Human Services"
+seoTitle: "Is Robert F. Kennedy Jr. in the Epstein files?"
 seoDescription: "Robert F. Kennedy Jr., U.S. Secretary of Health and Human Services, has acknowledged flying on Jeffrey Epstein's plane twice in the 1990s. He is not accused of wrongdoing."
 aliases:
   - "RFK Jr."
 role: "U.S. Secretary of Health and Human Services"
-image: "/images/people/robert-f-kennedy-jr.jpg"
 category: official
 shortBio: "Robert F. Kennedy Jr. is the 26th U.S. Secretary of Health and Human Services. He has publicly acknowledged taking two flights on Jeffrey Epstein's plane with his family in the 1990s and is not accused of any wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/robert-f-kennedy-jr.jpg"
+imageCredit: "U.S. Department of Health and Human Services"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Jr.,_official_portrait_(2025)_(cropped_3-4)_(b).jpg"
 sources:
   - title: "Fact Check: What RFK Jr. has said about taking two flights on Epstein's jet — Yahoo News / Snopes"
     url: "https://www.yahoo.com/news/articles/fact-check-rfk-jr-said-100000735.html"
@@ -22,13 +25,19 @@ Robert F. Kennedy Jr. is the 26th United States Secretary of Health and Human Se
 
 Kennedy has publicly acknowledged flying on Jeffrey Epstein's plane on two occasions. In his own account, he stated, "I was on Jeffrey Epstein's jet two times." He has described the first flight as a 1993 Easter trip to Palm Beach, Florida, with his wife and two children, after his wife had "some kind of relationship with Ghislaine Maxwell" and Maxwell and Epstein "offered us a ride." He described the second flight, roughly one to two years later, as a family fossil-hunting trip with his wife and four children to Rapid City, South Dakota. Kennedy said he "was never on his jet alone" and that the flights occurred "before anybody knew about Jeffrey Epstein's nefarious" activities.
 
+## What the emails say
+
+The files we checked hold no emails between Kennedy and Epstein. His name appears in news texts and in messages between other people.
+
+One file is an article by Kennedy from May 2013 that [compares Barack Obama and Richard Nixon](https://www.justice.gov/epstein/files/DataSet%209/EFTA01113878.pdf). A real estate letter to investors from August 2015 includes a news page [with a headline about him](https://www.justice.gov/epstein/files/DataSet%209/EFTA01080922.pdf).
+
+FBI news briefings from 2025 also name him. One from January 29, 2025 lists [headlines about him and vaccines](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163274.pdf). One from March 5, 2025 has [a headline about his department and vaccines](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655631.pdf). One from May 9, 2025 names him in a story about [files on the killing of his father](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01657969.pdf), Robert F. Kennedy.
+
 ## Is Robert F. Kennedy Jr. in the Epstein files?
 
 Yes. Robert F. Kennedy Jr. is named in connection with the Jeffrey Epstein files, and he has personally acknowledged flying on Epstein's plane twice in the 1990s with his family. Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, flight logs, contact books, scheduling, photographs, or passing references. See the sources below for the specific documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Robert F. Kennedy Jr. Inclusion in these documents is not, by itself, evidence of wrongdoing; Kennedy says the flights occurred in the 1990s before Epstein's crimes were known and that he was never on the jet alone, and he is not accused of any wrongdoing.
-
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft record Kennedy as a passenger, consistent with the two family flights he has publicly acknowledged.
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Among the records the Department of Justice released under the Epstein Files Transparency Act is an August 2012 email in which Ghislaine Maxwell asked Epstein, "didn't we go fossil hunting with him and Bobby Kennedy in N Dakota?" (document EFTA00941270). Kennedy has described a family fossil-hunting trip to South Dakota in the 1990s.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft record Kennedy as a passenger, consistent with the two family flights he has publicly acknowledged.
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Among the records the Department of Justice released under the Epstein Files Transparency Act is an August 2012 email in which Ghislaine Maxwell asked Epstein, "didn't we go fossil hunting with him and Bobby Kennedy in N Dakota?" (document EFTA00941270). Kennedy has described a family fossil-hunting trip to South Dakota in the 1990s.

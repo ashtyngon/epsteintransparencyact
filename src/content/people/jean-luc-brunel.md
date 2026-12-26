@@ -1,6 +1,6 @@
 ---
 name: "Jean-Luc Brunel"
-seoTitle: "Jean-Luc Brunel Epstein — Modeling Agent Found Dead in Jail"
+seoTitle: "Is Jean-Luc Brunel in the Epstein files?"
 seoDescription: "French modeling agent funded by Epstein who used MC2 agency to recruit victims. Charged with rape of minors, found dead in Paris cell 2022."
 aliases:
   - "Brunel"
@@ -70,9 +70,18 @@ Brunel's death eliminated the possibility of a trial that could have exposed the
 
 His case remains central to understanding how Epstein's operation extended beyond the United States, using legitimate industries and immigration systems to access and exploit young women.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference Jean-Luc Brunel. Brunel denied all charges and died in custody in February 2022 before any trial; the French allegations were never adjudicated.
+The released files have about 1,540 emails from Brunel to Epstein and about 1,600 from Epstein to Brunel, from November 2009 to February 2015.
 
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Brunel is named extensively throughout the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Virginia Giuffre's filings allege Epstein "sexually trafficked" her to Brunel "many times" and describe him as "one of Epstein's closest friends and a regular traveling companion"; the records also include deposition scheduling and subpoena materials directed at him as a witness.
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025, record Brunel as a frequent passenger on flights between New York, Palm Beach, the U.S. Virgin Islands, and Paris.
+- On April 1, 2010, Epstein asked [Sultan Ahmed Bin Sulayem](/people/sultan-ahmed-bin-sulayem/) where Brunel should stay in Dubai and called him ["my great friend jean luc"](/files/EFTA00747717/).
+- On November 21, 2012, Brunel wrote to Epstein from Dubai: ["What a life!"](/files/EFTA01975948/)
+- On March 8, 2013, Epstein told Brunel that a bank wanted to know if he had a will, ["for the loan"](/files/EFTA00639421/). Brunel answered: "I have no will".
+- On May 1, 2014, Epstein asked [Richard Kahn](/people/richard-kahn/) to send Brunel [the amount of money owed](/files/EFTA01928143/) and where to wire it.
+- On February 13, 2015, Epstein told Brunel that [Ehud Barak](/people/ehud-barak/) was coming to see him, and [offered to pass on a letter](/files/EFTA00864641/).
+- On August 14, 2015, Epstein sent [Michael Wolff](/people/michael-wolff/) [a question from a Vanity Fair writer](/files/EFTA00848734/) about Brunel's court case against Epstein.
+
+## Other records
+
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Brunel is named extensively throughout the documents unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Virginia Giuffre's filings allege Epstein "sexually trafficked" her to Brunel "many times" and describe him as "one of Epstein's closest friends and a regular traveling companion"; the records also include deposition scheduling and subpoena materials directed at him as a witness.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft, released by the DOJ in February 2025, record Brunel as a frequent passenger on flights between New York, Palm Beach, the U.S. Virgin Islands, and Paris.

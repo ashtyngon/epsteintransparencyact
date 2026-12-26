@@ -1,14 +1,17 @@
 ---
 name: "Vitaly Churkin"
-seoTitle: "Is Vitaly Churkin in the Epstein files? — Russian Permanent Representative to the UN (2006–2017)"
+seoTitle: "Is Vitaly Churkin in the Epstein files?"
 seoDescription: "Vitaly Churkin, Russia's UN ambassador until his 2017 death, appears in released Epstein files through 2016 correspondence about a job for his son."
 aliases: []
 role: "Permanent Representative of Russia to the United Nations (2006–2017); Russian diplomat"
-image: "/images/people/vitaly-churkin.jpg"
 category: official
 shortBio: "Vitaly Churkin was a Russian career diplomat who served as Permanent Representative of Russia to the United Nations from 2006 until his death in 2017. Released Epstein files include 2016 correspondence between Churkin and a counterpart identified as Jeffrey Epstein, concerning a job for Churkin's son Maxim."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/vitaly-churkin.jpg"
+imageCredit: "Luca Marfe"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Amb_Vitaly_I._Churkin_(cropped).jpg"
 sources:
   - title: "Who are the Russians named in the latest Epstein files? Vladimir Putin, for one. — Meduza"
     url: "https://meduza.io/en/feature/2026/02/03/who-are-the-russians-named-in-the-latest-epstein-files-vladimir-putin-for-one"
@@ -21,13 +24,19 @@ Vitaly Ivanovich Churkin was a Russian career diplomat. He was born in Moscow on
 
 Churkin is named in connection with the released Epstein files. According to Meduza, which reviewed the released documents, Churkin "corresponded in 2016 with someone whose identity was redacted in one of the documents," and that person "appears to be Epstein himself" when cross-referenced with a separate U.S. Justice Department record. Meduza reports the exchange "suggests that Epstein helped arrange employment for Churkin's son, Maxim," quoting Epstein writing "Max doing better. He just needed to understand American biz habits," to which Churkin replied "U r a great teacher!" Epstein's schedules in the Justice Department release also list a lunch with Churkin and Peter Thiel (document EFTA00317517) and appointments with Maxim Churkin in July 2016 and January 2017 (EFTA00322045, EFTA00443211).
 
+## What the emails say
+
+The files we checked show Churkin on Epstein's schedule several times. On November 20, 2015, he had [a 4:00 pm appointment](/files/EFTA00334914/). The schedule for December 3 and 4, 2015 [names him again](/files/EFTA00333699/). The one for May 20, 2016 lists an appointment with Churkin ["at his home, 3 blocks away from JE"](/files/EFTA02052144/).
+
+Epstein offered meetings with him to others. On September 6, 2016, he told [Thomas Pritzker](/people/thomas-pritzker/) that Churkin [could meet the next evening](/files/EFTA00819251/). On November 28, 2016, he told [Brock Pierce](/people/brock-pierce/) that the ambassador ["will aslo be at my house this week"](/files/EFTA01060291/).
+
+Churkin died on February 20, 2017. The next day Epstein wrote: ["my good friend vitaly churkin died suddenly in new york"](/files/EFTA01053558/). On June 24, 2018, he suggested that someone tell [Vladimir Putin](/people/vladimir-putin/) that a Russian official could "get insight on talking to me". He added: ["vitaly churkin used to . but he died."](/files/EFTA00933429/)
+
 ## Is Vitaly Churkin in the Epstein files?
 
 Yes. Vitaly Churkin, who was Russia's Permanent Representative to the United Nations from 2006 until his death in 2017, is named in connection with the released Epstein files. The main record is 2016 correspondence between Churkin and a counterpart that Meduza identifies as Jeffrey Epstein, primarily concerning Epstein helping Churkin's son Maxim secure work in the United States. Being named in these files is not evidence of any crime or wrongdoing; people appear in such documents in many contexts, including ordinary correspondence. See the sources above for the specific documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Vitaly Churkin. Inclusion in these documents is not, by itself, evidence of wrongdoing; the documented context is ordinary correspondence, and no allegation of misconduct has been reported against Churkin.
-
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — The release includes 2016 emails between Churkin and a person Meduza identifies as Epstein, about work for Churkin's son Maxim. Epstein wrote "Max doing better" and Churkin replied "U r a great teacher!"
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: The release includes 2016 emails between Churkin and a person Meduza identifies as Epstein, about work for Churkin's son Maxim. Epstein wrote "Max doing better" and Churkin replied "U r a great teacher!"
 

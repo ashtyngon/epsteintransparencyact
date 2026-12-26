@@ -1,6 +1,6 @@
 ---
 name: "Leon Botstein"
-seoTitle: "Leon Botstein Epstein Connection — Former Bard College President"
+seoTitle: "Is Leon Botstein in the Epstein files?"
 seoDescription: "Leon Botstein led Bard College from 1975 to 2026. He announced his retirement after a review said he minimized his relationship with Jeffrey Epstein."
 aliases: []
 role: "Conductor; former President of Bard College (1975–2026)"
@@ -10,6 +10,9 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2019-08-01
 image: "/images/people/leon-botstein.jpg"
+imageCredit: "American Symphony Orchestra"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Leon_Botstein_conducting_portrait.jpg"
 sources:
   - title: "College Presidents, Professors Named in Epstein Files Fallout — The Hill"
     url: "https://thehill.com/homenews/education/5736016-epstein-files-ohio-state-harvard-bard-yale/"
@@ -48,8 +51,12 @@ Bard College opened an independent review of Botstein's connections to Jeffrey E
 
 The board hired the law firm WilmerHale in February 2026. The firm said it did not find that Botstein acted illegally, but that he "minimized and was not fully accurate in describing his relationship with Epstein," according to a summary quoted by CBS News. On May 1, 2026, Botstein announced that he would retire at the end of June and stay on the faculty. He was not accused of any involvement in Epstein's abuse.
 
-## Documents
+## What the emails say
 
-Primary-source records that reference Leon Botstein. Inclusion in these documents is not, by itself, evidence of wrongdoing.
+On May 2, 2013, staff at Bard [asked what Epstein would like for lunch](/files/EFTA00391145/) on a visit to the college. On June 2, 2014, the pianist Simon Ghraichy [thanked Epstein for putting him in touch with Botstein](/files/EFTA00718179/). On August 17, 2015, Botstein told Epstein that [Ghraichy had done well at the Bard Music Festival](/files/EFTA02491172/). On May 18, 2017, Karyna Shuliak asked Epstein [what to serve at a dinner with Botstein](/files/EFTA02302429/).
 
-- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)** — The Justice Department's release of investigative records includes a large volume of email correspondence referencing Botstein, including a December 2012 exchange between his office and Epstein's coordinating a trip to Epstein's island; reporting on the release (WAMC) noted the documents return more than 2,500 results for his name and that contact continued until January 2018.
+On February 14, 2018, Epstein's accountant Richard Kahn asked Botstein to [pay $51,615 for a watch](/files/EFTA00884676/) bought in February 2017, or return it. Botstein sent the message to Epstein and asked: "What would you like me to do?" On April 3, 2018, Kahn asked again, and Botstein wrote to Epstein: ["I am no longer sure what the issue is"](/files/EFTA00843841/).
+
+## Other records
+
+- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)**: The Justice Department's release of investigative records includes a large volume of email correspondence referencing Botstein, including a December 2012 exchange between his office and Epstein's coordinating a trip to Epstein's island; reporting on the release (WAMC) noted the documents return more than 2,500 results for his name and that contact continued until January 2018. The release also has emails between Botstein and Epstein dated February 14 and April 3, 2018.

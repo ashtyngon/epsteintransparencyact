@@ -33,3 +33,13 @@ Waitt testified to the House Oversight Committee on 30 April 2026. The committee
 KTIV reported that Waitt is not accused or suspected of wrongdoing.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold no emails between Waitt and Epstein. Another 206 emails name him, and many are messages between Waitt and Ghislaine Maxwell from 2004.
+
+On March 30, 2004, Waitt told Maxwell that Gateway had speakers called GMAX, like the name she used in her email. He wrote: ["We also have the trademark on GMAX"](/files/EFTA02332712/). On April 1, 2004, he told her he had [just arrived in Florida](/files/EFTA02332727/).
+
+On April 26, 2004, he sent her a picture of [a ranch he had looked at](/files/EFTA02332906/), of about 2,000 acres. On October 3, 2004, he wrote: ["I can't wait to meet your mother."](/files/EFTA02332971/)
+
+In October 2004 they wrote about a documentary on religion. Waitt said ["That's great"](/files/EFTA02334667/) about her title for it, and ["Good idea"](/files/EFTA02333059/) about a narrator she suggested.

@@ -1,6 +1,6 @@
 ---
 name: "Charlie Rose"
-seoTitle: "Is Charlie Rose in the Epstein files? — Television journalist"
+seoTitle: "Is Charlie Rose in the Epstein files?"
 seoDescription: "Charlie Rose attended a December 2010 dinner at Jeffrey Epstein's home with Prince Andrew. His name is on a seating plan in the released files."
 aliases: []
 role: "Television journalist and talk-show host"
@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Charlie Rose is a television journalist and former talk-show host. He attended a dinner at Jeffrey Epstein's Manhattan home in December 2010 with the then Prince Andrew. His name is on a seating plan in the released files."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/charlie-rose.jpg"
+imageCredit: "Peabody Awards"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Charlie_Rose_2014_(cropped).jpg"
 sources:
   - title: "ABC's George Stephanopoulos on Attending Jeffrey Epstein Dinner: 'It Was a Mistake' (NTD)"
     url: "https://www.ntd.com/abcs-george-stephanopoulos-on-attending-jeffrey-epstein-dinner-it-was-a-mistake_357417.html"
@@ -23,3 +27,11 @@ Yes. Rose attended a dinner at Epstein's home in 2010, NTD reported. The dinner 
 Later emails in the files show that Epstein's staff invited Rose to other dinners, including one in February 2012 and one in August 2016 that his office declined.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have no emails between Rose and Epstein. Other people wrote about him.
+
+On November 30, 2010, [Peggy Siegal](/people/peggy-siegal/) [named Rose among possible guests](/files/EFTA02407178/) in an email to Epstein. On April 18, 2011, Epstein's assistant [asked if he wanted "to try and see Charlie Rose this week?"](/files/EFTA02538240/)
+
+On October 8, 2017, Epstein [wrote about watching Rose question New York Times reporters](/files/EFTA00967722/): "WOW, he is playing with fire". On November 1, 2017, [Reid Weingarten](/people/reid-weingarten/) [wrote to Epstein](/files/EFTA00967743/): "Charlie rose is next".

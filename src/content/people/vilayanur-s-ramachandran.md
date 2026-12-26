@@ -11,6 +11,10 @@ category: named-in-documents
 shortBio: "V. S. Ramachandran is a neuroscientist at the University of California, San Diego. Jeffrey Epstein helped fund research at his center in 2017 after an introduction by the author Deepak Chopra."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/vilayanur-s-ramachandran.jpg"
+imageCredit: "David Shankbone"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vilayanur_S_Ramachandran_2011_Shankbone.JPG"
 sources:
   - title: "Why Epstein funded telepathy research at UCSD (KPBS Public Media)"
     url: "https://www.kpbs.org/podcasts/kpbs-midday-edition/why-epstein-funded-telepathy-research-at-ucsd"

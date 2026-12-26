@@ -1,6 +1,6 @@
 ---
 name: "Austin Hearst"
-seoTitle: "Is Austin Hearst in the Epstein files? — Hearst board member"
+seoTitle: "Is Austin Hearst in the Epstein files?"
 seoDescription: "Austin Hearst, a Hearst board member, dined with Jeffrey Epstein in 2013, according to emails reported by Semafor. No wrongdoing is alleged."
 aliases: []
 role: "Media executive and film producer; director of the Hearst Corporation board; grandson of media mogul William Randolph Hearst"
@@ -23,3 +23,9 @@ Yes. Semafor reported on February 8, 2026 that Hearst staff had noted how often 
 Semafor did not report any allegation of wrongdoing against Hearst.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+On November 30, 2010, [Peggy Siegal](/people/peggy-siegal/) [told Epstein](/files/EFTA02407178/): "my friend Austin Hearst wants to come". The email was a list of possible guests. An assistant [reminded Epstein of a lunch with Hearst on December 12, 2011](/files/EFTA02177595/). The next day Hearst [wrote to Epstein](/files/EFTA01995762/): "let's figure something fun". Epstein answered: "great fun".
+
+On March 30, 2012, Epstein [told Boris Nikolic he would bring Leon Black and Hearst to Harvard](/files/EFTA01871335/) and wanted "only scientists" there. The [final plan for April 15, 2012](/files/EFTA02170067/) says "Austin Hearst could not go at the last minute".

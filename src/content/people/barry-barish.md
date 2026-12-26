@@ -1,6 +1,6 @@
 ---
 name: "Barry Barish"
-seoTitle: "Is Barry Barish in the Epstein files? — Caltech physicist"
+seoTitle: "Is Barry Barish in the Epstein files?"
 seoDescription: "Barry Barish, the Caltech physicist, is listed in the files as a participant in a 2006 physics conference that Jeffrey Epstein funded."
 aliases:
   - "Barry Clark Barish"
@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "Barry Barish is a physicist at Caltech who shared the 2017 Nobel Prize in Physics for his work on the LIGO gravitational-wave detector. An announcement in the released files (EFTA01105830) lists Barish, \"from LIGO, the gravitational wave observatory\", among the scientists at \"Confronting Gravity\", a physics conference that Epstein funded in the U.S. Virgin Islands in March 2006."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/barry-barish.jpg"
+imageCredit: "R. Hahn"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:05-0367-92D.hr.jpg"
 sources:
   - title: "Epstein paid for a conference of top scientists in 2006. His motives are now clear (NPR)"
     url: "https://www.npr.org/2026/03/09/nx-s1-5721150/epstein-paid-for-a-conference-of-top-scientists-in-2006-his-motives-are-now-clear"
@@ -24,3 +28,9 @@ Yes. An announcement in the released files (EFTA01105830) lists Barish, "from LI
 NPR reports that Epstein's foundation paid for the conference and that physicist Lawrence Krauss organized it. The scientists stayed at the Ritz-Carlton in St. Thomas and took a trip to Epstein's private island. The event took place before Epstein's 2008 guilty plea.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have no emails between Barish and Epstein. His name is on lists.
+
+He is on [a list of people invited to a physics conference](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02435094.pdf) in Los Angeles in January 2010. On December 8, 2017, [Lawrence Krauss](/people/lawrence-krauss/) [sent Epstein a guest list](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02550445.pdf) for the 10th anniversary of his Origins project, with Barish on it. On December 9, 2017, Epstein [sent Peter Thiel a list of scientists and writers](https://www.justice.gov/epstein/files/DataSet%209/EFTA00930605.pdf) that includes Barish. On December 26, 2018, Krauss [named Barish as a possible music panelist](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02609042.pdf) in ideas for an event.

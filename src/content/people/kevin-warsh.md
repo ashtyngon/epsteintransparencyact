@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "Kevin Warsh is chair of the U.S. Federal Reserve and was a Fed governor from 2006 to 2011. He and his wife, Jane Lauder, appear on guest lists that the publicist Peggy Siegal sent to Jeffrey Epstein's office in 2010."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/kevin-warsh.jpg"
+imageCredit: "Federalreserve"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Kevin_M._Warsh_(cropped)2.jpg"
 sources:
   - title: "Trump's Pick for Fed Chair Pops Up in Latest Epstein Files (The New Republic)"
     url: "https://newrepublic.com/post/205991/trump-nominee-fed-chair-kevin-warsh-epstein-files"

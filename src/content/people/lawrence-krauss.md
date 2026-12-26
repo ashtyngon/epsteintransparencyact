@@ -1,14 +1,17 @@
 ---
 name: "Lawrence Krauss"
-seoTitle: "Is Lawrence Krauss in the Epstein files? — Theoretical physicist and author"
+seoTitle: "Is Lawrence Krauss in the Epstein files?"
 seoDescription: "Theoretical physicist Lawrence Krauss appears in the Epstein files through correspondence in which he sought Epstein's advice on misconduct allegations in 2017."
 aliases: []
 role: "Theoretical physicist and author"
-image: "/images/people/lawrence-krauss.jpg"
 category: named-in-documents
 shortBio: "Lawrence Krauss is a Canadian-American theoretical physicist, cosmologist and author. Files released by the U.S. House Oversight Committee in November 2025 contain correspondence in which Krauss sought Jeffrey Epstein's advice while facing sexual-misconduct allegations in 2017."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/lawrence-krauss.jpg"
+imageCredit: "Jvangiel"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Laurence_Krauss.JPG"
 sources:
   - title: "Canadian physicist Lawrence Krauss sought Epstein's advice on how to respond to sex-misconduct allegations, files show — The Globe and Mail"
     url: "https://www.theglobeandmail.com/world/article-jeffrey-epstein-files-canadian-physicist-lawrence-krauss/"
@@ -25,14 +28,22 @@ According to The Globe and Mail (Nathan VanderKlippe and Adrian Morrow, November
 
 The Globe and Mail reported that Krauss said he had "never hidden the fact that I knew Jeffrey Epstein," describing their contact as attending "salons with interesting speakers, or scientific meetings," and disputing that the communications related to the crimes Epstein was accused of in 2019. The AOL article reported that Krauss told the Arizona Republic he had "no memory of" an email in which he was said to have asked about a ride on Epstein's jet, and denied traveling on Epstein's plane. Krauss announced his retirement from Arizona State University in 2018.
 
+## What the emails say
+
+The released files have about 1,500 emails from Krauss to Epstein and 900 from Epstein to Krauss, dated 2008 to 2019.
+
+On September 28, 2010, Krauss sent [a draft agenda for a science meeting](/files/EFTA02418459/) with Alan Guth and Richard Dawkins on it. In January 2011, Krauss wrote that he had met Al Seckel, and Epstein answered: ["hes a fraud and a bullshitter"](/files/EFTA01834902/).
+
+On February 27, 2015, Krauss asked Epstein's accountant whether [the Leon Black Foundation should be named on a donor wall](/files/EFTA00654227/) at his university. On March 19, 2015, he [gave Epstein details of the place in Santa Fe](/files/EFTA02082612/) where Noam Chomsky was staying. On June 23, 2015, he [gave Epstein's office an email address for Stephen Hawking](/files/EFTA00346461/).
+
+On September 21, 2016, Epstein wrote to two other people that Krauss ["now suffers from ossified thinking"](/files/EFTA00817580/).
+
 ## Is Lawrence Krauss in the Epstein files?
 
-Yes. According to The Globe and Mail and reporting republished by AOL from USA TODAY/Arizona Republic, files released by the U.S. House Oversight Committee in November 2025 include correspondence between Lawrence Krauss and Jeffrey Epstein, including 2017 emails in which Krauss sought Epstein's advice while facing sexual-misconduct allegations. Krauss has stated he never hid that he knew Epstein and has said the communications did not relate to the crimes Epstein was accused of in 2019.
+Yes. According to The Globe and Mail and reporting republished by AOL from USA TODAY/Arizona Republic, files released by the U.S. House Oversight Committee in November 2025 include correspondence between Lawrence Krauss and Jeffrey Epstein, including 2017 emails in which Krauss sought Epstein's advice while facing sexual-misconduct allegations. The Justice Department release also has emails between them from 2008 to 2019. Krauss has stated he never hid that he knew Epstein and has said the communications did not relate to the crimes Epstein was accused of in 2019.
 
 Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, flight logs, contact books, scheduling, photographs, or passing references. See the sources above for the specific, documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Lawrence Krauss. Inclusion in these documents is not, by itself, evidence of wrongdoing; Krauss has said he never hid that he knew Epstein and that their communications did not relate to the crimes Epstein was accused of in 2019.
-
-- **[House Oversight Committee — Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)** — The emails released by the House Oversight Committee in November 2025 include correspondence between Krauss and Epstein, among them 2017 messages in which Krauss sought Epstein's advice while facing sexual-misconduct allegations, as reported by The Globe and Mail.
+- **[House Oversight Committee: Epstein email correspondence release (Nov. 2025)](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising)**: The emails released by the House Oversight Committee in November 2025 include correspondence between Krauss and Epstein, among them 2017 messages in which Krauss sought Epstein's advice while facing sexual-misconduct allegations, as reported by The Globe and Mail.

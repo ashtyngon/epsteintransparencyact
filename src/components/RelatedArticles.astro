@@ -7,36 +7,25 @@ interface Props {
 }
 
 const { personSlug } = Astro.props;
-
-const allArticles = await getCollection('articles', (a) =>
-  a.data.status === 'published' && a.data.people.includes(personSlug)
+const all = (await getCollection('articles', (a) => a.data.status === 'published' && a.data.people.includes(personSlug))).sort(
+  (a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime(),
 );
-
-const sortedArticles = allArticles.sort(
-  (a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime()
-);
+const parts = [all.slice(0, 8), all.slice(8)];
 ---
 
-{sortedArticles.length > 0 && (
-  <div class="pt-8 border-t-2 border-primary">
-    <h2 class="text-sm font-semibold uppercase tracking-wider text-primary mb-4">Related Coverage</h2>
-    <div class="space-y-3">
-      {sortedArticles.map((article) => (
-        <a
-          href={`/news/${article.id}/`}
-          class="block group no-underline p-4 border border-border hover:border-accent/30 transition-colors"
-        >
-          <div class="flex items-center gap-2 mb-1">
-            <span class="source-badge text-[10px]">{article.data.source}</span>
-            <span class="text-xs text-text-muted font-mono">
-              {formatDateShort(article.data.publishedAt)}
-            </span>
-          </div>
-          <h3 class="font-serif text-base font-bold text-primary group-hover:text-accent transition-colors leading-snug">
-            {article.data.title}
-          </h3>
-        </a>
-      ))}
-    </div>
-  </div>
+{all.length > 0 && (
+  <section>
+    <h2>News</h2>
+    {parts.map((part, i) => {
+      if (!part.length) return null;
+      const list = (
+        <ul class="rows">
+          {part.map((a) => (
+            <li><span class="soft">{formatDateShort(a.data.publishedAt)}</span><a href={`/news/${a.id}/`}>{a.data.title}</a></li>
+          ))}
+        </ul>
+      );
+      return i === 0 ? list : <details><summary>{part.length} more</summary>{list}</details>;
+    })}
+  </section>
 )}

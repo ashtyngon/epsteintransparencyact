@@ -28,3 +28,13 @@ In September 2010 Epstein's assistant wrote "Tommy Mottola coming to party!" abo
 Mottola's lawyers told Rolling Stone that he was only an acquaintance and that the men were "not friends". The magazine said Mottola has not been accused of any crime and that none of Epstein's victims has accused him of inappropriate behavior.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold 67 emails from Mottola to Epstein and 55 from Epstein to him, sent between March 2009 and October 2018.
+
+On December 6, 2009, they wrote about a house that Mottola was trying to sell. Epstein advised him to ["hold some parties art show something"](/files/EFTA02433963/). Mottola answered: "I agree". On March 16, 2012, Epstein's office asked [what time Mottola would stop by](/files/EFTA02172983/). On January 10, 2014, [Lesley Groff](/people/lesley-groff/) told Epstein that Mottola [had called him twice](/files/EFTA01939575/).
+
+On January 4, 2016, Epstein wrote about an author who was trying to sell a book on him. He asked Mottola to tell the author he wanted to buy the rights, ["for my birthday"](/files/EFTA00637708/). Mottola answered: "Got to think about it". The emails do not show that he did it.
+
+On December 25, 2017, Epstein wrote to him: ["I'm still awake . You are safe"](/files/EFTA00936891/).

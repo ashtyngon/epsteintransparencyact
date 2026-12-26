@@ -1,15 +1,18 @@
 ---
 name: "Mortimer Zuckerman"
-seoTitle: "Is Mortimer Zuckerman in the Epstein files? — Billionaire media owner and real estate developer"
+seoTitle: "Is Mortimer Zuckerman in the Epstein files?"
 seoDescription: "Mortimer Zuckerman, owner of U.S. News & World Report and former owner of the New York Daily News, is named in the Epstein files. What the documents show."
 aliases:
   - "Mort Zuckerman"
 role: "Billionaire media owner (U.S. News & World Report; former New York Daily News owner) and real estate developer"
-image: "/images/people/mortimer-zuckerman.jpg"
 category: associate
 shortBio: "Mortimer Zuckerman is a Canadian-American billionaire, owner of U.S. News & World Report and former owner of the New York Daily News. Reporting on the Epstein files documents correspondence with Jeffrey Epstein, a financial advisory relationship, and Epstein's efforts to shape coverage in Zuckerman's newspaper."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/mortimer-zuckerman.jpg"
+imageCredit: "Metropolitan Transportation Authority of the State of New York"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mortimer_Zuckerman,_January_2013-1.jpg"
 sources:
   - title: "Epstein pressed billionaire media mogul to influence coverage, files reveal — Al Jazeera"
     url: "https://www.aljazeera.com/news/2026/2/9/epstein-pressed-billionaire-media-mogul-to-influence-coverage-files-reveal"
@@ -26,13 +29,19 @@ Zuckerman is named in reporting on the Jeffrey Epstein files in several document
 
 Al Jazeera also reports that Epstein sought to influence coverage in the *New York Daily News* while Zuckerman owned it. According to the outlet, an October 9, 2009 email shows Epstein sharing with Zuckerman a proposed response to questions from a *Daily News* journalist; Al Jazeera writes that the tabloid "first delayed its coverage of the allegations and then omitted details that the late financier had specifically requested be left out," and quotes an Epstein message asking to "take ghislaine out. if possible," referring to Ghislaine Maxwell. Al Jazeera further cites an August 24, 2014 email in which Zuckerman called Epstein "a great friend." The same article states that Zuckerman "has never been accused of any involvement in Epstein's crimes."
 
+## What the emails say
+
+The released files hold about 361 emails from Zuckerman to Epstein and 688 from Epstein to Zuckerman, from 2009 to 2016. On September 14, 2013, Epstein suggested office space in the GM building for a Zuckerman family office. Zuckerman replied, ["Can I afford the rent."](/files/EFTA01958757/)
+
+In October 2013 Epstein [told Zuckerman his plan was "seriously flawed"](/files/EFTA00974439/). He also wrote that "preparing the money for the family needs to be balanced with preparing the family for the money". On November 8, 2013, Zuckerman wrote of Epstein's ["remarkable experience and insight"](/files/EFTA01948641/).
+
+On January 31, 2014, Epstein wrote that marriage would save Zuckerman hundreds of millions in tax. Zuckerman answered, ["I am puzzled by this."](/files/EFTA01939530/) On August 4, 2014, Epstein [said he had reviewed Zuckerman's documents and wrote "CRAZY"](/files/EFTA00699485/). On January 6, 2016, Zuckerman wrote, ["Let's have a meal."](/files/EFTA00711623/)
+
 ## Is Mortimer Zuckerman in the Epstein files?
 
 Yes. Based on the sources reviewed for this profile, Mortimer Zuckerman is named in reporting on the Epstein files — documented through a contribution to Epstein's 50th-birthday book, a financial advisory relationship, email correspondence, and Epstein's efforts to shape coverage in the *New York Daily News* during Zuckerman's ownership. Per Al Jazeera, Zuckerman has never been accused of any involvement in Epstein's crimes. Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, business dealings, scheduling, or passing references. See the sources above for the specific documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Mortimer Zuckerman. Inclusion in these documents is not, by itself, evidence of wrongdoing; per Al Jazeera, Zuckerman has never been accused of any involvement in Epstein's crimes.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The records the Justice Department released in January 2026 include emails between Epstein and Zuckerman. Al Jazeera and Anadolu Agency reported on messages in which Epstein tried to shape *New York Daily News* coverage of the abuse allegations, including a request to "take ghislaine out", and a 2014 message in which Zuckerman called Epstein "a great friend."
-- **[House Oversight Committee — additional Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)** — The estate materials released by the committee include the book of letters compiled for Epstein's 50th birthday, to which Zuckerman is reported to have contributed.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The records the Justice Department released in January 2026 include emails between Epstein and Zuckerman. Al Jazeera and Anadolu Agency reported on messages in which Epstein tried to shape *New York Daily News* coverage of the abuse allegations, including a request to "take ghislaine out", and a 2014 message in which Zuckerman called Epstein "a great friend."
+- **[House Oversight Committee: additional Epstein estate documents (2025)](https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/)**: The estate materials released by the committee include the book of letters compiled for Epstein's 50th birthday, to which Zuckerman is reported to have contributed.

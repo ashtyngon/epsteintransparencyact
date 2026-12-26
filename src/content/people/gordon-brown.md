@@ -1,16 +1,19 @@
 ---
 name: "Gordon Brown"
-seoTitle: "Gordon Brown & Epstein Files — Mandelson Downing Street Scandal"
+seoTitle: "Is Gordon Brown in the Epstein files?"
 seoDescription: "Former UK PM Gordon Brown named in Epstein files after Peter Mandelson sought Downing Street access for Epstein's associate during Brown's premiership."
 aliases: []
 role: "Former UK Prime Minister"
-image: "/images/people/gordon-brown.jpg"
 category: "named-in-documents"
 shortBio: "Former UK Prime Minister (2007-2010). Named in Epstein-related disclosures after it emerged that Peter Mandelson attempted to arrange access to Downing Street for an associate described as Epstein's 'goddaughter' during Brown's time in office. Brown has not been accused of wrongdoing."
 notableConnections:
   - jeffrey-epstein
   - peter-mandelson
 firstMentionedDate: 2026-01-30
+image: "/images/people/gordon-brown.jpg"
+imageCredit: "UK National Archives - Direct image link"
+imageLicense: "OGL 3"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gordon_Brown_(2008).jpg"
 sources:
   - title: "Mandelson tried to get Epstein's 'goddaughter' access to 10 Downing Street — Al Jazeera"
     url: "https://www.aljazeera.com/news/2026/4/2/mandelson-tried-to-get-epsteins-goddaughter-access-to-10-downing-street"
@@ -28,6 +31,14 @@ Gordon Brown is a British Labour politician who served as Prime Minister of the 
 The indirect connection runs through [Peter Mandelson](/people/peter-mandelson), who held senior posts in Brown's government, including business secretary and first secretary of state. Al Jazeera reported that, based on released correspondence, Mandelson in 2009 attempted to help [Jeffrey Epstein](/people/jeffrey-epstein) — who was then serving a sentence in Florida — arrange a visit to 10 Downing Street and the House of Lords for a young person Epstein described as his "goddaughter"; in the email exchange, when Mandelson asked "how old?" Epstein replied "15," and Mandelson answered "Fine on all." Al Jazeera made clear that there is no indication Gordon Brown knew of or was involved in these communications, which centered entirely on Mandelson. Separately, reporting on the released correspondence records that on 10 May 2010 Mandelson emailed Epstein saying "finally got him to go today," the day before Brown left office. Brown later issued public condemnations of Mandelson, treating the disclosed communications as unauthorized conduct rather than anything he had sanctioned.
 
 In February 2026, Brown took an active role as a campaigner pressing for accountability. The New Statesman reported that he submitted a five-page memorandum of evidence to the Metropolitan, Surrey, Sussex, Thames Valley and other UK police forces on 19 February 2026, following an earlier submission the prior week. The Irish Times reported Brown's account that the documents showed Epstein "was able to use Stansted airport... to fly in girls from Latvia, Lithuania and Russia," and quoted him saying that what he had found about "the abuse of women by male predators and their enablers — and Britain's as yet unacknowledged role — has shocked me." LBC reported, citing Brown's account to the New Statesman, that Epstein's aircraft made 90 flights to or from UK airports, including 15 after his 2008 conviction, and that Essex Police said they were assessing information about private flights into and out of Stansted Airport. The wider investigation into Mandelson is separate from Brown's role; Mandelson has denied wrongdoing.
+
+## What the emails say
+
+The released files have no emails between Brown and Epstein. About 60 emails mention Brown's name.
+
+- On October 12, 2009, Epstein sent [Jes Staley](/people/jes-staley/) [a quote by Brown about selling £16 billion of state assets](/files/EFTA00740550/). Epstein gave it as a reason to "sit with peter".
+- On January 5, 2010, [Sultan Ahmed Bin Sulayem](/people/sultan-ahmed-bin-sulayem/) told Epstein that he had [flown to London to open a port with Brown](/files/EFTA00765914/).
+- On June 14, 2010, Epstein commented on [the opening of Peter Mandelson's book](/files/EFTA00747715/) about his years with Tony Blair and Brown.
 
 ## Is Gordon Brown in the Epstein files?
 

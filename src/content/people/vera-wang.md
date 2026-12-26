@@ -9,6 +9,10 @@ category: named-in-documents
 shortBio: "Vera Wang is an American fashion designer. A letter in her name is in the book compiled for Jeffrey Epstein's 50th birthday in 2003."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/vera-wang.jpg"
+imageCredit: "David Shankbone"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vera_Wang_2009_portrait_Tribeca.jpg"
 sources:
   - title: "Jeffrey Epstein's Birthday Book Included Notes From Bill Clinton, Vera Wang (The Wrap)"
     url: "https://www.thewrap.com/jeffrey-epstein-50th-birthday-notes-trump-bill-clinton-list/"
@@ -26,3 +30,9 @@ Yes. A letter from Vera Wang is in the book of messages compiled for Jeffrey Eps
 Wang is also named in emails in the Justice Department release. In November 2013 her office asked for Epstein's phone number (document EFTA00675402). Epstein's assistant wrote to her on 3 March 2017 (EFTA00499909). The reports do not accuse her of wrongdoing.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files we checked hold one email from Epstein to Wang, from January 2011, and none from her to him. Another 257 emails name her or her company.
+
+On February 13, 2013, a calendar reminder for Epstein's staff said to [call Vera Wang's office](/files/EFTA02148294/) about an appointment moved to February 19 at noon, and asked if Wang could go. The name of the person it was for is blacked out. The schedule [Lesley Groff](/people/lesley-groff/) sent Epstein for February 19, 2013 says: ["2:00 go to Vera Wang with"](/files/EFTA01908622/). The next name is blacked out. These emails do not show whether Wang was there.

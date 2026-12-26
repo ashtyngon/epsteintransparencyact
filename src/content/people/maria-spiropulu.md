@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Maria Spiropulu is a particle physicist at Caltech. She attended a March 2006 physics conference on St. Thomas that Jeffrey Epstein paid for."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/maria-spiropulu.jpg"
+imageCredit: "Kkgraviton"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maria_Spiropulu_August_2024.jpg"
 sources:
   - title: "Epstein paid for a conference of top scientists in 2006. His motives are now clear (NPR)"
     url: "https://www.npr.org/2026/03/09/nx-s1-5721150/epstein-paid-for-a-conference-of-top-scientists-in-2006-his-motives-are-now-clear"
@@ -27,3 +31,9 @@ Yes. Maria Spiropulu is named in the released files as a participant in "Confron
 NPR reported that the conference program included a trip to Epstein's private island. The records reviewed here do not say whether Spiropulu went on that trip. Her name is also on a list of possible invitees that Krauss drew up in December 2013 (document EFTA00978039).
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The released files have no emails between Spiropulu and Epstein. Spiropulu's name is in emails from late 2009 about a physics conference planned for January 2010 in the Los Angeles area.
+
+[The program, in an email from November 2009](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01820641.pdf), names Spiropulu among the organizers. On November 6, 2009, Spiropulu [told the literary agent John Brockman](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02434982.pdf) that she had put money from her academic startup funds into the event. Brockman forwarded the email to Epstein. On December 2, 2009, Lisa Randall [wrote to Epstein](https://www.justice.gov/epstein/files/DataSet%209/EFTA00768450.pdf) after he asked who was organizing the conference.

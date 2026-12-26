@@ -1,14 +1,17 @@
 ---
 name: "Bill Richardson"
-seoTitle: "Is Bill Richardson in the Epstein files? — Former Governor of New Mexico and U.S. Energy Secretary"
+seoTitle: "Is Bill Richardson in the Epstein files?"
 seoDescription: "Bill Richardson, former New Mexico governor and U.S. Energy Secretary, was named in 2019 unsealed Epstein court documents. He denied the allegations and was never charged."
 aliases: []
 role: "Former Governor of New Mexico and U.S. Secretary of Energy (deceased 2023)"
-image: "/images/people/bill-richardson.jpg"
 category: official
 shortBio: "Bill Richardson (1947–2023) was a U.S. Democratic politician who served as Governor of New Mexico, U.S. Secretary of Energy, U.S. Ambassador to the United Nations, and a member of Congress. His name appeared in court documents related to Jeffrey Epstein; he denied the allegations against him and was never charged."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/bill-richardson.jpg"
+imageCredit: "Roger H. Goun from Brentwood, NH, USA"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bill_Richardson_at_an_event_in_Kensington,_New_Hampshire,_March_18,_2006.jpg"
 sources:
   - title: "Jeffrey Epstein case: Newly unsealed documents reveal more alleged high-powered connections — CBS News (Aug. 9, 2019)"
     url: "https://www.cbsnews.com/news/jeffrey-epstein-case-newly-unsealed-documents-reveal-more-alleged-high-powered-connections-2019-08-09/"
@@ -29,12 +32,18 @@ Court documents unsealed in August 2019 — part of a settled defamation lawsuit
 
 Giuffre, who died in 2025, repeated her accusation in her memoir. Richardson consistently denied the allegations until his death. He was never charged in connection with Epstein.
 
+## What the emails say
+
+The files have 5 emails from Richardson to Epstein. Most plans were made by their offices.
+
+On July 7, 2011, [Lesley Groff](/people/lesley-groff/) [told Richardson that Epstein would be at his ranch](/files/EFTA01860852/) on Sunday, July 10, 2011. On September 19, 2016, Epstein [invited Soon-Yi Previn to a dinner with Richardson](/files/EFTA00818032/) that night and wrote: "hes very nice and fun stories".
+
+On February 27, 2018, Richardson's office [asked about a visit with Epstein in New York](/files/EFTA02239046/) on March 27 or 28, 2018. An assistant said it would go on the itinerary.
+
 ## Is Bill Richardson in the Epstein files?
 
 Yes. Bill Richardson, the former New Mexico governor and U.S. Energy Secretary, is named in documents connected to Jeffrey Epstein. Court records unsealed in August 2019 included his name in connection with allegations made by Virginia Giuffre, which Richardson denied as "completely false," saying he had never met her (CBS News). Separately, DOJ records reported by the Santa Fe New Mexican document that he arranged to meet Epstein at least nine times after Epstein's 2008 conviction. Richardson was never charged. Being named in these documents is not evidence of any crime or wrongdoing; people appear in such records in many contexts, and Richardson denied the allegations against him.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Bill Richardson. Inclusion in these documents is not, by itself, evidence of wrongdoing; Richardson denied the allegations against him, said he had never met Virginia Giuffre, and was never charged.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Richardson is named repeatedly in records unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Virginia Giuffre's deposition alleges Maxwell directed her to give him a massage, and his name appears among individuals she identified; Maxwell's defense witness list also names him, stating he "may have knowledge concerning Plaintiff's false claims." (Many of these same allegations were first unsealed in August 2019.)
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Richardson is named repeatedly in records unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). Virginia Giuffre's deposition alleges Maxwell directed her to give him a massage, and his name appears among individuals she identified; Maxwell's defense witness list also names him, stating he "may have knowledge concerning Plaintiff's false claims." (Many of these same allegations were first unsealed in August 2019.)

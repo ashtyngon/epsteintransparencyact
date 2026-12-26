@@ -10,6 +10,10 @@ category: named-in-documents
 shortBio: "Melania Trump is First Lady of the United States. The released files include a friendly email she sent to Ghislaine Maxwell in October 2002, before her marriage to Donald Trump. She has denied any relationship with Jeffrey Epstein or Maxwell."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/melania-trump.jpg"
+imageCredit: "The White House"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:First_Lady_Melania_Trump_and_Second_Lady_Usha_Vance_visit_Ellis_D_Parker_Elementary_School,_November_12,_2026_(55657641922)_(cropped).jpg"
 sources:
   - title: "Melania Trump email to Ghislaine Maxwell is real (Snopes)"
     url: "https://www.snopes.com/fact-check/melania-trump-email-maxwell/"

@@ -1,6 +1,6 @@
 ---
 name: "Robert Garcia"
-seoTitle: "Robert Garcia & Epstein Files — House Oversight Ranking Member"
+seoTitle: "Is Robert Garcia in the Epstein files?"
 seoDescription: "Rep. Robert Garcia (D-CA), Ranking Member of House Oversight, led Democratic push for Epstein file transparency and called the scandal worse than Watergate."
 aliases: []
 role: "U.S. Representative (D-CA), Ranking Member of House Oversight Committee"

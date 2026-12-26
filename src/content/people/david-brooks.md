@@ -1,6 +1,6 @@
 ---
 name: "David Brooks"
-seoTitle: "Is David Brooks in the Epstein files? — Columnist and author"
+seoTitle: "Is David Brooks in the Epstein files?"
 seoDescription: "David Brooks, a former New York Times columnist, was photographed at a 2011 dinner that Jeffrey Epstein attended. The Times said he had no other contact."
 aliases: []
 role: "Staff writer at The Atlantic and author; former New York Times op-ed columnist; PBS NewsHour contributor"
@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "David Brooks is an author and former New York Times columnist. House Democrats released photographs in December 2025 that show him at a 2011 dinner with Jeffrey Epstein. The Times said Brooks had no contact with Epstein before or after the dinner."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/david-brooks.jpg"
+imageCredit: "Jay Godwin"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:David-Brooks-2022_(cropped).jpg"
 sources:
   - title: "New York Times Columnist David Brooks Photographed With Epstein After Conviction (The Intercept)"
     url: "https://theintercept.com/2025/12/18/david-brooks-jeffrey-epstein-photos/"
@@ -31,3 +35,11 @@ The Intercept noted that Brooks had published a column titled "The Epstein Story
 The New York Times said Brooks "had no contact with him before or after this single attendance at a widely-attended dinner". It said he attended as part of his work as a journalist.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have no emails between Brooks and Epstein. Literary agent [John Brockman](/people/john-brockman/) told Epstein about him.
+
+On July 4, 2010, Brooks answered Brockman's invitation to an event on morality: "thanks a million for the invitation". Brockman [forwarded the answer to Epstein](/files/EFTA02410946/). On July 23, 2010, Brockman [told Epstein that Brooks had come](/files/EFTA02409382/).
+
+On June 1, 2011, Brooks's name was [on a list for an event in Napa in July 2011](/files/EFTA01866406/) that also names Epstein. On June 2, 2011, the organizer [told Epstein](/files/EFTA00649356/): "what would really help us out is getting David Brooks to Napa".

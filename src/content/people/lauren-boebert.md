@@ -1,6 +1,6 @@
 ---
 name: "Lauren Boebert"
-seoTitle: "Lauren Boebert Epstein Files — Refused to Back Down in Situation Room"
+seoTitle: "Is Lauren Boebert in the Epstein files?"
 seoDescription: "Former Colorado Rep. Lauren Boebert signed Epstein discharge petition, then refused to withdraw in White House Situation Room meeting with AG Bondi and FBI director."
 aliases: []
 role: "Former U.S. Representative (R-CO), resigned December 21, 2026"
@@ -11,6 +11,9 @@ notableConnections:
   - thomas-massie
 firstMentionedDate: 2025-09-02
 image: "/images/people/lauren-boebert.jpg"
+imageCredit: "House Creative Services"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lauren_Boebert_117th_U.S_Congress_(3x4_cropped)_(2).jpg"
 sources:
   - title: "Boebert Signs Discharge Petition — TIME"
     url: "https://time.com/7333573/epstein-files-discharge-petition-republicans-trump-massie-mace-boebert-greene/"
@@ -42,3 +45,9 @@ Boebert refused. The meeting, later reported by ABC News, was cited by members o
 Unlike [Marjorie Taylor Greene](/people/marjorie-taylor-greene), who broke with Trump entirely and resigned from Congress, Boebert did not publicly sever ties with the broader Republican coalition. Her stand was framed as a specific act of conscience rather than a wholesale political realignment.
 
 The Situation Room episode became a defining moment in the narrative of the Epstein files fight, illustrating the degree to which the administration treated transparency as a threat. The bill passed the House 427-1 on November 18, 2025 — six days after the administration's final attempt to stop it.
+
+## What the emails say
+
+The released files have no emails between Boebert and Epstein. Boebert's name is in FBI news briefings about other subjects.
+
+A briefing from November 24, 2020 says Boebert had [asked the Capitol Police about carrying a gun](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01659105.pdf) at the Capitol. One from August 10, 2021 quotes [a tweet by Boebert about January 6, 2021](https://www.justice.gov/epstein/files/DataSet%209/EFTA00150782.pdf) in a report on a riot suspect. One from September 18, 2024 names Boebert in [a story about threatening messages](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01656066.pdf) received by another lawmaker.

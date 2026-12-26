@@ -1,14 +1,17 @@
 ---
 name: "John de Jongh Jr."
-seoTitle: "Is John de Jongh Jr. in the Epstein files? — Former Governor of the U.S. Virgin Islands"
+seoTitle: "Is John de Jongh Jr. in the Epstein files?"
 seoDescription: "John de Jongh Jr., former Governor of the U.S. Virgin Islands (2007–2015), is named in reporting on the Epstein files over tuition Epstein paid for his children."
 aliases: []
 role: "Former Governor of the U.S. Virgin Islands (2007–2015)"
-image: "/images/people/john-de-jongh-jr.jpg"
 category: official
 shortBio: "John de Jongh Jr. is an American businessman and politician who served as the 7th Governor of the U.S. Virgin Islands from 2007 to 2015. His name appears in reporting on the Epstein files in connection with college tuition that Jeffrey Epstein paid for his children in 2008–2009."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/john-de-jongh-jr.jpg"
+imageCredit: "Government of the United States Virgin Islands/U.S. Dept. of the Interior. Works by U.S. territorial governmen"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Governor_johndejongh.jpg"
 sources:
   - title: "DOJ files reveal Jeffrey Epstein paid tuition for former Elon University student — Elon News Network"
     url: "https://www.elonnewsnetwork.com/article/2026/02/doj-files-reveal-jeffrey-epstein-paid-tuition-for-former-elon-university-student"
@@ -25,12 +28,19 @@ Emails in the released files show that from 2008 to 2009 Jeffrey Epstein paid tu
 
 Much of the reporting centers on Cecile de Jongh, who served as First Lady during her husband's terms. HuffPost reported that JPMorgan Chase alleged in a 2023 court filing that Epstein "paid the school tuition for her and the governor's children" and that Cecile de Jongh acted as Epstein's "primary conduit" within the territory's government — claims made in litigation and not findings of wrongdoing against John de Jongh. HuffPost noted that de Jongh "has not returned media inquiries" about the allegations and that a spokesperson for the Virgin Islands attorney general called JPMorgan's filing "an obvious attempt to shift blame."
 
+## What the emails say
+
+The released files have 9 emails from de Jongh to Epstein and 5 from Epstein to de Jongh. They are dated from February 2015 to November 2017, after he left office.
+
+- On February 13, 2015, de Jongh asked Epstein if ["Andrew is ready to discuss AYH sale"](https://www.justice.gov/epstein/files/DataSet%209/EFTA00864549.pdf) in the U.S. Virgin Islands. He asked again [on March 23, 2015](https://www.justice.gov/epstein/files/DataSet%209/EFTA00667013.pdf).
+- In May 2015, his wife passed Epstein a request for a bridge loan. Epstein's accountant [Richard Kahn](/people/richard-kahn/) wrote that it ["seemed a bit odd"](/files/EFTA02679190/).
+- On June 27, 2017, de Jongh thanked Epstein for ["the assistance at a very difficult time"](https://www.justice.gov/epstein/files/DataSet%209/EFTA01042292.pdf).
+- On November 2, 2017, he thanked Epstein for [the use of an apartment](https://www.justice.gov/epstein/files/DataSet%209/EFTA00968097.pdf).
+
 ## Is John de Jongh Jr. in the Epstein files?
 
 Yes. John de Jongh Jr., former Governor of the U.S. Virgin Islands, is named in the Epstein files in connection with college tuition that Jeffrey Epstein paid for his children in 2008–2009, as documented in the released files and in reporting by the Elon News Network on Department of Justice files. Being named in the files is not evidence of any crime or wrongdoing. The documented context concerns tuition payments and related court allegations, much of which focuses on his wife, Cecile de Jongh; see the sources above for specifics.
 
-## Documents
+## Other records
 
-Primary-source records that reference John de Jongh Jr. Inclusion in these documents is not, by itself, evidence of wrongdoing; the documented context concerns tuition payments and centers largely on his wife, Cecile de Jongh.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — Reporting by the Elon News Network on the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3-million-page release made on January 30, 2026) describes emails and tuition checks showing Epstein paid college tuition for de Jongh's children in 2008–2009, including a June 2009 email in which Cecile de Jongh wrote, "Its as if i had my own kids in college." Separately, JPMorgan Chase alleged in 2023 litigation that Cecile de Jongh acted as Epstein's "primary conduit" in the territory's government — a claim made in court filings, not a finding of wrongdoing against John de Jongh. A spokesperson for the Virgin Islands attorney general called the filing "an obvious attempt to shift blame."
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: Reporting by the Elon News Network on the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3-million-page release made on January 30, 2026) describes emails and tuition checks showing Epstein paid college tuition for de Jongh's children in 2008–2009, including a June 2009 email in which Cecile de Jongh wrote, "Its as if i had my own kids in college." Separately, JPMorgan Chase alleged in 2023 litigation that Cecile de Jongh acted as Epstein's "primary conduit" in the territory's government — a claim made in court filings, not a finding of wrongdoing against John de Jongh. A spokesperson for the Virgin Islands attorney general called the filing "an obvious attempt to shift blame."

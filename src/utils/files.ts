@@ -1,10 +1,13 @@
 /**
  * Released Justice Department documents per person (src/data/files.json).
- * w = documents with an email they sent, r = received, m = only mentioned by name.
- * docs = a sample spread across the years: [date, document id, role].
+ * w = emails they sent to Jeffrey Epstein, r = emails he sent to them,
+ * m = other emails that contain their name, o = files that are not emails.
+ * Copies of the same email count once.
+ * docs = files listed on the site: [date, document id, role].
  */
 import data from '../data/files.json';
 import documents from '../data/documents.json';
+import summaries from '../data/summaries.json';
 import { documentUrl, type FileRole } from './file-format';
 
 export * from './file-format';
@@ -14,13 +17,14 @@ export interface PersonFiles {
   w: number;
   r: number;
   m: number;
+  o: number;
   docs: FileRow[];
 }
 
 const FILES = data as unknown as Record<string, PersonFiles>;
 
 export function getFiles(slug: string): PersonFiles {
-  return FILES[slug] || { w: 0, r: 0, m: 0, docs: [] };
+  return FILES[slug] || { w: 0, r: 0, m: 0, o: 0, docs: [] };
 }
 
 /**
@@ -31,6 +35,10 @@ export function getFiles(slug: string): PersonFiles {
 const COPIES = documents as unknown as Record<string, string>;
 export const copyIds = Object.keys(COPIES);
 export const getCopy = (id: string): string | undefined => COPIES[id];
+
+/** One line on what a document says (src/data/summaries.json), written after reading it. */
+const SUMMARIES = summaries as Record<string, string>;
+export const getSummary = (id: string): string | undefined => SUMMARIES[id];
 
 /** Link to the copy on this site, or to the Justice Department when there is none. */
 export function documentLink(id: string): { href: string; label: string } {

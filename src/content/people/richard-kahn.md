@@ -1,6 +1,6 @@
 ---
 name: "Richard Kahn"
-seoTitle: "Richard Kahn & Epstein Files — Epstein's Longtime Accountant"
+seoTitle: "Is Richard Kahn in the Epstein files?"
 seoDescription: "Richard Kahn, Jeffrey Epstein's longtime accountant, testified before the House Oversight Committee in March 2026 and denied knowledge of red flags."
 aliases: []
 role: "Accountant and financial advisor to Jeffrey Epstein"
@@ -28,13 +28,19 @@ As co-executors, Kahn and Indyke became central figures in litigation over the e
 
 In 2026, Kahn appeared before Congress. According to [CBS News](https://www.cbsnews.com/news/richard-kahn-jeffrey-epstein-house-oversight-testimony/), Kahn gave a closed-door deposition before the House Oversight Committee on March 11, 2026, and testified that he "was not aware of the nature or extent of Epstein's abuse of so many women until after Epstein's death." Addressing Epstein's spending, he said, "The gifts represent a very small fraction of Epstein's spending. I did not see them as red flags," and added, "I did not see anything that suggested to me that Epstein was abusing or trafficking women or otherwise acting unlawfully." His prepared statement said, "Had I learned of any of his horrific behavior, I would have quit work immediately." The same report quotes attorney Daniel Weiner saying that "not a single woman has ever accused either Mr. Indyke or Mr. Kahn of committing sexual abuse" and that the men "have always rejected as categorically false any suggestion that they knowingly facilitated" Epstein's crimes.
 
+## What the emails say
+
+The released files hold about 9,295 emails from Kahn to Epstein and 8,883 from Epstein to Kahn. On May 6, 2011, Kahn told Epstein that [Roy Black's law firm asked for $363,994.17](/files/EFTA01868941/). On December 21, 2012, he wrote, ["I need to fund your personal account"](/files/EFTA00715307/), and asked where to take the money from. On August 9, 2013, Epstein told Kahn, [Darren Indyke](/people/darren-indyke/) and [Paul Morris](/people/paul-morris/), ["lets move all of our accounts"](/files/EFTA01463599/) to Deutsche Bank.
+
+On July 9, 2014, Kahn [asked Epstein to confirm $50,000 to MIT for Joscha Bach's expenses](/files/EFTA01196107/). On January 14, 2015, he sent an article about Facebook at Work and asked, ["is this a potential workaround email?"](/files/EFTA02513422/) The article, he wrote, said data was not held or tracked. On July 26, 2016, he [listed Martin Weinberg's legal fees, $319,865 for 2015](/files/EFTA00823447/).
+
+On February 14, 2018, Kahn [asked Leon Botstein to pay $51,615 for a watch or return it](/files/EFTA00884676/). On February 28, 2019, Deutsche Bank [asked Kahn to move Epstein's remaining assets by March 29, 2019](/files/EFTA01380224/).
+
 ## Is Richard Kahn in the Epstein files?
 
 Richard Kahn is documented in public records and reporting tied to Jeffrey Epstein primarily as Epstein's longtime accountant and as a co-executor of his estate. As described above and reported by [CBS News](https://www.cbsnews.com/news/richard-kahn-jeffrey-epstein-house-oversight-testimony/), he gave a closed-door deposition to the House Oversight Committee on March 11, 2026, telling lawmakers he was not aware of Epstein's abuse and saw no "red flags" in his spending. He and co-executor Darren Indyke were named as defendants in the U.S. Virgin Islands sex-trafficking case that was settled for over $105 million, per the [U.S. Virgin Islands Department of Justice](https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/). Available reporting indicates Kahn has not been criminally charged, that the Virgin Islands complaint "did not allege either man directly participated in sexual misconduct" ([Law & Crime](https://lawandcrime.com/high-profile/inside-the-virgin-islands-ag-complaint-charging-executors-of-jeffrey-epsteins-estate-as-indispensable-captains-of-his-sex-trafficking-scheme/)), and that he has denied wrongdoing. Being named in documents or testifying before Congress is not, in itself, evidence of any crime; see the sources above and the note at the bottom of this page for context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Richard Kahn. Inclusion in these documents is not, by itself, evidence of wrongdoing; Kahn was never criminally charged and has denied any wrongdoing.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — In a deposition unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), Kahn is named as one of the people working in Epstein's operation, identified alongside other staff when the witness was asked who worked there.
-- **[House Oversight Committee — Epstein records provided by the DOJ (33,295 pages, 2025)](https://oversight.house.gov/release/oversight-committee-releases-epstein-records-provided-by-the-department-of-justice/)** — As Epstein's longtime accountant and an estate co-executor, Kahn appears in the financial and estate records the Department of Justice provided to Congress; he gave a closed-door deposition to the Committee on March 11, 2026.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: In a deposition unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433), Kahn is named as one of the people working in Epstein's operation, identified alongside other staff when the witness was asked who worked there.
+- **[House Oversight Committee: Epstein records provided by the DOJ (33,295 pages, 2025)](https://oversight.house.gov/release/oversight-committee-releases-epstein-records-provided-by-the-department-of-justice/)**: As Epstein's longtime accountant and an estate co-executor, Kahn appears in the financial and estate records the Department of Justice provided to Congress; he gave a closed-door deposition to the Committee on March 11, 2026.

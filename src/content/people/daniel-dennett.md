@@ -1,6 +1,6 @@
 ---
 name: "Daniel Dennett"
-seoTitle: "Is Daniel Dennett in the Epstein files? — Philosopher"
+seoTitle: "Is Daniel Dennett in the Epstein files?"
 seoDescription: "Daniel Dennett, a philosopher who died in 2024, flew on Jeffrey Epstein's jet to the TED conference in 2002. No wrongdoing is alleged."
 aliases: []
 role: "Tufts University philosopher and cognitive scientist (deceased 2024)"
@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Daniel Dennett was a philosopher and cognitive scientist at Tufts University. He was photographed on Jeffrey Epstein's jet on the way to the TED conference in 2002, according to BuzzFeed News. He died in April 2024."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/daniel-dennett.jpg"
+imageCredit: "Dmitry Rozhkov"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Daniel_Dennett_2.jpg"
 sources:
   - title: "How Jeffrey Epstein Bankrolled The Exclusive Edge Foundation (BuzzFeed News)"
     url: "https://www.buzzfeednews.com/article/peteraldhous/jeffrey-epstein-john-brockman-edge-foundation"
@@ -25,3 +29,9 @@ Yes. BuzzFeed News reported that Dennett was photographed on Epstein's jet in 20
 The report does not accuse Dennett of wrongdoing. He died in April 2024.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The files have no emails between Dennett and Epstein. Literary agent [John Brockman](/people/john-brockman/) wrote to Epstein about events and a book with Dennett in them.
+
+On August 19, 2016, Dennett's name was [on an invitation list for a gathering](/files/EFTA02044380/) Brockman held in September 2016 to plan a book on artificial intelligence. On October 15, 2018, Brockman [sent Epstein the first review of the book, "Possible Minds"](/files/EFTA01019559/), and suggested an evening with its authors in Harvard Square in February 2019. Epstein [answered](/files/EFTA01019557/): "im in".

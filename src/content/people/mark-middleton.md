@@ -29,3 +29,9 @@ Middleton joined the Clinton White House in 1993 as a special assistant to the c
 Middleton was found dead in Perry County, Arkansas, on 7 May 2022. The Arkansas Times reported that he was believed to have died by suicide.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+In July 2013, Epstein's office sent Middleton a photograph. On July 19, 2013, Middleton thanked them and [asked for Epstein's contact details](/files/EFTA02132331/). He wrote: "I want to be in touch with him."
+
+On July 22, 2013, Epstein was asked if Middleton could have his contact details, and [Epstein answered "yes"](/files/EFTA00387128/). The same day his office [gave Middleton the office phone number](/files/EFTA00387130/) and offered to pass on emails.

@@ -1,6 +1,6 @@
 ---
 name: "Marjorie Taylor Greene"
-seoTitle: "MTG Epstein Files — Discharge Petition, Trump Fallout"
+seoTitle: "Is Marjorie Taylor Greene in the Epstein files?"
 seoDescription: "MTG signed the Epstein files discharge petition, was un-endorsed by Trump, declared 'MAGA was a lie,' and resigned from Congress in early 2026."
 aliases:
   - "MTG"
@@ -12,6 +12,9 @@ notableConnections:
   - donald-trump
 firstMentionedDate: 2025-09-02
 image: "/images/people/marjorie-taylor-greene.jpg"
+imageCredit: "U.S. House of Representatives"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marjorie_Taylor_Greene_(cropped).jpg"
 sources:
   - title: "MTG Resigns After Trump Fallout — CNBC"
     url: "https://www.cnbc.com/2025/11/21/marjorie-taylor-greene-resign-trump-epstein-mtg.html"
@@ -61,3 +64,9 @@ The statement was widely covered. For Trump's critics, it was vindication. For h
 Greene announced she would not serve out her term, citing the impossibility of remaining effective after losing support from both the president and party leadership. Her resignation took effect in early January 2026.
 
 Her trajectory — from the MAGA movement's fiercest defender to political exile over child trafficking accountability — became one of the most discussed narratives of 2025. It demonstrated that the Epstein issue had the power to override the strongest partisan loyalties in American politics.
+
+## What the emails say
+
+The released files have no emails between Greene and Epstein. Greene's name is in newsletters and FBI news briefings.
+
+A Washington Post newsletter from November 13, 2020 reports on [Greene's past support for QAnon](https://www.justice.gov/epstein/files/DataSet%209/EFTA00162630.pdf). An FBI news briefing from March 31, 2021 quotes [what Greene said about vaccine passports](https://www.justice.gov/epstein/files/DataSet%209/EFTA00150597.pdf). A briefing from September 8, 2025 says Greene pledged to [read out names given to her by Epstein accusers](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655401.pdf) on the House floor. One from November 2025 says [Donald Trump had withdrawn his endorsement of Greene](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655527.pdf).

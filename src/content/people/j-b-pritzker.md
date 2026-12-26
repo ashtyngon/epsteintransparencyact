@@ -1,12 +1,11 @@
 ---
 name: "J.B. Pritzker"
-seoTitle: "J.B. Pritzker & Epstein Files — Named in Clinton Deposition"
+seoTitle: "Is J.B. Pritzker in the Epstein files?"
 seoDescription: "Illinois Governor J.B. Pritzker was named by Bill Clinton in an Epstein-related deposition. Pritzker denied wrongdoing and any meaningful connection."
 aliases:
   - "Jay Robert Pritzker"
   - "Governor Pritzker"
 role: "Governor of Illinois, billionaire businessman"
-image: "/images/people/j-b-pritzker.jpg"
 category: "named-in-documents"
 shortBio: "Billionaire businessman and current Governor of Illinois. J.B. Pritzker was named by Bill Clinton in a deposition related to the Epstein case. Pritzker denied any wrongdoing and said he had no meaningful relationship with Epstein. He is a second cousin of Thomas Pritzker, who stepped down as Executive Chairman of Hyatt Hotels over Epstein-related disclosures in February 2026."
 notableConnections:
@@ -15,6 +14,10 @@ notableConnections:
   - thomas-pritzker
 firstMentionedDate: 2026-01-30
 sensitive: false
+image: "/images/people/j-b-pritzker.jpg"
+imageCredit: "Oscar Garza"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Governor_JB_Pritzker_Official_Portrait.jpg"
 sources:
   - title: "Pritzker says Clinton 'clearly mistaken' after ex-president testified governor was aboard Epstein's aircraft — Chicago Sun-Times"
     url: "https://chicago.suntimes.com/illinois-governor/2026/03/03/jb-pritzker-bill-clinton-erroneous-testimony-jeffrey-epstein-aircraft"
@@ -30,6 +33,10 @@ Clinton was named in connection with Pritzker during a closed-door deposition be
 
 Pritzker himself flatly denied any relationship with Epstein. As reported by Capitol News Illinois and the Chicago Sun-Times, he said, "No, I have never, had never met Jeffrey Epstein. I was never on Jeffrey Epstein's plane," and added that he had "never even heard of Jeffrey Epstein until obviously the scandal that broke out in 2019." He called Clinton "clearly mistaken" and said his staff had confirmed the 2008 plane belonged to Google. Separately, J.B. Pritzker's cousin, Thomas Pritzker, retired as executive chairman of Hyatt Hotels in February 2026 after the disclosure of emails between Thomas Pritzker and Epstein; per PBS NewsHour, Thomas Pritzker said he "exercised terrible judgment in maintaining contact" with Epstein and Maxwell. The two men are distinct individuals, and the documented email correspondence with Epstein concerns Thomas Pritzker, not J.B. Pritzker.
 
+## What the emails say
+
+The released files have no emails between J.B. Pritzker and Epstein. His name is in news summaries that the FBI made for its staff. [One of August 11, 2020](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01658459.pdf) quotes Pritzker on sending state police to Chicago. [One of December 1, 2020](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01658855.pdf) quotes him on Covid limits in Illinois. [One of May 7, 2021](https://www.justice.gov/epstein/files/DataSet%209/EFTA00135950.pdf) reports his plan to reopen the state on June 11. [One of August 13, 2024](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655899.pdf) mentions a state gun law that he signed.
+
 ## Is J.B. Pritzker in the Epstein files?
 
-Based on the sources reviewed for this profile, J.B. Pritzker is not documented as appearing in Epstein's own records, flight logs, or correspondence. Reporting on the released files references "Tom Pritzker" (Thomas Pritzker) in connection with Epstein emails, not J.B. Pritzker. The governor's name entered the public record on this topic solely through Bill Clinton's House Oversight deposition — testimony that Clinton's office described as mistaken and that Pritzker denied, stating he never met Epstein, never flew on his plane, and was never aboard any aircraft with Epstein or Ghislaine Maxwell. Being named in this context is not evidence of wrongdoing; the available reporting indicates the reference was an error that was corrected by Clinton's office.
+Based on the sources reviewed for this profile, J.B. Pritzker is not documented as appearing in Epstein's own records, flight logs, or correspondence. Reporting on the released files references "Tom Pritzker" (Thomas Pritzker) in connection with Epstein emails, not J.B. Pritzker. The governor was linked to Epstein only through Bill Clinton's House Oversight deposition — testimony that Clinton's office described as mistaken and that Pritzker denied, stating he never met Epstein, never flew on his plane, and was never aboard any aircraft with Epstein or Ghislaine Maxwell. Being named in this context is not evidence of wrongdoing; the available reporting indicates the reference was an error that was corrected by Clinton's office.

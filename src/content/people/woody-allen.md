@@ -1,14 +1,17 @@
 ---
 name: "Woody Allen"
-seoTitle: "Is Woody Allen in the Epstein files? — Filmmaker"
+seoTitle: "Is Woody Allen in the Epstein files?"
 seoDescription: "Woody Allen, the American filmmaker, is named in the Epstein files as a townhouse guest; emails show Epstein helped his daughter gain admission to Bard College."
 aliases: []
 role: "Filmmaker"
-image: "/images/people/woody-allen.jpg"
 category: named-in-documents
 shortBio: "Woody Allen is an American filmmaker, writer and actor. He is named in the Epstein files as a guest at Jeffrey Epstein's Manhattan townhouse, and released emails show Epstein helped his daughter gain admission to Bard College."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/woody-allen.jpg"
+imageCredit: "Georges Biard"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Woody_Allen_Cannes_2016.jpg"
 sources:
   - title: "Woody Allen and Soon-Yi Previn's Emails to Jeffrey Epstein — Variety"
     url: "https://variety.com/2026/film/news/epstein-files-woody-allen-soon-yi-bard-chalamet-1236653814/"
@@ -27,12 +30,18 @@ Allen is named in materials associated with the Jeffrey Epstein files. According
 
 In a September 13, 2025 interview with The Times, Allen described attending dinners at Epstein's home, saying there were "about 20 people there" whom he and Previn knew from show business and that he "didn't know Jeffrey at all then." Allen said Epstein "couldn't have been nicer," and recounted that Epstein told them he had "been in jail" but claimed he had been "extorted" and was "trying to make up for it now by being philanthropic." The Variety and Irish Times reports state that Allen has not been accused of any involvement in Epstein's alleged abuse.
 
+## What the emails say
+
+The files we checked hold 35 emails to Epstein from Allen's account, most of them written by his office, and 17 from Epstein to it. Another 4,365 emails name him.
+
+On March 22, 2013, Epstein told [Lyndon Lea](/people/lyndon-lea/) that he was in Paris for the week with Allen, ["laughing every minute"](/files/EFTA01900755/). In April 2013 Allen's office set [a time for a walk with Epstein](/files/EFTA00391194/) in New York. In September 2014 it said Epstein could come and [watch Allen edit a film](/files/EFTA00362656/) "whenever he wants". In January 2016 it offered him [a screening of Allen's film](/files/EFTA00331015/).
+
+Epstein used Allen's name in invitations. On November 23, 2013, he asked [Elon Musk](/people/elon-musk/) to come at Christmas and said Allen would be with him. Musk answered: ["Yes"](/files/EFTA01944485/). On April 25, 2015, he told [Barnaby Marsh](/people/barnaby-marsh/) he wanted a meal with ["woody allen you and some theologians"](/files/EFTA00858546/). On January 15, 2018, he named Allen as a guest when he invited [Steve Bannon](/people/steve-bannon/) [to a birthday lunch](/files/EFTA00910039/). On September 25, 2018, he invited [Børge Brende](/people/borge-brende/) to [a dinner with Allen](/files/EFTA01021833/). An invitation from Epstein does not show that Allen agreed or came.
+
 ## Is Woody Allen in the Epstein files?
 
 Yes. Woody Allen is named in the Epstein files as a guest at Jeffrey Epstein's Manhattan townhouse, and emails released by the Justice Department show Epstein helped connect Allen's family with Bard College in relation to his daughter's admission. Being named in these documents is not evidence of any crime or wrongdoing; the reporting reviewed for this profile states that Allen has not been accused of any involvement in Epstein's abuse. See the sources below for the specific, documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Woody Allen. Inclusion in these documents is not, by itself, evidence of wrongdoing; reporting on these records states that Allen has not been accused of any involvement in Epstein's alleged abuse.
-
-- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)** — The roughly three million pages of records the Justice Department released under the Epstein Files Transparency Act include emails involving Allen and his wife, Soon-Yi Previn. As reported by Variety and The Irish Times, the correspondence indicates the couple visited Epstein at his Manhattan townhouse and that Epstein helped connect the family with Bard College over their daughter's application; a January 2017 message from Allen's account thanked Epstein "for getting Bechet into Bard." A spokesperson for Bard's president said the applicant was accepted on her own merits.
+- **[DOJ Epstein Files (Epstein Files Transparency Act release)](https://www.justice.gov/epstein)**: The roughly three million pages of records the Justice Department released under the Epstein Files Transparency Act include emails involving Allen and his wife, Soon-Yi Previn. As reported by Variety and The Irish Times, the correspondence indicates the couple visited Epstein at his Manhattan townhouse and that Epstein helped connect the family with Bard College over their daughter's application; a January 2017 message from Allen's account thanked Epstein "for getting Bechet into Bard." A spokesperson for Bard's president said the applicant was accepted on her own merits.

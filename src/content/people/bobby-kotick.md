@@ -1,14 +1,17 @@
 ---
 name: "Bobby Kotick"
-seoTitle: "Is Bobby Kotick in the Epstein files? — Former CEO of Activision Blizzard"
+seoTitle: "Is Bobby Kotick in the Epstein files?"
 seoDescription: "Bobby Kotick, former CEO of Activision Blizzard, appears in emails released from the Epstein files. His attorney says he never discussed Activision business with Epstein."
 aliases: []
 role: "Former CEO of Activision Blizzard"
-image: "/images/people/bobby-kotick.jpg"
 category: named-in-documents
 shortBio: "Bobby Kotick is the former CEO of Activision Blizzard, who led the video game company from 1991 to 2023. Emails released in the Epstein files show correspondence between Kotick and Jeffrey Epstein; Kotick's attorney has said he never discussed any Activision business with Epstein and has never met one of the other people in the exchanges."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/bobby-kotick.jpg"
+imageCredit: "Steven Simko"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bobby_Kotick_executive_photo.jpg"
 sources:
   - title: "Jeffrey Epstein Reportedly Was Interested in Call of Duty — Yahoo Finance"
     url: "https://finance.yahoo.com/news/jeffrey-epstein-reportedly-interested-call-035200520.html"
@@ -25,12 +28,18 @@ Kotick's name appears in emails released with the Epstein files. Citing a GameSp
 
 Kotick has responded through his attorney. As quoted in an App Trigger retraction, his legal representative stated, "Mr. Kotick never had any discussion with Epstein about Call of Duty or any Activision game or business," characterizing the May 2013 reply as "a terse but polite response to an email from Epstein about interactive education," and adding that Kotick "does not know and has never met" Pablos Holman. App Trigger retracted its earlier February 6, 2026 story, disclaiming any implication that Kotick supported "indoctrinating kids into an economy" or that Epstein influenced the introduction of microtransactions in gaming.
 
+## What the emails say
+
+The files have about 36 emails from Kotick to Epstein and about 75 from Epstein to him, from November 2012 to December 2013.
+
+On March 4, 2009, Epstein [told Ghislaine Maxwell that Kotick had asked for a pilot](/files/EFTA00748557/) and was learning to fly. On November 18, 2012, Epstein [wrote to Faith Kates](/files/EFTA01975431/): "bobby Kotick came over last night,, hes great". On November 23, 2012, he [offered Kotick a tour of his island](/files/EFTA00948783/). On December 9, 2012, Kotick [wrote that he wished he "could have stopped by the island"](/files/EFTA01765212/).
+
+On April 29, 2013, Kotick [invited Epstein](/files/EFTA00959613/): "Drinks tomorrow my house 530?" On May 1, 2013, Kotick [wrote](/files/EFTA01758711/): "Great guests. See you in NYC." On July 30, 2013, he [turned down a trip to a hacker convention in Las Vegas](/files/EFTA01966697/): "Tied up this weekend."
+
 ## Is Bobby Kotick in the Epstein files?
 
 Yes. Bobby Kotick, the former CEO of Activision Blizzard, is named in materials released from the Epstein files, which include email correspondence between him and Jeffrey Epstein including an exchange in May 2013. Being named in these documents is not evidence of any crime or wrongdoing. Kotick's attorney has said he never discussed any Activision business with Epstein, and one outlet that initially tied him to commercial microtransaction strategy later retracted that characterization.
 
-## Documents
+## Other records
 
-Primary-source records that reference Bobby Kotick. Inclusion in these documents is not, by itself, evidence of wrongdoing; Kotick's attorney says he never discussed any Activision business with Epstein.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The emails between Kotick and Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (released in early 2026). Yahoo Finance, citing GameSpot, reported that the emails show Epstein trying to arrange meetings with Kotick; Kotick's attorney has said he never discussed Activision business with Epstein and does not know one of the other people referenced in the exchanges.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The emails between Kotick and Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (released in early 2026). Yahoo Finance, citing GameSpot, reported that the emails show Epstein trying to arrange meetings with Kotick; Kotick's attorney has said he never discussed Activision business with Epstein and does not know one of the other people referenced in the exchanges.

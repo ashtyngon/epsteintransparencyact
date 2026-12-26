@@ -1,14 +1,17 @@
 ---
 name: "Anil Ambani"
-seoTitle: "Is Anil Ambani in the Epstein files? — Chairman of Reliance Group (ADAG)"
+seoTitle: "Is Anil Ambani in the Epstein files?"
 seoDescription: "Anil Ambani, chairman of India's Reliance Group, is reported to appear in Jeffrey Epstein's messages over 2017–2019. Being named is not evidence of wrongdoing."
 aliases: []
 role: "Chairman and managing director of the Reliance Group (Reliance Anil Dhirubhai Ambani Group)"
-image: "/images/people/anil-ambani.jpg"
 category: named-in-documents
 shortBio: "Anil Ambani, the Indian businessman who chairs the Reliance Group (Reliance Anil Dhirubhai Ambani Group), is reported by ThePrint and Business Today to have exchanged messages with Jeffrey Epstein between 2017 and 2019 after being introduced through DP World chairman Sultan Ahmed bin Sulayem. Being named is not evidence of any crime or wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/anil-ambani.jpg"
+imageCredit: "Sourav Mishra"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anil_Ambani,_2012_(cropped).jpg"
 sources:
   - title: "Excerpts from Anil Ambani & Jeffrey Epstein chats — ThePrint"
     url: "https://theprint.in/india/anil-ambani-jeffrey-epstein-files-chats-emails/2843676/"
@@ -25,12 +28,16 @@ According to ThePrint (February 2, 2026), Ambani was introduced to Jeffrey Epste
 
 ThePrint reported that it "reached Anil Ambani and a Reliance Group spokesperson for comment via email and WhatsApp, respectively, but had not received a response by the time of publication." Reporting on the released files likewise indicates that Ambani and Epstein were introduced by Sultan Ahmed bin Sulayem, with Ambani seeking White House connections. No statement, denial, or other response from Ambani or the Reliance Group was documented in the sources reviewed for this profile.
 
+## What the emails say
+
+On February 21, 2017, Epstein asked [Deepak Chopra](/people/deepak-chopra/) about Ambani. Chopra [said he knew the family well](/files/EFTA02377281/): "I've known them for 20+years". On March 17, 2017, Epstein [told Tom Barrack that Ambani was coming to New York](/files/EFTA01052246/) in the first week of April 2017.
+
+On May 24, 2017, Epstein [wrote to Peter Thiel](/files/EFTA01045387/): "for india you should meet anil ambani". On May 20, 2019, Epstein's staff got [a reminder to confirm a meeting with Ambani](/files/EFTA02285456/) at 4:30 pm that Thursday.
+
 ## Is Anil Ambani in the Epstein files?
 
 Yes. According to ThePrint and Business Today, Anil Ambani — chairman of India's Reliance Group — is reported to appear in Jeffrey Epstein's messages, exchanging communications with Epstein between 2017 and 2019 after being introduced through DP World chairman Sultan Ahmed bin Sulayem, with Ambani reportedly seeking help in establishing connections to the Trump White House. Being named in these documents is not evidence of any crime or wrongdoing; people appear in such records in many contexts, including correspondence and passing references. ThePrint reported that Ambani and the Reliance Group did not respond to its requests for comment before publication. See the sources above for the documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Anil Ambani. Inclusion in these documents is not, by itself, evidence of wrongdoing.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The 2017–2019 messages between Ambani and Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3-million-page tranche released January 30, 2026). As reported by ThePrint, Business Today and others, the correspondence includes a March 2017 message in which Ambani wrote that "Leadership wld like ur help for me to meet jared and bannon asap" and sought guidance on White House contacts for India.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The 2017–2019 messages between Ambani and Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (the roughly 3-million-page tranche released January 30, 2026). As reported by ThePrint, Business Today and others, the correspondence includes a March 2017 message in which Ambani wrote that "Leadership wld like ur help for me to meet jared and bannon asap" and sought guidance on White House contacts for India.

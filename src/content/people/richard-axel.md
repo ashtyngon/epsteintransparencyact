@@ -1,14 +1,17 @@
 ---
 name: "Richard Axel"
-seoTitle: "Is Richard Axel in the Epstein files? — Nobel laureate and Columbia University neuroscientist"
+seoTitle: "Is Richard Axel in the Epstein files?"
 seoDescription: "Richard Axel, the 2004 Nobel laureate and Columbia neuroscientist, is named in the Epstein files over correspondence and an island invitation."
 aliases: []
 role: "American molecular biologist and neuroscientist; University Professor at Columbia University; 2004 Nobel laureate"
-image: "/images/people/richard-axel.jpg"
 category: named-in-documents
 shortBio: "Richard Axel is a University Professor in Columbia University's Department of Neuroscience who shared the 2004 Nobel Prize in Physiology or Medicine for work on the olfactory system. The Epstein files document correspondence with Jeffrey Epstein and an invitation to Epstein's island; in February 2026 Axel resigned from leadership posts, calling his association with Epstein a serious error in judgment."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/richard-axel.jpg"
+imageCredit: "Royal Society uploader"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Professor_Richard_Axel_ForMemRS.jpg"
 sources:
   - title: "University Professor and Nobel laureate Richard Axel was invited to Jeffrey Epstein's island in 2011 — Columbia Daily Spectator"
     url: "https://www.columbiaspectator.com/news/2026/02/03/university-professor-and-nobel-laureate-richard-axel-cc-67-was-invited-to-jeffrey-epsteins-island-in-2011/"
@@ -27,13 +30,17 @@ Axel is named in the Jeffrey Epstein files. The [Columbia Daily Spectator](https
 
 In February 2026, Axel resigned as co-director of Columbia's Zuckerman Mind Brain Behavior Institute and stepped down as an investigator at the Howard Hughes Medical Institute, according to MSNBC. In his statement, quoted by MSNBC, Axel said: "I apologize for compromising the trust of my friends, students, and colleagues. I recognize the problems this has caused, and I will work to restore this trust." The Daily Beast quoted him saying that "the harm that he has caused to so many people, makes my association with him all the more painful and inexcusable." Both The Daily Beast and MSNBC reported that Columbia University said it had no evidence that Axel violated any law or university policy.
 
+## What the emails say
+
+The released files hold about 79 emails from Axel to Epstein and 46 from Epstein to Axel, from 2011 to 2019. On June 11, 2011, Axel wrote that he was writing a commencement address and that if he made progress, ["I would enjoy seeing you"](/files/EFTA00913131/). On January 26, 2012, Epstein [introduced Robert Trivers to him as "bright crazy funny"](/files/EFTA01844980/). In September 2012 Axel [said he could not come to "the Epstein salon"](/files/EFTA00942917/). On October 6, 2012, he [agreed to come to Epstein's house at 1:30](/files/EFTA00667154/).
+
+On October 15, 2012, an email told [Barbro Ehnbom](/people/barbro-ehnbom/) that [Epstein's Nobel prize friend at Columbia was Axel](/files/EFTA00403061/). In September 2014 Axel [asked about joining a flight home from Aspen](/files/EFTA00844629/). On June 28, 2017, Epstein invited him to dinner, and Axel [answered that he was in Israel until Friday](/files/EFTA02646116/). On September 14, 2018, Epstein [introduced him to Boris Nikolic](/files/EFTA01023054/).
+
 ## Is Richard Axel in the Epstein files?
 
 Yes. According to reporting by the Columbia Daily Spectator, MSNBC, and The Daily Beast, Richard Axel — the 2004 Nobel laureate and Columbia University neuroscientist — corresponded with Jeffrey Epstein, was invited to Epstein's island, and made multiple visits to Epstein's Manhattan home. Being named in the files is not evidence of any crime or wrongdoing; Columbia University said it found no evidence that Axel violated any law or university policy, and Axel publicly apologized and resigned from leadership positions in February 2026, calling his association with Epstein a serious error in judgment. See the sources above for the documented context.
 
-## Documents
+## Other records
 
-Primary-source records that reference Richard Axel. Inclusion in these documents is not, by itself, evidence of wrongdoing; Columbia University said it found no evidence that Axel violated any law or university policy.
-
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — Reporting on the records the Department of Justice released under the Epstein Files Transparency Act (per the Columbia Daily Spectator, MSNBC, and The Daily Beast) places Axel in the files numerous times, documenting at least nine years of correspondence with Epstein and an invitation to Epstein's island.
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: Reporting on the records the Department of Justice released under the Epstein Files Transparency Act (per the Columbia Daily Spectator, MSNBC, and The Daily Beast) places Axel in the files numerous times, documenting at least nine years of correspondence with Epstein and an invitation to Epstein's island.
 

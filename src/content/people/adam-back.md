@@ -1,14 +1,17 @@
 ---
 name: "Adam Back"
-seoTitle: "Is Adam Back in the Epstein files? — Cryptographer and CEO of Blockstream"
+seoTitle: "Is Adam Back in the Epstein files?"
 seoDescription: "Adam Back, cryptographer and Blockstream CEO, is named in the Epstein files over a 2014 island invitation and an Epstein-linked fund's Blockstream investment."
 aliases: []
 role: "British cryptographer; inventor of Hashcash; co-founder and CEO of Blockstream"
-image: "/images/people/adam-back.jpg"
 category: named-in-documents
 shortBio: "British cryptographer and cypherpunk who invented Hashcash in 1997 and co-founded the blockchain company Blockstream in 2014, becoming its CEO in 2016. He is named in the Epstein files in connection with a 2014 invitation to Epstein's island and a 2014 Blockstream investment by a fund in which Epstein was a limited partner; Back says all financial ties were divested within months."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/adam-back.jpg"
+imageCredit: "Alexleso75"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_Adam_Back_photographe_Alexandre_Sitter.webp"
 sources:
   - title: "Jeffrey Epstein Invested in Bitcoin Firm Blockstream, Invited Founder Adam Back to Island — Decrypt"
     url: "https://decrypt.co/356672/jeffrey-epstein-invested-bitcoin-firm-blockstream-invited-adam-back-island"
@@ -25,12 +28,18 @@ Back's documented appearance in connection with [Jeffrey Epstein](/people/jeffre
 
 In response, according to DL News (also dated February 3, 2026), Back stated on X that Blockstream met with Epstein, "who was described at the time as a limited partner in Ito's fund," that the fund "divested its shares 'a couple months later' due to a 'potential conflict of interest, and other concerns,'" and that "Blockstream has no direct nor indirect financial connection with Jeffrey Epstein, or his estate." Both Decrypt and DL News reported that Back did not address whether the island visit itself took place.
 
+## What the emails say
+
+The files have no email from Back to Epstein. Other people wrote to Epstein about him.
+
+On April 16, 2014, Back was on [a list of visitors](https://www.justice.gov/epstein/files/DataSet%209/EFTA00987642.pdf). Epstein said the visitors would pay for their own hotels and flights. On July 15, 2014, [Austin Hill](/people/austin-hill/) [offered Joi Ito and Epstein a bigger share, $500,000](/files/EFTA01917472/), in an $18 million seed round Hill was closing with Back.
+
+On November 4, 2014, [Vincenzo Iozzo](/people/vincenzo-iozzo/) [asked Epstein what he thought of Back](https://www.justice.gov/epstein/files/DataSet%209/EFTA00999891.pdf). On May 12, 2015, Ito [suggested a meeting](/files/EFTA02502972/) with Epstein, Back, [Seth Lloyd](/people/seth-lloyd/) and [Martin Nowak](/people/martin-nowak/) about "money and the future of finance". On May 14, 2015, Ito [offered Epstein dates in May and June 2015](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01803569.pdf) for it.
+
 ## Is Adam Back in the Epstein files?
 
 Yes. Adam Back is named in connection with the Jeffrey Epstein files over an April 2014 invitation to Epstein's island and a 2014 Blockstream investment made through a fund in which Epstein was a limited partner alongside Joichi Ito. Back has publicly stated that the fund divested its Blockstream stake within months over conflict-of-interest concerns and that Blockstream has no direct or indirect financial connection to Epstein or his estate. Being named in the files is not evidence of any crime or wrongdoing. See the sources above for the specific, documented context, and the note at the bottom of this page.
 
-## Documents
+## Other records
 
-Primary-source records that reference Adam Back. Inclusion in these documents is not, by itself, evidence of wrongdoing; Back says all financial ties were divested within months and denies any direct or indirect connection to Epstein or his estate.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The emails referencing Back are part of the Justice Department's Epstein Files Transparency Act disclosure (about 3 million pages released on January 30, 2026). Reporting on the release describes an April 19, 2014 email in which Epstein told Bitcoin developer Amir Taaki he had "Andy Back on my island this weekend," and a November 2014 exchange in which a venture capitalist asked Epstein's opinion of Back. Reviewers noted the documents do not suggest wrongdoing by Back.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The emails referencing Back are part of the Justice Department's Epstein Files Transparency Act disclosure (about 3 million pages released on January 30, 2026). Reporting on the release describes an April 19, 2014 email in which Epstein told Bitcoin developer Amir Taaki he had "Andy Back on my island this weekend," and a November 2014 exchange in which a venture capitalist asked Epstein's opinion of Back. Reviewers noted the documents do not suggest wrongdoing by Back.

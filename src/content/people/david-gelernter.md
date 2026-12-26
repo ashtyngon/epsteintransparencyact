@@ -1,14 +1,17 @@
 ---
 name: "David Gelernter"
-seoTitle: "Is David Gelernter in the Epstein files? — Yale University computer scientist"
+seoTitle: "Is David Gelernter in the Epstein files?"
 seoDescription: "David Gelernter, a Yale computer scientist, corresponded with Jeffrey Epstein from 2009 to 2015 and was relieved of teaching duties amid a 2026 Yale review."
 aliases: []
 role: "Yale University computer scientist; pioneer of parallel computation"
-image: "/images/people/david-gelernter.jpg"
 category: named-in-documents
 shortBio: "David Gelernter is a Yale University computer scientist known for pioneering work in parallel computation. Records released under the Epstein Files Transparency Act show he corresponded with Jeffrey Epstein from 2009 to 2015, and in February 2026 Yale relieved him of teaching duties pending a review. Being named is not evidence of wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/david-gelernter.jpg"
+imageCredit: "Repdan"
+imageLicense: "CC BY-SA 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:David_Gelernter.jpg"
 sources:
   - title: "Yale Professor David Gelernter Under Review, Says He's 'Very Glad' He Wrote Epstein Email — Newsweek"
     url: "https://www.newsweek.com/yale-david-gelernter-removed-teaching-jeffrey-epstein-emails-11508416"
@@ -25,12 +28,18 @@ Gelernter corresponded with Jeffrey Epstein from 2009 to 2015. Reporting by The 
 
 According to Newsweek, Yale suspended Gelernter from teaching pending a conduct review, and the university stated that it "does not condone the action taken by the professor or his described manner of providing recommendations for his students." Newsweek and The Nation both report that Gelernter defended himself: Newsweek quotes him saying "I'm very glad I wrote the note" and that he "did nothing that dishonored her in any conceivable way," and The Nation reports he characterized the disclosure as a violation of privacy and said he was unaware of Epstein's criminal history at the relevant time. The Nation notes Gelernter announced to his students on February 10, 2026 that he had been relieved of teaching his class.
 
+## What the emails say
+
+The files have about 180 emails from Gelernter to Epstein and about 12 from Epstein to him, from December 2009 to October 2015.
+
+On December 8, 2009, after talking with Epstein, Gelernter [told John Brockman](/files/EFTA00767669/): "I've never talked to a more interesting guy". In May 2011 he [wrote to Epstein about a patent case against Apple](/files/EFTA02002873/) and money for his company. On May 25, 2011, he [asked Epstein not to share ideas for a patent](/files/EFTA01997338/).
+
+On January 16, 2013, Epstein [thanked him "for last night"](/files/EFTA01910614/). On February 8, 2013, Epstein [asked](/files/EFTA01905582/): "how much for the paintings?" Gelernter said he had to check with his sales person. On October 23, 2015, Epstein [wrote about the company and wished him "great luck"](/files/EFTA00842674/).
+
 ## Is David Gelernter in the Epstein files?
 
 Yes. Reporting by Newsweek and The Nation, based on records released under the Epstein Files Transparency Act, documents that David Gelernter, a Yale professor, corresponded with Epstein from 2009 to 2015, and reports that Yale relieved Gelernter of teaching duties in February 2026 pending a review, with Gelernter publicly defending his conduct. Being named in the files is not, by itself, evidence of any crime or wrongdoing; the documented context here is correspondence and a disputed recommendation email, and Gelernter has stated his own account of those exchanges. See the sources above for the specific reporting.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference David Gelernter. Inclusion in these documents is not, by itself, evidence of wrongdoing; Gelernter has publicly defended his conduct and said he was unaware of Epstein's criminal history at the relevant time.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — Gelernter appears in email correspondence with Jeffrey Epstein released under the Epstein Files Transparency Act. As reported by The Nation, the exchanges run from 2009 to 2015 and include an October 2011 email recommending a Yale undergraduate; Yale relieved him of teaching duties in February 2026 pending a review. Gelernter's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: Gelernter appears in email correspondence with Jeffrey Epstein released under the Epstein Files Transparency Act. As reported by The Nation, the exchanges run from 2009 to 2015 and include an October 2011 email recommending a Yale undergraduate; Yale relieved him of teaching duties in February 2026 pending a review. Gelernter's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.

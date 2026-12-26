@@ -1,6 +1,6 @@
 ---
 name: "Dr. Thomas Magnani"
-seoTitle: "Thomas Magnani Epstein — Columbia Dental Faculty Ties Cut After Admissions Role"
+seoTitle: "Is Dr. Thomas Magnani in the Epstein files?"
 seoDescription: "Columbia University cut all ties with Dr. Thomas Magnani, formerly Jeffrey Epstein's dentist, after documents revealed he helped secure Epstein's girlfriend admission to the College of Dental Medicine."
 aliases:
   - "Thomas Magnani"
@@ -34,9 +34,19 @@ Columbia University announced on February 11, 2026 that it had cut all ties with
 
 Magnani's case illustrated how Epstein's network could penetrate academic institutions through personal service relationships — in this instance, a dentist-patient connection that evolved into apparent facilitation of admissions favoritism. His role in the dental college's admissions and volunteer leadership structures provided a mechanism through which a personal obligation to Epstein could be acted upon within an institutional setting.
 
-## Documents
+## What the emails say
 
-Primary-source records that reference Dr. Thomas Magnani. Inclusion in these documents is not, by itself, evidence of wrongdoing; Magnani has not been charged with any crime.
+The files we checked hold 56 emails from Magnani's side to Epstein and 56 from Epstein to him, sent between March 2012 and January 2019. Many are about dinners with deans of Columbia University's dental college.
 
-- **[Epstein's contact book ("black book")](https://www.justice.gov/ag/media/1391321/dl?inline)** — The redacted contact directory released by the DOJ lists a "Magnani, Dr." at a Madison Avenue, Manhattan office — a single contact-book entry consistent with his role as Epstein's dentist. No allegation attaches to the listing itself.
-- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)** — As reported by The New York Times, records released in early 2026 identified Magnani as the primary point of contact for securing the admission of Epstein's girlfriend to Columbia's College of Dental Medicine; these records form part of the broader body of Epstein files released under the Epstein Files Transparency Act.
+On April 23, 2012, Magnani's office wrote that the dean [wanted to meet Epstein in the evening](/files/EFTA00414663/). The visit was set for May 8, 2012 at Epstein's home. On September 4, 2012, Magnani asked for [a dinner with an interim dean](/files/EFTA00942381/). Another dinner was set for [January 14, 2013](/files/EFTA02151474/).
+
+On April 15, 2015, his office asked [how many people Epstein was bringing to a graduation](/files/EFTA00349204/). In October 2015 it asked if Epstein [had given money for a "giving day"](/files/EFTA02068822/).
+
+On February 14, 2018, Magnani wrote that the dean ["wants to take you out to dinner"](/files/EFTA02526482/). On February 23, 2018, his office asked Epstein to help him with ["the Columbia issue"](/files/EFTA02521926/). The email does not explain it. Epstein wrote: "Of course".
+
+On January 3, 2019, Magnani asked: ["is Apple a good buy?"](/files/EFTA01009529/) Epstein answered: "Yes".
+
+## Other records
+
+- **[Epstein's contact book ("black book")](https://www.justice.gov/ag/media/1391321/dl?inline)**: The redacted contact directory released by the DOJ lists a "Magnani, Dr." at a Madison Avenue, Manhattan office — a single contact-book entry consistent with his role as Epstein's dentist. No allegation attaches to the listing itself.
+- **[DOJ Epstein Files (full EFTA release portal)](https://www.justice.gov/epstein)**: As reported by The New York Times, records released in early 2026 identified Magnani as the primary point of contact for securing the admission of Epstein's girlfriend to Columbia's College of Dental Medicine; these records form part of the broader body of Epstein files released under the Epstein Files Transparency Act.

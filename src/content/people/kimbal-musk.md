@@ -1,14 +1,17 @@
 ---
 name: "Kimbal Musk"
-seoTitle: "Is Kimbal Musk in the Epstein files? — Businessman and restaurateur"
+seoTitle: "Is Kimbal Musk in the Epstein files?"
 seoDescription: "Kimbal Musk, businessman, restaurateur and brother of Elon Musk, appears in released Epstein emails through 2012-2013 social contact and an introduction; he disputes parts of the account."
 aliases: []
 role: "Businessman and restaurateur; brother of Elon Musk"
-image: "/images/people/kimbal-musk.jpg"
 category: named-in-documents
 shortBio: "Kimbal Musk is a businessman and restaurateur, brother of Elon Musk, and founder of The Kitchen Restaurant Group. He appears in released Jeffrey Epstein emails from around 2012-2013 documenting social contact and an introduction to a woman; Musk has disputed parts of the reporting."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/kimbal-musk.jpg"
+imageCredit: "1000x2020"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:KIMBAL_MUSK_OFFICIAL_HEADSHOT_(cropped).jpg"
 sources:
   - title: "How Boulder's Kimbal Musk appears in the newly released Epstein files — Boulder Reporting Lab"
     url: "https://boulderreportinglab.org/2026/02/11/how-boulders-kimbal-musk-appears-in-the-newly-released-epstein-files/"
@@ -27,43 +30,31 @@ Musk appears in released Epstein documents through emails dated to the early 201
 
 Musk has responded publicly. MS NOW reports that he wrote on X on February 9, 2026 that "Epstein did not introduce us. My only meeting with that demon was in his New York office during the day," and said the volume of emails was because Epstein "was subscribed to a newsletter I sent out to thousands of people every few weeks." Fortune similarly reports that Musk said he met the woman "through a friend" and that "Epstein did not introduce us," while also quoting an email in which he thanked Epstein and Nikolic for connecting him, writing, "I believe you both played a role."
 
+## What the emails say
+
+The released files have 28 emails from Musk that reached Epstein, dated 2012 to 2014. Several are newsletters, such as [one from June 26, 2013](/files/EFTA01967892/) on reaching 100 school gardens.
+
+On September 26, 2012, Musk wrote to Epstein: ["Sorry you missed the party. It was a blast."](/files/EFTA00944717/) He offered to meet the next week. The same day his office [suggested coffee on October 5, 2012](/files/EFTA01888383/).
+
+On October 22, 2012, Musk invited Boris Nikolic to watch a SpaceX return flight from the control room. Nikolic asked Epstein if he wanted to go, and Epstein answered: ["no, i need sun"](/files/EFTA01891893/). In April 2013, Epstein's plan for the Milken conference listed [a talk with Musk](/files/EFTA00391611/).
+
 ## Is Kimbal Musk in the Epstein files?
 
 Yes. Kimbal Musk, a businessman and restaurateur and the brother of Elon Musk, appears in released Epstein documents through emails dated to the early 2010s, according to Boulder Reporting Lab and Fortune. The reporting documents social contact with Epstein, an island invitation that the records do not show was taken up, and an introduction to a woman in Epstein's circle facilitated in part by associate Boris Nikolic. Musk has disputed parts of the account, saying Epstein did not introduce them and attributing the email volume to a mass newsletter, though Fortune notes an email in which he thanked Epstein and Nikolic for "connecting" him. Being named in the files is not evidence of any crime or wrongdoing.
 
-## Evidence
-
-These passages come from the Jeffrey Epstein emails released by the **U.S. Department of Justice**, as reported by Boulder Reporting Lab and Fortune, transcribed below, with our annotations connecting each to what this profile states.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released files — U.S. Department of Justice</span><span>2012–2013</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Jeffrey Epstein → Kimbal Musk, January 2013</p>
-      <p class="ev-body">“<mark class="ev-hl">You are invited to the island for a couple of days, come relax<sup class="ev-num">1</sup></mark>”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Boris Nikolic → Kimbal Musk, 2012–2013</p>
-      <p class="ev-body">Nikolic tells Musk to “be nice” to the woman because Epstein “<mark class="ev-hl">goes crazy when someone mistreats his girls/friends<sup class="ev-num">2</sup></mark>”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Jeffrey Epstein, June 2013</p>
-      <p class="ev-body">“<mark class="ev-hl">I gave another girl to kimball and he is thrilled<sup class="ev-num">3</sup></mark>”</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> Island invitation — January 2013</b><p>The 2013 island invitation referenced in this profile. Boulder Reporting Lab notes the documents do not establish that Musk traveled to Epstein's private island.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> Nikolic introduction — 2012–2013</b><p>Backs this profile's account of an introduction to a woman in Epstein's circle facilitated in part by associate Boris Nikolic, a former Bill &amp; Melinda Gates Foundation science adviser. Musk later said he met the woman "through a friend" and that "Epstein did not introduce us," while also thanking Epstein and Nikolic in an email — "I believe you both played a role."</p></div>
-    <div class="ev-note"><b><span class="ev-badge">3</span> "I gave another girl to kimball" — June 2013</b><p>Per Fortune, Epstein wrote this line in a June 2013 email. Being named is not evidence of wrongdoing; Musk has disputed parts of the reporting.</p></div>
-  </div>
+  <p class="ev-from">Jeffrey Epstein to Kimbal Musk, January 2013</p>
+  <p class="ev-body">“You are invited to the island for a couple of days, come relax”</p>
+  <p class="ev-from">Boris Nikolic to Kimbal Musk, 2012–2013</p>
+  <p class="ev-body">Nikolic tells Musk to “be nice” to the woman because Epstein “goes crazy when someone mistreats his girls/friends”</p>
+  <p class="ev-from">Jeffrey Epstein, June 2013</p>
+  <p class="ev-body">“I gave another girl to kimball and he is thrilled”</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that reference Kimbal Musk. Inclusion in these documents is not, by itself, evidence of wrongdoing; Musk has disputed parts of the reporting.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The records the Justice Department released in January 2026 include emails that mention Musk. Boulder Reporting Lab found more than 300 documents that refer to him, including invitations and messages about an introduction to a woman in Epstein's circle.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The records the Justice Department released in January 2026 include emails that mention Musk. Boulder Reporting Lab found more than 300 documents that refer to him, including invitations and messages about an introduction to a woman in Epstein's circle.

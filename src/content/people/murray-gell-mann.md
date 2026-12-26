@@ -8,6 +8,10 @@ category: named-in-documents
 shortBio: "Murray Gell-Mann was a Nobel Prize-winning physicist and a co-founder of the Santa Fe Institute. Jeffrey Epstein helped fund his research, including after Epstein's 2008 conviction. He died in 2019."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/murray-gell-mann.jpg"
+imageCredit: "World Economic Forum"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_(cropped).jpg"
 sources:
   - title: "Jeffrey Epstein files shed light on ties to Santa Fe Institute scientists (Santa Fe New Mexican / Yahoo News)"
     url: "https://www.yahoo.com/news/articles/jeffrey-epstein-files-shed-light-045900264.html"

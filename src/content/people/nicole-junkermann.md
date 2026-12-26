@@ -1,14 +1,17 @@
 ---
 name: "Nicole Junkermann"
-seoTitle: "Is Nicole Junkermann in the Epstein files? — German businesswoman and investor"
+seoTitle: "Is Nicole Junkermann in the Epstein files?"
 seoDescription: "Nicole Junkermann, German investor and founder of NJF Holdings, is named in the Epstein files over years of email correspondence; her spokesperson says she was deceived."
 aliases: []
 role: "German businesswoman and investor; founder of NJF Holdings"
-image: "/images/people/nicole-junkermann.jpg"
 category: named-in-documents
 shortBio: "Nicole Junkermann is a German businesswoman and investor who founded the investment firm NJF Holdings. Documents released as part of the Epstein files show she was in email correspondence with Jeffrey Epstein over several years, including after his 2008 conviction; her spokesperson said she was 'completely deceived and misled by him.' Being named is not evidence of wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/nicole-junkermann.jpg"
+imageCredit: "UK Department of Health and Social Care"
+imageLicense: "OGL 3"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nicole_Junkermann-2018.jpg"
 sources:
   - title: "Trustee steps down from Catherine and Prince William's charity after emails with Jeffrey Epstein emerge — GB News"
     url: "https://www.gbnews.com/royal/royal-news-kate-middleton-prince-william-charity-trustee-epstein"
@@ -27,38 +30,29 @@ Documents in the released files show that Junkermann and Epstein exchanged email
 
 In response, Junkermann's spokesperson said, as quoted by The Tab: "The scale of Jeffrey Epstein's crimes is appalling. As a woman and a mother, Nicole was completely deceived and misled by him and deeply regrets their conversations regarding personal and professional matters." The Tab reported that Epstein asked for her help in some messages, including with finding employees, and that no evidence suggests she accepted any such requests. Junkermann is named as a contact and associate; she is not alleged in these sources to be a victim or a perpetrator of any crime.
 
+## What the emails say
+
+The released files hold about 1,088 emails from Junkermann to Epstein and 1,376 from Epstein to Junkermann, from 2011 to 2019. On January 18, 2011, when Epstein was due in Paris, she wrote, ["I would like to see you"](/files/EFTA02016237/). On March 18, 2013, she [asked if he knew about David Stern's undersea cable deal](/files/EFTA00956807/).
+
+On March 31, 2014, Epstein introduced her to [Ariane de Rothschild](/people/ariane-de-rothschild/), and Junkermann [called him "our dear friend, Jeffrey"](/files/EFTA00986653/). In June 2014 he [introduced her to Boris Nikolic](/files/EFTA00683950/). In February 2016 [Ehud Barak](/people/ehud-barak/) [told Epstein and Junkermann about a payment to a start-up](/files/EFTA00834030/).
+
+On December 25, 2017, she [sent Epstein a photo with the subject "We miss you"](/files/EFTA00937329/) and copied Stern. In April 2019 Epstein wrote that his Chinese contacts were waiting for documents. She [answered that she was relying on "third party information"](/files/EFTA02634566/).
+
 ## Is Nicole Junkermann in the Epstein files?
 
 Yes. The sources reviewed for this profile document that Nicole Junkermann is named in the Epstein files, principally through years of email correspondence with Jeffrey Epstein that continued after his 2008 conviction, as reported by GB News, The Tab, and The Sunday Guardian. Her spokesperson has said she was "completely deceived and misled" by Epstein and "deeply regrets" their conversations. Being named in the files is not evidence of any crime or wrongdoing; people appear in these documents in many contexts, including correspondence, contact lists, and flight logs. See the sources above for the specific documented context.
 
-## Evidence
-
-These passages come from news reports on the released Epstein files, with our annotations connecting each to what this profile states.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released files — DOJ (EFTA release)</span><span>Emails to 2019</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Email from Nicole Junkermann</p>
-      <p class="ev-body">In one email she referred to Epstein as “<mark class="ev-hl">Mr Wonderful<sup class="ev-num">1</sup></mark>”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Released files</p>
-      <p class="ev-body"><mark class="ev-hl">An account under her name was named 3,475 times in the files, with extensive email communication that continued until 2019.<sup class="ev-num">2</sup></mark></p>
-    </div>
-    <p class="ev-foot">Summarized from news reports on the released documents. Not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> "Mr Wonderful"</b><p>GB News, citing The Telegraph, reported that Junkermann used this phrase in one email sent while Epstein was in jail.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> Named 3,475 times</b><p>The Tab reported the count and "extensive email communication". Her spokesperson said she was "completely deceived and misled by him" and "deeply regrets" their conversations.</p></div>
-  </div>
+  <p class="ev-from">Email from Nicole Junkermann</p>
+  <p class="ev-body">In one email she referred to Epstein as “Mr Wonderful”</p>
+  <p class="ev-from">Released files</p>
+  <p class="ev-body">An account under her name was named 3,475 times in the files, with extensive email communication that continued until 2019.</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Nicole Junkermann. Inclusion in these documents is not, by itself, evidence of wrongdoing; her spokesperson has said she was "completely deceived and misled" by Epstein and "deeply regrets" their conversations.
-
-- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)** — The Tab reported that an account under Junkermann's name is named 3,475 times in the released files. GB News, citing The Telegraph, reported that she referred to Epstein as "Mr Wonderful" in one email.
+- **[DOJ Epstein Files (EFTA release portal)](https://www.justice.gov/epstein)**: The Tab reported that an account under Junkermann's name is named 3,475 times in the released files. GB News, citing The Telegraph, reported that she referred to Epstein as "Mr Wonderful" in one email.

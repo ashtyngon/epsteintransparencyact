@@ -8,6 +8,10 @@ category: associate
 shortBio: "Linda Stone is a former Apple and Microsoft executive who sat on the MIT Media Lab's advisory council. An outside review for MIT found that she introduced Jeffrey Epstein to Joi Ito, the lab's director, in February 2013."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/linda-stone.jpg"
+imageCredit: "Joi"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:LindaStoneJI1.jpg"
 sources:
   - title: "Report Concerning Jeffrey Epstein's Interactions with MIT (Goodwin Procter for MIT)"
     url: "https://facultygovernance.mit.edu/sites/default/files/20200121GoodwinProcterReport.pdf"
@@ -27,3 +31,13 @@ Ito then wrote to a colleague that Epstein "has a tainted past, but Linda assure
 The Tech, MIT's student newspaper, reported in February 2026 that the Justice Department release includes emails between Stone and Epstein from 2010 and 2012 and a message she sent him in October 2016.
 
 Being named in the files is not evidence of any crime or wrongdoing.
+
+## What the emails say
+
+The released files have 23 emails from Stone to Epstein and 10 from Epstein to Stone, dated 2009 to 2016.
+
+On January 2, 2010, Stone [offered to meet Epstein on his island or in West Palm Beach](/files/EFTA00765752/) in February 2010. On June 18, 2010, Stone [thanked Epstein for a place to stay in New York](/files/EFTA02408337/).
+
+In February 2013, Stone introduced Epstein to Joi Ito of the MIT Media Lab. Ito [answered on February 28, 2013](/files/EFTA01901077/): "Would love to have you over."
+
+On August 12, 2015, Stone wrote to Epstein: ["Please tell me Trump will not win the election"](/files/EFTA02492283/). On April 4, 2016, Stone was in New York and [asked if Epstein was around](/files/EFTA02054898/).

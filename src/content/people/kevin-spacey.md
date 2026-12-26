@@ -1,15 +1,18 @@
 ---
 name: "Kevin Spacey"
-seoTitle: "Is Kevin Spacey in the Epstein files? — Actor"
+seoTitle: "Is Kevin Spacey in the Epstein files?"
 seoDescription: "Kevin Spacey, an American actor, appears on a 2002 Epstein flight log alongside Bill Clinton during a humanitarian trip; he is not accused of wrongdoing in the records."
 aliases: []
 role: "Actor"
-image: "/images/people/kevin-spacey.jpg"
 category: named-in-documents
 shortBio: "Kevin Spacey is an American actor named in connection with the Jeffrey Epstein files through a 2002 trip toward Africa aboard a plane owned by Epstein that also carried former president Bill Clinton. Spacey has said he was invited by Clinton on a humanitarian mission and only later learned the aircraft was Epstein's. He is not accused of wrongdoing in the records."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2002-08-21
+image: "/images/people/kevin-spacey.jpg"
+imageCredit: "Harald Krichel"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kevin_Spacey-9243.jpg"
 sources:
   - title: "Inside shared flight Bill Clinton and Kevin Spacey took on Epstein's private jet — The Mirror US"
     url: "https://www.themirror.com/news/us-news/inside-shared-flight-bill-clinton-1003235"
@@ -24,13 +27,19 @@ Spacey is connected to the Epstein records through a 2002 trip. The flight recor
 
 Spacey has addressed the trip publicly, saying he later learned that the aircraft used for the humanitarian mission was owned by Epstein. As quoted by The Mirror US, Spacey said, "I have since learned who he [Epstein] is and I have since been able to go back and find out that the airplane that we flew on for this humanitarian mission was owned by Jeffrey Epstein."
 
+## What the emails say
+
+The released files have no emails between Spacey and Epstein.
+
+In an FBI email from July 2019, a doctor who had worked with Bill Clinton's Secret Service detail describes a trip to Africa on Epstein's plane in 2002 and says [Spacey was also on board](https://www.justice.gov/epstein/files/DataSet%209/EFTA00173729.pdf). A biography page in the files says that Epstein [flew Clinton, Spacey and Chris Tucker to Africa](https://www.justice.gov/epstein/files/DataSet%209/EFTA01183205.pdf) in September 2002.
+
+Spacey is also named in film news that was sent to or by Epstein. One is [an article from November 2010](https://www.justice.gov/epstein/files/DataSet%209/EFTA00777024.pdf) that mentions the film "Margin Call". Another is [a Tribeca Film Festival newsletter from March 2016](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02057660.pdf).
+
 ## Is Kevin Spacey in the Epstein files?
 
 Yes. Kevin Spacey is named in the Epstein flight records as a passenger on a 2002 trip aboard a plane owned by Jeffrey Epstein that also carried former president Bill Clinton, on what has been described as a humanitarian mission focused on HIV/AIDS. Spacey has said he was invited by Clinton and only afterward learned the aircraft belonged to Epstein. Being named in these records is not evidence of any crime or wrongdoing, and the sourced reporting does not allege criminal conduct by Spacey in connection with the trip. See the sources below for the documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Kevin Spacey. Inclusion in these records is not, by itself, evidence of wrongdoing; the reporting does not allege criminal conduct by Spacey.
-
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — Pilot manifests for Epstein's aircraft record Spacey as a passenger on the 2002 Africa trip he has described, including a logged segment carrying Spacey alongside Bill Clinton.
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Spacey is referenced in the records unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433): a flight/contact entry lists "President Clinton, Kevin Spacey," and deponents were questioned about whether they had met him, with one witness recalling nothing of note about him.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: Pilot manifests for Epstein's aircraft record Spacey as a passenger on the 2002 Africa trip he has described, including a logged segment carrying Spacey alongside Bill Clinton.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Spacey is referenced in the records unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433): a flight/contact entry lists "President Clinton, Kevin Spacey," and deponents were questioned about whether they had met him, with one witness recalling nothing of note about him.

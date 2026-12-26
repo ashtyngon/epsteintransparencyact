@@ -1,6 +1,6 @@
 ---
 name: "Leslie Wexner"
-seoTitle: "Les Wexner & Epstein — Victoria's Secret, Mansion Transfer"
+seoTitle: "Is Leslie Wexner in the Epstein files?"
 seoDescription: "Les Wexner gave Epstein sweeping power of attorney. His Manhattan mansion went to Epstein, who paid roughly $20M via a structured deal. Deposed by Congress in 2026 after DOJ files labeled him a 'co-conspirator.'"
 aliases:
   - "Les Wexner"
@@ -12,8 +12,11 @@ notableConnections:
   - jeffrey-epstein
   - ghislaine-maxwell
 firstMentionedDate: 2002-09-01
-image: "/images/people/leslie-wexner.jpg"
 sensitive: false
+image: "/images/people/leslie-wexner.jpg"
+imageCredit: "Oversight Committee"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Les_Wexner_deposition_(cropped).png"
 sources:
   - title: "Les Wexner and Jeffrey Epstein: What We Know — New York Times"
     url: "https://www.nytimes.com/2019/07/25/business/jeffrey-epstein-les-wexner-l-brands.html"
@@ -126,35 +129,26 @@ What is established is that Wexner gave Epstein extraordinary control over his f
 
 Wexner has claimed he was unaware of the abuse, unaware of the misuse of his brand, and a victim of financial misappropriation. Congress has subpoenaed him to explain how all of that was possible. The question is not whether Wexner was formally involved in the trafficking — there is no evidence of that. The question is how a billionaire who granted another person total control over his finances, his property, and his most valuable brand failed to detect or prevent the abuse that was conducted using those assets.
 
-## Evidence
+## What the emails say
 
-These are documented facts drawn from primary records named in this profile — **bank documents and Justice Department records** on the mansion transaction, and a **2019 FBI document** in the DOJ release; the annotations connect each to what this profile states, including Wexner's account.
+This site found no emails between Wexner and Epstein in the Justice Department release. Wexner's name is in emails between other people.
+
+On April 5, 2003, Philip Levine sent Ghislaine Maxwell emails about [setting up a meeting in Paris for Epstein](/files/EFTA02332529/). Levine described Epstein as Wexner's financial adviser. On September 5, 2012, staff [asked each other for Wexner's mailing address](/files/EFTA00405947/).
+
+On September 15, 2018, Epstein was sent [a news item about Wexner leaving the Republican Party](/files/EFTA01023031/). A Google news alert from July 15, 2019 has [an article that calls Wexner and Leon Black Epstein's clients](/files/EFTA01416828/).
+
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released files &amp; bank records — DOJ / FBI</span><span>1998 · 2019</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Bank documents &amp; DOJ records · Nov. 1998</p>
-      <p class="ev-body"><mark class="ev-hl">Epstein acquired 9 East 71st Street through a corporation for $20 million — about $10 million up front, the balance backed by a $10 million promissory note and a personal guaranty Epstein signed<sup class="ev-num">1</sup></mark>.</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">2019 FBI document (DOJ release)</p>
-      <p class="ev-body"><mark class="ev-hl">Listed Wexner among possible “co-conspirators” in the Epstein investigation<sup class="ev-num">2</sup></mark>; his name was initially redacted and later read aloud on the House floor.</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. Text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> Mansion transaction — 1998</b><p>The structured, entity-level transfer at the center of this profile. Wexner says Epstein bought the house for what he was told was the appraised value; the bank and DOJ records reported in 2026 indicate roughly $20 million paid via an initial payment plus a $10 million promissory note.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> “co-conspirators” list — 2019</b><p>The basis for this profile’s statement that DOJ materials named Wexner a “co-conspirator.” He has never been charged; his representative says the lead prosecutor stated at the time that Wexner was “not a co-conspirator nor a target,” and reporting noted only “limited evidence” tying him to Epstein’s crimes.</p></div>
-  </div>
+  <p class="ev-from">Bank documents &amp; DOJ records, Nov. 1998</p>
+  <p class="ev-body">Epstein acquired 9 East 71st Street through a corporation for $20 million — about $10 million up front, the balance backed by a $10 million promissory note and a personal guaranty Epstein signed.</p>
+  <p class="ev-from">2019 FBI document (DOJ release)</p>
+  <p class="ev-body">Listed Wexner among possible “co-conspirators” in the Epstein investigation; his name was initially redacted and later read aloud on the House floor.</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://oversight.house.gov/release/oversight-committee-releases-epstein-records-provided-by-the-department-of-justice/" target="_blank" rel="noopener">House Oversight — DOJ records release ↗</a> · <a href="https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/" target="_blank" rel="noopener">Giuffre v. Maxwell unsealed records ↗</a></p>
+<p class="ev-src">Sources: <a href="https://oversight.house.gov/release/oversight-committee-releases-epstein-records-provided-by-the-department-of-justice/" target="_blank" rel="noopener">House Oversight — DOJ records release</a>, <a href="https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/" target="_blank" rel="noopener">Giuffre v. Maxwell unsealed records</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Leslie Wexner. Inclusion in these documents is not, by itself, evidence of wrongdoing; Wexner has never been charged with any crime, denies any knowledge of Epstein's abuse, and says he was himself a victim of Epstein's financial misappropriation.
-
-- **[Giuffre v. Maxwell — unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)** — Wexner is named throughout records unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). The references are largely investigative questions — for example, deposition exchanges about whether Maria Farmer was ever at Wexner's Ohio property, and a note that several of Epstein's assistants invoked the Fifth Amendment when questioned about a list of names that included his. No filing accuses Wexner of abuse.
-- **[House Oversight Committee — records provided by DOJ (2025)](https://oversight.house.gov/release/oversight-committee-releases-epstein-records-provided-by-the-department-of-justice/)** — Among the DOJ investigative records in this release, a 2019 FBI document listed Wexner among possible "co-conspirators" in the Epstein investigation; his name was initially redacted and was later read aloud on the House floor. Wexner's representative says the lead prosecutor stated at the time that Wexner was "not a co-conspirator nor a target," and he was never charged.
+- **[Giuffre v. Maxwell: unsealed court records (Jan. 2024)](https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/)**: Wexner is named throughout records unsealed in this civil case (U.S. District Court, S.D.N.Y., No. 1:15-cv-07433). The references are largely investigative questions — for example, deposition exchanges about whether Maria Farmer was ever at Wexner's Ohio property, and a note that several of Epstein's assistants invoked the Fifth Amendment when questioned about a list of names that included his. No filing accuses Wexner of abuse.
+- **[House Oversight Committee: records provided by DOJ (2025)](https://oversight.house.gov/release/oversight-committee-releases-epstein-records-provided-by-the-department-of-justice/)**: Among the DOJ investigative records in this release, a 2019 FBI document listed Wexner among possible "co-conspirators" in the Epstein investigation; his name was initially redacted and was later read aloud on the House floor. Wexner's representative says the lead prosecutor stated at the time that Wexner was "not a co-conspirator nor a target," and he was never charged.

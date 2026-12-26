@@ -1,6 +1,6 @@
 ---
 name: "Kamala Harris"
-seoTitle: "Kamala Harris Epstein Files — Why Biden Admin Didn't Release"
+seoTitle: "Is Kamala Harris in the Epstein files?"
 seoDescription: "Former VP explained Biden DOJ didn't release files to preserve independence. Contrasted with Trump's suppression after learning his name appeared."
 aliases: []
 role: "Vice President of the United States (2021-2025)"
@@ -8,6 +8,9 @@ category: "official"
 shortBio: "Former Vice President who, in a post-election interview, explained the Biden administration's position on DOJ independence regarding the Epstein files — articulating the constitutional principle that the President should not direct prosecutorial decisions."
 notableConnections: []
 image: "/images/people/kamala-harris.jpg"
+imageCredit: "Lawrence Jackson"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kamala_Harris_Vice_Presidential_Portrait.jpg"
 sources:
   - title: "What's Next Now That Trump Has Signed a Bill Releasing the Epstein Files — NPR"
     url: "https://www.npr.org/2025/11/20/g-s1-98477/trump-signed-bill-releasing-epstein-files"
@@ -35,3 +38,9 @@ Drawing on her prosecutorial background, Harris argued that political interferen
 Legal scholars largely agreed with Harris's description of DOJ independence as a foundational norm. Some survivors' advocates, while acknowledging the principle, noted that the Biden administration could have pursued legislative solutions — such as supporting the Epstein Transparency Act earlier — that facilitated disclosure without directing specific prosecutorial decisions.
 
 Harris was not involved in any Epstein-related investigations and has no documented connection to Epstein or his associates.
+
+## What the emails say
+
+The released files have no emails between Harris and Epstein. Harris's name is in newsletters and news briefings that were in other people's mail.
+
+A Law360 newsletter from December 2018 says Harris would [keep a seat on the Senate Judiciary Committee](https://www.justice.gov/epstein/files/DataSet%208/EFTA00032410.pdf). A New York politics newsletter from February 2019 lists [a meeting with the Rev. Al Sharpton](https://www.justice.gov/epstein/files/DataSet%209/EFTA00105323.pdf) in Manhattan. A Bloomberg newsletter from October 2019 reports [cuts to campaign staff](https://www.justice.gov/epstein/files/DataSet%209/EFTA00083661.pdf). An FBI news briefing from November 2020 names Harris in [a report on the Senate](https://www.justice.gov/epstein/files/DataSet%209/EFTA00148398.pdf).

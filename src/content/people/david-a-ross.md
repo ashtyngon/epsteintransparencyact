@@ -1,6 +1,6 @@
 ---
 name: "David A. Ross"
-seoTitle: "David A. Ross Epstein — Art World Leader Resigns After Emails Surface"
+seoTitle: "Is David A. Ross in the Epstein files?"
 seoDescription: "Art world leader David A. Ross resigned from the School of Visual Arts after emails revealed a friendship with Jeffrey Epstein spanning decades."
 aliases: []
 role: "Art world leader, former department chair at the School of Visual Arts"
@@ -30,8 +30,10 @@ Ross resigned from his position as department chair at the School of Visual Arts
 
 Ross's case reflected a pattern visible across the Epstein file releases: figures whose professional reputations rested on institutional credibility and cultural authority found that their associations with Epstein — however indirect their professional intersections with him may have been — carried significant reputational consequences once documented in released files. His connections to the Whitney Museum, the San Francisco Museum of Modern Art, and the Institute of Contemporary Art made his Epstein association notable within arts philanthropy and museum circles, where donor and trustee relationships often intersect with major financial networks.
 
-## Documents
+## What the emails say
 
-Primary-source records that name or reference David A. Ross. Inclusion in these documents is not, by itself, evidence of wrongdoing.
+On July 22, 2009, Epstein wrote to Ross: "free and home". Ross [answered](/files/EFTA02440436/): "it was an undeserved punishment foisted upon you by jealous creeps." On October 18, 2009, Ross [asked about his travel plans](/files/EFTA02438573/). On December 30, 2009, he [wished Epstein a great 2010](/files/EFTA02432118/): "It HAS to be better than 2009." On August 2, 2015, Epstein [asked Ross if he was out west](/files/EFTA00849734/).
 
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — Ross appears in email correspondence released under the Epstein Transparency Act, which the New York Times reported showed a friendship with Jeffrey Epstein spanning decades. The emails prompted his February 2026 resignation as department chair at the School of Visual Arts. Ross's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.
+## Other records
+
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: Ross appears in email correspondence released under the Epstein Transparency Act, which the New York Times reported showed a friendship with Jeffrey Epstein spanning decades. The emails prompted his February 2026 resignation as department chair at the School of Visual Arts. Ross's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.

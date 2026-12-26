@@ -1,14 +1,17 @@
 ---
 name: "David Schoen"
-seoTitle: "Is David Schoen in the Epstein files? — Defense and civil-rights attorney"
+seoTitle: "Is David Schoen in the Epstein files?"
 seoDescription: "David Schoen is an American defense and civil-rights attorney who met Jeffrey Epstein in 2008 and says Epstein asked him to take over his defense in 2019."
 aliases: []
 role: "American defense and civil-rights attorney"
-image: "/images/people/david-schoen.jpg"
 category: legal
 shortBio: "David Schoen is an American attorney known for federal criminal defense and civil-rights litigation. He first met Jeffrey Epstein around the time of Epstein's 2008 case and, by his own account, met with Epstein at a federal jail in August 2019 — shortly before Epstein's death — when Epstein asked him to take over his defense. Schoen later represented Donald Trump in his second impeachment trial and has publicly questioned the official ruling that Epstein died by suicide."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/david-schoen.jpg"
+imageCredit: "United States Senate"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:David_Schoen.png"
 sources:
   - title: "Who is David Schoen? Donald Trump's Impeachment Lawyer Worked for Jeffrey Epstein — Newsweek"
     url: "https://www.newsweek.com/who-david-schoen-donald-trump-impeachment-lawyer-worked-jeffrey-epstein-1565698"
@@ -25,12 +28,18 @@ In interviews cited by Newsweek, Schoen has described how he came to be involved
 
 Schoen has also publicly questioned the official determination that Epstein died by suicide. He has said Epstein appeared "animated and energized" after their meeting and eager to fight the case, and stated, "I don't think it was a suicide." Schoen has said he had arranged to meet Epstein again around the time of Epstein's death but postponed the meeting. Epstein died at the Manhattan jail in August 2019 in what was officially ruled a suicide.
 
+## What the emails say
+
+The files have 11 emails from Schoen to Epstein and 25 from Epstein to him, from 2013 to 2019. On February 25, 2010, Epstein got [a reminder to call Schoen](/files/EFTA02429037/).
+
+On February 22, 2019, Schoen [sent Epstein a Fox News story](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02634196.pdf) on a judge's ruling that prosecutors broke the law in the 2007 deal. On February 26, 2019, he [was on his way to see Epstein in New York](/files/EFTA02275528/). On February 28, 2019, he [sent Epstein a Justice Department opinion on crime victims' rights](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02634105.pdf). That day he also [told Epstein that two groups were paying for his trip to Israel](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02633170.pdf).
+
+On March 17, 2019, he [asked Epstein if there was anything new in the case](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02637111.pdf).
+
 ## Is David Schoen in the Epstein files?
 
 David Schoen is publicly documented as one of the attorneys connected to Jeffrey Epstein. By his own account, reported by Newsweek, he met with Epstein at a federal jail in August 2019, shortly before Epstein's death, and Epstein asked him to take over his criminal defense. Being named or appearing in connection with the Epstein matter is not evidence of any crime or wrongdoing; people appear in these documents and reporting in many contexts, including as attorneys, correspondents, or associates. The sources below reflect the specific, documented context for Schoen, including his own public statements.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference David Schoen. Inclusion in these documents is not, by itself, evidence of wrongdoing; Schoen has not been charged with any crime.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — Emails between Schoen and Epstein are in the files released by the Justice Department. They include a message Schoen sent on February 28, 2019 (EFTA02633170). Schoen's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: Emails between Schoen and Epstein are in the files released by the Justice Department. They include a message Schoen sent on February 28, 2019 (EFTA02633170). Schoen's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.

@@ -1,15 +1,18 @@
 ---
 name: "Dean Kamen"
-seoTitle: "Is Dean Kamen in the Epstein files? — Inventor, founder of FIRST"
+seoTitle: "Is Dean Kamen in the Epstein files?"
 seoDescription: "Dean Kamen, inventor and FIRST founder, appears in released Epstein photos and emails. He says he was unaware of Epstein's crimes; a FIRST review found no misconduct."
 aliases:
   - "Dean Lawrence Kamen"
 role: "American engineer and inventor; founder of FIRST and DEKA"
-image: "/images/people/dean-kamen.jpg"
 category: named-in-documents
 shortBio: "Dean Kamen is an American engineer and inventor known for the Segway and for founding the youth STEM organization FIRST. His name appears in photographs and emails released from Jeffrey Epstein's records. Kamen says he was unaware of Epstein's crimes; an independent FIRST review found no evidence of misconduct, though he acknowledged errors in judgment and resigned from the FIRST board in March 2026."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/dean-kamen.jpg"
+imageCredit: "US Department of Education"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dean_Kamen_at_MAGNET_in_Cleveland_-_2025_(cropped).jpg"
 sources:
   - title: "Kamen resigns from FIRST robotics in wake of Epstein ties — New Hampshire Public Radio"
     url: "https://www.nhpr.org/nh-news/2026-03-12/dean-kamen-resigns-first-epstein-nh-newhampshire"
@@ -26,13 +29,19 @@ Kamen's name surfaced in records connected to [Jeffrey Epstein](/people/jeffrey-
 
 Kamen has said he was unaware of Epstein's crimes. He told the *Union Leader*, "I have no knowledge of any of the horrific actions of Jeffrey Epstein other than what I have learned from news reports," and said the released photo was likely taken at one of the conferences or fundraisers he attended on Branson's Necker Island. NHPR reported that Kamen was placed on voluntary leave from FIRST in January 2026 and voluntarily resigned from its board in March 2026, stating, "I only wish that I had been more careful, particularly given the faith that the FIRST community has placed in me," and that he supported "justice for all of his victims." FIRST Board Chair Laurie Leshin said an independent review "found no evidence of misconduct" by Kamen, while noting that "Dean has acknowledged errors in judgment by not avoiding any connection with Jeffrey Epstein." Both outlets reported that Kamen has not been accused of any criminal wrongdoing.
 
+## What the emails say
+
+The files have about 51 emails from Kamen to Epstein and about 82 from Epstein to him.
+
+On March 26, 2013, Epstein [invited Kamen to his island](/files/EFTA00957330/): "why don't you fly down for two days". On March 31, 2013, Kamen [asked if April 12 and 13, 2013 would work](/files/EFTA00690767/). On April 11, 2013, Epstein was told that Kamen [would bring his friend Greg Wyler](/files/EFTA02142152/). The same day [Richard Branson](/people/richard-branson/) [invited Epstein to a lunch](/files/EFTA01895914/) that Kamen and Wyler were also going to.
+
+On August 17, 2013, Epstein [introduced Kamen to someone at the World Bank](/files/EFTA00968441/). On September 11, 2015, Epstein [asked him about a](/files/EFTA00846529/) "light show for top of island?" On September 16, 2015, Epstein [told him he could have a speaker at a ministers' event](/files/EFTA00846055/) at the UN. On December 15, 2015, Epstein [introduced him to Boris Nikolic](/files/EFTA00636254/).
+
 ## Is Dean Kamen in the Epstein files?
 
 Yes. According to the sources cited here, Dean Kamen appears in records released from Jeffrey Epstein's estate and the Justice Department, including a December 2025 photograph, 2003 flight logs, and emails documenting more than a decade of contact and a 2013 visit to Epstein's island. Being named in or appearing in these documents is not evidence of any crime or wrongdoing. Kamen has said he had no knowledge of Epstein's conduct beyond news reports, an independent FIRST review found no evidence of misconduct by him, and he has not been accused of any criminal wrongdoing. See the sources below for the documented context.
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Dean Kamen. Inclusion in these documents is not, by itself, evidence of wrongdoing; Kamen says he was unaware of Epstein's crimes, an independent FIRST review found no evidence of misconduct by him, and he has not been accused of any criminal wrongdoing.
-
-- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)** — As reported by the Union Leader, 2003 flight logs list Kamen's name on a private flight with Epstein from New York to California.
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — New Hampshire Public Radio reported that released Justice Department emails show Kamen and Epstein in contact for more than a decade, including a 2009 email in which Epstein coordinated a $10,000 donation to a FIRST affiliate and a 2013 visit by Kamen to Epstein's Caribbean island, after which Kamen emailed describing it as a "magical place." Kamen's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.
+- **[Epstein flight logs](https://www.justice.gov/ag/media/1391276/dl?inline)**: As reported by the Union Leader, 2003 flight logs list Kamen's name on a private flight with Epstein from New York to California.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: New Hampshire Public Radio reported that released Justice Department emails show Kamen and Epstein in contact for more than a decade, including a 2009 email in which Epstein coordinated a $10,000 donation to a FIRST affiliate and a 2013 visit by Kamen to Epstein's Caribbean island, after which Kamen emailed describing it as a "magical place." Kamen's name does not appear in the Jan. 2024 Giuffre v. Maxwell unsealing.

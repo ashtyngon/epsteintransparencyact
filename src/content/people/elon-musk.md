@@ -1,14 +1,17 @@
 ---
 name: "Elon Musk"
-seoTitle: "Is Elon Musk in the Epstein files? — Businessman; CEO of Tesla and SpaceX"
+seoTitle: "Is Elon Musk in the Epstein files?"
 seoDescription: "Elon Musk, CEO of Tesla and SpaceX, appears in released Epstein documents through 2012-2014 emails discussing the island; he says he declined to visit."
 aliases: []
 role: "Businessman; CEO of Tesla and SpaceX and owner of X"
-image: "/images/people/elon-musk.jpg"
 category: named-in-documents
 shortBio: "Elon Musk is a businessman known for leading Tesla and SpaceX. He appears in released Jeffrey Epstein documents through email exchanges from 2012 to 2014; Musk has said he declined repeated invitations to visit Epstein's island."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/elon-musk.jpg"
+imageCredit: "Gage Skidmore"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg"
 sources:
   - title: "A list of powerful men named in the Epstein files, from Elon Musk to former Prince Andrew — PBS News"
     url: "https://www.pbs.org/newshour/nation/a-list-of-powerful-men-named-in-the-epstein-files-from-elon-musk-to-former-prince-andrew"
@@ -25,38 +28,34 @@ Musk appears in the released Epstein documents through a series of email exchang
 
 Both CBS News and PBS News report Musk's own response. CBS News quotes Musk's statement on social media that he "had very little correspondence with Epstein and declined repeated invitations" to visit the island or use Epstein's plane, while acknowledging the emails could be "misinterpreted." PBS News notes that Musk has maintained he repeatedly turned down the financier's overtures, citing a 2025 post in which Musk wrote that Epstein "tried to get me to go to his island and I REFUSED."
 
+## What the emails say
+
+The released files have about 140 emails from Musk to Epstein and about 160 from Epstein to Musk. Most are from 2012 to 2014.
+
+- On September 25, 2012, Epstein invited Musk to his island. Musk answered: ["Sounds good, will try to make it"](/files/EFTA00662135/).
+- On November 2, 2012, Musk asked: ["What's a good time to come over between Dec 23 and 30?"](/files/EFTA00947207/)
+- On December 28, 2012, Musk asked Epstein to [join him and others for drinks](/files/EFTA02011072/) on December 30.
+- On February 26, 2013, Epstein thanked Musk for a tour and wrote: ["you would have had fun at xmas"](/files/EFTA00875135/).
+- On September 11, 2013, Musk turned down a trip to New York. He wrote that flying there ["to see UN diplomats do nothing would be an unwise use of time"](/files/EFTA01959246/).
+- On December 14, 2013, Musk asked Epstein: ["Is there a good time to visit?"](/files/EFTA01753030/) On December 25, 2013, he asked [when to go to the island on January 2](/files/EFTA01942151/). The emails do not show that he went.
+- On September 18, 2014, Musk turned down a trip to the island because he had to be ["in London and California on those dates"](/files/EFTA02376136/).
+- On February 13, 2017, Epstein wrote to Musk: ["sultan is a great guy"](/files/EFTA01054428/).
+
 ## Is Elon Musk in the Epstein files?
 
 Yes. Elon Musk, the businessman who leads Tesla and SpaceX, is named in the released Epstein documents through email exchanges with Jeffrey Epstein dated 2012 to 2014, according to CBS News and PBS News. The reported emails discuss Epstein's Caribbean island and parties, but the records do not establish whether any visit occurred, and PBS News notes it is not clear the island visits took place. Musk has said he had little correspondence with Epstein and declined repeated invitations to the island. Being named in the files is not evidence of any crime or wrongdoing.
 
-## Evidence
-
-These passages come from the Epstein records released by the **U.S. Department of Justice**, reported by CBS News, with our annotations connecting each to the claims this profile makes. Read the originals via the link beneath the panel.
+## Quotes from the files
 
 <div class="ev">
-  <div class="ev-doc">
-    <div class="ev-head"><span>Released correspondence — U.S. Department of Justice</span><span>2012–2014</span></div>
-    <div class="ev-mail">
-      <p class="ev-from">Elon Musk → Jeffrey Epstein, Nov. 25, 2012</p>
-      <p class="ev-body">Epstein asked how many people would take the helicopter to the island. Musk replied: “<mark class="ev-hl">Probably just Talulah and me<sup class="ev-num">1</sup></mark>”</p>
-    </div>
-    <div class="ev-mail">
-      <p class="ev-from">Elon Musk → Jeffrey Epstein, Nov. 25, 2012 (same email)</p>
-      <p class="ev-body">“<mark class="ev-hl">What day/night will be the wildest party on your island?<sup class="ev-num">2</sup></mark>”</p>
-    </div>
-    <p class="ev-foot">Transcribed from the released documents. This is a text reproduction, not a scan.</p>
-  </div>
-  <div class="ev-notes">
-    <p class="ev-noteshead">Our annotations</p>
-    <div class="ev-note"><b><span class="ev-badge">1</span> "Probably just Talulah and me" — Nov. 25, 2012</b><p>Part of the 2012–2014 exchanges this profile cites; "Talulah" refers to Musk's then-wife Talulah Riley. The records do not establish whether any visit occurred.</p></div>
-    <div class="ev-note"><b><span class="ev-badge">2</span> "wildest party on your island?" — Nov. 25, 2012</b><p>Among the messages discussing Epstein's Caribbean island. Musk has said he "had very little correspondence with Epstein and declined repeated invitations" to the island, while acknowledging the emails could be "misinterpreted"; PBS News notes it is not clear the island visits took place.</p></div>
-  </div>
+  <p class="ev-from">Elon Musk to Jeffrey Epstein, Nov. 25, 2012</p>
+  <p class="ev-body">Epstein asked how many people would take the helicopter to the island. Musk replied: “Probably just Talulah and me”</p>
+  <p class="ev-from">Elon Musk to Jeffrey Epstein, Nov. 25, 2012 (same email)</p>
+  <p class="ev-body">“What day/night will be the wildest party on your island?”</p>
 </div>
 
-<p class="ev-src">Read the originals: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files (full release) ↗</a></p>
+<p class="ev-src">Sources: <a href="https://www.justice.gov/epstein" target="_blank" rel="noopener">DOJ Epstein Files (full release)</a></p>
 
-## Documents
+## Other records
 
-Primary-source records that name or reference Elon Musk. Inclusion in these documents is not, by itself, evidence of wrongdoing; Musk has said he declined repeated invitations to Epstein's island.
-
-- **[DOJ Epstein Files (full release)](https://www.justice.gov/epstein)** — The Justice Department's release of files from the federal inquiry into Epstein includes the 2012–2014 email exchanges in which Epstein and Musk discussed a possible visit to Epstein's Caribbean island, as reported by CBS News, Fortune, and NBC News. The emails do not establish that any visit took place.
+- **[DOJ Epstein Files (full release)](https://www.justice.gov/epstein)**: The Justice Department's release of files from the federal inquiry into Epstein includes the 2012–2014 email exchanges in which Epstein and Musk discussed a possible visit to Epstein's Caribbean island, as reported by CBS News, Fortune, and NBC News. The emails do not establish that any visit took place.

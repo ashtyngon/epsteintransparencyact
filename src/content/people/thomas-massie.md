@@ -1,6 +1,6 @@
 ---
 name: "Thomas Massie"
-seoTitle: "Thomas Massie Epstein Transparency Act — Discharge Petition"
+seoTitle: "Is Thomas Massie in the Epstein files?"
 seoDescription: "Rep. Thomas Massie co-authored the Epstein Transparency Act, led the discharge petition that forced a floor vote over White House opposition."
 aliases:
   - "Rep. Massie"
@@ -12,6 +12,9 @@ notableConnections:
   - pam-bondi
 firstMentionedDate: 2025-07-01
 image: "/images/people/thomas-massie.jpg"
+imageCredit: "House Creative Services"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Massie_Thomas_119th_Congress_(cropped_2).jpg"
 sources:
   - title: "Massie-Khanna Epstein Files Transparency Act Passes House — Massie.house.gov"
     url: "https://massie.house.gov/news/documentsingle.aspx?DocumentID=395780"
@@ -69,3 +72,11 @@ He said that if survivors compiled a list of names, he would read them, and he a
 ## Significance
 
 Massie's role in the Epstein transparency movement illustrated how a single legislator, working across party lines, could use procedural tools to overcome entrenched institutional resistance. The discharge petition — a mechanism that had succeeded only a handful of times in modern congressional history — became the vehicle that forced the most significant transparency legislation of the decade.
+
+## What the emails say
+
+The files we checked hold no emails between Massie and Epstein. His name appears in FBI news briefings, which collect press stories for staff.
+
+A briefing from July 26, 2019 quotes [a tweet by Massie about the budget bill and the debt limit](https://www.justice.gov/epstein/files/DataSet%209/EFTA00147306.pdf). One from July 22, 2020 says he asked [why Liz Cheney had backed his opponent in the primary](https://www.justice.gov/epstein/files/DataSet%209/EFTA00135626.pdf).
+
+On August 15, 2025, a briefing said Massie and Ro Khanna [planned to force a vote on releasing the Epstein files](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163621.pdf). On September 19, 2025, another reported [his claims about the case files](https://www.justice.gov/epstein/files/DataSet%209/EFTA00164086.pdf). One from November 2025 quotes him on [a whistleblower report about FBI counterintelligence](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655548.pdf).

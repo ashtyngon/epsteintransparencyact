@@ -1,15 +1,18 @@
 ---
 name: "Børge Brende"
-seoTitle: "Is Børge Brende in the Epstein files? — Former World Economic Forum President; former Norwegian foreign minister"
+seoTitle: "Is Børge Brende in the Epstein files?"
 seoDescription: "Børge Brende, who resigned as World Economic Forum president in February 2026 over his Epstein ties, is named in the Epstein files. Documented context and his response."
 aliases:
   - "Borge Brende"
 role: "Former President of the World Economic Forum; former Norwegian Minister of Foreign Affairs"
-image: "/images/people/borge-brende.jpg"
 category: official
 shortBio: "Børge Brende is a Norwegian politician who served as Minister of Foreign Affairs from 2013 to 2017 and as President and CEO of the World Economic Forum from 2017 until he resigned in February 2026 amid scrutiny of his contacts with Jeffrey Epstein. He is named in reporting on the Epstein files."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/borge-brende.jpg"
+imageCredit: "Claudio Centonze / European Union"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:B%C3%B8rge_Brende_visits_Brussels_-_2024_-_P064990-249510_(cropped).jpg"
 sources:
   - title: "World Economic Forum head Borge Brende quits after Epstein links revealed — Al Jazeera"
     url: "https://www.aljazeera.com/news/2026/2/26/world-economic-forum-head-borge-brende-quits-after-epstein-links-revealed"
@@ -24,14 +27,20 @@ Files released by the U.S. Justice Department on January 30, 2026 show that Bren
 
 According to Al Jazeera, Brende said in a February 2026 statement that he had three business dinners with Epstein — one in 2018 and two in 2019 — and exchanged "a few emails and SMS messages," which he described as "the extent of my interactions with him." Al Jazeera reported that Brende said he was "completely unaware of Epstein's past and criminal activities" and expressed regret for not investigating Epstein's background more thoroughly. The World Economic Forum opened an independent review of the relationship conducted by outside counsel; per Al Jazeera, co-chairs André Hoffmann and Larry Fink said the review found no additional concerns beyond what had previously been disclosed. Brende resigned as the Forum's president and CEO on February 26, 2026, and Alois Zwinggi was named interim president and CEO.
 
+## What the emails say
+
+The files have 7 emails from Brende to Epstein and 8 from Epstein to him, most from September and October 2018.
+
+On September 16, 2018, Epstein [wrote to Brende](/files/EFTA01022987/): "davos can really replace the UN". Brende [answered](/files/EFTA01022907/): "Exactly - we need a new global architecture." He said the World Economic Forum was "uniquely positioned".
+
+Epstein's [schedule for September 25, 2018](/files/EFTA00481813/) has a dinner with Brende and [Michael Wolff](/people/michael-wolff/). After it Brende [wrote](/files/EFTA01021833/): "I truly enjoyed your dinner." On October 8, 2018, he [wrote from Geneva](/files/EFTA01020436/): "From two of your friends - only thing missing is your company." On March 20, 2019, he [sent Epstein](/files/EFTA01035465/) "Best regards from Moscow and Riyadh".
+
 ## Is Børge Brende in the Epstein files?
 
 Yes. Børge Brende, the former Norwegian foreign minister who served as President of the World Economic Forum until February 2026, is named in reporting on the Jeffrey Epstein files. Al Jazeera reported that the files show dinners, emails and text messages between the two men. Brende described his contact as three business dinners and "a few emails and SMS messages" and said he was unaware of Epstein's criminal history. He resigned from the World Economic Forum on February 26, 2026, following the scrutiny.
 
 Being named in the files is not evidence of any crime or wrongdoing. People appear in these documents in many contexts — correspondence, flight logs, contact books, scheduling, photographs, or passing references. See the sources above for the specific, documented context, and the note at the bottom of this page.
 
-## Documents
+## Other records
 
-Primary-source records that reference Børge Brende. Inclusion in these documents is not, by itself, evidence of wrongdoing; Brende said he was unaware of Epstein's criminal history and described his contact as three business dinners and a few emails and texts.
-
-- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)** — The emails and text messages between Brende and Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (about 3 million pages released on January 30, 2026). Al Jazeera describes the correspondence and dinners that prompted the World Economic Forum's independent review and Brende's February 2026 resignation.
+- **[DOJ Epstein Files (EFTA release)](https://www.justice.gov/epstein)**: The emails and text messages between Brende and Epstein are part of the Justice Department's Epstein Files Transparency Act disclosure (about 3 million pages released on January 30, 2026). Al Jazeera describes the correspondence and dinners that prompted the World Economic Forum's independent review and Brende's February 2026 resignation.

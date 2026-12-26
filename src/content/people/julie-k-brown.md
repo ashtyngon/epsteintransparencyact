@@ -1,6 +1,6 @@
 ---
 name: "Julie K. Brown"
-seoTitle: "Julie K. Brown Epstein — Reporter Who Reopened the Case"
+seoTitle: "Is Julie K. Brown in the Epstein files?"
 seoDescription: "Miami Herald reporter whose 'Perversion of Justice' series found 80 victims, exposed plea deal, and led to Epstein's 2019 federal arrest."
 aliases:
   - "Julie Brown"
@@ -64,3 +64,13 @@ Brown expanded her reporting into the book "Perversion of Justice: The Jeffrey E
 Brown received the George Polk Award for Justice Reporting, the Robert F. Kennedy Journalism Award, and numerous other honors for the series. The Pulitzer Prize board cited "Perversion of Justice" as a finalist.
 
 Her work is considered a landmark of accountability journalism — a case study in how investigative reporting can reopen cases that powerful interests believed were permanently closed. Every subsequent development in the Epstein case — from his 2019 arrest, to [Ghislaine Maxwell](/people/ghislaine-maxwell)'s conviction, to the Epstein Transparency Act — traces its origin, directly or indirectly, to Brown's reporting.
+
+## What the emails say
+
+The released files have no emails between Brown and Epstein. Brown's name appears in emails that other people sent.
+
+On February 21, 2019, Epstein asked the publicist Matthew Hiltzik whether to request a meeting with Brown and her editors. Hiltzik [told him to leave it](https://www.justice.gov/epstein/files/DataSet%209/EFTA01032694.pdf). On February 23, 2019, Epstein [asked the lawyer Martin Weinberg](https://www.justice.gov/epstein/files/DataSet%209/EFTA01032592.pdf) whether to share a text from Brown with another person.
+
+On March 6, 2019, Epstein [wrote to Kathryn Ruemmler](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02632177.pdf) that he would "love to sit down with julie brown". Ruemmler asked how that fit with the advice from "the PR guy".
+
+An email from the U.S. Attorney's Office in Manhattan says that Brown was [hearing that four indictments would be unsealed](https://www.justice.gov/epstein/files/DataSet%208/EFTA00018946.pdf) the next week.
