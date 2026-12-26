@@ -4,11 +4,14 @@ seoTitle: "Is Lynn Forester de Rothschild in the Epstein files?"
 seoDescription: "Lynn Forester de Rothschild is a businesswoman and CEO of E.L. Rothschild. In a 2025 Justice Department interview, Ghislaine Maxwell claimed she introduced Epstein to Prince Andrew."
 aliases: []
 role: "Businesswoman; Lady de Rothschild; CEO of E.L. Rothschild"
-image: "/images/people/lynn-forester-de-rothschild.jpg"
 category: associate
 shortBio: "Lynn Forester de Rothschild is an American-British businesswoman who chairs the holding company E.L. Rothschild and founded the Council for Inclusive Capitalism. In a July 2025 interview with the U.S. Department of Justice, Ghislaine Maxwell claimed Forester de Rothschild introduced Jeffrey Epstein to Prince Andrew at a house in Martha's Vineyard in the early 2000s. Being named is not evidence of wrongdoing."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/lynn-forester-de-rothschild.jpg"
+imageCredit: "Cmichel67"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lynn_Rothschild_in_2025_01.jpg"
 sources:
   - title: "The British philanthropist who 'brought Epstein and Andrew together' — The Telegraph (via Yahoo)"
     url: "https://www.yahoo.com/news/articles/british-philanthropist-brought-epstein-andrew-174023928.html"

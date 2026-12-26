@@ -7,6 +7,10 @@ role: "U.S. attorney for the Southern District of New York until June 2020"
 category: official
 shortBio: "Geoffrey Berman was the U.S. attorney in Manhattan. His office charged Jeffrey Epstein with sex trafficking in July 2019. President Trump removed him from the job on June 20, 2020."
 notableConnections: []
+image: "/images/people/geoffrey-berman.jpg"
+imageCredit: "US Department of Justice"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Geoffrey_S._Berman.jpg"
 sources:
   - title: "Where Does the Jeffrey Epstein Investigation Go From Here?, Time"
     url: "https://time.com/5651186/jeffrey-epstein-investigation-co-conspirators/"

@@ -10,9 +10,9 @@ shortBio: "Gerald Jay Sussman is a computer scientist at MIT who co-invented the
 notableConnections:
   - jeffrey-epstein
 image: "/images/people/gerald-jay-sussman.jpg"
-imageCredit: "Massachusetts Institute of Technology, Department of Electrical Engineering and Computer Science"
-imageLicense: "CC BY-SA 1.0"
-imageSource: "https://commons.wikimedia.org/wiki/File:Jerry_Sussman.jpg"
+imageCredit: "Phoebe"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gerald_Sussman_1.jpg"
 sources:
   - title: "The Mindshift Conference: Nobel Laureates, an Academic Impostor, and Jeffrey Epstein (The California Tech)"
     url: "https://tech.caltech.edu/2026/02/24/the-mindshift-conference-nobel-laureates-an-academic-imposter-and-jeffrey-epstein/"

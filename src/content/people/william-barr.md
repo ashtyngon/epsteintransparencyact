@@ -7,6 +7,10 @@ role: "U.S. attorney general from 1991 to 1993 and from 2019 to 2020"
 category: official
 shortBio: "William Barr was U.S. attorney general when Jeffrey Epstein was charged and died in jail in 2019. His name is in news articles, emails between other people and FBI records in the files."
 notableConnections: []
+image: "/images/people/william-barr.jpg"
+imageCredit: "The United States Department of Justice"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:William_Barr.jpg"
 sources:
   - title: "Bill Barr recounts telling Trump about Epstein death: 'You better brace for this', Yahoo"
     url: "https://www.yahoo.com/news/articles/bill-barr-recounts-telling-trump-152243504.html"

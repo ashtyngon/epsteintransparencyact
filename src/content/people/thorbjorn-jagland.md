@@ -10,7 +10,10 @@ shortBio: "Norwegian politician who served as Prime Minister of Norway (1996-199
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-02-13
-image: "/images/people/thorbjorn-jagland.webp"
+image: "/images/people/thorbjorn-jagland.jpg"
+imageCredit: "Estonian Foreign Ministry"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jagland_2016.jpg"
 sources:
   - title: "Nobel Chief Jagland Got Gifts From Epstein, Emails Reveal — New York Times"
     url: "https://www.nytimes.com/2026/02/13/world/europe/norway-jagland-epstein.html"

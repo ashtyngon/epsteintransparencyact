@@ -8,9 +8,9 @@ category: named-in-documents
 shortBio: "Jared Kushner is a businessman and the husband of Ivanka Trump. He owned the New York Observer and was a White House adviser in Donald Trump's first term. His name is in the files through news links and other people's emails."
 notableConnections: []
 image: "/images/people/jared-kushner.jpg"
-imageCredit: "The White House"
-imageLicense: "Public domain"
-imageSource: "https://commons.wikimedia.org/wiki/File:Jared_Kushner_2025.jpg"
+imageCredit: "U.S. Embassy Jerusalem"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jared_Kushner_in_Israel,_December_21_2020.jpg"
 sources:
   - title: "Epstein files: FBI memo says Israel 'compromised' Trump, Epstein had Mossad ties, Middle East Eye"
     url: "https://www.middleeasteye.net/news/epstein-files-fbi-memo-says-israel-compromised-trump-epstein-had-mossad-ties"

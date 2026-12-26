@@ -12,9 +12,9 @@ notableConnections:
   - mona-juul
 firstMentionedDate: 2026-02-09
 image: "/images/people/terje-rod-larsen.jpg"
-imageCredit: "IntlPeaceInst"
-imageLicense: "CC BY-SA 4.0"
-imageSource: "https://commons.wikimedia.org/wiki/File:Terje_R%C3%B8d-Larsen_(2017)_(cropped).jpg"
+imageCredit: "International Peace Institute"
+imageLicense: "CC0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Terje_R%C3%B8d-Larsen_(34375707932).jpg"
 sources:
   - title: "Epstein Files: Names, Firings, Resignations and Fallout — New York Times"
     url: "https://www.nytimes.com/interactive/2026/us/epstein-files-names-fired-resigned-fallout.html"

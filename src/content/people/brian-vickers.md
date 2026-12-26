@@ -9,9 +9,9 @@ shortBio: "Brian Vickers is a former NASCAR driver. Released files show emails f
 notableConnections:
   - jeffrey-epstein
 image: "/images/people/brian-vickers.jpg"
-imageCredit: "Zach Catanzareti"
+imageCredit: "Zach Catanzareti Photo"
 imageLicense: "CC BY-SA 2.0"
-imageSource: "https://commons.wikimedia.org/wiki/File:Brian_Vickers_Martinsville_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brian_vickers_(27004369544).jpg"
 sources:
   - title: "List of people named in the Epstein files — Wikipedia"
     url: "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files"

@@ -11,7 +11,7 @@ notableConnections:
 image: "/images/people/john-brockman.jpg"
 imageCredit: "nrkbeta"
 imageLicense: "CC BY-SA 2.0"
-imageSource: "https://commons.wikimedia.org/wiki/File:John_Brockman_at_DLD_(cropped).jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Brockman_at_DLD.jpg"
 sources:
   - title: "List of people named in the Epstein files — Wikipedia"
     url: "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files"

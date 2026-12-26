@@ -7,6 +7,10 @@ role: "President of the Maldives from 2012 to 2013"
 category: named-in-documents
 shortBio: "Mohamed Waheed Hassan was president of the Maldives from 2012 to 2013. Released emails show him asking Jeffrey Epstein for help between 2012 and 2015. He resigned as a special envoy on February 3, 2026."
 notableConnections: []
+image: "/images/people/mohamed-waheed.jpg"
+imageCredit: "The President's Office"
+imageLicense: "CC BY 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohamed_Waheed_Hassan_presidential_portrait_(2).jpg"
 sources:
   - title: "Epstein files fallout: Resignations, firings and investigations, NBC News"
     url: "https://www.nbcnews.com/politics/justice-department/epstein-files-fallout-resignations-firings-investigations-rcna259702"

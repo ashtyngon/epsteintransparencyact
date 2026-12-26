@@ -9,9 +9,9 @@ shortBio: "David Gelernter is a Yale University computer scientist known for pio
 notableConnections:
   - jeffrey-epstein
 image: "/images/people/david-gelernter.jpg"
-imageCredit: "Repdan"
-imageLicense: "CC BY-SA 3.0"
-imageSource: "https://commons.wikimedia.org/wiki/File:David_Gelernter.jpg"
+imageCredit: "Doc Searls"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:2010_08_05_techonomy_155.jpg"
 sources:
   - title: "Yale Professor David Gelernter Under Review, Says He's 'Very Glad' He Wrote Epstein Email — Newsweek"
     url: "https://www.newsweek.com/yale-david-gelernter-removed-teaching-jeffrey-epstein-emails-11508416"

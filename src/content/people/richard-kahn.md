@@ -4,12 +4,15 @@ seoTitle: "Is Richard Kahn in the Epstein files?"
 seoDescription: "Richard Kahn, Jeffrey Epstein's longtime accountant, testified before the House Oversight Committee in March 2026 and denied knowledge of red flags."
 aliases: []
 role: "Accountant and financial advisor to Jeffrey Epstein"
-image: "/images/people/richard-kahn.jpg"
 category: "named-in-documents"
 shortBio: "Jeffrey Epstein's longtime accountant who managed financial records for the convicted sex trafficker. Kahn testified before the House Oversight Committee in March 2026, where he denied knowledge of red flags in Epstein's finances despite handling accounts that funded the trafficking operation."
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-03-01
+image: "/images/people/richard-kahn.jpg"
+imageCredit: "United States House Committee on Oversight and Government Reform"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Kahn_Deposition_Crop.png"
 sources:
   - title: "Longtime Epstein accountant testifies behind closed doors for roughly 7 hours — CNN"
     url: "https://www.cnn.com/2026/03/11/politics/richard-kahn-epstein-accountant-house-deposition"

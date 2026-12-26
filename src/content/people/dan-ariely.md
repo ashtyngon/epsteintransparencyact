@@ -10,9 +10,9 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-02-21
 image: "/images/people/dan-ariely.jpg"
-imageCredit: "Yael Zur, for Tel Aviv University Alumni Organization"
+imageCredit: "Dariely67"
 imageLicense: "CC BY-SA 4.0"
-imageSource: "https://commons.wikimedia.org/wiki/File:Dan_Ariely_January_2019_(cropped).jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dan_Ariely_JBloom2.jpg"
 sources:
   - title: "Epstein Files: Names, Firings, Resignations and Fallout — New York Times"
     url: "https://www.nytimes.com/interactive/2026/us/epstein-files-names-fired-resigned-fallout.html"

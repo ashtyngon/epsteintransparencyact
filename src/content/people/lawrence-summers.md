@@ -13,9 +13,9 @@ notableConnections:
   - bill-clinton
 firstMentionedDate: 2019-09-01
 image: "/images/people/lawrence-summers.jpg"
-imageCredit: "Ralph Alswang Photography"
-imageLicense: "CC BY-SA 4.0"
-imageSource: "https://commons.wikimedia.org/wiki/File:Lawrence_Summers_2012_(cropped).jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Larry_Summers_(54373751433).jpg"
 sources:
   - title: "Epstein Used Nobel Prize Access to Lure Elite Network, Files Show — The Independent"
     url: "https://www.independent.co.uk/news/world/americas/jeffrey-epstein-steve-bannon-norway-donald-trump-larry-summers-b2920430.html"

@@ -10,9 +10,9 @@ shortBio: "Bob Kerrey is a former governor of Nebraska and U.S. senator. Release
 notableConnections:
   - jeffrey-epstein
 image: "/images/people/bob-kerrey.jpg"
-imageCredit: "United States Congress"
-imageLicense: "Public domain"
-imageSource: "https://commons.wikimedia.org/wiki/File:Senator_Bob_Kerrey.jpg"
+imageCredit: "City of Boston Archives from West Roxbury, United States"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bob_Kerrey_(9504743404b).jpg"
 sources:
   - title: "Democrat quits clean energy firm over Epstein links (CNN Business)"
     url: "https://www.cnn.com/2026/02/24/business/epstein-democrat-bob-kerrey"

@@ -9,9 +9,9 @@ shortBio: "Flavio Briatore is an Italian businessman and former Formula One team
 notableConnections:
   - jeffrey-epstein
 image: "/images/people/flavio-briatore.jpg"
-imageCredit: "Minerva97"
-imageLicense: "CC BY-SA 4.0"
-imageSource: "https://commons.wikimedia.org/wiki/File:Briatore_66%C3%A8me_Festival_de_Venise_(Mostra)_-_cropped.jpg"
+imageCredit: "nicolas genin"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Briatore_66%C3%A8me_Festival_de_Venise_(Mostra).jpg"
 sources:
   - title: "Epstein Emails Show His F1 Ties Ran Deep — Front Office Sports"
     url: "https://frontofficesports.com/epstein-emails-show-his-f1-ties-ran-deep/"

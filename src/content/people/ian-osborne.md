@@ -7,6 +7,10 @@ role: "British investor, chief executive of Hedosophia"
 category: associate
 shortBio: "Ian Osborne is a British investor and chief executive of the technology investment firm Hedosophia. He advised Jeffrey Epstein on his public image from 2011. He says he knew of no crimes and regrets the contact."
 notableConnections: []
+image: "/images/people/ian-osborne.jpg"
+imageCredit: "HulfizBezenet"
+imageLicense: "CC0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ian_Osborne_in_2016.jpg"
 sources:
   - title: "The British fixer to the elite who made connections for Epstein, The Telegraph via Yahoo News"
     url: "https://www.yahoo.com/news/articles/british-fixer-elite-made-connections-182231142.html"

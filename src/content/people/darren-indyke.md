@@ -7,6 +7,10 @@ role: "Jeffrey Epstein's longtime lawyer and co-executor of his estate"
 category: legal
 shortBio: "Darren Indyke is a lawyer who worked for Jeffrey Epstein for more than two decades. He is co-executor of Epstein's estate with the accountant Richard Kahn. He told Congress in March 2026 that he had no knowledge of Epstein's crimes."
 notableConnections: []
+image: "/images/people/darren-indyke.jpg"
+imageCredit: "United States House Committee on Oversight and Government Reform"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Darren_Indyke_Deposition_Crop_(cropped).png"
 sources:
   - title: "Darren Indyke, Epstein's lawyer, tells House panel he had no knowledge whatsoever of crimes, CBS News"
     url: "https://www.cbsnews.com/news/darren-indyke-jeffrey-epstein-lawyer-house-oversight-committee/"

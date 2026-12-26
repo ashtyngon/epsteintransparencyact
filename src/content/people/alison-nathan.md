@@ -7,6 +7,10 @@ role: "Federal judge who led the trial of Ghislaine Maxwell"
 category: official
 shortBio: "Alison Nathan was the trial judge in the criminal case against Ghislaine Maxwell in New York. She sentenced Maxwell to 20 years in prison in June 2022. She is now a judge on a federal appeals court."
 notableConnections: []
+image: "/images/people/alison-nathan.jpg"
+imageCredit: "57nineteen"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hon.NathanPortrait_(cropped).jpg"
 sources:
   - title: "Hon. Alison J. Nathan, U.S. Court of Appeals for the Second Circuit"
     url: "https://www.ca2.uscourts.gov/judges/bios/ajn.html"

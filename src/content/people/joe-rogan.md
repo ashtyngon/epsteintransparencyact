@@ -9,7 +9,10 @@ shortBio: "Host of The Joe Rogan Experience. Rogan's name appears in the Epstein
 notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2025-07-17
-image: "/images/people/joe-rogan.png"
+image: "/images/people/joe-rogan.jpg"
+imageCredit: "The White House"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:2026_Joe_Rogan_with_Donald_Trump_at_the_White_House_(cropped).jpg"
 sources:
   - title: "Joe Rogan Clarifies Epstein Files Appearance, Slams DOJ Redactions — The Hill"
     url: "https://thehill.com/blogs/in-the-know/5736664-joe-rogan-epstein-doj-files/"

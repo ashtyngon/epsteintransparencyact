@@ -10,9 +10,9 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2026-01-30
 image: "/images/people/martin-seligman.jpg"
-imageCredit: "U.S. Department of Defense"
+imageCredit: "The U.S. Army"
 imageLicense: "Public domain"
-imageSource: "https://commons.wikimedia.org/wiki/File:Martin_Seligman_Philadelphia_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Martin_Seligman.png"
 sources:
   - title: "Epstein's Connections to Leading Academics Detailed in Released Files — The New York Times"
     url: "https://www.nytimes.com/2026/01/30/us/epstein-files-academics-connections.html"

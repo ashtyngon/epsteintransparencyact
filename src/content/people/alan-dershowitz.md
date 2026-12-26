@@ -16,9 +16,9 @@ notableConnections:
 firstMentionedDate: 2005-01-01
 sensitive: true
 image: "/images/people/alan-dershowitz.jpg"
-imageCredit: "news.flcourts.gov"
+imageCredit: "U.S. Senate"
 imageLicense: "Public domain"
-imageSource: "https://commons.wikimedia.org/wiki/File:Alan_Dershowitz_in_2024_(cropped).jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alan_Dershowitz.png"
 sources:
   - title: "Alan Dershowitz, Devil's Advocate — The New Yorker"
     url: "https://www.newyorker.com/magazine/2019/08/05/alan-dershowitz-devils-advocate"

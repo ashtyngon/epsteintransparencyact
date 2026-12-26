@@ -4,7 +4,6 @@ seoTitle: "Is Robert Garcia in the Epstein files?"
 seoDescription: "Rep. Robert Garcia (D-CA), Ranking Member of House Oversight, led Democratic push for Epstein file transparency and called the scandal worse than Watergate."
 aliases: []
 role: "U.S. Representative (D-CA), Ranking Member of House Oversight Committee"
-image: "/images/people/robert-garcia.jpg"
 category: "official"
 shortBio: "Democratic congressman from California who serves as Ranking Member of the House Committee on Oversight and Government Reform. Garcia led the Democratic push for full Epstein file transparency, calling the scandal 'worse than Watergate' and pressing for accountability from both parties. In 2026 he led the civil contempt push against AG Pam Bondi and a Palm Beach survivors' hearing that opened a 'new phase' of the investigation."
 notableConnections:
@@ -12,6 +11,10 @@ notableConnections:
   - pam-bondi
   - alexander-acosta
 firstMentionedDate: 2026-01-30
+image: "/images/people/robert-garcia.jpg"
+imageCredit: "U.S. House of Representatives"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rep._Robert_Garcia_-_118th_Congress.jpg"
 sources:
   - title: "Ranking Member Robert Garcia Releases Epstein Investigation Roadmap — House Oversight Democrats"
     url: "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-releases-epstein-investigation-roadmap-white-house-cover-up-and-road-to-justice-revealed"

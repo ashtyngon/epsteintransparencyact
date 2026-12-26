@@ -3,7 +3,7 @@ title: "Emails Show Ties Between Epstein and Former Nobel Committee Chair Jaglan
 publishedAt: "2026-02-13T21:23:39.000Z"
 source: "New York Times"
 sourceUrl: "https://www.nytimes.com/2026/02/13/world/europe/norway-jagland-epstein.html"
-image: "/images/people/thorbjorn-jagland.webp"
+image: "/images/people/thorbjorn-jagland.jpg"
 imageCaption: "Thorbjorn Jagland"
 summary: "Released emails show close contact between Jeffrey Epstein and Thorbjørn Jagland, the former Norwegian prime minister who chaired the Nobel Committee. Jagland has been charged with aggravated corruption and denies it."
 people:

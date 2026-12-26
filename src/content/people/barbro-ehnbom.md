@@ -7,6 +7,10 @@ role: "Swedish-American businesswoman, founder of the BBB network"
 category: named-in-documents
 shortBio: "Barbro Ehnbom is a Swedish-American businesswoman who founded a mentoring network for young women called BBB. Jeffrey Epstein gave money to a scholarship she started at the Stockholm School of Economics. She says she knows of no one she introduced who was harmed."
 notableConnections: []
+image: "/images/people/barbro-ehnbom.jpg"
+imageCredit: "Frankie Fouganthin"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Barbro_Ehnbom_in_2019.jpg"
 sources:
   - title: "Barbro Ehnbom svarar på anklagelserna om kontakterna med Epstein, SVT Nyheter"
     url: "https://www.svt.se/nyheter/inrikes/barbro-ehnbom-svarar-pa-anklagelserna-om-kontakterna-med-epstein"

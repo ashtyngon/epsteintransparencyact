@@ -4,11 +4,14 @@ seoTitle: "Is Gary King in the Epstein files?"
 seoDescription: "Gary King, former New Mexico Attorney General (2007–2015), is named in reporting on the Epstein files over campaign donations and Epstein-linked jet travel."
 aliases: []
 role: "Former Attorney General of New Mexico (2007–2015)"
-image: "/images/people/gary-king.jpg"
 category: official
 shortBio: "Gary King is a New Mexico Democrat who served as the state's 30th Attorney General from 2007 to 2015 and was the Democratic nominee for governor in 2014. He is named in reporting on the Epstein files in connection with campaign donations from Jeffrey Epstein and 2014 travel aboard an Epstein-linked private jet."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/gary-king.jpg"
+imageCredit: "Steve Terrell"
+imageLicense: "CC BY 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Attorney_General_Gary_King_(cropped).jpg"
 sources:
   - title: "Emails reveal Gary King's direct ties to Epstein plane, $15K in donations — KOB"
     url: "https://www.kob.com/new-mexico/emails-reveal-gary-kings-direct-ties-to-epstein-plane-15k-in-donations/"

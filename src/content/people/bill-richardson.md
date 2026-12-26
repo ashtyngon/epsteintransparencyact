@@ -9,9 +9,9 @@ shortBio: "Bill Richardson (1947–2023) was a U.S. Democratic politician who se
 notableConnections:
   - jeffrey-epstein
 image: "/images/people/bill-richardson.jpg"
-imageCredit: "Roger H. Goun from Brentwood, NH, USA"
-imageLicense: "CC BY 2.0"
-imageSource: "https://commons.wikimedia.org/wiki/File:Bill_Richardson_at_an_event_in_Kensington,_New_Hampshire,_March_18,_2006.jpg"
+imageCredit: "U. S. Department of Energy"
+imageLicense: "Public domain"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bill_Richardson_official_photograph_as_Secretary_of_Energy.jpg"
 sources:
   - title: "Jeffrey Epstein case: Newly unsealed documents reveal more alleged high-powered connections — CBS News (Aug. 9, 2019)"
     url: "https://www.cbsnews.com/news/jeffrey-epstein-case-newly-unsealed-documents-reveal-more-alleged-high-powered-connections-2019-08-09/"

@@ -10,9 +10,9 @@ notableConnections:
   - jeffrey-epstein
 firstMentionedDate: 2019-02-27
 image: "/images/people/stacey-plaskett.jpg"
-imageCredit: "House Creative Services"
-imageLicense: "Public domain"
-imageSource: "https://commons.wikimedia.org/wiki/File:Stacey_Plaskett_119th_Congress.jpg"
+imageCredit: "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA"
+imageLicense: "CC BY-SA 2.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stacey_Plaskett_2019_(cropped).jpg"
 sources:
   - title: "House votes against censuring Rep. Plaskett over texting Epstein during congressional hearing — ABC News"
     url: "https://abcnews.com/US/house-votes-censuring-plaskett-epstein-texts/story?id=127670527"

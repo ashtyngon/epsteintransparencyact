@@ -9,9 +9,9 @@ shortBio: "Ariane de Rothschild is a French banker and CEO of the Edmond de Roth
 notableConnections:
   - jeffrey-epstein
 image: "/images/people/ariane-de-rothschild.jpg"
-imageCredit: "Drewcents Drewcents"
+imageCredit: "Harald Bischoff"
 imageLicense: "CC BY-SA 3.0"
-imageSource: "https://commons.wikimedia.org/wiki/File:Ariane_de_Rothschild_(cropped).jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ariane_de_Rothschild_5346a_(cropped).jpg"
 sources:
   - title: "Epstein files show Swiss bank CEO de Rothschild kept up years-long personal contact with financier — Reuters (via Yahoo)"
     url: "https://www.yahoo.com/news/articles/epstein-files-show-swiss-bank-104335410.html"

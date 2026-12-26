@@ -7,6 +7,10 @@ role: "Lawyer, chairman of Boies Schiller Flexner, represented Virginia Giuffre"
 category: legal
 shortBio: "David Boies is the chairman of the law firm Boies Schiller Flexner. He represented Virginia Giuffre and other women who accused Jeffrey Epstein. Emails from November and December 2018 show him arranging to speak with Epstein."
 notableConnections: []
+image: "/images/people/david-boies.jpg"
+imageCredit: "David Shankbone"
+imageLicense: "CC BY 3.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:David_Boies_2011_Shankbone.JPG"
 sources:
   - title: "JPMorgan Chase reaches $290 million settlement with Jeffrey Epstein victims, NBC News"
     url: "https://www.nbcnews.com/news/us-news/jpmorgan-chase-reaches-settlement-jeffrey-epstein-victim-rcna88807"

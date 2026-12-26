@@ -4,11 +4,14 @@ seoTitle: "Is Todd Boehly in the Epstein files?"
 seoDescription: "Todd Boehly, former chairman of Chelsea F.C. and co-founder of Eldridge Industries, appears in the Epstein files via 2011 emails that arranged business meetings."
 aliases: []
 role: "Investor; former chairman and co-owner of Chelsea F.C.; co-founder and CEO of Eldridge Industries; former president of Guggenheim Partners"
-image: "/images/people/todd-boehly.jpg"
 category: named-in-documents
 shortBio: "American investor, former chairman and co-owner of Chelsea F.C. and co-founder of Eldridge Industries. According to reporting on the Epstein files, 2011 emails show Jeffrey Epstein arranged two business meetings involving Boehly, then a managing partner at Guggenheim Partners, tied to a financial deal and a bid to buy the Silverstone racetrack."
 notableConnections:
   - jeffrey-epstein
+image: "/images/people/todd-boehly.jpg"
+imageCredit: "DavidPMaynard"
+imageLicense: "CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Todd_Boehly_at_2026_SXSW_London_01.jpg"
 sources:
   - title: "Epstein Emails Show His F1 Ties Ran Deep — Front Office Sports"
     url: "https://frontofficesports.com/epstein-emails-show-his-f1-ties-ran-deep/"
