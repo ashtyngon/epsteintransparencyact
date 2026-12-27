@@ -13,6 +13,8 @@ people:
   - cherie-blair
   - marjorie-taylor-greene
   - tony-blair
+  - keir-starmer
+  - michael-jackson
 tags:
   - document-release
   - court-documents

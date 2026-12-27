@@ -9,6 +9,10 @@ summary: "An email from Ghislaine Maxwell that compares India's Taj Mahal with t
 people:
   - ghislaine-maxwell
   - jeffrey-epstein
+  - donald-trump
+  - michael-jackson
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - court-documents
   - associates

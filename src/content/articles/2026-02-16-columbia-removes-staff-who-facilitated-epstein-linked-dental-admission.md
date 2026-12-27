@@ -9,6 +9,8 @@ summary: "Columbia University cut ties with one alumnus and removed a dean's adm
 people:
   - jeffrey-epstein
   - thomas-magnani
+  - karyna-shuliak
+  - letty-moss-salentijn
 relatedArticles:
   - 2026-02-13-college-presidents-professors-named-in-epstein-files-fallout
   - 2026-02-14-doj-files-epstein-pulled-strings-at-university-of-alabama

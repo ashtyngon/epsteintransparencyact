@@ -9,12 +9,16 @@ summary: "Police continued to search Royal Lodge in Windsor, the former home of 
 people:
   - prince-andrew
   - jeffrey-epstein
+  - bridget-phillipson
+  - gordon-brown
 relatedArticles:
   - 2026-02-19-us-lawmakers-react-to-andrew-arrest
   - 2026-02-21-king-charles-distances-himself-from-prince-andrew-over-epstein-ties
   - 2026-02-22-police-widen-prince-andrew-investigation-after-epstein-files-arrest
   - 2026-02-20-scotland-yard-expands-andrew-probe-questions-protection-officers-on-epstein-link
   - 2026-02-21-u-k-considers-removing-andrew-from-royal-succession-after-arrest
+  - 2026-02-22-u-k-minister-won-t-rule-out-judge-led-inquiry-into-andrew-s-epstein-ties
+  - 2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings
 tags:
   - investigation
 keyTakeaways:

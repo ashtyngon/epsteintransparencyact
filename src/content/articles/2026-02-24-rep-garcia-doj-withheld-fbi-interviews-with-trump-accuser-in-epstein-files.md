@@ -12,8 +12,10 @@ people:
   - robert-garcia
   - donald-trump
   - ghislaine-maxwell
+  - michael-jackson
 relatedArticles:
   - 2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions
+  - epstein-transparency-act-signed-into-law
 tags:
   - fbi
   - investigation

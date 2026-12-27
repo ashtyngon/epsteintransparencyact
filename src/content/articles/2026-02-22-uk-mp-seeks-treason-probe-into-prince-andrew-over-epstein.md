@@ -12,6 +12,8 @@ people:
   - virginia-giuffre
   - ghislaine-maxwell
   - peter-mandelson
+  - bridget-phillipson
+  - michael-jackson
 relatedArticles:
   - 2026-02-19-us-lawmakers-react-to-andrew-arrest
   - 2026-02-22-police-continue-search-at-prince-andrew-s-royal-lodge-over-epstein-ties

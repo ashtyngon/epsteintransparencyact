@@ -13,6 +13,7 @@ people:
   - richard-kahn
   - raul-torrez
   - jeffrey-epstein
+  - courtney-wild
 relatedArticles:
   - 2026-12-02-judge-approves-epstein-estate-35-million-settlement
   - 2026-08-05-new-mexico-sues-justice-department-epstein-files

@@ -11,9 +11,11 @@ status: published
 people:
   - leslie-wexner
   - jeffrey-epstein
+  - ro-khanna
 relatedArticles:
   - 2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act
   - epstein-transparency-act-signed-into-law
+  - 2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony
 tags:
   - testimony
   - associates

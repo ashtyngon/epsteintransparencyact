@@ -8,6 +8,10 @@ imageCaption: "Jeffrey Epstein"
 summary: "French prosecutors are examining three new cases linked to the Epstein files, including one about diplomat Fabrice Aidan. His lawyer says he rejects the accusations."
 people:
   - jeffrey-epstein
+  - jean-luc-brunel
+  - fabrice-aidan
+  - daniel-siad
+  - jack-lang
 relatedArticles:
   - 2026-02-13-house-democrats-ask-mandelson-to-answer-questions
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed

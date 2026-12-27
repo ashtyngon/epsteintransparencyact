@@ -13,8 +13,12 @@ people:
   - ro-khanna
   - robert-garcia
   - virginia-giuffre
+  - jamie-raskin
+  - michael-jackson
 relatedArticles:
   - 2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions
+  - 2026-02-20-raskin-subramanyam-to-bring-giuffre-family-to-state-of-the-union
+  - epstein-transparency-act-signed-into-law
 tags:
   - victims
   - survivors

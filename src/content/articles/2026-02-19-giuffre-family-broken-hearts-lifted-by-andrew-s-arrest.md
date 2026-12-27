@@ -10,6 +10,7 @@ people:
   - prince-andrew
   - jeffrey-epstein
   - ghislaine-maxwell
+  - sigrid-mccawley
 relatedArticles:
   - 2026-02-19-andrew-arrested-on-suspicion-of-misconduct
   - epstein-transparency-act-signed-into-law

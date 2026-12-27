@@ -9,8 +9,12 @@ summary: "Elite doctors cared for Jeffrey Epstein and also treated young women h
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - bruce-moskowitz
+  - donald-trump
 relatedArticles:
   - 2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network
+  - 2026-03-09-epstein-s-west-palm-beach-concierge-doctor-inside-their-relationship
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - associates

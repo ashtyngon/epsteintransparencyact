@@ -11,6 +11,8 @@ people:
   - jeffrey-epstein
   - mark-epstein
   - ghislaine-maxwell
+  - piers-morgan
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

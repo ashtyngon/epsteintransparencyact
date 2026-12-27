@@ -12,6 +12,7 @@ people:
 relatedArticles:
   - 2026-02-23-armed-man-shot-dead-at-mar-a-lago-under-investigation-for-epstein-files-link
   - 2026-02-16-trump-doj-released-only-2-of-epstein-files-study-shows
+  - epstein-transparency-act-signed-into-law
 tags:
   - fbi
   - investigation

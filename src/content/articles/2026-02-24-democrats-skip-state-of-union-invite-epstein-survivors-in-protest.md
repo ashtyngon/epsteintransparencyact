@@ -11,6 +11,11 @@ people:
   - donald-trump
   - thomas-massie
   - robert-garcia
+  - ro-khanna
+  - jamie-raskin
+  - virginia-giuffre
+  - chuck-schumer
+  - michael-jackson
 relatedArticles:
   - 2026-02-15-rep-mace-accuses-doj-of-hiding-names-in-epstein-files-release
   - 2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions

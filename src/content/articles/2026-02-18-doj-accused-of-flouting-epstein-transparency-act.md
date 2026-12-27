@@ -11,6 +11,9 @@ people:
   - ghislaine-maxwell
   - ro-khanna
   - thomas-massie
+  - mick-jagger
+  - donald-trump
+  - michael-jackson
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

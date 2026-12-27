@@ -10,7 +10,9 @@ people:
   - jeffrey-epstein
   - ghislaine-maxwell
   - donald-trump
-relatedArticles: []
+relatedArticles:
+  - 2026-02-22-telegraph-reports-epstein-hidden-storage-units-across-us
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - document-release

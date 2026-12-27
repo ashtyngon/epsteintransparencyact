@@ -8,6 +8,7 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "Bank of America agreed to pay $72.5 million to settle a lawsuit by Epstein survivors. It did not admit wrongdoing. A judge later gave final approval."
 people:
   - jeffrey-epstein
+  - leon-black
 relatedArticles:
   []
 tags:

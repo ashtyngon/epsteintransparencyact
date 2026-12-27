@@ -9,6 +9,11 @@ summary: "The House Oversight Committee voted 24-19 on March 4, 2026, to subpoen
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - pam-bondi
+  - nancy-mace
+  - lauren-boebert
+  - james-comer
+  - donald-trump
 relatedArticles:
   - 2026-03-01-wsj-doj-examined-epstein-associates-for-sex-crimes-charged-none
   - epstein-transparency-act-signed-into-law

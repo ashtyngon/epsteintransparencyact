@@ -8,6 +8,9 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "Several people on Forbes' 2026 World's Billionaires list are also named in the Epstein files. Being named is not evidence of a crime."
 people:
   - jeffrey-epstein
+  - michael-jackson
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - document-release
   - associates

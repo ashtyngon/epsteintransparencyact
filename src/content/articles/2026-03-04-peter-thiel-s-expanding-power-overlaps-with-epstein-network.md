@@ -11,6 +11,7 @@ people:
   - jeffrey-epstein
   - peter-thiel
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

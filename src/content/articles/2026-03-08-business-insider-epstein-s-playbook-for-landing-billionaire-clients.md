@@ -9,8 +9,13 @@ summary: "Jeffrey Epstein spent about two years trying to win billionaire Mortim
 people:
   - jeffrey-epstein
   - leslie-wexner
+  - mortimer-zuckerman
+  - leon-black
+  - donald-trump
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - associates

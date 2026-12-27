@@ -8,6 +8,7 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "Bank of America reached a settlement in principle with Epstein survivors in March 2026. It later agreed to pay $72.5 million without admitting wrongdoing."
 people:
   - jeffrey-epstein
+  - michael-jackson
 relatedArticles:
   - 2026-02-13-court-allows-bofa-epstein-trafficking-lawsuit-to-proceed
 tags:

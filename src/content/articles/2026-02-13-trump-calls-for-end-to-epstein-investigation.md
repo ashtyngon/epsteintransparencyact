@@ -14,11 +14,13 @@ people:
   - pam-bondi
   - thomas-massie
   - todd-blanche
+  - ro-khanna
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-15-massie-loses-confidence-in-ag-bondi-over-epstein-files-clash
   - 2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act
   - 2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release
+  - 2026-02-14-epstein-files-topple-european-elites-while-u-s-officials-keep-power
 tags:
   - political
   - investigation

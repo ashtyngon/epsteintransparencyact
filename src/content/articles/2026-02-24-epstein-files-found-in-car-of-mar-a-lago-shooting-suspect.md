@@ -12,6 +12,7 @@ people:
   - ghislaine-maxwell
 relatedArticles:
   - 2026-02-24-armed-mar-a-lago-intruder-had-epstein-obsession-ex-fbi-agent-says
+  - epstein-transparency-act-signed-into-law
 tags:
   - breaking
   - investigation

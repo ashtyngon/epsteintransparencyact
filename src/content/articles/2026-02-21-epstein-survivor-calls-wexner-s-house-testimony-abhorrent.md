@@ -15,6 +15,7 @@ people:
   - alexander-acosta
   - maria-farmer
   - ghislaine-maxwell
+  - bradley-edwards
 tags:
   - testimony
   - survivors

@@ -8,6 +8,10 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "A documentary about Jeffrey Epstein is available to watch on Arte.tv, the website of the French and German public broadcaster Arte."
 people:
   - jeffrey-epstein
+  - donald-trump
+  - ghislaine-maxwell
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - document-release
   - investigation

@@ -10,6 +10,7 @@ summary: "After a judge threw out his original case, President Trump refiled a $
 people:
   - donald-trump
   - jeffrey-epstein
+  - rupert-murdoch
 relatedArticles:
   - 2026-04-13-judge-dismisses-trump-10-billion-lawsuit-against-wsj-over-epstein
   - 2026-03-01-wsj-doj-examined-epstein-associates-for-sex-crimes-charged-none

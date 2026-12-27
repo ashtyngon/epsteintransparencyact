@@ -11,10 +11,12 @@ people:
   - nancy-mace
   - leslie-wexner
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-18-rep-mace-demands-cia-release-epstein-documents
   - 2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony
+  - 2026-02-18-doj-accused-of-flouting-epstein-transparency-act
 tags:
   - transparency-act
   - political

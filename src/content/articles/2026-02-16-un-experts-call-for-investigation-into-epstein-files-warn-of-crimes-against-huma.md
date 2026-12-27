@@ -8,12 +8,14 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "A group of independent UN experts said some alleged acts described in the Epstein files may meet the legal threshold for crimes against humanity and called for an investigation."
 people:
   - jeffrey-epstein
+  - donald-trump
 relatedArticles:
   - 2026-02-14-france-sets-up-special-team-to-review-epstein-files-for-french-nationals
   - 2026-02-15-french-prosecutors-investigate-diplomat-in-epstein-probe
   - 2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations
   - 2026-02-15-uk-top-prosecutor-says-nobody-above-law-as-police-probe-prince-andrew
   - 2026-02-16-trump-doj-released-only-2-of-epstein-files-study-shows
+  - 2026-02-13-trump-calls-for-end-to-epstein-investigation
 tags:
   - investigation
   - transparency-act

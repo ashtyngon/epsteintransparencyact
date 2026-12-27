@@ -14,11 +14,13 @@ people:
   - peter-mandelson
   - thorbjorn-jagland
   - kathryn-ruemmler
+  - donald-trump
 relatedArticles:
   - 2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed
   - 2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties
   - epstein-transparency-act-signed-into-law
+  - 2026-02-18-french-prosecutors-launch-two-epstein-probes-call-for-victim-complaints
 tags:
   - document-release
   - investigation

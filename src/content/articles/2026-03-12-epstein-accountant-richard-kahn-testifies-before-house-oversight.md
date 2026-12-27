@@ -10,6 +10,14 @@ summary: "Richard Kahn, Jeffrey Epstein's longtime accountant, testified to the 
 people:
   - jeffrey-epstein
   - richard-kahn
+  - james-comer
+  - leslie-wexner
+  - glenn-dubin
+  - steven-sinofsky
+  - leon-black
+  - donald-trump
+  - robert-garcia
+  - darren-indyke
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

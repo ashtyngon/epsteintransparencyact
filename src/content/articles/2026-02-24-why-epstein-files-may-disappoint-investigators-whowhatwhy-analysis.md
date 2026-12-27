@@ -13,6 +13,7 @@ people:
 relatedArticles:
   - 2026-02-24-us-customs-inspector-visited-epstein-island-twice-post-and-courier-reports
   - 2026-02-24-fbi-missed-at-least-6-epstein-storage-units-during-investigation
+  - epstein-transparency-act-signed-into-law
 tags:
   - transparency-act
   - court-documents

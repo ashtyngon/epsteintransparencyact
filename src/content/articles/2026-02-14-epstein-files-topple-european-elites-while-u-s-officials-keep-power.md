@@ -12,10 +12,16 @@ people:
   - kathryn-ruemmler
   - peter-mandelson
   - thorbjorn-jagland
+  - mona-juul
+  - jack-lang
+  - howard-lutnick
+  - brad-karp
+  - lawrence-summers
 relatedArticles:
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed
   - 2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files
   - 2026-02-13-trump-calls-for-end-to-epstein-investigation
+  - 2026-02-13-nobel-chief-jagland-got-gifts-from-epstein-emails-reveal
 tags:
   - associates
   - political

@@ -11,11 +11,13 @@ people:
   - pam-bondi
   - jeffrey-epstein
   - thomas-massie
+  - todd-blanche
 relatedArticles:
   - 2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts
   - 2026-02-15-massie-loses-confidence-in-ag-bondi-over-epstein-files-clash
   - 2026-02-14-fbi-holds-thousands-of-files-on-detroit-millionaire-s-secret-island-operation
   - 2026-02-15-bondi-named-dead-celebrities-in-epstein-email-list
+  - 2026-02-15-ag-bondi-lists-300-names-in-epstein-files-release
 tags:
   - transparency-act
   - document-release

@@ -10,8 +10,10 @@ people:
   - jeffrey-epstein
   - virginia-giuffre
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
+  - 2026-02-21-ghislaine-maxwell-fights-release-of-90-000-epstein-files
 tags:
   - transparency-act
   - document-release

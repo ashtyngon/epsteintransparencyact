@@ -10,6 +10,8 @@ people:
   - jeffrey-epstein
   - donald-trump
   - ghislaine-maxwell
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - court-documents
   - investigation

@@ -10,6 +10,7 @@ people:
   - leslie-wexner
   - jeffrey-epstein
   - maria-farmer
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony
   - 2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties

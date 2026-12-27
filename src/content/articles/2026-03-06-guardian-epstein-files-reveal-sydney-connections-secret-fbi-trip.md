@@ -9,6 +9,11 @@ summary: "FBI agents investigating Jeffrey Epstein secretly traveled to Sydney, 
 people:
   - jeffrey-epstein
   - virginia-giuffre
+  - ghislaine-maxwell
+  - donald-trump
+  - michael-jackson
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - court-documents
   - document-release

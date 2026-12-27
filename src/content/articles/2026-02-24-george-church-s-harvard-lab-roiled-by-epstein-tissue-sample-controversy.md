@@ -10,6 +10,7 @@ summary: "A request to speed up the genome sequencing of a tissue sample from Je
 people:
   - jeffrey-epstein
   - george-church
+  - ghislaine-maxwell
 tags:
   - associates
   - investigation

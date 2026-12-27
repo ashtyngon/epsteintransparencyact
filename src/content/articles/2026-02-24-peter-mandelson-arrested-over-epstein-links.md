@@ -9,9 +9,12 @@ summary: "Peter Mandelson, the former UK ambassador to the United States, was ar
 people:
   - peter-mandelson
   - jeffrey-epstein
+  - donald-trump
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-23-peter-mandelson-from-us-ambassador-to-arrest-in-six-months
   - 2026-02-23-peter-mandelson-arrested-on-suspicion-of-misconduct
+  - epstein-transparency-act-signed-into-law
 tags:
   - arrest
   - political

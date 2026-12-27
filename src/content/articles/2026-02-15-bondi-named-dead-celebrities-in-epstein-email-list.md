@@ -9,6 +9,8 @@ summary: "A Justice Department list of prominent people named in the Epstein fil
 people:
   - pam-bondi
   - jeffrey-epstein
+  - michael-jackson
+  - ro-khanna
 relatedArticles:
   - 2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation
   - 2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release

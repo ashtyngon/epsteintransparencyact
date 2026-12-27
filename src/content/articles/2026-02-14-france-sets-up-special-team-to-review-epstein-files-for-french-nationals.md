@@ -9,6 +9,9 @@ summary: "The Paris prosecutor's office is setting up a team of magistrates to r
 people:
   - jeffrey-epstein
   - jean-luc-brunel
+  - fabrice-aidan
+  - daniel-siad
+  - jack-lang
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-15-french-prosecutors-investigate-diplomat-in-epstein-probe

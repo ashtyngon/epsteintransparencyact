@@ -11,6 +11,12 @@ people:
   - kathryn-ruemmler
   - peter-mandelson
   - thomas-pritzker
+  - sultan-ahmed-bin-sulayem
+  - brad-karp
+  - jes-staley
+  - keir-starmer
+  - mona-juul
+  - jack-lang
 relatedArticles:
   - 2026-02-14-casey-wasserman-to-sell-agency-remains-la28-chair
   - 2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties

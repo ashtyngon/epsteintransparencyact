@@ -9,6 +9,7 @@ summary: "Law.com reported on feuding and friction as lawyers at Kirkland & Elli
 people:
   - jeffrey-epstein
   - alexander-acosta
+  - ghislaine-maxwell
 tags:
   - investigation
   - court-documents

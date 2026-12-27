@@ -9,6 +9,10 @@ summary: "Ghislaine Maxwell's lawyers told a federal court that the Epstein File
 people:
   - ghislaine-maxwell
   - jeffrey-epstein
+  - laura-menninger
+  - jeffrey-pagliuca
+  - virginia-giuffre
+  - donald-trump
 relatedArticles:
   - 2026-02-15-ghislaine-maxwell-offers-to-reveal-truth-in-exchange-for-clemency
   - 2026-02-21-ghislaine-maxwell-fights-release-of-90-000-epstein-files

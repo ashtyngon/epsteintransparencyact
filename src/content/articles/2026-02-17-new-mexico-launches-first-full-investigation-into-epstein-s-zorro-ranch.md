@@ -13,6 +13,8 @@ relatedArticles:
   - 2026-02-15-rep-mace-accuses-doj-of-hiding-names-in-epstein-files-release
   - 2026-02-16-trump-doj-released-only-2-of-epstein-files-study-shows
   - 2026-02-14-france-sets-up-special-team-to-review-epstein-files-for-french-nationals
+  - 2026-02-20-new-mexico-reopens-zorro-ranch-investigation-after-fbi-search-gap-revealed
+  - 2026-02-16-huffines-family-bought-epstein-new-mexico-ranch
 tags:
   - investigation
   - legislation

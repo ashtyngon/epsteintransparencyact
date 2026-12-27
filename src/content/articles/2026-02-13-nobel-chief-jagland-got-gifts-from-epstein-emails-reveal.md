@@ -9,6 +9,8 @@ summary: "Released emails show close contact between Jeffrey Epstein and Thorbj√
 people:
   - jeffrey-epstein
   - thorbjorn-jagland
+  - richard-branson
+  - bill-gates
 relatedArticles:
   - 2026-02-13-bondi-photographed-with-record-of-lawmaker-searches
   - 2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act
@@ -17,6 +19,7 @@ relatedArticles:
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed
   - 2026-02-13-house-democrats-ask-mandelson-to-answer-questions
   - 2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files
+  - 2026-02-14-epstein-used-nobel-prize-access-to-lure-elite-network-files-show
 tags:
   - document-release
   - associates

@@ -17,6 +17,7 @@ relatedArticles:
   - 2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts
   - 2026-02-15-massie-loses-confidence-in-ag-bondi-over-epstein-files-clash
   - 2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions
+  - epstein-transparency-act-signed-into-law
 tags:
   - political
 keyTakeaways:

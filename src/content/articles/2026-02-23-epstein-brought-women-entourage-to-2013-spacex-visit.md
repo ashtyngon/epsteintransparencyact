@@ -10,6 +10,7 @@ people:
   - jeffrey-epstein
   - ghislaine-maxwell
   - elon-musk
+  - lesley-groff
 tags:
   - associates
   - document-release

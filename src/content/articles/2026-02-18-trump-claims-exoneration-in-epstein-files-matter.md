@@ -12,12 +12,14 @@ people:
   - thomas-massie
   - marjorie-taylor-greene
   - nancy-mace
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-17-trump-denies-epstein-links-again-claims-nothing-to-hide
   - 2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions
   - 2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation
   - 2026-02-15-rep-mace-accuses-doj-of-hiding-names-in-epstein-files-release
   - 2026-02-16-trump-doj-released-only-2-of-epstein-files-study-shows
+  - epstein-transparency-act-signed-into-law
 tags:
   - political
 keyTakeaways:

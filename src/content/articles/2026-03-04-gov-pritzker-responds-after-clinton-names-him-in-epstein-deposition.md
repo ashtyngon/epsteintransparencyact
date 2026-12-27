@@ -13,10 +13,13 @@ people:
   - thomas-pritzker
   - ghislaine-maxwell
   - hillary-clinton
+  - donald-trump
+  - michael-jackson
 relatedArticles:
   - 2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties
   - 2026-02-27-bill-clinton-scheduled-for-deposition-in-epstein-probe
   - 2026-02-26-hillary-clinton-subpoenaed-for-closed-door-epstein-testimony
+  - epstein-transparency-act-signed-into-law
 tags:
   - testimony
   - associates

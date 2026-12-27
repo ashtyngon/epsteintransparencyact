@@ -11,11 +11,13 @@ people:
   - jeffrey-epstein
   - ro-khanna
   - thomas-massie
+  - todd-blanche
 relatedArticles:
   - 2026-02-15-bondi-named-dead-celebrities-in-epstein-email-list
   - 2026-02-13-fbi-explains-why-epstein-files-remain-heavily-redacted
   - 2026-02-15-massie-loses-confidence-in-ag-bondi-over-epstein-files-clash
   - 2026-02-13-nyt-launches-major-investigation-into-millions-of-epstein-files
+  - 2026-02-15-ag-bondi-lists-300-names-in-epstein-files-release
 tags:
   - transparency-act
   - document-release

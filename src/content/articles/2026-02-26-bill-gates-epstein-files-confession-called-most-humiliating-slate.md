@@ -10,8 +10,11 @@ summary: "Bill Gates told Gates Foundation staff in February 2026 that he had af
 people:
   - bill-gates
   - jeffrey-epstein
+  - donald-trump
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-17-full-list-of-politicians-royals-named-in-epstein-files-released
+  - epstein-transparency-act-signed-into-law
 tags:
   - associates
   - document-release

@@ -12,9 +12,12 @@ people:
   - pam-bondi
   - jeffrey-epstein
   - donald-trump
+  - joe-rogan
+  - todd-blanche
 relatedArticles:
   - 2026-05-29-bondi-defends-epstein-files-handling-house-interview
   - 2026-04-02-todd-blanche-named-acting-attorney-general-after-bondi-firing
+  - 2026-07-16-blanche-meets-epstein-survivors
 tags:
   - trump-administration
   - epstein-files

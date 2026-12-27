@@ -10,8 +10,11 @@ people:
   - jeffrey-epstein
   - donald-trump
   - robert-garcia
+  - ghislaine-maxwell
+  - michael-jackson
 relatedArticles:
   - 2026-02-24-rep-garcia-doj-withheld-fbi-interviews-with-trump-accuser-in-epstein-files
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - document-release

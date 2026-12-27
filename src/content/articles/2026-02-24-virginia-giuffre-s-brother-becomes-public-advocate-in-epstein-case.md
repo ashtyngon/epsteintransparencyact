@@ -12,9 +12,12 @@ people:
   - ghislaine-maxwell
   - prince-andrew
   - alexander-acosta
+  - donald-trump
+  - michael-jackson
 relatedArticles:
   - 2026-02-19-prince-andrew-arrest-linked-to-virginia-giuffre-s-advocacy
   - 2026-02-19-giuffre-family-broken-hearts-lifted-by-andrew-s-arrest
+  - epstein-transparency-act-signed-into-law
 tags:
   - victims
   - survivors

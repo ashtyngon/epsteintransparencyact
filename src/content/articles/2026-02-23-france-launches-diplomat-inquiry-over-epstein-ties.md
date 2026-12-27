@@ -8,9 +8,12 @@ imageCaption: "Jeffrey Epstein"
 summary: "France's foreign minister promised a full inquiry into a diplomat's alleged links to Jeffrey Epstein. The diplomat, Fabrice Aidan, denies all the accusations, his lawyer said."
 people:
   - jeffrey-epstein
+  - fabrice-aidan
+  - donald-trump
 relatedArticles:
   - 2026-02-18-french-prosecutors-launch-two-epstein-probes-call-for-victim-complaints
   - 2026-02-14-france-sets-up-special-team-to-review-epstein-files-for-french-nationals
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - associates

@@ -9,6 +9,7 @@ summary: "Bard College President Leon Botstein kept in contact with Jeffrey Epst
 people:
   - jeffrey-epstein
   - leon-botstein
+  - leon-black
 relatedArticles:
   - 2026-02-19-epstein-used-arts-camp-donations-to-access-teen-victims-npr-docs-show
   - 2026-02-18-wexner-tells-congress-he-was-duped-by-epstein-in-testimony

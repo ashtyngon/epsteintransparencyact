@@ -11,6 +11,8 @@ people:
   - jeffrey-epstein
   - deepak-chopra
   - ghislaine-maxwell
+  - donald-trump
+  - michael-jackson
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-23-doj-epstein-files-release-sparks-global-resignations-new-probes

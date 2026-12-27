@@ -14,6 +14,7 @@ relatedArticles:
   - 2026-02-20-scotland-yard-expands-andrew-probe-questions-protection-officers-on-epstein-link
   - 2026-02-22-police-widen-prince-andrew-investigation-after-epstein-files-arrest
   - 2026-02-21-king-charles-distances-himself-from-prince-andrew-over-epstein-ties
+  - 2026-02-19-king-charles-responds-to-prince-andrew-s-epstein-related-arrest
 tags:
   - arrest
 keyTakeaways:

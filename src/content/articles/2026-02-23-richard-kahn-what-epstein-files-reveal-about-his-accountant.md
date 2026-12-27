@@ -10,6 +10,7 @@ summary: "Richard Kahn, Jeffrey Epstein's longtime accountant, served as co-exec
 people:
   - jeffrey-epstein
   - richard-kahn
+  - darren-indyke
 tags:
   - court-documents
   - document-release

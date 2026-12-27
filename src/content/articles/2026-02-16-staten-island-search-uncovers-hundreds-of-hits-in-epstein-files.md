@@ -8,6 +8,7 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "A search for 'Staten Island' in the Justice Department's Epstein files returns hundreds of results, SILive.com reported."
 people:
   - jeffrey-epstein
+  - michael-jackson
 relatedArticles:
   - 2026-02-16-trump-doj-released-only-2-of-epstein-files-study-shows
   - 2026-02-16-rep-mace-demands-unredacted-epstein-co-conspirator-files

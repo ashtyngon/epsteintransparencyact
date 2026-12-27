@@ -10,9 +10,12 @@ people:
   - jeffrey-epstein
   - ghislaine-maxwell
   - nancy-mace
+  - joe-biden
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-18-rep-mace-demands-cia-release-epstein-documents
+  - 2026-02-18-opinion-biden-s-authority-on-epstein-files-release
 tags:
   - transparency-act
   - political

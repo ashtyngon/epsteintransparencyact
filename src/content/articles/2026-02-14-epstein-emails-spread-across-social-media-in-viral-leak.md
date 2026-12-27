@@ -8,6 +8,9 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "Released files show that Jeffrey Epstein was in contact with at least 20 prominent tech executives, investors and researchers, NBC News reported. Being named is not evidence of wrongdoing."
 people:
   - jeffrey-epstein
+  - elon-musk
+  - reid-hoffman
+  - joi-ito
 relatedArticles:
   - 2026-02-13-nyt-launches-major-investigation-into-millions-of-epstein-files
   - 2026-02-13-bondi-grilled-on-epstein-files-why-ag-resists-full-document-release

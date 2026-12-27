@@ -11,6 +11,7 @@ people:
   - naomi-campbell
   - jeffrey-epstein
   - ghislaine-maxwell
+  - lesley-groff
 relatedArticles:
   - 2026-02-14-epstein-files-topple-european-elites-while-u-s-officials-keep-power
   - 2026-02-21-ghislaine-maxwell-fights-release-of-90-000-epstein-files

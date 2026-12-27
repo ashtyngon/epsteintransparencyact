@@ -10,8 +10,11 @@ people:
   - howard-lutnick
   - jeffrey-epstein
   - james-comer
+  - hillary-clinton
+  - donald-trump
+  - ghislaine-maxwell
 relatedArticles:
-  []
+  - epstein-transparency-act-signed-into-law
 tags:
   - political
   - testimony

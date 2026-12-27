@@ -11,6 +11,7 @@ people:
   - jeffrey-epstein
   - james-comer
   - leslie-wexner
+  - donald-trump
 relatedArticles:
   - 2026-02-19-andrew-arrested-on-suspicion-of-misconduct
   - epstein-transparency-act-signed-into-law

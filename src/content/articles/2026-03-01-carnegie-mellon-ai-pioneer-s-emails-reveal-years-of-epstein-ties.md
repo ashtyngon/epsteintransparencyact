@@ -9,6 +9,11 @@ summary: "Roger Schank, an artificial intelligence pioneer and former Carnegie M
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - roger-schank
+  - donald-trump
+  - michael-jackson
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - associates
   - investigation

@@ -8,6 +8,11 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "The doctor who performed Jeffrey Epstein's autopsy told investigators that he died by suicide, according to an interview transcript in the released files, Business Insider reported."
 people:
   - jeffrey-epstein
+  - barbara-sampson
+  - michael-baden
+  - mark-epstein
+  - donald-trump
+  - ghislaine-maxwell
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

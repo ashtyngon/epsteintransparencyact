@@ -12,6 +12,7 @@ people:
   - jeffrey-epstein
   - pam-bondi
   - thomas-massie
+  - ro-khanna
 relatedArticles:
   - 2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act
   - 2026-02-13-bondi-photographed-with-record-of-lawmaker-searches

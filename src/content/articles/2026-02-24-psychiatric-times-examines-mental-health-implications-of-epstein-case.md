@@ -8,8 +8,10 @@ imageCaption: "Jeffrey Epstein"
 summary: "Psychiatric Times has published an article examining the mental health implications of the Epstein case and how it intersects with psychiatric practice."
 people:
   - jeffrey-epstein
+  - donald-trump
 relatedArticles:
   - 2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions
+  - epstein-transparency-act-signed-into-law
 tags:
   - associates
 keyTakeaways:

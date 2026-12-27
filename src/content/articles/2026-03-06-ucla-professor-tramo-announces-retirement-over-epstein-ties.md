@@ -8,7 +8,12 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "UCLA professor Mark Tramo will retire in June 2026 and has canceled his spring class after files showed he exchanged emails with Jeffrey Epstein from 2010 to 2019, the Daily Bruin reported."
 people:
   - jeffrey-epstein
-relatedArticles: []
+  - mark-tramo
+  - jack-horner
+  - donald-trump
+  - ghislaine-maxwell
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - associates
   - document-release

@@ -13,11 +13,13 @@ people:
   - pam-bondi
   - nancy-mace
   - thomas-massie
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-19-andrew-arrested-on-suspicion-of-misconduct
   - epstein-transparency-act-signed-into-law
   - 2026-02-19-king-charles-responds-to-prince-andrew-s-epstein-related-arrest
   - 2026-02-15-ag-bondi-lists-300-names-in-epstein-files-release
+  - 2026-02-15-rep-mace-accuses-doj-of-hiding-names-in-epstein-files-release
 tags:
   - document-release
   - arrest

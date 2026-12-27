@@ -9,6 +9,7 @@ summary: "Video of Les Wexner's congressional deposition shows his lawyer, Micha
 people:
   - leslie-wexner
   - jeffrey-epstein
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties
 tags:

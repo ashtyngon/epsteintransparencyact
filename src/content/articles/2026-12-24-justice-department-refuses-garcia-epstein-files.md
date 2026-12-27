@@ -14,6 +14,7 @@ people:
   - donald-trump
   - jeffrey-epstein
   - ghislaine-maxwell
+  - thomas-massie
 relatedArticles:
   - 2026-12-15-house-democrats-epstein-investigation-road-map
   - 2026-12-17-congress-overrides-trump-veto-epstein-files

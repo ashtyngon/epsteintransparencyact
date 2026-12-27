@@ -8,7 +8,9 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "Following Bank of America's $72.5 million settlement, lawyers launched a search for eligible Epstein survivors. The bank is the third major financial institution to settle."
 people:
   - jeffrey-epstein
-relatedArticles: []
+  - david-boies
+relatedArticles:
+  []
 tags:
   - victims
   - court-documents

@@ -12,6 +12,9 @@ people:
   - hillary-clinton
   - donald-trump
   - ghislaine-maxwell
+relatedArticles:
+  - 2026-02-28-bill-clinton-s-epstein-testimony-analysis-and-skepticism
+  - epstein-transparency-act-signed-into-law
 tags:
   - testimony
   - investigation

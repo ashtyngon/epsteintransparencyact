@@ -9,6 +9,8 @@ summary: "The estate of Jeffrey Epstein agreed to pay $25 million to $35 million
 people:
   - jeffrey-epstein
   - richard-kahn
+  - darren-indyke
+  - sigrid-mccawley
 tags:
   - court-documents
   - victims

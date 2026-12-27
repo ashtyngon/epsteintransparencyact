@@ -9,6 +9,8 @@ summary: "Only Epstein and Ghislaine Maxwell have been prosecuted in the United 
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - todd-blanche
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

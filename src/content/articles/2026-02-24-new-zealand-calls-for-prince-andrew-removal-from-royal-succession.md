@@ -10,6 +10,7 @@ people:
   - prince-andrew
   - jeffrey-epstein
   - virginia-giuffre
+  - keir-starmer
 relatedArticles:
   - 2026-02-23-uk-government-defers-prince-andrew-epstein-inquiry-to-parliament
 tags:

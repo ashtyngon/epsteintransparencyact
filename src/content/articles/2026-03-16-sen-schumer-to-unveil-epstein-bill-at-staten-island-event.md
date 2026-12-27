@@ -10,6 +10,9 @@ summary: "Chuck Schumer will discuss Virginia's Law on Staten Island. The bill w
 people:
   - chuck-schumer
   - jeffrey-epstein
+  - virginia-giuffre
+  - donald-trump
+  - michael-jackson
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

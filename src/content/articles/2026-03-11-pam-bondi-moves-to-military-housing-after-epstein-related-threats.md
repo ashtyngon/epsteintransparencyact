@@ -9,6 +9,7 @@ summary: "Attorney General Pam Bondi moved to housing on a military base after t
 people:
   - pam-bondi
   - jeffrey-epstein
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

@@ -9,9 +9,11 @@ summary: "The Southerner Online, a student publication, published an opinion pie
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - 2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions
   - 2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions
+  - epstein-transparency-act-signed-into-law
 tags:
   - transparency-act
   - document-release

@@ -9,6 +9,7 @@ summary: "A poll released by the National Organization for Women says 60% of Ame
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

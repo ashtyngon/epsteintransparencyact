@@ -10,6 +10,7 @@ people:
   - jeffrey-epstein
   - donald-trump
   - ghislaine-maxwell
+  - jack-lang
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations

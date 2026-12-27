@@ -8,6 +8,9 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "The law firm Foley & Lardner said the Epstein files have sent charities searching for donors' names, and advised them to plan their responses and review gift agreements."
 people:
   - jeffrey-epstein
+  - donald-trump
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   []
 keyTakeaways:

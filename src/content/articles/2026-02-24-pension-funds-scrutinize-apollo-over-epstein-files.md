@@ -10,8 +10,12 @@ people:
   - jeffrey-epstein
   - leon-black
   - donald-trump
+  - marc-rowan
+  - ghislaine-maxwell
+  - michael-jackson
 relatedArticles:
   - 2026-02-15-leon-black-named-in-epstein-files-schools-cancel-photo-day
+  - epstein-transparency-act-signed-into-law
 tags:
   - document-release
   - associates

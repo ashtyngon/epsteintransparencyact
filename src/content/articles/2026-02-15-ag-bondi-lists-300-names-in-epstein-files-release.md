@@ -13,6 +13,8 @@ people:
   - hillary-clinton
   - jeffrey-epstein
   - nancy-mace
+  - ghislaine-maxwell
+  - ro-khanna
 relatedArticles:
   - 2026-02-15-rep-mace-accuses-doj-of-hiding-names-in-epstein-files-release
   - 2026-02-15-ag-bondi-defends-complete-epstein-file-release-as-lawmakers-demand-more

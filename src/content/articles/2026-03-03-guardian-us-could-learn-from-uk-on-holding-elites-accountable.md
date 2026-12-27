@@ -11,10 +11,12 @@ people:
   - prince-andrew
   - peter-mandelson
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - 2026-02-19-us-lawmakers-react-to-andrew-arrest
   - 2026-02-24-peter-mandelson-arrested-over-epstein-links
   - 2026-03-01-wsj-doj-examined-epstein-associates-for-sex-crimes-charged-none
+  - epstein-transparency-act-signed-into-law
 tags:
   - political
 keyTakeaways:

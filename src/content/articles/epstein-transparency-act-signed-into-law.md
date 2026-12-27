@@ -12,6 +12,8 @@ people:
   - jeffrey-epstein
   - ro-khanna
   - thomas-massie
+  - donald-trump
+  - ghislaine-maxwell
 relatedArticles:
   []
 tags:

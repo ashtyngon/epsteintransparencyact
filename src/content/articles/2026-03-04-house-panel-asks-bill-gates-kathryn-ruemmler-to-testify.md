@@ -11,6 +11,13 @@ people:
   - bill-gates
   - kathryn-ruemmler
   - jeffrey-epstein
+  - james-comer
+  - barack-obama
+  - donald-trump
+  - ghislaine-maxwell
+  - howard-lutnick
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - testimony

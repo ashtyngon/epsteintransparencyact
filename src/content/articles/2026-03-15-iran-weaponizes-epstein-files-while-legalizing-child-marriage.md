@@ -9,6 +9,7 @@ summary: "Iran's state media has promoted the Epstein files as proof of Western 
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

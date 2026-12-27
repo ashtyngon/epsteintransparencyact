@@ -9,8 +9,10 @@ summary: "British police set up a national group to coordinate how forces handle
 people:
   - jeffrey-epstein
   - prince-andrew
+  - peter-mandelson
 relatedArticles:
   - 2026-02-13-prince-andrew-s-bbc-claims-unravel-as-new-epstein-emails-surface
+  - 2026-02-24-peter-mandelson-arrested-over-epstein-links
 tags:
   - investigation
   - associates

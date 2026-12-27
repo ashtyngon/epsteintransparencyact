@@ -12,6 +12,7 @@ people:
   - prince-andrew
   - jeffrey-epstein
   - ghislaine-maxwell
+  - virginia-giuffre
 relatedArticles:
   - 2026-12-17-channel-4-documentary-prince-andrew-met-police
 tags:

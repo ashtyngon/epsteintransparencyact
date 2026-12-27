@@ -8,6 +8,7 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "Professor Christopher Marquis wrote in The Guardian that a 'hunger for status,' and not only money, explains why so many academics appear in the Epstein files."
 people:
   - jeffrey-epstein
+  - bill-gates
 tags:
   - associates
   - document-release

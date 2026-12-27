@@ -10,6 +10,8 @@ people:
   - ghislaine-maxwell
   - jeffrey-epstein
   - todd-blanche
+  - donald-trump
+  - pam-bondi
 relatedArticles:
   []
 tags:

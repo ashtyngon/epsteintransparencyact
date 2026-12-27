@@ -10,6 +10,7 @@ people:
   - jeffrey-epstein
   - donald-trump
   - sultan-ahmed-bin-sulayem
+  - jide-zeitlin
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed

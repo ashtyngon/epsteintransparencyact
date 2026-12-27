@@ -11,6 +11,7 @@ people:
   - jeffrey-epstein
   - richard-kahn
   - ghislaine-maxwell
+  - darren-indyke
 relatedArticles:
   - 2026-03-12-epstein-accountant-richard-kahn-testifies-before-house-oversight
   - epstein-transparency-act-signed-into-law

@@ -10,9 +10,12 @@ people:
   - donald-trump
   - jeffrey-epstein
   - pam-bondi
+  - todd-blanche
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-16-trump-doj-released-only-2-of-epstein-files-study-shows
   - 2026-02-18-doj-accused-of-flouting-epstein-transparency-act
+  - epstein-transparency-act-signed-into-law
 tags:
   - court-documents
   - document-release

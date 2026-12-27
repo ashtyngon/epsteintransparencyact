@@ -10,8 +10,10 @@ people:
   - jeffrey-epstein
   - ghislaine-maxwell
   - nancy-mace
+  - donald-trump
 relatedArticles:
   - 2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - associates

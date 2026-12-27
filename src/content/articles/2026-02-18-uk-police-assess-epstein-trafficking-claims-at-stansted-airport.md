@@ -9,8 +9,12 @@ summary: "Essex Police said they were assessing information about private flight
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - gordon-brown
+  - donald-trump
+  - michael-jackson
 relatedArticles:
   - 2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - breaking

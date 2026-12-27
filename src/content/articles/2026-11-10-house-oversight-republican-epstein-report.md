@@ -17,6 +17,7 @@ people:
   - frederic-fekkai
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - 2026-10-26-house-democrats-report-special-counsel-trump-epstein
   - 2026-12-15-house-democrats-epstein-investigation-road-map

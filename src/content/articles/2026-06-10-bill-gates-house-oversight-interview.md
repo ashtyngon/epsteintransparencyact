@@ -12,6 +12,7 @@ people:
   - bill-gates
   - jeffrey-epstein
   - robert-garcia
+  - howard-lutnick
 relatedArticles:
   - 2026-06-09-lesley-groff-house-oversight-interview
   - 2026-02-19-bill-gates-cancels-india-ai-speech-over-epstein-ties

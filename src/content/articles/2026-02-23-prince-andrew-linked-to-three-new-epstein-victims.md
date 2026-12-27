@@ -11,6 +11,8 @@ people:
   - jeffrey-epstein
   - virginia-giuffre
   - ghislaine-maxwell
+  - gloria-allred
+  - michael-jackson
 relatedArticles:
   - 2026-02-23-police-appeal-to-prince-andrew-s-former-guards-over-epstein-inquiry
   - 2026-02-19-us-lawmakers-react-to-andrew-arrest

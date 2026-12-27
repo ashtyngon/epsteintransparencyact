@@ -11,10 +11,12 @@ people:
   - jeffrey-epstein
   - donald-trump
   - ghislaine-maxwell
+  - robert-garcia
 relatedArticles:
   - 2026-02-15-rep-mace-accuses-doj-of-hiding-names-in-epstein-files-release
   - 2026-02-16-rep-mace-demands-unredacted-epstein-co-conspirator-files
   - 2026-02-24-rep-garcia-doj-withheld-fbi-interviews-with-trump-accuser-in-epstein-files
+  - epstein-transparency-act-signed-into-law
 tags:
   - transparency-act
   - document-release

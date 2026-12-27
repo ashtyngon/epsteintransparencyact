@@ -10,6 +10,7 @@ summary: "Former Microsoft executive Steven Sinofsky paid Jeffrey Epstein $1 mil
 people:
   - steven-sinofsky
   - jeffrey-epstein
+  - michael-jackson
 tags:
   - associates
   - breaking

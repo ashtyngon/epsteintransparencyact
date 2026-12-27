@@ -10,11 +10,16 @@ people:
   - jeffrey-epstein
   - peter-mandelson
   - prince-andrew
+  - jack-lang
+  - fabrice-aidan
+  - thorbjorn-jagland
+  - mona-juul
 relatedArticles:
   - 2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations
   - 2026-02-15-uk-top-prosecutor-says-nobody-above-law-as-police-probe-prince-andrew
   - 2026-02-13-house-democrats-ask-mandelson-to-answer-questions
   - 2026-02-15-french-prosecutors-investigate-diplomat-in-epstein-probe
+  - 2026-02-17-new-mexico-launches-first-full-investigation-into-epstein-s-zorro-ranch
 tags:
   - investigation
   - document-release

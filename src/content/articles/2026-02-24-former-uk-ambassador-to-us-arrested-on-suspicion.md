@@ -11,9 +11,11 @@ people:
   - peter-mandelson
   - ghislaine-maxwell
   - donald-trump
+  - prince-andrew
 relatedArticles:
   - 2026-02-13-house-democrats-ask-mandelson-to-answer-questions
   - 2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations
+  - epstein-transparency-act-signed-into-law
 tags:
   - arrest
   - associates

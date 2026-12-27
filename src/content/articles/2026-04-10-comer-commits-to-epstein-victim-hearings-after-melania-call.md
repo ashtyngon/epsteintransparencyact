@@ -13,6 +13,7 @@ people:
   - jeffrey-epstein
   - robert-garcia
   - melania-trump
+  - nancy-mace
 relatedArticles:
   []
 tags:

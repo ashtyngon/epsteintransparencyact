@@ -9,6 +9,11 @@ summary: "Publicists and crisis managers known for work with Hollywood and New Y
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - mike-sitrick
+  - donald-trump
+  - michael-jackson
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - associates
   - investigation

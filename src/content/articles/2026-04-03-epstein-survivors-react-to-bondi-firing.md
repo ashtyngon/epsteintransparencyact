@@ -11,6 +11,7 @@ people:
   - jeffrey-epstein
   - gloria-allred
   - todd-blanche
+  - virginia-giuffre
 relatedArticles:
   []
 tags:

@@ -9,11 +9,15 @@ summary: "Other countries have opened at least nine investigations linked to the
 people:
   - jeffrey-epstein
   - donald-trump
+  - peter-mandelson
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network
   - 2026-02-24-rep-garcia-doj-withheld-fbi-interviews-with-trump-accuser-in-epstein-files
   - epstein-transparency-act-signed-into-law
   - 2026-02-26-doj-reviews-epstein-records-after-trump-documents-go-missing
+  - 2026-02-19-us-lawmakers-react-to-andrew-arrest
+  - 2026-02-24-peter-mandelson-arrested-over-epstein-links
 tags:
   - investigation
   - transparency-act

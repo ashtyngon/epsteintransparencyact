@@ -12,9 +12,14 @@ people:
   - nancy-mace
   - ghislaine-maxwell
   - robert-garcia
+  - ro-khanna
+  - jamie-raskin
+  - virginia-giuffre
+  - chuck-schumer
 relatedArticles:
   - 2026-02-24-rep-garcia-doj-withheld-fbi-interviews-with-trump-accuser-in-epstein-files
   - 2026-02-15-rep-mace-accuses-doj-of-hiding-names-in-epstein-files-release
+  - epstein-transparency-act-signed-into-law
 tags:
   - victims
   - survivors

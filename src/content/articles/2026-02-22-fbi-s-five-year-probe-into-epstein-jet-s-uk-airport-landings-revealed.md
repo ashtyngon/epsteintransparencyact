@@ -11,8 +11,13 @@ people:
   - prince-andrew
   - ghislaine-maxwell
   - donald-trump
+  - gordon-brown
+  - michael-jackson
 relatedArticles:
   - 2026-02-22-police-continue-search-at-prince-andrew-s-royal-lodge-over-epstein-ties
+  - 2026-02-18-uk-police-assess-epstein-trafficking-claims-at-stansted-airport
+  - 2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - fbi

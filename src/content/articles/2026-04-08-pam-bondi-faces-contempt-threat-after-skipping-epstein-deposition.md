@@ -12,6 +12,7 @@ people:
   - nancy-mace
   - jeffrey-epstein
   - robert-garcia
+  - james-comer
 relatedArticles:
   []
 tags:

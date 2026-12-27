@@ -10,11 +10,15 @@ people:
   - thomas-massie
   - pam-bondi
   - jeffrey-epstein
+  - pramila-jayapal
+  - ro-khanna
+  - todd-blanche
 relatedArticles:
   - 2026-02-13-fbi-explains-why-epstein-files-remain-heavily-redacted
   - 2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions
   - 2026-02-14-massie-declares-not-suicidal-as-epstein-files-pressure-mounts
   - 2026-02-13-bondi-photographed-with-record-of-lawmaker-searches
+  - 2026-02-15-ag-bondi-defends-complete-epstein-file-release-as-lawmakers-demand-more
 tags:
   - political
   - transparency-act

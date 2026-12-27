@@ -8,8 +8,12 @@ imageCaption: "Jeffrey Epstein"
 summary: "Dr. Bruce Moskowitz, an internal medicine specialist in West Palm Beach, treated Jeffrey Epstein and arranged care for women around him from 2010 to 2019, the Miami New Times reported."
 people:
   - jeffrey-epstein
+  - bruce-moskowitz
+  - donald-trump
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-03-01-nyt-elite-doctors-treated-epstein-and-his-victims-potential-conflicts
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - associates

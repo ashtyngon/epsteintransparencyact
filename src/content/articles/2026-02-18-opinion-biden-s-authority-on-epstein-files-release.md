@@ -10,9 +10,12 @@ people:
   - ghislaine-maxwell
   - nancy-mace
   - thomas-massie
+  - joe-biden
+  - donald-trump
 relatedArticles:
   - 2026-02-18-rep-mace-demands-cia-release-epstein-documents
   - 2026-02-15-massie-rips-trump-doj-over-epstein-file-redactions
+  - epstein-transparency-act-signed-into-law
 tags:
   - transparency-act
   - political

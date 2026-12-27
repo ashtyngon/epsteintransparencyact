@@ -17,6 +17,8 @@ relatedArticles:
   - 2026-02-13-fbi-explains-why-epstein-files-remain-heavily-redacted
   - 2026-02-14-epstein-emails-spread-across-social-media-in-viral-leak
   - epstein-transparency-act-signed-into-law
+  - 2026-02-14-france-sets-up-special-team-to-review-epstein-files-for-french-nationals
+  - 2026-02-14-uk-police-launch-national-task-force-for-epstein-trafficking-allegations
 tags:
   - transparency-act
   - document-release

@@ -8,6 +8,9 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "The Drug Enforcement Administration investigated Jeffrey Epstein and 14 other people over suspicious money transfers, according to a 2015 memo in the released files."
 people:
   - jeffrey-epstein
+  - todd-blanche
+  - ghislaine-maxwell
+  - michael-jackson
 tags:
   - investigation
   - fbi

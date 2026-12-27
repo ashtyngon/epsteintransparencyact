@@ -10,6 +10,7 @@ people:
   - jeffrey-epstein
   - ghislaine-maxwell
   - peter-attia
+  - donald-trump
 relatedArticles:
   - 2026-02-24-health-guru-peter-attia-steps-down-after-epstein-correspondence-revealed
   - epstein-transparency-act-signed-into-law

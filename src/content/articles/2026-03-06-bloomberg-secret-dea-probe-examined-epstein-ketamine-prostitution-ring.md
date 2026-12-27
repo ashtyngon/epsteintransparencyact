@@ -9,9 +9,11 @@ summary: "The Drug Enforcement Administration secretly investigated Jeffrey Epst
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - 2026-03-01-wsj-doj-examined-epstein-associates-for-sex-crimes-charged-none
   - 2026-03-04-house-panel-asks-bill-gates-kathryn-ruemmler-to-testify
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - associates

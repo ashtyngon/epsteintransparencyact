@@ -18,6 +18,7 @@ relatedArticles:
   - 2026-02-22-police-continue-search-at-prince-andrew-s-royal-lodge-over-epstein-ties
   - 2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings
   - 2026-02-21-u-k-considers-removing-andrew-from-royal-succession-after-arrest
+  - 2026-02-19-giuffre-family-broken-hearts-lifted-by-andrew-s-arrest
 tags:
   - arrest
   - breaking

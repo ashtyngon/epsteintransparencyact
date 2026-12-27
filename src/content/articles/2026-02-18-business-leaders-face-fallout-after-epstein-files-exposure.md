@@ -13,12 +13,15 @@ people:
   - ghislaine-maxwell
   - thomas-pritzker
   - leon-black
+  - kathryn-ruemmler
+  - donald-trump
 relatedArticles:
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed
   - 2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files
   - 2026-02-14-casey-wasserman-to-sell-agency-remains-la28-chair
   - 2026-02-17-hyatt-billionaire-thomas-pritzker-resigns-over-epstein-ties
   - 2026-02-15-leon-black-named-in-epstein-files-schools-cancel-photo-day
+  - epstein-transparency-act-signed-into-law
 tags:
   - associates
 keyTakeaways:

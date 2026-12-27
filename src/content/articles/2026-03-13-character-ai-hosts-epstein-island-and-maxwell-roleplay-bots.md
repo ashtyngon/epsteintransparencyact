@@ -9,6 +9,9 @@ summary: "Character.AI hosts user-made chatbots based on Jeffrey Epstein and Ghi
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
+  - bill-clinton
+  - prince-andrew
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

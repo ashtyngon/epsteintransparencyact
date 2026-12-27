@@ -10,6 +10,8 @@ summary: "The Troy Record, a newspaper in Troy, New York, published an opinion p
 people:
   - steve-tisch
   - jeffrey-epstein
+  - donald-trump
+  - ghislaine-maxwell
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

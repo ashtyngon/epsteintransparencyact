@@ -11,11 +11,13 @@ people:
   - jeffrey-epstein
   - prince-andrew
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - 2026-02-23-peter-mandelson-from-us-ambassador-to-arrest-in-six-months
   - 2026-02-23-police-appeal-to-prince-andrew-s-former-guards-over-epstein-inquiry
   - 2026-02-23-prince-andrew-linked-to-three-new-epstein-victims
   - 2026-02-23-france-launches-diplomat-inquiry-over-epstein-ties
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - arrest

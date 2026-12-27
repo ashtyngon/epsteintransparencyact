@@ -9,6 +9,7 @@ summary: "Federal investigators failed to locate at least six storage units conn
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - 2026-02-23-epstein-secret-storage-units-across-us-contain-unreleased-evidence
   - 2026-02-22-telegraph-reports-epstein-hidden-storage-units-across-us

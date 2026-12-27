@@ -11,6 +11,7 @@ people:
   - donald-trump
 relatedArticles:
   - 2026-02-16-jefftube-new-platform-makes-doj-epstein-files-easier-to-browse
+  - epstein-transparency-act-signed-into-law
 tags:
   - document-release
   - transparency-act

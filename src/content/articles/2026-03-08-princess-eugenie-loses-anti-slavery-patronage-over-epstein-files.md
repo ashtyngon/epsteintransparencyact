@@ -13,6 +13,8 @@ people:
   - prince-andrew
   - virginia-giuffre
   - ghislaine-maxwell
+  - donald-trump
+  - michael-jackson
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-03-04-house-panel-asks-bill-gates-kathryn-ruemmler-to-testify

@@ -9,6 +9,9 @@ summary: "OSV News, a Catholic news service in the United States, published an a
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - document-release
 keyTakeaways:

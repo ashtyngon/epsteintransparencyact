@@ -21,6 +21,7 @@ relatedArticles:
   - 2026-02-14-lawmaker-names-6-men-hidden-in-epstein-files-despite-transparency-act
   - 2026-02-13-goldman-sachs-top-lawyer-resigns-after-named-in-epstein-files
   - epstein-transparency-act-signed-into-law
+  - 2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties
 tags:
   - transparency-act
   - breaking

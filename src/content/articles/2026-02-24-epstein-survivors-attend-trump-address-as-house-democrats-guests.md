@@ -10,6 +10,13 @@ people:
   - jeffrey-epstein
   - donald-trump
   - ghislaine-maxwell
+  - ro-khanna
+  - jamie-raskin
+  - virginia-giuffre
+  - robert-garcia
+  - chuck-schumer
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - survivors
   - political

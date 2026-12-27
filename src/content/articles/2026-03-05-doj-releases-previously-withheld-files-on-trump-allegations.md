@@ -12,7 +12,8 @@ people:
   - pam-bondi
   - ghislaine-maxwell
 relatedArticles:
-  []
+  - 2026-03-05-bipartisan-vote-forces-attorney-general-to-testify-on-epstein-files
+  - epstein-transparency-act-signed-into-law
 tags:
   - document-release
   - investigation

@@ -8,9 +8,11 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "Multiple academics appear in documents related to convicted sex offender Jeffrey Epstein, according to a report by Times Higher Education."
 people:
   - jeffrey-epstein
+  - donald-trump
 relatedArticles:
   - 2026-02-13-college-presidents-professors-named-in-epstein-files-fallout
   - 2026-02-20-why-academics-populate-epstein-files-status-hunger-not-just-money
+  - epstein-transparency-act-signed-into-law
 tags:
   - document-release
   - investigation

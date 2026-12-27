@@ -8,8 +8,11 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "Professors at the University of California, San Diego turned to Jeffrey Epstein for money to research telepathy, the San Diego Union-Tribune reported."
 people:
   - jeffrey-epstein
+  - donald-trump
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-13-college-presidents-professors-named-in-epstein-files-fallout
+  - epstein-transparency-act-signed-into-law
 tags:
   - associates
   - investigation

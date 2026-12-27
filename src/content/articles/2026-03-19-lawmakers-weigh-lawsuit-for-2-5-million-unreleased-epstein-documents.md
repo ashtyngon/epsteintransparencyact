@@ -11,6 +11,7 @@ people:
   - ro-khanna
   - jeffrey-epstein
   - ghislaine-maxwell
+  - todd-blanche
 relatedArticles:
   []
 tags:

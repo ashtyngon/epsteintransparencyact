@@ -9,6 +9,9 @@ summary: "Friends and family of Austin Tucker Martin, the man shot dead at Mar-a
 people:
   - jeffrey-epstein
   - donald-trump
+  - michael-jackson
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - breaking
 keyTakeaways:

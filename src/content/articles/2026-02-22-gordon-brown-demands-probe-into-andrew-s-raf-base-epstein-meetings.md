@@ -16,6 +16,7 @@ relatedArticles:
   - 2026-02-22-met-police-guarding-andrew-told-to-protect-epstein-home-emails-show
   - 2026-02-20-scotland-yard-expands-andrew-probe-questions-protection-officers-on-epstein-link
   - 2026-02-21-u-k-considers-removing-andrew-from-royal-succession-after-arrest
+  - 2026-02-22-police-continue-search-at-prince-andrew-s-royal-lodge-over-epstein-ties
 tags:
   - investigation
   - political

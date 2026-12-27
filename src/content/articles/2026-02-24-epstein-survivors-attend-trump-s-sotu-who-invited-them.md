@@ -10,8 +10,15 @@ people:
   - jeffrey-epstein
   - donald-trump
   - virginia-giuffre
+  - ro-khanna
+  - jamie-raskin
+  - robert-garcia
+  - chuck-schumer
+  - thomas-massie
+  - michael-jackson
 relatedArticles:
   - 2026-02-15-epstein-survivor-juliette-bryant-thought-i-was-going-to-die
+  - epstein-transparency-act-signed-into-law
 tags:
   - victims
   - survivors

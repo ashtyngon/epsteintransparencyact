@@ -9,9 +9,11 @@ summary: "New Mexico has reopened its investigation of Jeffrey Epstein's Zorro R
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - 2026-02-17-new-mexico-launches-first-full-investigation-into-epstein-s-zorro-ranch
   - 2026-02-19-new-mexico-ag-reopens-criminal-investigation-of-ranch
+  - epstein-transparency-act-signed-into-law
 tags:
   - investigation
   - breaking

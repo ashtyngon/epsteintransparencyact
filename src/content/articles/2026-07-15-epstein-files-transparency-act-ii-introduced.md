@@ -13,6 +13,11 @@ people:
   - ro-khanna
   - raul-torrez
   - jeffrey-epstein
+  - donald-trump
+  - leon-black
+  - leslie-wexner
+  - jes-staley
+  - prince-andrew
 relatedArticles:
   - 2026-05-25-massie-vows-to-read-redacted-epstein-names-house-floor
   - 2026-06-25-judge-sullivan-epstein-files-redactions-phang

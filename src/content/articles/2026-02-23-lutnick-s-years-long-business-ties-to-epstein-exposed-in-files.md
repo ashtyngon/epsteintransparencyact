@@ -10,9 +10,11 @@ people:
   - jeffrey-epstein
   - howard-lutnick
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - 2026-02-15-commerce-secretary-lutnick-s-epstein-ties-become-gop-liability
   - 2026-02-19-haverford-college-faces-calls-to-strip-lutnick-library-name-over-epstein-ties
+  - epstein-transparency-act-signed-into-law
 tags:
   - document-release
   - investigation

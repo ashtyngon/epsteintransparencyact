@@ -11,12 +11,15 @@ people:
   - jeffrey-epstein
   - ro-khanna
   - nancy-mace
+  - donald-trump
 relatedArticles:
   - 2026-02-26-hillary-clinton-subpoenaed-for-closed-door-epstein-testimony
   - 2026-02-27-bill-clinton-scheduled-for-deposition-in-epstein-probe
   - 2026-02-28-bill-clinton-s-epstein-testimony-analysis-and-skepticism
   - 2026-02-28-rep-ro-khanna-more-names-will-emerge-from-epstein-files
   - 2026-02-28-nine-epstein-investigations-launch-overseas-while-u-s-probes-stall
+  - 2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network
+  - epstein-transparency-act-signed-into-law
 tags:
   - testimony
   - political

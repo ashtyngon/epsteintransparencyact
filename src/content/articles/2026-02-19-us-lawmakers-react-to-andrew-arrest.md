@@ -12,6 +12,9 @@ people:
   - ghislaine-maxwell
   - leslie-wexner
   - ro-khanna
+  - donald-trump
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - breaking
   - arrest

@@ -13,6 +13,10 @@ people:
   - donald-trump
   - bill-clinton
   - ghislaine-maxwell
+  - michael-jackson
+relatedArticles:
+  - 2026-02-27-bill-clinton-scheduled-for-deposition-in-epstein-probe
+  - epstein-transparency-act-signed-into-law
 tags:
   - testimony
   - political

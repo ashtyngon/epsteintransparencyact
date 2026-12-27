@@ -11,6 +11,8 @@ people:
   - jeffrey-epstein
   - virginia-giuffre
   - gordon-brown
+  - julie-k-brown
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-22-gordon-brown-demands-probe-into-andrew-s-raf-base-epstein-meetings

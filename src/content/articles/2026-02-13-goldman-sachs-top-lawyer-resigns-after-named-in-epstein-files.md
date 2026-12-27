@@ -13,6 +13,7 @@ people:
   - sultan-ahmed-bin-sulayem
   - thomas-pritzker
   - brad-karp
+  - barack-obama
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed

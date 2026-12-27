@@ -11,6 +11,7 @@ people:
   - jeffrey-epstein
   - donald-trump
   - ghislaine-maxwell
+  - michael-jackson
 relatedArticles:
   - 2026-03-05-bipartisan-vote-forces-attorney-general-to-testify-on-epstein-files
   - 2026-03-04-house-panel-asks-bill-gates-kathryn-ruemmler-to-testify

@@ -11,6 +11,7 @@ people:
   - jeffrey-epstein
   - ghislaine-maxwell
   - kash-patel
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
 tags:

@@ -10,6 +10,10 @@ summary: "Elon Musk asked Jeffrey Epstein in a 2012 email which day or night wou
 people:
   - jeffrey-epstein
   - elon-musk
+  - donald-trump
+  - ghislaine-maxwell
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - associates
   - breaking

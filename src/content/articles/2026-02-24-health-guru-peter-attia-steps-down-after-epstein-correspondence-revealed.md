@@ -11,8 +11,10 @@ people:
   - peter-attia
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - 2026-02-23-doj-epstein-files-release-sparks-global-resignations-new-probes
+  - epstein-transparency-act-signed-into-law
 tags:
   - associates
   - breaking

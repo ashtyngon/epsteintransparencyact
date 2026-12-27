@@ -11,6 +11,7 @@ people:
   - nancy-mace
   - ghislaine-maxwell
   - marjorie-taylor-greene
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-24-rep-mace-epstein-files-reveal-much-bigger-criminal-network

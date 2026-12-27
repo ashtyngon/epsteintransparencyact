@@ -9,6 +9,8 @@ summary: "The New Mexico Department of Justice is investigating an unverified cl
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - todd-blanche
+  - michael-jackson
 relatedArticles:
   - 2026-02-20-new-mexico-reopens-zorro-ranch-investigation-after-fbi-search-gap-revealed
   - 2026-02-19-new-mexico-ag-reopens-criminal-investigation-of-ranch

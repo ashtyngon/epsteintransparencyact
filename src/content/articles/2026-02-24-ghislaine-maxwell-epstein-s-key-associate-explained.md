@@ -9,6 +9,8 @@ summary: "Ghislaine Maxwell is serving a 20-year federal prison sentence for her
 people:
   - ghislaine-maxwell
   - jeffrey-epstein
+  - robert-maxwell
+  - michael-jackson
 relatedArticles:
   - 2026-02-15-ghislaine-maxwell-offers-to-reveal-truth-in-exchange-for-clemency
   - 2026-02-21-ghislaine-maxwell-fights-release-of-90-000-epstein-files

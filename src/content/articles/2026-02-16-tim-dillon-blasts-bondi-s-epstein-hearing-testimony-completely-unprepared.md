@@ -9,6 +9,7 @@ summary: "Podcaster Tim Dillon called Attorney General Pam Bondi 'unprepared' an
 people:
   - pam-bondi
   - jeffrey-epstein
+  - kash-patel
 relatedArticles:
   - 2026-02-12-trump-doj-accused-of-epstein-cover-up-over-file-redactions
   - 2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation

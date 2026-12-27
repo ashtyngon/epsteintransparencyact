@@ -12,6 +12,7 @@ people:
 relatedArticles:
   - 2026-02-14-greene-blasts-trump-s-epstein-file-handling-as-political-miscalculation
   - 2026-02-17-greene-faces-death-threats-over-trump-epstein-files-dispute
+  - epstein-transparency-act-signed-into-law
 tags:
   - political
 keyTakeaways:

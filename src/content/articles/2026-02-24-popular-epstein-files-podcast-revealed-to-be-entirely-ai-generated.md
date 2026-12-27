@@ -9,6 +9,7 @@ summary: "A podcast focused on recently released Jeffrey Epstein case documents 
 people:
   - jeffrey-epstein
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-02-24-ghislaine-maxwell-epstein-s-key-associate-explained

@@ -9,6 +9,7 @@ summary: "Transparency International UK says Peter Mandelson's emails with Jeffr
 people:
   - peter-mandelson
   - jeffrey-epstein
+  - michael-jackson
 relatedArticles:
   - 2026-02-15-ag-bondi-defends-complete-epstein-file-release-as-lawmakers-demand-more
   - 2026-02-16-trump-doj-released-only-2-of-epstein-files-study-shows

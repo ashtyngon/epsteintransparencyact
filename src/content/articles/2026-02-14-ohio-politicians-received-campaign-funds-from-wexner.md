@@ -9,6 +9,7 @@ summary: "Ohio politicians from both parties received campaign donations from bi
 people:
   - leslie-wexner
   - jeffrey-epstein
+  - michael-jackson
 relatedArticles:
   - 2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties
   - 2026-02-13-senator-blocked-epstein-files-after-receiving-mysterious-donation

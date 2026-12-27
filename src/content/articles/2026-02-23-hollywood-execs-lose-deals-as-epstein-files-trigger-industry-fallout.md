@@ -11,6 +11,10 @@ people:
   - ghislaine-maxwell
   - casey-wasserman
   - tommy-mottola
+  - donald-trump
+  - michael-jackson
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - document-release
   - associates

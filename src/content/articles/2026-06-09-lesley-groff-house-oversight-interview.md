@@ -12,6 +12,7 @@ people:
   - lesley-groff
   - jeffrey-epstein
   - robert-garcia
+  - bill-gates
 relatedArticles:
   - 2026-06-10-bill-gates-house-oversight-interview
 tags:

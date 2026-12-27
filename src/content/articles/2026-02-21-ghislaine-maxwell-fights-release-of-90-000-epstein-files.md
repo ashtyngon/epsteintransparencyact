@@ -10,6 +10,13 @@ people:
   - ghislaine-maxwell
   - jeffrey-epstein
   - virginia-giuffre
+  - laura-menninger
+  - jeffrey-pagliuca
+  - donald-trump
+  - michael-jackson
+relatedArticles:
+  - 2026-02-22-maxwell-challenges-epstein-files-law-as-unconstitutional
+  - epstein-transparency-act-signed-into-law
 tags:
   - court-documents
   - document-release

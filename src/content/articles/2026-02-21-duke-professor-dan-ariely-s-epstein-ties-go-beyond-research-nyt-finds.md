@@ -10,6 +10,9 @@ summary: "Duke professor Dan Ariely exchanged messages with Jeffrey Epstein for 
 people:
   - dan-ariely
   - jeffrey-epstein
+  - donald-trump
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - associates
   - investigation

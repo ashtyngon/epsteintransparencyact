@@ -12,6 +12,7 @@ people:
   - donald-trump
   - leslie-wexner
   - ro-khanna
+  - michael-jackson
 tags:
   - arrest
   - political

@@ -9,7 +9,9 @@ summary: "Judge Darrin P. Gayles dismissed President Trump's $10 billion defamat
 people:
   - donald-trump
   - jeffrey-epstein
-relatedArticles: []
+  - rupert-murdoch
+relatedArticles:
+  []
 tags:
   - court-documents
   - political

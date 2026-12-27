@@ -11,6 +11,9 @@ people:
   - jeffrey-epstein
   - ghislaine-maxwell
   - leslie-wexner
+  - donald-trump
+relatedArticles:
+  - epstein-transparency-act-signed-into-law
 tags:
   - transparency-act
   - political

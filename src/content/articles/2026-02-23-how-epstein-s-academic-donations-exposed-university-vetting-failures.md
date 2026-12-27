@@ -10,6 +10,7 @@ people:
   - jeffrey-epstein
   - joi-ito
   - l-rafael-reif
+  - seth-lloyd
 relatedArticles:
   - 2026-02-13-college-presidents-professors-named-in-epstein-files-fallout
 tags:

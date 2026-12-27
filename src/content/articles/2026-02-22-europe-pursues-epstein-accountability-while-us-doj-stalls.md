@@ -13,6 +13,9 @@ people:
   - thomas-massie
   - pam-bondi
   - ghislaine-maxwell
+  - fabrice-aidan
+  - donald-trump
+  - michael-jackson
 tags:
   - investigation
   - political

@@ -8,6 +8,9 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "Released files show messages between Jeffrey Epstein and businessman Anil Ambani, and meetings with Indian minister Hardeep Singh Puri. Neither man has been accused of a crime in connection with Epstein."
 people:
   - jeffrey-epstein
+  - anil-ambani
+  - hardeep-singh-puri
+  - kevin-rudd
 relatedArticles:
   - 2026-02-13-house-democrats-ask-mandelson-to-answer-questions
   - 2026-02-13-dubai-ports-chief-resigns-after-hundreds-of-secret-epstein-emails-exposed

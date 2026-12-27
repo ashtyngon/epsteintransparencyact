@@ -8,6 +8,7 @@ imageCaption: "Documents released in the Epstein files investigation."
 summary: "The Epstein files include a donation to a girls' soccer team in Maryland and a claim about cancer research funding that a Johns Hopkins scientist disputes."
 people:
   - jeffrey-epstein
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-12-orioles-owner-david-rubenstein-named-in-epstein-files
 tags:

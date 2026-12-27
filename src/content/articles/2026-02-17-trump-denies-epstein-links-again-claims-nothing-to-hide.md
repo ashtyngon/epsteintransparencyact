@@ -10,6 +10,7 @@ people:
   - donald-trump
   - jeffrey-epstein
   - pam-bondi
+  - hillary-clinton
 relatedArticles:
   - 2026-02-16-trump-doj-released-only-2-of-epstein-files-study-shows
   - 2026-02-15-massie-loses-confidence-in-ag-bondi-over-epstein-files-clash

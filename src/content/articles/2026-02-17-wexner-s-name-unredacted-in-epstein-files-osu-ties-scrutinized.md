@@ -13,6 +13,8 @@ articleType: feature
 people:
   - jeffrey-epstein
   - leslie-wexner
+  - maria-farmer
+  - ghislaine-maxwell
 relatedArticles:
   - 2026-02-13-congress-subpoenas-wexner-billionaire-to-testify-on-epstein-ties
   - 2026-02-14-ohio-politicians-received-campaign-funds-from-wexner

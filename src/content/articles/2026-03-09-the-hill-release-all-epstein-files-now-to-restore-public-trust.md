@@ -9,9 +9,12 @@ people:
   - jeffrey-epstein
   - pam-bondi
   - ghislaine-maxwell
+  - donald-trump
 relatedArticles:
   - epstein-transparency-act-signed-into-law
   - 2026-03-08-usa-today-congress-must-act-to-stop-pam-bondi-s-epstein-cover-up
+  - 2026-03-05-bipartisan-vote-forces-attorney-general-to-testify-on-epstein-files
+  - 2026-03-05-doj-releases-previously-withheld-files-on-trump-allegations
 tags:
   - transparency-act
   - document-release
