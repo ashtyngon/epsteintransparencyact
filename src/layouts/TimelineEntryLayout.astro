@@ -2,6 +2,8 @@
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
+import PdfList from '../components/PdfList.astro';
+import { pdfsIn } from '../utils/pdfs';
 import RelatedPeople from '../components/RelatedPeople.astro';
 import { timelineEventJsonLd } from '../utils/json-ld';
 import type { CollectionEntry } from 'astro:content';
@@ -74,6 +76,7 @@ const nextEntry = currentIdx < sortedEntries.length - 1 ? sortedEntries[currentI
       <slot />
     </div>
     <div class="after">
+      <PdfList pdfs={pdfsIn(entry.body, ...sources.map((s) => s.url))} />
       <RelatedPeople slugs={people} />
       {[
         { heading: 'Related events', items: relatedEntryItems.map((e) => ({ href: `/timeline/${e.id}/`, title: e.data.title })) },

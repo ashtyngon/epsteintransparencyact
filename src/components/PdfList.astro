@@ -1,0 +1,19 @@
+---
+import PdfView from './PdfView.astro';
+import type { Pdf } from '../utils/pdfs';
+
+interface Props {
+  pdfs: Pdf[];
+}
+
+const { pdfs } = Astro.props;
+---
+
+{pdfs.length > 0 && (
+  <section class="pdfs">
+    <h2>{pdfs.length === 1 ? 'Document' : 'Documents'}</h2>
+    {pdfs.map((pdf, i) =>
+      i === 0 ? <PdfView pdf={pdf} /> : <details><summary>{pdf.title}</summary><PdfView pdf={pdf} /></details>,
+    )}
+  </section>
+)}

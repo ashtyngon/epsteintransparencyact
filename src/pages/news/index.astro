@@ -3,13 +3,19 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { getCollection } from 'astro:content';
+import { storyPhotos } from '../../utils/story-photos';
 import { newsListJsonLd } from '../../utils/json-ld';
 
 const articles = (await getCollection('articles', (a) => a.data.status === 'published'))
   .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime());
 
-const month = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long' });
-const byMonth = [...Map.groupBy(articles, (a) => month(a.data.publishedAt))];
+// The newest stories get a summary and a photo, older ones a line each
+const LATEST = 24;
+const latest = articles.slice(0, LATEST);
+const month = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', timeZone: 'UTC' });
+const byMonth = [...Map.groupBy(articles.slice(LATEST), (a) => month(a.data.publishedAt))];
+
+const photos = await storyPhotos(latest);
 
 const jsonLd = newsListJsonLd(
   articles.map((a) => ({
@@ -29,11 +35,19 @@ const jsonLd = newsListJsonLd(
   <div class="page">
     <Breadcrumbs items={[{ name: 'News', href: '/news/' }]} />
     <h1>Epstein files news</h1>
+    <ul class="stories">
+      {latest.map((a, i) => <ArticleCard article={a} photo={photos[i]} />)}
+    </ul>
     {byMonth.map(([label, list]) => (
       <section>
         <h2>{label}</h2>
-        <ul class="stories">
-          {list.map((a) => <ArticleCard article={a} />)}
+        <ul class="older">
+          {list.map((a) => (
+            <li>
+              <time datetime={a.data.publishedAt.toISOString()}>{a.data.publishedAt.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time>
+              <a href={`/news/${a.id}/`}>{a.data.title}</a>
+            </li>
+          ))}
         </ul>
       </section>
     ))}

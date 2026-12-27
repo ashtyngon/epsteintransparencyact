@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import PdfView from '../../../components/PdfView.astro';
+import { getCollection } from 'astro:content';
+import { PDFS, pdfsIn, type Pdf } from '../../../utils/pdfs';
+
+export async function getStaticPaths() {
+  const people = (await getCollection('people', (p) => p.data.category !== 'victim-survivor')).map((p) => ({
+    id: p.id,
+    name: p.data.name,
+    pdfs: pdfsIn(p.body, ...p.data.sources.map((s) => s.url)).map((x) => x.id),
+  }));
+  return PDFS.map((pdf) => ({ params: { id: pdf.id }, props: { pdf, people: people.filter((p) => p.pdfs.includes(pdf.id)) } }));
+}
+
+interface Props {
+  pdf: Pdf;
+  people: { id: string; name: string }[];
+}
+
+const { pdf, people } = Astro.props;
+---
+
+<BaseLayout title={`${pdf.title}: read the PDF`} description={`Read and search the ${pdf.pages}-page PDF. ${pdf.title}, ${pdf.by}.`}>
+  <div class="page wide">
+    <Breadcrumbs items={[{ name: 'Files', href: '/files/' }, { name: pdf.title, href: `/files/pdf/${pdf.id}/` }]} />
+    <h1 class="story-h">{pdf.title}</h1>
+    <PdfView pdf={pdf} own />
+    {people.length > 0 && (
+      <section class="after">
+        <h2>People</h2>
+        <ul class="names">{people.map((p) => <li><a href={`/people/${p.id}/`}>{p.name}</a></li>)}</ul>
+      </section>
+    )}
+  </div>
+</BaseLayout>

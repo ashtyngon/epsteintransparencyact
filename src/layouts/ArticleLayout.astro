@@ -1,4 +1,6 @@
 ---
+import PdfList from '../components/PdfList.astro';
+import { pdfsIn } from '../utils/pdfs';
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import RelatedPeople from '../components/RelatedPeople.astro';
@@ -69,6 +71,7 @@ const jsonLd = articleJsonLd({
       <p>Source: <a href={sourceUrl} target="_blank" rel="noopener noreferrer">{source}</a></p>
     </div>
     <div class="after">
+      <PdfList pdfs={pdfsIn(article.body, sourceUrl)} />
       <RelatedPeople slugs={people} />
       {relatedArticleEntries.length > 0 && (
         <section>

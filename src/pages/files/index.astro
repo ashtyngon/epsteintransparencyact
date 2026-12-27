@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
 import { getFiles, FILE_ROLE } from '../../utils/files';
+import { PDFS } from '../../utils/pdfs';
 
 const people = await getCollection('people');
 const rows = people.flatMap((p) => getFiles(p.id).docs);
@@ -37,6 +38,12 @@ const years = [...new Set(rows.map((r) => r[0].slice(0, 4)))].sort().reverse();
     <p id="files-count" role="status"></p>
     <ul id="files-rows" class="rows" style="max-width:900px"></ul>
     <button id="files-more" type="button" hidden class="more">More</button>
+    <h2>Reports, testimony and rulings</h2>
+    <ul class="rows" style="max-width:900px">
+      {[...PDFS].sort((a, b) => a.title.localeCompare(b.title)).map((p) => (
+        <li><a href={`/files/pdf/${p.id}/`}>{p.title}</a><span class="soft">{p.by}, {p.pages} {p.pages === 1 ? 'page' : 'pages'}</span></li>
+      ))}
+    </ul>
     <h2>Files listed by name</h2>
     <ul class="names">
       {listed.map((p) => <li><a href={`/people/${p.id}/`}>{p.data.name}</a><span>{getFiles(p.id).docs.length} files</span></li>)}

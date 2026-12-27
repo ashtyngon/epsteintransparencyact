@@ -1,12 +1,19 @@
 ---
-import { getFiles, documentLink, fileDate, getSummary, FILE_ROLE, type FileRole } from '../utils/files';
+import { getFiles, documentLink, fileDate, getSummary, getCopy, FILE_ROLE, type FileRole } from '../utils/files';
+import { mailExcerpt } from '../utils/mail';
 
 interface Props {
   personSlug: string;
+  personName: string;
 }
 
-const files = getFiles(Astro.props.personSlug);
+const { personSlug, personName } = Astro.props;
+const files = getFiles(personSlug);
 const FIRST = 8;
+// In "Emailed Epstein" quote the person, in "Epstein emailed them" quote Epstein
+const surname = (personName.replace(/,? (Jr\.|III)$/, '').split(' ').at(-1) as string).replace(/\W/g, '.');
+const EPSTEIN = /epstein|jeffrey e\b|^j$|jeevacation/i;
+const excerpt = (id: string, role: FileRole) => mailExcerpt(getCopy(id) || '', role === 'w' ? new RegExp(surname, 'i') : role === 'r' ? EPSTEIN : undefined);
 const groups = (Object.keys(FILE_ROLE) as FileRole[])
   .map((role) => ({ role, rows: files.docs.filter((d) => d[2] === role) }))
   .filter((g) => g.rows.length);
@@ -28,10 +35,12 @@ const groups = (Object.keys(FILE_ROLE) as FileRole[])
                 {part.map(([date, id]) => {
                   const link = documentLink(id);
                   const says = getSummary(id);
+                  const words = excerpt(id, role);
                   return (
                     <li>
                       <span class="soft">{fileDate(date)}</span>{' '}
-                      <a href={link.href}>{says || link.label}</a>
+                      <a class="says" href={link.href}>{says || link.label}</a>
+                      {words && <p class="excerpt"><b>{words.from}</b> {words.text}</p>}
                     </li>
                   );
                 })}

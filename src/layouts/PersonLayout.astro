@@ -5,6 +5,8 @@ import RelatedArticles from '../components/RelatedArticles.astro';
 import RelatedTimeline from '../components/RelatedTimeline.astro';
 import PersonConnections from '../components/PersonConnections.astro';
 import PersonFiles from '../components/PersonFiles.astro';
+import PdfList from '../components/PdfList.astro';
+import { pdfsIn } from '../utils/pdfs';
 import { personJsonLd } from '../utils/json-ld';
 import { getFiles, FILE_ROLE } from '../utils/files';
 import type { CollectionEntry } from 'astro:content';
@@ -20,6 +22,8 @@ const { name, seoTitle, seoDescription, role, category, shortBio, aliases, sourc
 const files = getFiles(person.id);
 const isEpstein = person.id === 'jeffrey-epstein';
 const showCounts = !isEpstein && category !== 'victim-survivor' && files.w + files.r + files.m > 0;
+
+const pdfs = category === 'victim-survivor' ? [] : pdfsIn(person.body, ...sources.map((s) => s.url));
 
 const jsonLd = personJsonLd({ name, shortBio, role, slug: person.id, image, sources });
 ---
@@ -60,7 +64,8 @@ const jsonLd = personJsonLd({ name, shortBio, role, slug: person.id, image, sour
       <div class="prose">
         <slot />
       </div>
-      <PersonFiles personSlug={person.id} />
+      <PdfList pdfs={pdfs} />
+      <PersonFiles personSlug={person.id} personName={name} />
       <PersonConnections personSlug={person.id} />
       <RelatedTimeline personSlug={person.id} />
       <RelatedArticles personSlug={person.id} />

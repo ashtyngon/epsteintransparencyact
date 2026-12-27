@@ -6,6 +6,7 @@ import { websiteJsonLd } from '../utils/json-ld';
 import { getFiles, FILE_ROLE } from '../utils/files';
 import { getScorecard, OUTCOMES } from '../utils/accountability';
 import { thumb } from '../utils/photos';
+import { storyPhotos } from '../utils/story-photos';
 
 const people = await getCollection('people');
 const total = people.length;
@@ -24,6 +25,7 @@ const num = (n: number) => n.toLocaleString('en-US');
 const news = (await getCollection('articles', (a) => a.data.status === 'published'))
   .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime())
   .slice(0, 6);
+const newsPhotos = await storyPhotos(news);
 
 const score = getScorecard();
 const ids = new Set(people.map((p) => p.id));
@@ -96,7 +98,7 @@ const itemListJsonLd = {
     </details>
 
     <h2>News</h2>
-    <ul class="stories">{news.map((a) => <ArticleCard article={a} />)}</ul>
+    <ul class="stories">{news.map((a, i) => <ArticleCard article={a} photo={newsPhotos[i]} />)}</ul>
     <p style="margin-top:24px"><a href="/news/">All news</a></p>
   </div>
 </BaseLayout>

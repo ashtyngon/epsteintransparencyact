@@ -1,0 +1,48 @@
+---
+import { parseMail, mailParts, mailName, mailDate, bareSubject } from '../utils/mail';
+
+interface Props {
+  text: string;
+  /** People with a profile who are listed for this document */
+  names?: string[];
+}
+
+const { text, names = [] } = Astro.props;
+const messages = parseMail(text);
+const first = messages[0]?.subject || '';
+const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const known = names.length ? new RegExp(`(?<![\\p{L}\\d])(${names.map(escape).join('|')})(?![\\p{L}\\d])`, 'iu') : undefined;
+const split = (s: string) => (known ? s.split(known).map((t, i) => ({ t, name: i % 2 === 1 })) : [{ t: s, name: false }]);
+---
+
+<div class="mail">
+  {messages.map((m, n) => {
+    const from = mailName(m.from);
+    const to = mailName(m.to);
+    const cc = mailName(m.cc);
+    const parts = mailParts(m.body);
+    const subject = bareSubject(m.subject) && (n === 0 || bareSubject(m.subject) !== bareSubject(first)) ? m.subject : '';
+    const who = from || (m.unnamed || (!m.to && !m.date && !m.from) ? (n ? 'Earlier email' : '') : 'Sender not shown');
+    return (
+      <article class="msg">
+        <header>
+          {m.extra.map((x) => <p>{x}</p>)}
+          {who && <h2>{who}</h2>}
+          {to && <p>to {to}</p>}
+          {cc && <p>copy to {cc}</p>}
+          {m.date && <p>{mailDate(m.date)}</p>}
+        </header>
+        <div class="words">
+          {subject && <h3>{subject}</h3>}
+          {parts.map((p) =>
+            p.kind === 'time' ? (
+              <p class="slot"><b>{p.time}</b><span>{split(p.text).map((s) => (s.name ? <b>{s.t}</b> : s.t))}</span></p>
+            ) : (
+              <p class={p.kind === 'p' ? undefined : p.kind}>{split(p.text).map((s) => (s.name ? <b>{s.t}</b> : s.t))}</p>
+            ),
+          )}
+        </div>
+      </article>
+    );
+  })}
+</div>

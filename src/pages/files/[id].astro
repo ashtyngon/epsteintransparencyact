@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Mail from '../../components/Mail.astro';
 import { getCollection } from 'astro:content';
 import { copyIds, getCopy, getSummary, peopleIn, documentUrl, fileDate, FILE_ROLE, type FileRole } from '../../utils/files';
 
@@ -32,11 +33,16 @@ const date = people[0]?.date;
   <div class="page wide">
     <Breadcrumbs items={[{ name: 'Files', href: '/files/' }, { name: id, href: `/files/${id}/` }]} />
     <h1 class="story-h">{says || id}</h1>
-    <p class="soft">{[date && fileDate(date), says && id].filter(Boolean).join(', ')}</p>
-    <ul style="margin:18px 0">
-      {people.map((p) => <li><a href={`/people/${p.slug}/`}>{p.name}</a>: {FILE_ROLE[p.role]}</li>)}
-    </ul>
-    <p style="margin-bottom:36px"><a href={documentUrl(id)} target="_blank" rel="noopener noreferrer">Original PDF, justice.gov</a></p>
-    <div class="doc">{text}</div>
+    <p class="soft" style="margin-bottom:36px">
+      {[date && fileDate(date), says && id].filter(Boolean).join(', ')},
+      <a href={documentUrl(id)} target="_blank" rel="noopener noreferrer">original PDF on justice.gov</a>
+    </p>
+    <Mail text={text} names={people.map((p) => p.name)} />
+    <section>
+      <h2>People in this file</h2>
+      <ul class="rows" style="max-width:68ch">
+        {people.map((p) => <li class="pair"><a href={`/people/${p.slug}/`}>{p.name}</a><span>{FILE_ROLE[p.role]}</span></li>)}
+      </ul>
+    </section>
   </div>
 </BaseLayout>

@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PdfList from '../../components/PdfList.astro';
+import { pdfsIn } from '../../utils/pdfs';
 import NamesTable from '../../components/NamesTable.astro';
 import { getCollection, render } from 'astro:content';
 
@@ -32,6 +34,7 @@ const jsonLd = {
       Updated {updatedAt.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
     </p>
     <div class="prose"><Content /></div>
+    <div class="after"><PdfList pdfs={pdfsIn(q.body, ...sources.map((s) => s.url))} /></div>
     {table && <NamesTable table={table} />}
     {sources.length > 0 && (
       <section>

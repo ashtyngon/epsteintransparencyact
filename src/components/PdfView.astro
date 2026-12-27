@@ -1,0 +1,60 @@
+---
+import type { Pdf } from '../utils/pdfs';
+
+interface Props {
+  pdf: Pdf;
+  /** On the document's own page the title is already the page heading */
+  own?: boolean;
+}
+
+const { pdf, own = false } = Astro.props;
+const box = `pdf-${pdf.id}`;
+---
+
+<div class="pdf" data-src={`/pdf/${pdf.id}.pdf`}>
+  {!own && <p class="pdf-name"><a href={`/files/pdf/${pdf.id}/`}>{pdf.title}</a></p>}
+  <p class="soft">{pdf.by}, {pdf.pages} {pdf.pages === 1 ? 'page' : 'pages'}</p>
+  {pdf.lines.length > 0 && (
+    <ul class="lines">
+      {pdf.lines.map((l) => (
+        <li>
+          <p class="who">{l.who}</p>
+          <blockquote>“{l.text}”</blockquote>
+          <button type="button" data-page={l.page} aria-controls={box}>Page {l.page}</button>
+        </li>
+      ))}
+    </ul>
+  )}
+  <form class="pdf-bar" hidden>
+    <label>Page <input name="page" inputmode="numeric" autocomplete="off" value="1" size="3" /> <span>of {pdf.pages}</span></label>
+    <label>Find <input name="find" type="search" autocomplete="off" /></label>
+    <button type="button" name="next">Next</button>
+    <span class="pdf-hits" role="status"></span>
+    <button type="button" name="smaller">Smaller</button>
+    <button type="button" name="larger">Larger</button>
+  </form>
+  <div class="pdf-frame">
+    <div class="pdf-box" id={box} tabindex="0" role="region" aria-label={pdf.title}><div class="pdfViewer"></div></div>
+  </div>
+  <p class="pdf-links">
+    <a href={`/pdf/${pdf.id}.pdf`} download>Download PDF</a>
+    <a href={pdf.urls[0]} target="_blank" rel="noopener noreferrer">Source, {new URL(pdf.urls[0]).hostname.replace(/^www\./, '')}</a>
+  </p>
+</div>
+
+<script>
+  const near = new IntersectionObserver(
+    (seen) => {
+      for (const s of seen) {
+        if (!s.isIntersecting) continue;
+        near.unobserve(s.target);
+        import('../scripts/pdf-view').then((m) => m.open(s.target as HTMLElement)).catch(() => fail(s.target));
+      }
+    },
+    { rootMargin: '400px' },
+  );
+  const fail = (el: Element) => {
+    el.querySelector('.pdf-box')!.textContent = 'This PDF could not be shown. Use the download link below.';
+  };
+  document.querySelectorAll('.pdf').forEach((el) => near.observe(el));
+</script>

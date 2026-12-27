@@ -28,3 +28,11 @@
 # Pagefind assets: cache for 1 hour
 /pagefind/*
   Cache-Control: public, max-age=3600
+
+# PDFs: the page that shows them is the one to list in search
+/pdf/*
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=604800
+
+/pdfjs/*
+  Cache-Control: public, max-age=604800

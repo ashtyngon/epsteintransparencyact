@@ -4,15 +4,19 @@ import type { CollectionEntry } from 'astro:content';
 
 interface Props {
   article: CollectionEntry<'articles'>;
+  /** Photo that belongs to this story, if there is one */
+  photo?: string;
 }
 
-const { article } = Astro.props;
-const { title, publishedAt, summary, image } = article.data;
+const { article, photo } = Astro.props;
+const { title, publishedAt, summary } = article.data;
 ---
 
-<li>
-  {image && <a href={`/news/${article.id}/`} tabindex="-1" aria-hidden="true"><img src={image} alt="" loading="lazy" /></a>}
-  <h3><a href={`/news/${article.id}/`}>{title}</a></h3>
-  <p>{summary}</p>
-  <p><time datetime={publishedAt.toISOString()}>{formatDateShort(publishedAt)}</time></p>
+<li class="story">
+  <time datetime={publishedAt.toISOString()}>{formatDateShort(publishedAt)}</time>
+  <div>
+    <h3><a href={`/news/${article.id}/`}>{title}</a></h3>
+    <p>{summary}</p>
+  </div>
+  {photo && <a href={`/news/${article.id}/`} tabindex="-1" aria-hidden="true"><img src={photo} alt="" loading="lazy" width="150" height="150" /></a>}
 </li>
