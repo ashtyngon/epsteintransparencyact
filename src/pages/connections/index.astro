@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Icon from '../../components/Icon.astro';
 import { getCollection } from 'astro:content';
 import emailLinks from '../../data/email-links.json';
 import { documentLink } from '../../utils/files';
@@ -33,10 +34,10 @@ const jsonLd = connectionsPageJsonLd(ids.map((slug) => ({ name: name.get(slug)!,
     <Breadcrumbs items={[{ name: 'Connections', href: '/connections/' }]} />
     <h1>Who emailed whom</h1>
     <form id="pick" class="filters" hidden>
-      <label>Name <input name="q" list="pick-names" autocomplete="off" /></label>
+      <label>Name <span class="field"><Icon name="search" /><input name="q" list="pick-names" autocomplete="off" /></span></label>
       <datalist id="pick-names">{ids.map((id) => <option value={name.get(id)} />)}</datalist>
-      <button type="submit">Show</button>
-      <button type="button" id="all" hidden>Everyone</button>
+      <button type="submit" class="with-icon"><Icon name="forward" />Show</button>
+      <button type="button" id="all" hidden class="with-icon"><Icon name="people" />Everyone</button>
       <span id="pick-status" role="status"></span>
     </form>
 

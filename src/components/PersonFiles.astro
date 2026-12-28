@@ -1,4 +1,6 @@
 ---
+import Icon from './Icon.astro';
+import { ROLE_ICON } from '../utils/icon-names';
 import { getFiles, documentLink, fileDate, getSummary, getCopy, FILE_ROLE, type FileRole } from '../utils/files';
 import { mailExcerpt } from '../utils/mail';
 
@@ -21,12 +23,12 @@ const groups = (Object.keys(FILE_ROLE) as FileRole[])
 
 {groups.length > 0 && (
   <section>
-    <h2>Files</h2>
+    <h2 class="with-icon"><Icon name="files" />Files</h2>
     {groups.map(({ role, rows }) => {
       const total = files[role] ?? 0;
       return (
         <div style="margin-bottom:28px">
-          <h3>{FILE_ROLE[role]}</h3>
+          <h3 class="with-icon"><Icon name={ROLE_ICON[role]} />{FILE_ROLE[role]}</h3>
           {total > rows.length && <p class="soft">{rows.length} of {total.toLocaleString('en-US')} shown</p>}
           {[rows.slice(0, FIRST), rows.slice(FIRST)].map((part, i) => {
             if (!part.length) return null;

@@ -1,7 +1,11 @@
+---
+import Icon from './Icon.astro';
+---
+
 <footer class="foot">
   <p>Being named in these files is not evidence of a crime.</p>
   <nav aria-label="Footer">
-    <a href="/about/">About this site</a>
-    <a href="mailto:contact@epsteintransparencyact.com">Report an error</a>
+    <a class="with-icon" href="/about/"><Icon name="about" />About this site</a>
+    <a href="mailto:contact@epsteintransparencyact.com" class="with-icon"><Icon name="flag" />Report an error</a>
   </nav>
 </footer>

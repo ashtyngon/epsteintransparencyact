@@ -71,14 +71,14 @@ export function getEra(id: string): Era {
 export function getEraCategoryLabel(category: string): string {
   const labels: Record<string, string> = {
     biography: 'Biography',
-    legal: 'Legal',
+    legal: 'Courts',
     'document-release': 'Documents',
-    legislation: 'Legislation',
-    investigation: 'Investigation',
+    legislation: 'Laws',
+    investigation: 'Police and FBI',
     media: 'Media',
-    'civil-litigation': 'Civil Litigation',
+    'civil-litigation': 'Lawsuits',
     network: 'Network',
-    other: 'Political',
+    other: 'Politics',
   };
   return labels[category] ?? 'Other';
 }

@@ -1,4 +1,6 @@
 ---
+import Icon from './Icon.astro';
+import People from './People.astro';
 import { getCollection } from 'astro:content';
 import { getPeopleIndex, getConnectionsFor } from '../utils/connections';
 
@@ -13,18 +15,11 @@ const parts = [all.slice(0, 10), all.slice(10)];
 
 {all.length > 0 && (
   <section>
-    <h2>On the same emails</h2>
+    <h2 class="with-icon"><Icon name="connections" />On the same emails</h2>
     {parts.map((part, i) => {
       if (!part.length) return null;
       const list = (
-        <ul class="rows pairs">
-          {part.map((c) => (
-            <li>
-              <a href={`/people/${c.slug}/`}>{c.name}</a>
-              <span>{`${c.emails.toLocaleString('en-US')} ${c.emails === 1 ? 'email' : 'emails'}`}</span>
-            </li>
-          ))}
-        </ul>
+        <People people={part.map((c) => ({ slug: c.slug, note: `${c.emails.toLocaleString('en-US')} ${c.emails === 1 ? 'email' : 'emails'}` }))} />
       );
       return i === 0 ? list : <details><summary>{part.length} more</summary>{list}</details>;
     })}

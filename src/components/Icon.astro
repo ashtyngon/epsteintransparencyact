@@ -1,0 +1,10 @@
+---
+/** Google Material Symbols, sharp, Apache License 2.0. Always next to a visible label, so hidden from screen readers. */
+import icons from '../data/icons.json';
+
+interface Props {
+  name: keyof typeof icons;
+}
+---
+
+<svg class="icon" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d={icons[Astro.props.name]} /></svg>

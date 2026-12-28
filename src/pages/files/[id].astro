@@ -1,9 +1,11 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Icon from '../../components/Icon.astro';
+import People from '../../components/People.astro';
 import Mail from '../../components/Mail.astro';
 import { getCollection } from 'astro:content';
-import { copyIds, getCopy, getSummary, peopleIn, documentUrl, fileDate, FILE_ROLE, type FileRole } from '../../utils/files';
+import { copyIds, getCopy, getSummary, peopleIn, documentUrl, fileDate, type FileRole } from '../../utils/files';
 
 export async function getStaticPaths() {
   const names = new Map((await getCollection('people')).map((p) => [p.id, p.data.name]));
@@ -33,16 +35,14 @@ const date = people[0]?.date;
   <div class="page wide">
     <Breadcrumbs items={[{ name: 'Files', href: '/files/' }, { name: id, href: `/files/${id}/` }]} />
     <h1 class="story-h">{says || id}</h1>
-    <p class="soft" style="margin-bottom:36px">
-      {[date && fileDate(date), says && id].filter(Boolean).join(', ')},
-      <a href={documentUrl(id)} target="_blank" rel="noopener noreferrer">original PDF on justice.gov</a>
+    <p class="soft about-file">
+      <span>{[date && fileDate(date), says && id].filter(Boolean).join(', ')}</span>
+      <a class="with-icon" href={documentUrl(id)} target="_blank" rel="noopener noreferrer"><Icon name="external" />Original PDF on justice.gov</a>
     </p>
     <Mail text={text} names={people.map((p) => p.name)} />
     <section>
-      <h2>People in this file</h2>
-      <ul class="rows" style="max-width:68ch">
-        {people.map((p) => <li class="pair"><a href={`/people/${p.slug}/`}>{p.name}</a><span>{FILE_ROLE[p.role]}</span></li>)}
-      </ul>
+      <h2 class="with-icon"><Icon name="people" />People in this file</h2>
+      <People people={people.map((p) => ({ slug: p.slug, role: p.role }))} />
     </section>
   </div>
 </BaseLayout>

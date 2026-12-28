@@ -1,0 +1,31 @@
+---
+/** People as faces with names. Without a photo, a person sign keeps the names in line. */
+import Icon from './Icon.astro';
+import { getCollection } from 'astro:content';
+import { thumb } from '../utils/photos';
+import { FILE_ROLE, type FileRole } from '../utils/file-format';
+import { ROLE_ICON } from '../utils/icon-names';
+
+interface Props {
+  people: { slug: string; note?: string; role?: FileRole }[];
+}
+
+const all = new Map((await getCollection('people')).map((p) => [p.id, p.data]));
+const list = Astro.props.people.flatMap((p) => {
+  const data = all.get(p.slug);
+  return data ? [{ ...p, name: data.name, photo: data.category === 'victim-survivor' ? undefined : thumb(data.image) }] : [];
+});
+---
+
+<ul class="folk">
+  {list.map((p) => (
+    <li>
+      {p.photo ? <img src={p.photo} alt="" width="56" height="56" loading="lazy" /> : <span class="face"><Icon name="biography" /></span>}
+      <div>
+        <a href={`/people/${p.slug}/`}>{p.name}</a>
+        {p.role && <span class="soft with-icon"><Icon name={ROLE_ICON[p.role]} />{FILE_ROLE[p.role]}</span>}
+        {p.note && <span class="soft">{p.note}</span>}
+      </div>
+    </li>
+  ))}
+</ul>

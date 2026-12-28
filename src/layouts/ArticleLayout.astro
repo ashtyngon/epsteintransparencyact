@@ -56,7 +56,7 @@ const jsonLd = articleJsonLd({
       <figure class="lead-img">
         <img src={image} alt={imageCaption || ''} fetchpriority="high" />
         {(imageCaption || imageCredit) && (
-          <figcaption>{[imageCaption, imageCredit && `Photo: ${imageCredit.replace(/^photo( by)?:?\s*/i, '')}`].filter(Boolean).join(' ')}</figcaption>
+          <figcaption data-pagefind-ignore>{[imageCaption, imageCredit && `Photo: ${imageCredit.replace(/^photo( by)?:?\s*/i, '')}`].filter(Boolean).join(' ')}</figcaption>
         )}
       </figure>
     )}

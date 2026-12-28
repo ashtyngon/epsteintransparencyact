@@ -1,6 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Icon from '../../components/Icon.astro';
+import { thumb } from '../../utils/photos';
+import { ROLE_ICON } from '../../utils/icon-names';
 import { getCollection } from 'astro:content';
 import { getFiles, FILE_ROLE } from '../../utils/files';
 import { PDFS } from '../../utils/pdfs';
@@ -10,6 +13,7 @@ const rows = people.flatMap((p) => getFiles(p.id).docs);
 const listed = people
   .filter((p) => getFiles(p.id).docs.length)
   .sort((a, b) => a.data.name.localeCompare(b.data.name));
+const photos = Object.fromEntries(listed.filter((p) => p.data.image && p.data.category !== 'victim-survivor').map((p) => [p.id, thumb(p.data.image)]));
 const years = [...new Set(rows.map((r) => r[0].slice(0, 4)))].sort().reverse();
 ---
 
@@ -21,7 +25,7 @@ const years = [...new Set(rows.map((r) => r[0].slice(0, 4)))].sort().reverse();
     <Breadcrumbs items={[{ name: 'Files', href: '/files/' }]} />
     <h1>Epstein files by person</h1>
     <form id="files-form" class="filters">
-      <label>Name <input id="files-name" type="search" autocomplete="off" /></label>
+      <label>Name <span class="field"><Icon name="search" /><input id="files-name" type="search" autocomplete="off" /></span></label>
       <label>Role
         <select id="files-role">
           <option value="">All</option>
@@ -36,15 +40,20 @@ const years = [...new Set(rows.map((r) => r[0].slice(0, 4)))].sort().reverse();
       </label>
     </form>
     <p id="files-count" role="status"></p>
-    <ul id="files-rows" class="rows" style="max-width:900px"></ul>
+    <ul id="files-rows" class="file-rows"></ul>
+    <div id="files-icons" hidden>
+      {Object.entries(ROLE_ICON).map(([k, icon]) => <span data-role={k}><Icon name={icon} /></span>)}
+      <span data-role="face"><Icon name="biography" /></span>
+    </div>
+    <script type="application/json" id="files-photos" set:html={JSON.stringify(photos)} />
     <button id="files-more" type="button" hidden class="more">More</button>
-    <h2>Reports, testimony and rulings</h2>
+    <h2 class="with-icon"><Icon name="files" />Reports, testimony and rulings</h2>
     <ul class="rows" style="max-width:900px">
       {[...PDFS].sort((a, b) => a.title.localeCompare(b.title)).map((p) => (
         <li><a href={`/files/pdf/${p.id}/`}>{p.title}</a><span class="soft">{p.by}, {p.pages} {p.pages === 1 ? 'page' : 'pages'}</span></li>
       ))}
     </ul>
-    <h2>Files listed by name</h2>
+    <h2 class="with-icon"><Icon name="people" />Files listed by name</h2>
     <ul class="names">
       {listed.map((p) => <li><a href={`/people/${p.id}/`}>{p.data.name}</a><span>{getFiles(p.id).docs.length} files</span></li>)}
     </ul>
@@ -66,6 +75,21 @@ const years = [...new Set(rows.map((r) => r[0].slice(0, 4)))].sort().reverse();
   let rows: Row[] = [];
   let shown = 60;
 
+  const photos: Record<string, string> = JSON.parse(el('files-photos').textContent!);
+  const icon = (k: string) => document.querySelector(`#files-icons [data-role="${k}"] svg`)!.cloneNode(true);
+
+  function face(slug: string) {
+    if (photos[slug]) {
+      const img = document.createElement('img');
+      Object.assign(img, { src: photos[slug], alt: '', width: 56, height: 56, loading: 'lazy' });
+      return img;
+    }
+    const blank = document.createElement('span');
+    blank.className = 'face';
+    blank.append(icon('face'));
+    return blank;
+  }
+
   function link(href: string, text: string) {
     const a = document.createElement('a');
     a.href = href;
@@ -86,10 +110,18 @@ const years = [...new Set(rows.map((r) => r[0].slice(0, 4)))].sort().reverse();
     list.replaceChildren(
       ...hits.slice(0, shown).map((r) => {
         const li = document.createElement('li');
-        const top = document.createElement('span');
-        top.className = 'soft';
-        top.append(r[0] ? `${fileDate(r[0])}, ` : '', link(`/people/${r[3]}/`, r[4]), `, ${FILE_ROLE[r[2]].toLowerCase().replace('epstein', 'Epstein')}`);
-        li.append(top, r[5] ? link(`/files/${r[1]}/`, r[6] || r[1]) : link(documentUrl(r[1]), r[6] || `${r[1]} (justice.gov)`));
+        const box = document.createElement('div');
+        const top = document.createElement('p');
+        const what = document.createElement('span');
+        const day = document.createElement('span');
+        what.className = 'with-icon';
+        what.append(icon(r[2]), FILE_ROLE[r[2]]);
+        day.textContent = r[0] ? fileDate(r[0]) : '';
+        top.append(link(`/people/${r[3]}/`, r[4]), what, day);
+        const says = r[5] ? link(`/files/${r[1]}/`, r[6] || r[1]) : link(documentUrl(r[1]), r[6] || `${r[1]} (justice.gov)`);
+        says.className = 'says';
+        box.append(top, says);
+        li.append(face(r[3]), box);
         return li;
       }),
     );

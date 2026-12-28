@@ -1,4 +1,7 @@
+import { close as closeIcon, files as fileIcon } from '../data/icons.json';
+
 /** Opens an email from the files under the line that links to it, without leaving the page. */
+const mark = (d: string) => `<svg class="icon" viewBox="0 -960 960 960" aria-hidden="true"><path d="${d}"/></svg>`;
 const FILE = /^\/files\/EFTA\w+\/$/;
 let made = 0;
 
@@ -25,11 +28,13 @@ document.addEventListener('click', async (e) => {
     bar.className = 'opened-bar';
     const full = document.createElement('a');
     full.href = link.pathname;
-    full.textContent = 'Open this file';
+    full.className = 'with-icon';
+    full.innerHTML = `${mark(fileIcon)}Open this file`;
     full.addEventListener('click', (ev) => ev.stopPropagation());
     const close = document.createElement('button');
     close.type = 'button';
-    close.textContent = 'Close';
+    close.className = 'with-icon';
+    close.innerHTML = `${mark(closeIcon)}Close`;
     close.addEventListener('click', () => {
       shut(link);
       link.focus();

@@ -19,7 +19,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     new PagefindUI({
       element: '#search',
       showSubResults: false,
-      showImages: false,
+      showImages: true,
       resetStyles: false,
       ranking: { pageLength: 0, termFrequency: 0, termSaturation: 0.1 },
     });
@@ -37,6 +37,28 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     --pagefind-ui-border-width: 1px;
     --pagefind-ui-border-radius: 0;
     --pagefind-ui-font: 'Familjen Grotesk', sans-serif;
+  }
+  #search .pagefind-ui__search-input::placeholder {
+    opacity: 1;
+    font-weight: 400;
+    color: var(--color-soft);
+  }
+  #search .pagefind-ui__result-thumb {
+    width: 96px;
+    margin: 0 20px 0 0;
+    aspect-ratio: 1;
+  }
+  #search .pagefind-ui__result-image {
+    position: static;
+    transform: none;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 0;
+    filter: grayscale(1);
   }
   .pagefind-ui mark {
     background: none;

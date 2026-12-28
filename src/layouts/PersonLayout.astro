@@ -1,5 +1,7 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import { ROLE_ICON } from '../utils/icon-names';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import RelatedArticles from '../components/RelatedArticles.astro';
 import RelatedTimeline from '../components/RelatedTimeline.astro';
@@ -8,6 +10,7 @@ import PersonFiles from '../components/PersonFiles.astro';
 import PdfList from '../components/PdfList.astro';
 import { pdfsIn } from '../utils/pdfs';
 import { personJsonLd } from '../utils/json-ld';
+import { thumb } from '../utils/photos';
 import { getFiles, FILE_ROLE } from '../utils/files';
 import type { CollectionEntry } from 'astro:content';
 
@@ -38,9 +41,9 @@ const jsonLd = personJsonLd({ name, shortBio, role, slug: person.id, image, sour
   <div class:list={['person', !image && 'plain']}>
     {image && (
       <figure>
-        <img src={image} alt={name} fetchpriority="high" />
+        <img src={image} alt={name} fetchpriority="high" data-pagefind-meta={`image:${thumb(image)}`} />
         {imageCredit && (
-          <figcaption>
+          <figcaption data-pagefind-ignore>
             Photo: {imageSource ? <a href={imageSource}>{imageCredit}</a> : imageCredit}{imageLicense && `, ${imageLicense}`}, shown in black and white
           </figcaption>
         )}
@@ -55,7 +58,7 @@ const jsonLd = personJsonLd({ name, shortBio, role, slug: person.id, image, sour
         <dl class="counts">
           {(['w', 'r', 'm'] as const).map((k) => (
             <div>
-              <dt>{FILE_ROLE[k]}</dt>
+              <dt class="with-icon"><Icon name={ROLE_ICON[k]} />{FILE_ROLE[k]}</dt>
               <dd>{files[k].toLocaleString('en-US')}</dd>
             </div>
           ))}

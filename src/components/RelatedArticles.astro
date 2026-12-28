@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 import { getCollection } from 'astro:content';
 import { formatDateShort } from '../utils/slugify';
 
@@ -15,7 +16,7 @@ const parts = [all.slice(0, 8), all.slice(8)];
 
 {all.length > 0 && (
   <section>
-    <h2>News</h2>
+    <h2 class="with-icon"><Icon name="news" />News</h2>
     {parts.map((part, i) => {
       if (!part.length) return null;
       const list = (

@@ -13,8 +13,8 @@ const questions = (await getCollection('questions')).sort((a, b) => a.data.order
   <div class="page">
     <Breadcrumbs items={[{ name: 'Questions', href: '/questions/' }]} />
     <h1>Questions about the Epstein files</h1>
-    <ul class="rows" style="max-width:68ch;font-size:1.25rem">
-      {questions.map((q) => <li><a href={`/questions/${q.id}/`}>{q.data.title}</a></li>)}
+    <ul class="rows asks">
+      {questions.map((q) => <li><a href={`/questions/${q.id}/`}>{q.data.title}</a><p>{q.data.description}</p></li>)}
     </ul>
   </div>
 </BaseLayout>

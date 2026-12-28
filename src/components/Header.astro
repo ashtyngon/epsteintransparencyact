@@ -1,15 +1,17 @@
 ---
+import Icon from './Icon.astro';
+
 const path = Astro.url.pathname;
 const links = [
-  { href: '/', label: 'People' },
-  { href: '/files/', label: 'Files' },
-  { href: '/connections/', label: 'Connections' },
-  { href: '/timeline/', label: 'Timeline' },
-  { href: '/news/', label: 'News' },
-  { href: '/questions/', label: 'Questions' },
-  { href: '/about/', label: 'About' },
-  { href: '/search/', label: 'Search' },
-];
+  { href: '/', label: 'People', icon: 'people' },
+  { href: '/files/', label: 'Files', icon: 'files' },
+  { href: '/connections/', label: 'Connections', icon: 'connections' },
+  { href: '/timeline/', label: 'Timeline', icon: 'timeline' },
+  { href: '/news/', label: 'News', icon: 'news' },
+  { href: '/questions/', label: 'Questions', icon: 'questions' },
+  { href: '/about/', label: 'About', icon: 'about' },
+  { href: '/search/', label: 'Search', icon: 'search' },
+] as const;
 const current = (href: string) =>
   href === '/' ? path === '/' || path.startsWith('/people/') : path.startsWith(href);
 ---
@@ -19,22 +21,19 @@ const current = (href: string) =>
   <a href="/">Epstein Files Transparency Act</a>
   <nav aria-label="Main">
     {links.map((l) => (
-      <a href={l.href} aria-current={path === l.href ? 'page' : current(l.href) ? 'true' : undefined}>{l.label}</a>
+      <a href={l.href} aria-current={path === l.href ? 'page' : current(l.href) ? 'true' : undefined}><Icon name={current(l.href) ? `${l.icon}On` : l.icon} />{l.label}</a>
     ))}
-    <button type="button" id="theme" hidden>Dark mode</button>
+    <button type="button" id="theme" hidden><span class="to-dark"><Icon name="dark" />Dark</span><span class="to-light"><Icon name="light" />Light</span></button>
   </nav>
 </header>
 
 <script>
   const root = document.documentElement;
   const button = document.getElementById('theme') as HTMLButtonElement;
-  const label = () => { button.textContent = root.dataset.theme === 'dark' ? 'Light mode' : 'Dark mode'; };
   button.addEventListener('click', () => {
     const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
     root.dataset.theme = theme;
     try { localStorage.setItem('theme', theme); } catch {}
-    label();
   });
-  label();
   button.hidden = false;
 </script>

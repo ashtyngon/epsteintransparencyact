@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Icon from '../../../components/Icon.astro';
+import People from '../../../components/People.astro';
 import PdfView from '../../../components/PdfView.astro';
 import { getCollection } from 'astro:content';
 import { PDFS, pdfsIn, type Pdf } from '../../../utils/pdfs';
@@ -29,8 +31,8 @@ const { pdf, people } = Astro.props;
     <PdfView pdf={pdf} own />
     {people.length > 0 && (
       <section class="after">
-        <h2>People</h2>
-        <ul class="names">{people.map((p) => <li><a href={`/people/${p.id}/`}>{p.name}</a></li>)}</ul>
+        <h2 class="with-icon"><Icon name="people" />People</h2>
+        <People people={people.map((p) => ({ slug: p.id }))} />
       </section>
     )}
   </div>

@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Icon from '../../components/Icon.astro';
+import { CATEGORY_ICON } from '../../utils/icon-names';
 import { getCollection } from 'astro:content';
 import { ERAS, getEraCategoryLabel } from '../../utils/timeline-eras';
 import { timelineJsonLd } from '../../utils/json-ld';
@@ -43,7 +45,7 @@ function formatDate(d: Date): string {
     <h1>Epstein case timeline, 1976 to 2026</h1>
     <div class="filters" id="category-filter">
       <button type="button" aria-pressed="true" data-category="all">All</button>
-      {allCategories.map((c) => <button type="button" aria-pressed="false" data-category={c}>{getEraCategoryLabel(c)}</button>)}
+      {allCategories.map((c) => <button type="button" aria-pressed="false" data-category={c}><Icon name={CATEGORY_ICON[c]} />{getEraCategoryLabel(c)}</button>)}
     </div>
     {entriesByEra.map(({ era, entries: list }) => (
       <section class="era" id={`era-${era.id}`}>
@@ -51,7 +53,7 @@ function formatDate(d: Date): string {
         <ul class="events">
           {list.map((e) => (
             <li data-category={e.data.category}>
-              <time datetime={e.data.date.toISOString()}>{formatDate(e.data.date)}</time>
+              <div class="when"><time datetime={e.data.date.toISOString()}>{formatDate(e.data.date)}</time><span class="soft with-icon"><Icon name={CATEGORY_ICON[e.data.category]} />{getEraCategoryLabel(e.data.category)}</span></div>
               <div>
                 <h3><a href={`/timeline/${e.id}/`}>{e.data.title}</a></h3>
                 <p>{e.data.summary}</p>

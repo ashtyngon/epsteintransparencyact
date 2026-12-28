@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 import type { Pdf } from '../utils/pdfs';
 
 interface Props {
@@ -27,18 +28,18 @@ const box = `pdf-${pdf.id}`;
   )}
   <form class="pdf-bar" hidden>
     <label>Page <input name="page" inputmode="numeric" autocomplete="off" value="1" size="3" /> <span>of {pdf.pages}</span></label>
-    <label>Find <input name="find" type="search" autocomplete="off" /></label>
-    <button type="button" name="next">Next</button>
+    <label>Find <span class="field"><Icon name="search" /><input name="find" type="search" autocomplete="off" /></span></label>
+    <button type="button" name="next" class="with-icon"><Icon name="down" />Next</button>
     <span class="pdf-hits" role="status"></span>
-    <button type="button" name="smaller">Smaller</button>
-    <button type="button" name="larger">Larger</button>
+    <button type="button" name="smaller" class="with-icon"><Icon name="zoomOut" />Smaller</button>
+    <button type="button" name="larger" class="with-icon"><Icon name="zoomIn" />Larger</button>
   </form>
   <div class="pdf-frame">
     <div class="pdf-box" id={box} tabindex="0" role="region" aria-label={pdf.title}><div class="pdfViewer"></div></div>
   </div>
   <p class="pdf-links">
-    <a href={`/pdf/${pdf.id}.pdf`} download>Download PDF</a>
-    <a href={pdf.urls[0]} target="_blank" rel="noopener noreferrer">Source, {new URL(pdf.urls[0]).hostname.replace(/^www\./, '')}</a>
+    <a href={`/pdf/${pdf.id}.pdf`} download class="with-icon"><Icon name="download" />Download PDF</a>
+    <a href={pdf.urls[0]} target="_blank" rel="noopener noreferrer" class="with-icon"><Icon name="external" />Source, {new URL(pdf.urls[0]).hostname.replace(/^www\./, '')}</a>
   </p>
 </div>
 

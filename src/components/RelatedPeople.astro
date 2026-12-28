@@ -1,4 +1,6 @@
 ---
+import Icon from './Icon.astro';
+import People from './People.astro';
 import { getCollection } from 'astro:content';
 
 interface Props {
@@ -11,9 +13,7 @@ const people = (await getCollection('people')).filter((p) => slugs.includes(p.id
 
 {people.length > 0 && (
   <section>
-    <h2>People</h2>
-    <ul class="names">
-      {people.map((p) => <li><a href={`/people/${p.id}/`}>{p.data.name}</a></li>)}
-    </ul>
+    <h2 class="with-icon"><Icon name="people" />People</h2>
+    <People people={people.map((p) => ({ slug: p.id }))} />
   </section>
 )}

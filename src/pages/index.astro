@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
+import Icon from '../components/Icon.astro';
+import { ROLE_ICON } from '../utils/icon-names';
 import { getCollection } from 'astro:content';
 import { websiteJsonLd } from '../utils/json-ld';
 import { getFiles, FILE_ROLE } from '../utils/files';
@@ -51,8 +53,8 @@ const itemListJsonLd = {
 >
   <h1 class="home-h">People in the Epstein files</h1>
   <div class="bar">
-    {ROLES.map((k, i) => <button type="button" data-role={k} aria-pressed={String(i === 0)}>{FILE_ROLE[k]}</button>)}
-    <label>Name <input id="q" type="search" autocomplete="off" spellcheck="false" /></label>
+    {ROLES.map((k, i) => <button type="button" data-role={k} aria-pressed={String(i === 0)}><Icon name={ROLE_ICON[k]} />{FILE_ROLE[k]}</button>)}
+    <label>Name <span class="field"><Icon name="search" /><input id="q" type="search" autocomplete="off" spellcheck="false" /></span></label>
   </div>
   <ul class="wall" id="wall">
     {wall.map(({ p, f }, i) => (
@@ -68,7 +70,7 @@ const itemListJsonLd = {
 
   <div class="page">
     <h2 id="names">All {total} names, A to Z</h2>
-    <p style="margin-bottom:14px"><a href="/doj-list/">The Justice Department’s list of names</a></p>
+    <p style="margin-bottom:14px"><a class="with-icon" href="/doj-list/"><Icon name="files" />The Justice Department’s list of names</a></p>
     <ul class="names" id="az">
       {byName.map((p) => (
         <li><a href={`/people/${p.id}/`}>{p.data.name}</a><span>{p.data.role.split(/[;(]/)[0].trim()}</span></li>
@@ -99,7 +101,7 @@ const itemListJsonLd = {
 
     <h2>News</h2>
     <ul class="stories">{news.map((a, i) => <ArticleCard article={a} photo={newsPhotos[i]} />)}</ul>
-    <p style="margin-top:24px"><a href="/news/">All news</a></p>
+    <p style="margin-top:24px"><a class="with-icon" href="/news/">All news<Icon name="forward" /></a></p>
   </div>
 </BaseLayout>
 
