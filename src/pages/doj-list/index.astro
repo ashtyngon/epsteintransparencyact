@@ -4,8 +4,8 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
 import list from '../../data/doj-list.json';
 
-// Rows: [name as printed in the letter, profile slug or null, emails with Epstein, other emails with the name]
-const rows = list as [string, string | null, number | null, number | null][];
+// Rows: [name as printed in the letter, profile slug or null, emails with Epstein, other emails he sent or received with the name, other files with the name]
+const rows = list as [string, string | null, number | null, number | null, number | null][];
 const ids = new Set((await getCollection('people')).map((p) => p.id));
 const last = (n: string) => n.replace(/,? (Jr\.|III|II)$/, '').split(' ').at(-1) as string;
 const names = [...rows].sort((a, b) => last(a[0]).localeCompare(last(b[0])) || a[0].localeCompare(b[0]));
@@ -31,19 +31,22 @@ const num = (n: number) => n.toLocaleString('en-US');
         <a href="https://www.cnn.com/2026/02/15/politics/doj-epstein-files-prominent-people">CNN</a>.
       </p>
     </div>
-    <table style="max-width:1000px">
-      <thead>
-        <tr><th scope="col">Name</th><th scope="col">Emails with Epstein</th><th scope="col">Mentioned in emails</th></tr>
-      </thead>
-      <tbody>
-        {names.map(([name, slug, direct, mentions]) => (
-          <tr>
-            <td>{slug && ids.has(slug) ? <a href={`/people/${slug}/`}>{name}</a> : name}</td>
-            <td>{direct === null ? 'Not counted' : num(direct)}</td>
-            <td>{mentions === null ? 'Not counted' : num(mentions)}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
+    <div class="scroll">
+      <table style="max-width:1000px">
+        <thead>
+          <tr><th scope="col">Name</th><th scope="col">Emails with Epstein</th><th scope="col">Mentioned in emails</th><th scope="col">In other files</th></tr>
+        </thead>
+        <tbody>
+          {names.map(([name, slug, direct, mentions, other]) => (
+            <tr>
+              <td>{slug && ids.has(slug) ? <a href={`/people/${slug}/`}>{name}</a> : name}</td>
+              <td>{direct === null ? 'Not counted' : num(direct)}</td>
+              <td>{mentions === null ? 'Not counted' : num(mentions)}</td>
+              <td>{other === null ? 'Not counted' : num(other)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   </div>
 </BaseLayout>

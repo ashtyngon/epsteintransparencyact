@@ -32,7 +32,7 @@ Her case was among several announced in the same week in February 2026, alongsid
 
 ## What the emails say
 
-The released files have 2 emails from Rubinstein to Epstein and one from Epstein to her, all about the visit in December 2012. About 30 other emails mention her name.
+The released files have 2 emails from Rubinstein to Epstein and one from Epstein to her, all about the visit in December 2012. Her name is in nine other emails that Epstein sent or received and in 25 other files.
 
 - On July 26, 2011, an email said that Rubinstein and her husband [might meet Epstein and Eva Andersson-Dubin](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02185354.pdf) in September 2011.
 - On September 15, 2011, [Lesley Groff](/people/lesley-groff/) asked Epstein if a lunch with Rubinstein could go ahead without him. He answered: ["ok with me"](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01856779.pdf).

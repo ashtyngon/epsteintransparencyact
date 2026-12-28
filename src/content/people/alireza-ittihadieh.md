@@ -38,4 +38,4 @@ We found no public statement by Ittihadieh about Epstein.
 
 ## Is Alireza Ittihadieh in the Epstein files?
 
-Yes. Alireza Ittihadieh sent Epstein about 580 emails, and Epstein sent Ittihadieh about 630. About 50 other emails mention the name. Ittihadieh is not on the Justice Department's February 14, 2026 list of names.
+Yes. Alireza Ittihadieh sent Epstein about 580 emails, and Epstein sent Ittihadieh about 630. The name is in 40 other emails that Epstein sent or received and in about 140 other files. Ittihadieh is not on the Justice Department's February 14, 2026 list of names.

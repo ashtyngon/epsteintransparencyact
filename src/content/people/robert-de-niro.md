@@ -42,4 +42,4 @@ De Niro was on a list shared online in January 2024 that claimed to name people 
 
 ## Is Robert De Niro in the Epstein files?
 
-Yes. One mass email to Epstein carries his name as a sender. His name also appears in 46 emails between other people and in 22 other files. It is on the Justice Department's list of February 14, 2026, which covers public figures who are named at least once.
+Yes. One mass email to Epstein carries his name as a sender. His name is in 40 other emails that Epstein sent or received and in 28 other files. It is on the Justice Department's list of February 14, 2026, which covers public figures who are named at least once.

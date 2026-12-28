@@ -33,4 +33,4 @@ Maxwell was convicted and is in prison.
 
 ## Is Bobbi Sternheim in the Epstein files?
 
-Yes. Bobbi Sternheim's name is in 22 emails and 139 other files, nearly all from the Maxwell court case. The files show no emails between Sternheim and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Bobbi Sternheim's name is in about 160 files, nearly all from the Maxwell court case. None of them is an email that Epstein sent or received. The files show no emails between Sternheim and Epstein. The name is not on the Justice Department's February 14, 2026 list.

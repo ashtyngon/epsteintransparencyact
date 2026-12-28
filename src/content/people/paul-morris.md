@@ -37,4 +37,4 @@ Wyden's letter of December 8, 2026 quotes Morris's testimony from April 18, 2023
 
 ## Is Paul Morris in the Epstein files?
 
-Yes. Paul Morris sent Epstein about 840 emails, and Epstein sent him about 480. About 6,180 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Paul Morris sent Epstein about 840 emails, and Epstein sent him about 480. His name is in about 1,700 other emails that Epstein sent or received and in about 7,000 other files. He is not on the Justice Department's February 14, 2026 list of names.

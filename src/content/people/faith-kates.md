@@ -36,4 +36,4 @@ Kates stepped down from Next in November 2025. Her announcement said she wanted 
 
 ## Is Faith Kates in the Epstein files?
 
-Yes. Faith Kates sent Epstein about 1,590 emails, and he sent her about 1,570. Her name is in about 730 other emails and about 430 other files. Her name is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Faith Kates sent Epstein about 1,590 emails, and he sent her about 1,570. Her name is in about 420 other emails that Epstein sent or received and in about 740 other files. Her name is not on the list of names the Justice Department sent to Congress on February 14, 2026.

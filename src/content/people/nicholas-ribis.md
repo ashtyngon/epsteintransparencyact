@@ -36,4 +36,4 @@ We found no public statement by Ribis about Epstein.
 
 ## Is Nicholas Ribis in the Epstein files?
 
-Yes. Nicholas Ribis sent Epstein about 690 emails, and Epstein sent him about 310. About 380 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Nicholas Ribis sent Epstein about 690 emails, and Epstein sent him about 310. His name is in about 190 other emails that Epstein sent or received and in about 420 other files. He is not on the Justice Department's February 14, 2026 list of names.

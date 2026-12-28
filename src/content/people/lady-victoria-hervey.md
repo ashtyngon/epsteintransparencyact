@@ -40,4 +40,4 @@ LBC wrote that Hervey is named in the files 23 times. Our own count is higher.
 
 ## Is Lady Victoria Hervey in the Epstein files?
 
-Yes, as a mention. Her name appears in eight emails between other people and in 33 other files. There is no email between her and Epstein in those files. Her name is on the Justice Department's list of February 14, 2026.
+Yes, as a mention. Her name is in 41 files. None of them is an email that Epstein sent or received. There is no email between her and Epstein in those files. Her name is on the Justice Department's list of February 14, 2026.

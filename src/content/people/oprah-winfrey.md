@@ -37,4 +37,4 @@ The posts also said girls were kidnapped from her school in South Africa. USA TO
 
 ## Is Oprah Winfrey in the Epstein files?
 
-Yes. Oprah Winfrey's name is in 35 emails and 19 other files. The files show no emails between Winfrey and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Oprah Winfrey's name is in 25 emails that Epstein sent or received and in 29 other files. The files show no emails between Winfrey and Epstein. The name is not on the Justice Department's February 14, 2026 list.

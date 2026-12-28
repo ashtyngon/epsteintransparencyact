@@ -38,4 +38,4 @@ Epstein signed the trust on August 8, 2019, two days before he died. It [leaves 
 
 ## Is Karyna Shuliak in the Epstein files?
 
-Yes. Karyna Shuliak sent Epstein about 3,900 emails, and he sent her about 3,800. Her name is in about 11,600 other emails and about 4,500 other files. Her name is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Karyna Shuliak sent Epstein about 3,900 emails, and he sent her about 3,800. Her name is in about 1,700 other emails that Epstein sent or received and in about 14,400 other files. Her name is not on the list of names the Justice Department sent to Congress on February 14, 2026.

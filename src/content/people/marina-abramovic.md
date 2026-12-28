@@ -38,4 +38,4 @@ The photo is on the website of Getty Images. It was taken on July 27, 2013 at a 
 
 ## Is Marina Abramović in the Epstein files?
 
-Yes, as a mention. The name appears in seven emails between other people and in three other files. There is no email between Abramović and Epstein in those files. The name is not on the Justice Department's list of February 14, 2026.
+Yes, as a mention. The name is in six emails that Epstein sent or received and in four other files. There is no email between Abramović and Epstein in those files. The name is not on the Justice Department's list of February 14, 2026.

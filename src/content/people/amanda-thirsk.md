@@ -33,4 +33,4 @@ An email to Thirsk's palace account from February 17, 2011, about the money owed
 
 ## Is Amanda Thirsk in the Epstein files?
 
-Yes. Thirsk's name is in about 44 emails and three other files. The files also count three emails that she sent to Epstein in 2010, and none from him to her. Thirsk is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Thirsk's name is in 36 other emails that Epstein sent or received and in 11 other files. The files also count three emails that she sent to Epstein in 2010, and none from him to her. Thirsk is not on the list of names the Justice Department sent to Congress on February 14, 2026.

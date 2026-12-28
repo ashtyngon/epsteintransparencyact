@@ -36,4 +36,4 @@ A spokesperson for Jarecki's business office told the Times that he has dementia
 
 ## Is Henry Jarecki in the Epstein files?
 
-Yes. Henry Jarecki sent Epstein about 250 emails, and Epstein sent him about 350. His name is in about 420 other emails and about 120 other files. His name is on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Henry Jarecki sent Epstein about 250 emails, and Epstein sent him about 350. His name is in about 330 other emails that Epstein sent or received and in about 220 other files. His name is on the list of names the Justice Department sent to Congress on February 14, 2026.

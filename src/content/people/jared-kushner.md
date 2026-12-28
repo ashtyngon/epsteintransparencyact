@@ -33,4 +33,4 @@ Middle East Eye reported on January 31, 2026 that the release includes an FBI me
 
 ## Is Jared Kushner in the Epstein files?
 
-Yes. Jared Kushner's name is in about 105 emails and 37 other files, mostly news items. The files show no emails between Kushner and Epstein. The name is on the Justice Department's February 14, 2026 list.
+Yes. Jared Kushner's name is in 21 emails that Epstein sent or received and in about 120 other files, mostly news items. The files show no emails between Kushner and Epstein. The name is on the Justice Department's February 14, 2026 list.

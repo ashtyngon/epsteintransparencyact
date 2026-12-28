@@ -31,4 +31,4 @@ He was later part of the team that got Epstein a plea deal in 2008. With that de
 
 ## Is Roy Black in the Epstein files?
 
-Yes. The files hold about 10 emails from Black to Epstein and about 40 from Epstein to him. About 380 other emails and about 890 other files contain his name. He is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. The files hold about 10 emails from Black to Epstein and about 40 from Epstein to him. His name is in about 120 other emails that Epstein sent or received and in about 1,100 other files. He is not on the list of names that the Justice Department published on February 14, 2026.

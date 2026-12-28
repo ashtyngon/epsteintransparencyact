@@ -37,4 +37,4 @@ Norway's economic crime police, Økokrim, are investigating Juul for gross corru
 
 ## Is Morits Skaugen in the Epstein files?
 
-Yes. Morits Skaugen sent Epstein about 60 emails and received about 120 from him. About 30 other emails and about 30 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Morits Skaugen sent Epstein about 60 emails and received about 120 from him. The name is in 27 other emails that Epstein sent or received and in 32 other files. The name is not on the Justice Department's February 14, 2026 list.

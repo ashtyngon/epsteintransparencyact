@@ -40,4 +40,4 @@ We found no public statement by Gromov about Epstein.
 
 ## Is Misha Gromov in the Epstein files?
 
-Yes. Misha Gromov sent Epstein about 310 emails, and Epstein sent him about 300. About 580 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Misha Gromov sent Epstein about 310 emails, and Epstein sent him about 300. His name is in about 270 other emails that Epstein sent or received and in about 640 other files. He is not on the Justice Department's February 14, 2026 list of names.

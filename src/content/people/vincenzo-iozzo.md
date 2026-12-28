@@ -40,4 +40,4 @@ TechCrunch dates the contact from October 2014. The files show emails from May 2
 
 ## Is Vincenzo Iozzo in the Epstein files?
 
-Yes. Vincenzo Iozzo sent Epstein about 430 emails, and Epstein sent him about 130. About 550 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Vincenzo Iozzo sent Epstein about 430 emails, and Epstein sent him about 130. His name is in about 240 other emails that Epstein sent or received and in about 550 other files. He is not on the Justice Department's February 14, 2026 list of names.

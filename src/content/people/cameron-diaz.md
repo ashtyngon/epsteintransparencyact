@@ -39,4 +39,4 @@ A representative for Diaz told Fox News that the actor had never met or been ass
 
 ## Is Cameron Diaz in the Epstein files?
 
-Yes. Cameron Diaz's name is in 37 emails and 23 other files. The files show no emails between Diaz and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Cameron Diaz's name is in 22 emails that Epstein sent or received and in 38 other files. The files show no emails between Diaz and Epstein. The name is not on the Justice Department's February 14, 2026 list.

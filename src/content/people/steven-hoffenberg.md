@@ -38,4 +38,4 @@ Police in Derby, Connecticut, found Hoffenberg dead in his apartment in August 2
 
 ## Is Steven Hoffenberg in the Epstein files?
 
-Yes. Steven Hoffenberg's name is in 47 emails and 104 other files. The files show no emails between Hoffenberg and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Steven Hoffenberg's name is in nine emails that Epstein sent or received and in about 140 other files. The files show no emails between Hoffenberg and Epstein. The name is not on the Justice Department's February 14, 2026 list.

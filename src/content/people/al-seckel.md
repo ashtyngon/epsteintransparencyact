@@ -40,4 +40,4 @@ TED corrected its page about Seckel. It had called him a "cognitive neuroscienti
 
 ## Is Al Seckel in the Epstein files?
 
-Yes. Seckel sent Epstein about 670 emails and received about 550, dated 2009 to 2012. His name is in about 150 other emails. Seckel is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Seckel sent Epstein about 670 emails and received about 550, dated 2009 to 2012. His name is in about 120 other emails that Epstein sent or received and in 71 other files. Seckel is not on the list of names the Justice Department sent to Congress on February 14, 2026.

@@ -34,4 +34,4 @@ After the settlement, Scarola spoke about the agreement that had protected Epste
 
 ## Is Jack Scarola in the Epstein files?
 
-Yes. About 150 emails and about 1,300 other files contain his name, many of them court papers. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.
+Yes. His name is in 54 emails that Epstein sent or received and in about 1,400 other files, many of them court papers. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.

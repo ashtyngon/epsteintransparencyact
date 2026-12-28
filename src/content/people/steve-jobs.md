@@ -39,4 +39,4 @@ Jobs died almost eight years before Epstein was arrested in July 2019. We found 
 
 ## Is Steve Jobs in the Epstein files?
 
-Yes, as a mention. His name appears in 96 emails between other people and in 33 other files. There is no email between Jobs and Epstein in those files. His name is not on the Justice Department's list of February 14, 2026.
+Yes, as a mention. His name is in 81 emails that Epstein sent or received and in 48 other files. There is no email between Jobs and Epstein in those files. His name is not on the Justice Department's list of February 14, 2026.

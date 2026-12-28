@@ -33,4 +33,4 @@ The Cornell Daily Sun reported that Victor wrote to Epstein to ask about a hedge
 
 ## Is Steven Victor in the Epstein files?
 
-Yes. Victor sent Epstein about 70 emails and received about 20. His name is in about 325 other emails and 85 other files. Victor is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Victor sent Epstein about 70 emails and received about 20. His name is in about 260 other emails that Epstein sent or received and in about 150 other files. Victor is not on the list of names the Justice Department sent to Congress on February 14, 2026.

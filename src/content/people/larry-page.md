@@ -46,4 +46,4 @@ A subpoena is an order to give documents. Page was not a defendant in the case.
 
 ## Is Larry Page in the Epstein files?
 
-Yes. His name appears in 206 emails between other people and in 41 other files. One more email from Epstein answers a group invitation with Page's name on it. No email from Page is in our set. His name is not on the Justice Department's list of February 14, 2026.
+Yes. His name is in about 180 emails that Epstein sent or received and in 66 other files. One more email from Epstein answers a group invitation with Page's name on it. No email from Page is in our set. His name is not on the Justice Department's list of February 14, 2026.

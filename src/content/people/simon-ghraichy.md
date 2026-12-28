@@ -33,4 +33,4 @@ The reports differ on how they met. Le Canard enchaîné says it was through the
 
 ## Is Simon Ghraichy in the Epstein files?
 
-Yes. Simon Ghraichy sent Epstein about 65 emails and received about 40 from him. About 510 other emails and about 270 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Simon Ghraichy sent Epstein about 65 emails and received about 40 from him. The name is in about 300 other emails that Epstein sent or received and in about 480 other files. The name is not on the Justice Department's February 14, 2026 list.

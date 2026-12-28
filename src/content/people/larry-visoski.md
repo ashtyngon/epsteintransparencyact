@@ -38,4 +38,4 @@ He testified that Maxwell "was the Number 2" and that "Epstein was the big Numbe
 
 ## Is Larry Visoski in the Epstein files?
 
-Yes. Larry Visoski sent Epstein about 3,050 emails, and Epstein sent him about 2,070. His name is in about 9,100 other emails and about 2,600 other files. His name is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Larry Visoski sent Epstein about 3,050 emails, and Epstein sent him about 2,070. His name is in about 2,000 other emails that Epstein sent or received and in about 9,700 other files. His name is not on the list of names the Justice Department sent to Congress on February 14, 2026.

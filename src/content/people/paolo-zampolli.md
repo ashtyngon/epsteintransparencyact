@@ -43,4 +43,4 @@ Zampolli's lawyer, Maurizio Miculan, said: "Nothing cited in the report establis
 
 ## Is Paolo Zampolli in the Epstein files?
 
-Yes. One email was sent to Epstein at Zampolli's request, one other email mentions the name, and it appears in six other files. The name is on the Justice Department's list of February 14, 2026.
+Yes. One email was sent to Epstein at Zampolli's request, and the name is in seven other files. The name is on the Justice Department's list of February 14, 2026.

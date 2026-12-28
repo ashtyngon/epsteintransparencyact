@@ -36,4 +36,4 @@ On August 27, 2019, Weinberg told a federal judge that an expert hired by the de
 
 ## Is Martin Weinberg in the Epstein files?
 
-Yes. Martin Weinberg sent Epstein about 390 emails, and Epstein sent him about 590. About 450 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Martin Weinberg sent Epstein about 390 emails, and Epstein sent him about 590. His name is in about 240 other emails that Epstein sent or received and in about 760 other files. He is not on the Justice Department's February 14, 2026 list of names.

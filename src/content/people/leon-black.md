@@ -74,7 +74,7 @@ He refused to answer some questions, and the committee subpoenaed him the same d
 
 ## What the emails say
 
-The released files have 13 emails from Black's own account to Epstein and about 270 from Epstein to Black, dated 2010 to 2017. Several thousand other emails mention Black.
+The released files have 13 emails from Black's own account to Epstein and about 270 from Epstein to Black, dated 2010 to 2017. Black's name is in about 3,700 other emails that Epstein sent or received and in about 5,300 other files.
 
 On March 2, 2010, Black [asked for paperwork and checks for an investment](/files/EFTA02429480/) and offered to cover it. In January 2015, MIT Media Lab staff wrote that [Black's gift was anonymous](/files/EFTA02514927/), and asked if Black might want public recognition. Epstein answered "no group anything".
 

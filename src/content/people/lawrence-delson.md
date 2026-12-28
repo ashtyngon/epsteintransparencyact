@@ -30,4 +30,4 @@ Delson International says that its founder first visited China in 1982, has live
 
 ## Is Lawrence Delson in the Epstein files?
 
-Yes. Delson sent Epstein about 200 emails and received about 255. The name is in about 1,660 other emails and 590 other files. Delson is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Delson sent Epstein about 200 emails and received about 255. The name is in about 1,000 other emails that Epstein sent or received and in about 1,300 other files. Delson is not on the list of names the Justice Department sent to Congress on February 14, 2026.

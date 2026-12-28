@@ -41,4 +41,4 @@ Lawmakers asked about deposits that her bank had flagged. She said the money was
 
 ## Is Tova Noel in the Epstein files?
 
-Yes. Tova Noel's name is in 48 emails and 177 other files, nearly all about the jail. The files show no emails between Noel and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Tova Noel's name is in about 220 files, nearly all about the jail. None of them is an email that Epstein sent or received. The files show no emails between Noel and Epstein. The name is not on the Justice Department's February 14, 2026 list.

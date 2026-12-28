@@ -37,4 +37,4 @@ Jay-Z's representatives did not immediately answer Variety's request for comment
 
 ## Is Jay-Z in the Epstein files?
 
-Yes. Jay-Z's name is in about 72 emails and 16 other files. The files show no emails between Jay-Z and Epstein. The name is on the Justice Department's February 14, 2026 list.
+Yes. Jay-Z's name is in 44 emails that Epstein sent or received and in 44 other files. The files show no emails between Jay-Z and Epstein. The name is on the Justice Department's February 14, 2026 list.

@@ -34,4 +34,4 @@ Rubin wrote on February 2, 2026 that he was "glad the emails are being released"
 
 ## Is Jeremy Rubin in the Epstein files?
 
-Yes. Jeremy Rubin sent Epstein about 120 emails and received about 85 from him. About 240 other emails and about 120 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Jeremy Rubin sent Epstein about 120 emails and received about 85 from him. The name is in about 140 other emails that Epstein sent or received and in about 220 other files. The name is not on the Justice Department's February 14, 2026 list.

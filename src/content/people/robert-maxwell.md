@@ -40,4 +40,4 @@ Ghislaine Maxwell told the Justice Department on July 24, 2025 that she met Epst
 
 ## Is Robert Maxwell in the Epstein files?
 
-Yes. Robert Maxwell's name is in about 97 emails and 278 other files. He sent no emails to Epstein. His name is on the list the Justice Department sent to Congress on February 14, 2026. That list includes people who are only mentioned in the files.
+Yes. Robert Maxwell's name is in 59 emails that Epstein sent or received and in about 320 other files. He sent no emails to Epstein. His name is on the list the Justice Department sent to Congress on February 14, 2026. That list includes people who are only mentioned in the files.

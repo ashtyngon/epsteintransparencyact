@@ -34,4 +34,4 @@ He resigned from Tapestry in July 2020 over a separate matter about his personal
 
 ## Is Jide Zeitlin in the Epstein files?
 
-Yes. Jide Zeitlin sent Epstein about 65 emails and received about 95 from him. About 55 other emails and about 30 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Jide Zeitlin sent Epstein about 65 emails and received about 95 from him. The name is in 25 other emails that Epstein sent or received and in 60 other files. The name is not on the Justice Department's February 14, 2026 list.

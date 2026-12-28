@@ -36,4 +36,4 @@ She said they visited Epstein's ranch in New Mexico once, went to dinners at his
 
 ## Is Valeria Chomsky in the Epstein files?
 
-Yes. Valeria Chomsky sent Epstein about 600 emails, and Epstein sent her about 680. About 920 other emails mention her name. She is not on the Justice Department's February 14, 2026 list of names, but Noam Chomsky is.
+Yes. Valeria Chomsky sent Epstein about 600 emails, and Epstein sent her about 680. Her name is in about 480 other emails that Epstein sent or received and in about 740 other files. She is not on the Justice Department's February 14, 2026 list of names, but Noam Chomsky is.

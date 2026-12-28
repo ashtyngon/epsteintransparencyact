@@ -33,4 +33,4 @@ Marsh said that Epstein spoke openly about his time in jail. Marsh also said the
 
 ## Is Barnaby Marsh in the Epstein files?
 
-Yes. Marsh sent Epstein about 860 emails and received about 870 from him, dated 2009 to 2018. The name is in about 1,100 other emails. Marsh is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Marsh sent Epstein about 860 emails and received about 870 from him, dated 2009 to 2018. The name is in about 650 other emails that Epstein sent or received and in about 1,200 other files. Marsh is not on the list of names the Justice Department sent to Congress on February 14, 2026.

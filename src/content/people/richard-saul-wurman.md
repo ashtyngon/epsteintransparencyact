@@ -35,4 +35,4 @@ She writes that Wurman "successfully secured a few sponsors, including Jeffrey E
 
 ## Is Richard Saul Wurman in the Epstein files?
 
-Yes. Richard Saul Wurman sent Epstein about 160 emails and received about 105 from him. About 640 other emails and about 230 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Richard Saul Wurman sent Epstein about 160 emails and received about 105 from him. The name is in about 360 other emails that Epstein sent or received and in about 510 other files. The name is not on the Justice Department's February 14, 2026 list.

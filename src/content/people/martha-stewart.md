@@ -32,7 +32,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The released files have no emails sent directly between Stewart and Epstein. Stewart's name is in about 165 emails, many of them from the publicist Peggy Siegal.
+The released files have no emails sent directly between Stewart and Epstein. Stewart's name is in about 150 emails that Epstein sent or received, many of them from the publicist Peggy Siegal, and in 54 other files.
 
 On August 3, 2010, Siegal told Epstein that she [might travel with Stewart](/files/EFTA00737353/) the next week. On November 2, 2013, Stewart sent a short message that was passed on by email: ["Have Jeffrey call me. Martha"](/files/EFTA00975192/). On December 1, 2013, Siegal wrote to Epstein that [Stewart had cooked Thanksgiving dinner](/files/EFTA02403996/) for her in Bedford, New York.
 

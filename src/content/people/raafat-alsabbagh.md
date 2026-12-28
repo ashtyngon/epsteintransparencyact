@@ -34,4 +34,4 @@ The New Arab reported that Epstein first raised Aramco with Alsabbagh on May 26,
 
 ## Is Raafat Alsabbagh in the Epstein files?
 
-Yes. Alsabbagh sent Epstein about 20 emails and Epstein sent about 70 back. About 30 other emails mention the name. Raafat Alsabbagh is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. Alsabbagh sent Epstein about 20 emails and Epstein sent about 70 back. The name is in 21 other emails that Epstein sent or received and in 43 other files. Raafat Alsabbagh is not on the list of names that the Justice Department published on February 14, 2026.

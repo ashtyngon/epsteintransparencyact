@@ -42,4 +42,4 @@ PolitiFact wrote in February 2024 that Baldwin has denied knowing Epstein. It ch
 
 ## Is Alec Baldwin in the Epstein files?
 
-Yes, as a mention. His name appears in 37 emails between other people and in 26 other files. No email is from Baldwin or to Baldwin. His name is on the Justice Department's list of February 14, 2026, which covers public figures who are named at least once.
+Yes, as a mention. His name is in 19 emails that Epstein sent or received and in 44 other files. No email is from Baldwin or to Baldwin. His name is on the Justice Department's list of February 14, 2026, which covers public figures who are named at least once.

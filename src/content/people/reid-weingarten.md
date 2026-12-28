@@ -36,4 +36,4 @@ Epstein died in jail in August 2019. At a court hearing on August 27, Weingarten
 
 ## Is Reid Weingarten in the Epstein files?
 
-Yes. Reid Weingarten sent Epstein about 45 emails and received about 170 from him. About 760 other emails and about 690 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Reid Weingarten sent Epstein about 45 emails and received about 170 from him. The name is in about 370 other emails that Epstein sent or received and in about 1,100 other files. The name is not on the Justice Department's February 14, 2026 list.

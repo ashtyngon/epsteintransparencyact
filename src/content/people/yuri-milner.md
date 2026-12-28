@@ -35,7 +35,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The files we checked hold no emails between Milner and Epstein. Another 110 emails name him. Many are about a healthcare fund that [Boris Nikolic](/people/boris-nikolic/) planned with Milner.
+The files we checked hold no emails between Milner and Epstein. His name is in about 110 emails that Epstein sent or received and in 25 other files. Many are about a healthcare fund that [Boris Nikolic](/people/boris-nikolic/) planned with Milner.
 
 On October 27, 2013, Milner answered Nikolic about a draft plan for the fund. Nikolic sent the answer to Epstein and wrote: ["I think we are back in a game."](/files/EFTA01951152/)
 

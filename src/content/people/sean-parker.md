@@ -1,7 +1,7 @@
 ---
 name: "Sean Parker"
 seoTitle: "Is Sean Parker in the Epstein files?"
-seoDescription: "Napster co-founder Sean Parker is named in about 190 emails. In 2019 his spokesperson said he had not met Epstein in 2011."
+seoDescription: "Napster co-founder Sean Parker is named in about 150 emails that Jeffrey Epstein sent or received. In 2019 his spokesperson said he had not met Epstein in 2011."
 aliases: []
 role: "Co-founder of Napster and first president of Facebook"
 category: named-in-documents
@@ -36,4 +36,4 @@ The Telegraph reported in 2026 that the British adviser [Ian Osborne](/people/ia
 
 ## Is Sean Parker in the Epstein files?
 
-Yes. The files list about 6 emails from Sean Parker to Epstein and about 12 from Epstein to him, some of them sent to groups. About 190 other emails and about 70 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. The files list about 6 emails from Sean Parker to Epstein and about 12 from Epstein to him, some of them sent to groups. The name is in about 150 other emails that Epstein sent or received and in about 120 other files. The name is not on the Justice Department's February 14, 2026 list.

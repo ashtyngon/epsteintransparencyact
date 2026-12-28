@@ -41,4 +41,4 @@ Slate wrote in February 2026 that Siegal often named famous people in her emails
 
 ## Is George Lucas in the Epstein files?
 
-Yes, as a mention. His name appears in 37 emails between other people and in 16 other files. There is no email from Lucas to Epstein or from Epstein to Lucas in those files. His name is not on the Justice Department's list of February 14, 2026.
+Yes, as a mention. His name is in 30 emails that Epstein sent or received and in 23 other files. There is no email from Lucas to Epstein or from Epstein to Lucas in those files. His name is not on the Justice Department's list of February 14, 2026.

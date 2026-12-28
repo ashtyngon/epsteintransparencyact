@@ -37,4 +37,4 @@ The Reload found no sign that any of the three men invested. Meister did not ans
 
 ## Is Todd Meister in the Epstein files?
 
-Yes. Meister sent Epstein about 300 emails and received about 190. His name is in about 710 other emails and 340 other files. Meister is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Meister sent Epstein about 300 emails and received about 190. His name is in about 430 other emails that Epstein sent or received and in about 620 other files. Meister is not on the list of names the Justice Department sent to Congress on February 14, 2026.

@@ -39,4 +39,4 @@ DiCaprio's name also came up in a deposition from 2016 that was made public in J
 
 ## Is Leonardo DiCaprio in the Epstein files?
 
-Yes. Leonardo DiCaprio's name is in 31 emails and 15 other files. The files show no emails between DiCaprio and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Leonardo DiCaprio's name is in 18 emails that Epstein sent or received and in 28 other files. The files show no emails between DiCaprio and Epstein. The name is not on the Justice Department's February 14, 2026 list.

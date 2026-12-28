@@ -38,7 +38,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The released files have no emails between Thorne and Epstein. Thorne's name is in emails between other people.
+The released files have no emails between Thorne and Epstein. Thorne's name is in 56 emails between Epstein and other people and in 34 other files.
 
 In November 2009, emails to Epstein about a physics conference in Los Angeles had [a list of people that included Thorne](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02435063.pdf). On August 20, 2010, Epstein asked Lisa Randall who knew the most about relativity, and Randall [named "Kip Thorne's group"](/files/EFTA02407164/) among others.
 

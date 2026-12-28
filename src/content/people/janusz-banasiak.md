@@ -32,4 +32,4 @@ The filing says Epstein's side had claimed that the modeling agent [Jean-Luc Bru
 
 ## Is Janusz Banasiak in the Epstein files?
 
-Yes. Janusz Banasiak sent Epstein about 80 emails and Epstein sent him about 50, from 2014 to 2017. His name is in about 1,570 other emails and 632 other files. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Janusz Banasiak sent Epstein about 80 emails and Epstein sent him about 50, from 2014 to 2017. His name is in about 460 other emails that Epstein sent or received and in about 1,800 other files. The name is not on the Justice Department's February 14, 2026 list.

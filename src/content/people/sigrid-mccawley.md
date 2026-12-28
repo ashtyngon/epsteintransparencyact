@@ -36,4 +36,4 @@ In 2026, Bank of America agreed to pay $72.5 million to settle another lawsuit b
 
 ## Is Sigrid McCawley in the Epstein files?
 
-Yes. About 120 emails and about 290 other files contain her name. We counted no emails between her and Epstein. She is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. Her name is in one email that Epstein sent or received and in about 410 other files. We counted no emails between her and Epstein. She is not on the list of names that the Justice Department published on February 14, 2026.

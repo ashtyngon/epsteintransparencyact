@@ -146,7 +146,7 @@ Ghislaine Maxwell was that partner. The jury concluded that she was not a passiv
 
 ## What the emails say
 
-The released files have about 1,510 emails from Maxwell to Epstein and about 1,470 from Epstein to Maxwell. About 3,700 other emails mention her name or are between her and other people.
+The released files have about 1,510 emails from Maxwell to Epstein and about 1,470 from Epstein to Maxwell. Her name is in about 450 other emails that Epstein sent or received and in about 13,500 other files, such as court papers and her emails with other people.
 
 - On April 9, 2003, [Sergey Brin](/people/sergey-brin/) gave Maxwell [his dates in New York](/files/EFTA00578854/), after she invited him to dinner at Epstein's house.
 - On April 12, 2003, Maxwell asked [Casey Wasserman](/people/casey-wasserman/) if she could [fly back to New York with him](/files/EFTA00578886/) from Los Angeles.

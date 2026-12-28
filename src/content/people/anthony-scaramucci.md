@@ -39,4 +39,4 @@ We found no public statement in which Scaramucci explains the 2018 emails.
 
 ## Is Anthony Scaramucci in the Epstein files?
 
-Yes. Two emails to Epstein came from Scaramucci's office, and Epstein sent one reply. His name appears in 27 emails between other people and in 12 other files. It is not on the Justice Department's list of February 14, 2026.
+Yes. Two emails to Epstein came from Scaramucci's office, and Epstein sent one reply. His name is in 20 other emails that Epstein sent or received and in 19 other files. It is not on the Justice Department's list of February 14, 2026.

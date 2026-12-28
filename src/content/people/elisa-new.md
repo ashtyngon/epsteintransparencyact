@@ -33,7 +33,7 @@ The cancellation of "Poetry in America" effectively ended a television program t
 
 ## What the emails say
 
-The released files list 16 emails from Epstein to New. About 160 other emails mention her name.
+The released files list 16 emails from Epstein to New. Her name is in about 160 other emails that Epstein sent or received and in 38 other files.
 
 - On February 17, 2013, Lawrence Summers thanked Epstein for the day before, with New in copy. He wrote that it ["was great fun"](/files/EFTA00697734/) and asked if they could leave with Epstein.
 - On October 6, 2013, New wrote to Epstein about [filming a conversation in Cambridge](/files/EFTA01950256/) on October 23. She wrote that it "Depends on what woody is up for."

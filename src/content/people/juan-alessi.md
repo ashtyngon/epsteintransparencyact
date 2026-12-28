@@ -35,4 +35,4 @@ The Associated Press reported that Alessi admitted he went back two years after 
 
 ## Is Juan Alessi in the Epstein files?
 
-Yes. Juan Alessi's name is in 44 emails and 133 other files, mostly from lawsuits and the Maxwell case. The files show no emails between Alessi and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Juan Alessi's name is in 18 emails that Epstein sent or received and in about 160 other files, mostly from lawsuits and the Maxwell case. The files show no emails between Alessi and Epstein. The name is not on the Justice Department's February 14, 2026 list.

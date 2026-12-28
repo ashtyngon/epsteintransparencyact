@@ -37,4 +37,4 @@ He told the news agency AFP that Epstein once asked if he knew a nice, smart you
 
 ## Is Michel Hazanavicius in the Epstein files?
 
-Yes. Michel Hazanavicius sent Epstein about 75 emails and received about 95 from him. About 60 other emails and about 25 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Michel Hazanavicius sent Epstein about 75 emails and received about 95 from him. The name is in 40 other emails that Epstein sent or received and in 46 other files. The name is not on the Justice Department's February 14, 2026 list.

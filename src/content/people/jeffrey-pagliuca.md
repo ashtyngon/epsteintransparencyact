@@ -37,4 +37,4 @@ In August 2022, his firm sued Maxwell, her brother and her husband over $878,302
 
 ## Is Jeffrey Pagliuca in the Epstein files?
 
-Yes. About 15 emails and about 210 other files contain his name, because of his work for Maxwell. We counted no emails between him and Epstein. He is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. His name is in one email that Epstein sent or received and in about 230 other files, because of his work for Maxwell. We counted no emails between him and Epstein. He is not on the list of names that the Justice Department published on February 14, 2026.

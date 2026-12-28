@@ -38,4 +38,4 @@ The Virgin Islands Daily News reported that she was a host of a fundraiser in Ma
 
 ## Is Erika Kellerhals in the Epstein files?
 
-Yes. Erika Kellerhals sent Epstein about 450 emails, and he sent her about 450. About 1,300 other emails mention her name. She is not on the Justice Department's February 14, 2026 list of names.
+Yes. Erika Kellerhals sent Epstein about 450 emails, and he sent her about 450. Her name is in about 630 other emails that Epstein sent or received and in about 1,500 other files. She is not on the Justice Department's February 14, 2026 list of names.

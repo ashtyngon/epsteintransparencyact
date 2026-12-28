@@ -40,4 +40,4 @@ De Jongh did not immediately answer NBC's request for comment. A spokesperson fo
 
 ## Is Cecile de Jongh in the Epstein files?
 
-Yes. Cecile de Jongh sent Epstein about 2,000 emails, and he sent her about 1,500. The emails run from August 2009 to June 2019. Her name is in about 1,300 other emails and about 590 other files. Her name is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Cecile de Jongh sent Epstein about 2,000 emails, and he sent her about 1,500. The emails run from August 2009 to June 2019. Her name is in about 600 other emails that Epstein sent or received and in about 1,300 other files. Her name is not on the list of names the Justice Department sent to Congress on February 14, 2026.

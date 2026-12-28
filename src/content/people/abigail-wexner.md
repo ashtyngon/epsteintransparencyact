@@ -39,4 +39,4 @@ WCMH, a television station in Columbus, reported that released files list her as
 
 ## Is Abigail Wexner in the Epstein files?
 
-Yes. Her name appears in four emails between other people and in 44 other files. The files we read contain no email between her and Epstein. Her name is on the Justice Department's list of February 14, 2026.
+Yes. Her name is in two emails that Epstein sent or received and in 46 other files. The files we read contain no email between her and Epstein. Her name is on the Justice Department's list of February 14, 2026.

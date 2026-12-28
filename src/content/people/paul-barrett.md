@@ -40,4 +40,4 @@ Fortune reported that Deutsche Bank papers from 2017 called Barrett Epstein's in
 
 ## Is Paul Barrett in the Epstein files?
 
-Yes. Paul Barrett sent Epstein about 840 emails, and Epstein sent him about 530. About 1,580 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Paul Barrett sent Epstein about 840 emails, and Epstein sent him about 530. His name is in about 570 other emails that Epstein sent or received and in about 2,700 other files. He is not on the Justice Department's February 14, 2026 list of names.

@@ -38,4 +38,4 @@ In March 2026, Lead Stories checked a post that said the files show she murdered
 
 ## Is Ellen DeGeneres in the Epstein files?
 
-Yes. Ellen DeGeneres's name is in 8 emails and 8 other files. The files show no emails between DeGeneres and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Ellen DeGeneres's name is in six emails that Epstein sent or received and in 10 other files. The files show no emails between DeGeneres and Epstein. The name is not on the Justice Department's February 14, 2026 list.

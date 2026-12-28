@@ -40,4 +40,4 @@ Moskowitz did not answer requests for comment from Miami New Times or The New Yo
 
 ## Is Bruce Moskowitz in the Epstein files?
 
-Yes. Moskowitz sent Epstein about 250 emails and received about 135. His name is in about 380 other emails and 250 other files. Moskowitz is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Moskowitz sent Epstein about 250 emails and received about 135. His name is in about 110 other emails that Epstein sent or received and in about 520 other files. Moskowitz is not on the list of names the Justice Department sent to Congress on February 14, 2026.

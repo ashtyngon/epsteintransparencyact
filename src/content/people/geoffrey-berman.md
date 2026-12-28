@@ -40,4 +40,4 @@ On June 20, 2020, President Trump removed Berman. Berman told lawmakers that Att
 
 ## Is Geoffrey Berman in the Epstein files?
 
-Yes. About 140 emails and about 130 other files contain his name, because of his work on the case. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.
+Yes. His name is in about 270 files, because of his work on the case. None of them is an email that Epstein sent or received. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.

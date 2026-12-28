@@ -41,4 +41,4 @@ Combs had his own federal case in New York. In July 2025 a jury found him guilty
 
 ## Is Sean Combs in the Epstein files?
 
-Yes, as a mention. His name appears in five emails between other people and in four other files. There is no email between him and Epstein in those files. His name is not on the Justice Department's list of February 14, 2026.
+Yes, as a mention. His name is in two emails that Epstein sent or received and in seven other files. There is no email between him and Epstein in those files. His name is not on the Justice Department's list of February 14, 2026.

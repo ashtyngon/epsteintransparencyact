@@ -35,4 +35,4 @@ He became a magistrate judge in March 2018. In August 2022 he approved the FBI's
 
 ## Is Bruce Reinhart in the Epstein files?
 
-Yes. Bruce Reinhart sent Epstein 8 emails and Epstein sent him 5, from April to November 2009. His name is in about 80 other emails and 188 other files. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Bruce Reinhart sent Epstein 8 emails and Epstein sent him 5, from April to November 2009. His name is in 36 other emails that Epstein sent or received and in about 230 other files. The name is not on the Justice Department's February 14, 2026 list.

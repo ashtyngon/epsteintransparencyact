@@ -34,4 +34,4 @@ He pleaded guilty to obstruction charges and was sentenced to 18 months in priso
 
 ## Is Alfredo Rodriguez in the Epstein files?
 
-Yes. Alfredo Rodriguez's name is in about 100 emails and 570 other files, many of them from the FBI case against him. The files show no emails between Rodriguez and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Alfredo Rodriguez's name is in 19 emails that Epstein sent or received and in about 660 other files, many of them from the FBI case against him. The files show no emails between Rodriguez and Epstein. The name is not on the Justice Department's February 14, 2026 list.

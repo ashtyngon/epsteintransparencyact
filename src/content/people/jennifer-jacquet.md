@@ -27,4 +27,4 @@ No news report on the contact between Jacquet and Epstein was found, and no publ
 
 ## Is Jennifer Jacquet in the Epstein files?
 
-Yes. Jennifer Jacquet sent Epstein about 45 emails and received about 40 from him. About 100 other emails and about 40 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Jennifer Jacquet sent Epstein about 45 emails and received about 40 from him. The name is in 91 other emails that Epstein sent or received and in 48 other files. The name is not on the Justice Department's February 14, 2026 list.

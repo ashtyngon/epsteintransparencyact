@@ -131,7 +131,7 @@ Wexner has claimed he was unaware of the abuse, unaware of the misuse of his bra
 
 ## What the emails say
 
-This site found no emails between Wexner and Epstein in the Justice Department release. Wexner's name is in emails between other people.
+This site found no emails between Wexner and Epstein in the Justice Department release. Wexner's name is in 90 emails between Epstein and other people and in about 840 other files.
 
 On April 5, 2003, Philip Levine sent Ghislaine Maxwell emails about [setting up a meeting in Paris for Epstein](/files/EFTA02332529/). Levine described Epstein as Wexner's financial adviser. On September 5, 2012, staff [asked each other for Wexner's mailing address](/files/EFTA00405947/).
 

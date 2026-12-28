@@ -34,4 +34,4 @@ We found no public statement by Bly about Epstein.
 
 ## Is Adam Bly in the Epstein files?
 
-Yes. Adam Bly sent Epstein about 380 emails, and Epstein sent him about 210. About 500 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Adam Bly sent Epstein about 380 emails, and Epstein sent him about 210. His name is in about 370 other emails that Epstein sent or received and in about 420 other files. He is not on the Justice Department's February 14, 2026 list of names.

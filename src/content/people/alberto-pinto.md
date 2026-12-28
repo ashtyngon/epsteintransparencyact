@@ -35,4 +35,4 @@ Pinto's other work included private rooms at the Elysée Palace, yachts, planes 
 
 ## Is Alberto Pinto in the Epstein files?
 
-Yes. The files hold about 22 emails to Epstein under Alberto Pinto's name, dated 2016 and 2017, after his death. The name is in about 340 other emails and 310 other files. Pinto is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. The files hold about 22 emails to Epstein under Alberto Pinto's name, dated 2016 and 2017, after his death. The name is in about 240 other emails that Epstein sent or received and in about 410 other files. Pinto is not on the list of names the Justice Department sent to Congress on February 14, 2026.

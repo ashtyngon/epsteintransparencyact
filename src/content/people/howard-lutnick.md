@@ -52,7 +52,7 @@ He said he had "no personal or professional relationship with this individual" a
 
 ## What the emails say
 
-The released files have one email from Lutnick to Epstein, [sent on May 27, 2018](https://www.justice.gov/epstein/files/DataSet%209/EFTA00474452.pdf). He asked Epstein to send a lawyer and help delay a neighbor’s building plan. The emails about the December 2012 lunch went through Epstein’s office. About 110 other emails mention his name.
+The released files have one email from Lutnick to Epstein, [sent on May 27, 2018](https://www.justice.gov/epstein/files/DataSet%209/EFTA00474452.pdf). He asked Epstein to send a lawyer and help delay a neighbor’s building plan. The emails about the December 2012 lunch went through Epstein’s office. His name is in 67 other emails that Epstein sent or received and in 95 other files.
 
 - On October 19, 2009, Epstein was told that Lutnick ["would like to speak to you"](/files/EFTA02438886/). One of Lutnick's employees had asked for Epstein's number.
 - Epstein's schedule for May 1, 2011 lists [an appointment with Lutnick for drinks](/files/EFTA00434346/) at 5pm.

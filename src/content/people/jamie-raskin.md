@@ -31,7 +31,7 @@ After portions of the files were made available to lawmakers, Raskin publicly cr
 
 ## What the emails say
 
-The released files have no emails between Raskin and Epstein. About 20 emails mention Raskin, mostly for his work in Congress. [A letter from Congress to the Justice Department](https://www.justice.gov/epstein/files/DataSet%209/EFTA00175178.pdf) of July 2019 cites a letter about Epstein that Raskin signed. Raskin also signed [a letter from members of Congress to Attorney General William Barr](https://www.justice.gov/epstein/files/DataSet%209/EFTA00175131.pdf) in August 2019. FBI news summaries from [July 2023](https://www.justice.gov/epstein/files/DataSet%209/EFTA00160450.pdf) and [September 2024](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01656051.pdf) mention his requests in other inquiries.
+The released files have no emails between Raskin and Epstein. Raskin's name is in five emails that Epstein sent or received and in 21 other files, mostly for his work in Congress. [A letter from Congress to the Justice Department](https://www.justice.gov/epstein/files/DataSet%209/EFTA00175178.pdf) of July 2019 cites a letter about Epstein that Raskin signed. Raskin also signed [a letter from members of Congress to Attorney General William Barr](https://www.justice.gov/epstein/files/DataSet%209/EFTA00175131.pdf) in August 2019. FBI news summaries from [July 2023](https://www.justice.gov/epstein/files/DataSet%209/EFTA00160450.pdf) and [September 2024](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01656051.pdf) mention his requests in other inquiries.
 
 ## Is Jamie Raskin in the Epstein files?
 

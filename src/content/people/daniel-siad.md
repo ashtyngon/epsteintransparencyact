@@ -38,4 +38,4 @@ Siad was found dead at his home outside Paris in July 2026. Investigators had no
 
 ## Is Daniel Siad in the Epstein files?
 
-Yes. Daniel Siad sent Epstein about 570 emails, and Epstein sent him about 770. His name is in about 310 other emails and about 310 other files. His name is on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Daniel Siad sent Epstein about 570 emails, and Epstein sent him about 770. His name is in about 260 other emails that Epstein sent or received and in about 360 other files. His name is on the list of names the Justice Department sent to Congress on February 14, 2026.

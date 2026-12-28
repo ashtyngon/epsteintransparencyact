@@ -39,4 +39,4 @@ Josephson first told Variety: "I knew nothing about him." On February 6, 2026, h
 
 ## Is Barry Josephson in the Epstein files?
 
-Yes. Josephson sent Epstein about 375 emails and received about 300. His name is in about 300 other emails and 230 other files. Josephson is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Josephson sent Epstein about 375 emails and received about 300. His name is in about 170 other emails that Epstein sent or received and in about 350 other files. Josephson is not on the list of names the Justice Department sent to Congress on February 14, 2026.

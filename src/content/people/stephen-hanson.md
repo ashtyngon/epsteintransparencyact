@@ -38,4 +38,4 @@ Hanson did not address the woman's claims. His lawyer, [Gerald Lefcourt](/people
 
 ## Is Stephen Hanson in the Epstein files?
 
-Yes. Stephen Hanson sent Epstein about 1,530 emails, and Epstein sent him about 1,410. His name is in about 1,890 other emails and about 900 other files. His name is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Stephen Hanson sent Epstein about 1,530 emails, and Epstein sent him about 1,410. His name is in about 1,000 other emails that Epstein sent or received and in about 1,800 other files. His name is not on the list of names the Justice Department sent to Congress on February 14, 2026.

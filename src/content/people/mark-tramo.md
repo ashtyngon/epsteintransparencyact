@@ -34,4 +34,4 @@ Tramo also said: "I have not committed any crime and was not involved with Epste
 
 ## Is Mark Tramo in the Epstein files?
 
-Yes. Tramo sent Epstein about 270 emails and received about 90, dated 2009 to 2019. His name is in about 490 other emails and 120 other files. Tramo is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Tramo sent Epstein about 270 emails and received about 90, dated 2009 to 2019. His name is in about 280 other emails that Epstein sent or received and in about 330 other files. Tramo is not on the list of names the Justice Department sent to Congress on February 14, 2026.

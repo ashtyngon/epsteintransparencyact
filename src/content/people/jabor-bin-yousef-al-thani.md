@@ -38,4 +38,4 @@ Reason also reported that Al Thani appears with Epstein in photos released by co
 
 ## Is Jabor bin Yousef Al Thani in the Epstein files?
 
-Yes. Jabor bin Yousef Al Thani sent Epstein about 950 emails, and Epstein sent them about 1,240. About 350 other emails mention the name. The name is not on the Justice Department's February 14, 2026 list of names.
+Yes. Jabor bin Yousef Al Thani sent Epstein about 950 emails, and Epstein sent them about 1,240. The name is in about 230 other emails that Epstein sent or received and in about 600 other files. The name is not on the Justice Department's February 14, 2026 list of names.

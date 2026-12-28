@@ -36,4 +36,4 @@ The Kremlin spokesman, Dmitry Peskov, said the Kremlin had never received a requ
 
 ## Is Vladimir Putin in the Epstein files?
 
-Yes. Vladimir Putin's name is in about 270 emails and 123 other files, mostly news items. The files show no emails between Putin and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Vladimir Putin's name is in 82 emails that Epstein sent or received and in about 310 other files, mostly news items. The files show no emails between Putin and Epstein. The name is not on the Justice Department's February 14, 2026 list.

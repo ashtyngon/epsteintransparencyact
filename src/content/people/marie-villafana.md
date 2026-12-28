@@ -36,4 +36,4 @@ Villafana called the outcome "patently unjust". She said it was "the result of d
 
 ## Is Marie Villafana in the Epstein files?
 
-Yes. About 50 emails and about 180 other files contain her name, because of her work on the case. We counted no emails between her and Epstein. She is on the list of names that the Justice Department published on February 14, 2026.
+Yes. Her name is in four emails that Epstein sent or received and in about 220 other files, because of her work on the case. We counted no emails between her and Epstein. She is on the list of names that the Justice Department published on February 14, 2026.

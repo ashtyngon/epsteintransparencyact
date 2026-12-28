@@ -34,7 +34,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The files we checked hold one email from Belyakov to Epstein and none from Epstein to him. Another 26 emails name him.
+The files we checked hold one email from Belyakov to Epstein and none from Epstein to him. His name is in 23 other emails that Epstein sent or received and in 16 other files.
 
 On January 27, 2015, Belyakov sent plans for a 2015 forum. He wrote about a session on cinema: ["If Woody Allen confirms, we'll be able to arrange it according to his wishes."](/files/EFTA00645167/) Epstein sent this to another person and asked for research on the people taking part.
 

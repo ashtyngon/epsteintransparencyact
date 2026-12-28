@@ -41,4 +41,4 @@ In February 2026, Baden told The Telegraph, "My opinion is that his death was mo
 
 ## Is Michael Baden in the Epstein files?
 
-Yes. Michael Baden's name is in 8 emails and 18 other files, all about Epstein's death. The files show no emails between Baden and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Michael Baden's name is in 26 files, all about Epstein's death. None of them is an email that Epstein sent or received. The files show no emails between Baden and Epstein. The name is not on the Justice Department's February 14, 2026 list.

@@ -42,4 +42,4 @@ We found no public statement by Wolfram about Epstein.
 
 ## Is Stephen Wolfram in the Epstein files?
 
-Yes. His name appears in 253 emails between other people and in 58 other files. Our set has no email from Wolfram to Epstein or from Epstein to him. His name is not on the Justice Department's list of February 14, 2026.
+Yes. His name is in about 180 emails that Epstein sent or received and in about 130 other files. Our set has no email from Wolfram to Epstein or from Epstein to him. His name is not on the Justice Department's list of February 14, 2026.

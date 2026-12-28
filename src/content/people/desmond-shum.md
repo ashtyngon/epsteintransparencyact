@@ -35,4 +35,4 @@ Shum told The Wire China that he had no business or money transaction of any kin
 
 ## Is Desmond Shum in the Epstein files?
 
-Yes. Desmond Shum sent Epstein about 90 emails and received about 60 from him. About 290 other emails and about 90 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Desmond Shum sent Epstein about 90 emails and received about 60 from him. The name is in about 270 other emails that Epstein sent or received and in about 110 other files. The name is not on the Justice Department's February 14, 2026 list.

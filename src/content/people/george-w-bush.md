@@ -41,4 +41,4 @@ The Justice Department said in February 2026 that names on its list appear in a 
 
 ## Is George W. Bush in the Epstein files?
 
-Yes, as a mention. His name appears in 321 emails between other people and in 187 other files. There is no email between him and Epstein in those files. His name is on the Justice Department's list of February 14, 2026, which covers officials who are named in the files at least once.
+Yes, as a mention. His name is in about 120 emails that Epstein sent or received and in about 390 other files. There is no email between him and Epstein in those files. His name is on the Justice Department's list of February 14, 2026, which covers officials who are named in the files at least once.

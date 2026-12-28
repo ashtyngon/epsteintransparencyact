@@ -32,4 +32,4 @@ In 2019, Reiter told NBC News that the way prosecutors handled the case was "the
 
 ## Is Michael Reiter in the Epstein files?
 
-Yes. About 50 emails and about 180 other files contain his name, because of the police case. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.
+Yes. His name is in 21 emails that Epstein sent or received and in about 210 other files, because of the police case. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.

@@ -38,4 +38,4 @@ A representative for Blanchett told The Guardian that she never met Epstein and 
 
 ## Is Cate Blanchett in the Epstein files?
 
-Yes. Cate Blanchett's name is in 13 emails and 8 other files. The files show no emails between Blanchett and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Cate Blanchett's name is in 10 emails that Epstein sent or received and in 11 other files. The files show no emails between Blanchett and Epstein. The name is not on the Justice Department's February 14, 2026 list.

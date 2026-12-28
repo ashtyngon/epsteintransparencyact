@@ -37,4 +37,4 @@ An Associated Press photo shows Strauss at the news conference on July 2, 2020, 
 
 ## Is Audrey Strauss in the Epstein files?
 
-Yes. Audrey Strauss's name is in about 190 emails and 392 other files, mostly letters and court papers from her office. The files show no emails between Strauss and Epstein. The name is on the Justice Department's February 14, 2026 list.
+Yes. Audrey Strauss's name is in about 580 files, mostly letters and court papers from her office. None of them is an email that Epstein sent or received. The files show no emails between Strauss and Epstein. The name is on the Justice Department's February 14, 2026 list.

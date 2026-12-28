@@ -39,4 +39,4 @@ In January 2024, USA TODAY also reported that a video saying Hanks fled the Unit
 
 ## Is Tom Hanks in the Epstein files?
 
-Yes. Tom Hanks's name is in 27 emails and 18 other files. The files show no emails between Hanks and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Tom Hanks's name is in 20 emails that Epstein sent or received and in 25 other files. The files show no emails between Hanks and Epstein. The name is not on the Justice Department's February 14, 2026 list.

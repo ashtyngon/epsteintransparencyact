@@ -33,4 +33,4 @@ ARTnews reported on March 23, 2026 that Galerie magazine had published photos of
 
 ## Is Linda Pinto in the Epstein files?
 
-Yes. Pinto sent Epstein about 170 emails and received about 165. Her name is in about 210 other emails and 210 other files. Pinto is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Pinto sent Epstein about 170 emails and received about 165. Her name is in about 160 other emails that Epstein sent or received and in about 260 other files. Pinto is not on the list of names the Justice Department sent to Congress on February 14, 2026.

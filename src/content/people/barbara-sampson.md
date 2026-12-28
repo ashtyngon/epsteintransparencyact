@@ -34,4 +34,4 @@ Baden repeated his view in February 2026 and asked for a new review.
 
 ## Is Barbara Sampson in the Epstein files?
 
-Yes. Barbara Sampson's name is in 7 emails and 10 other files, all about Epstein's death. The files show no emails between Sampson and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Barbara Sampson's name is in 17 files, all about Epstein's death. None of them is an email that Epstein sent or received. The files show no emails between Sampson and Epstein. The name is not on the Justice Department's February 14, 2026 list.

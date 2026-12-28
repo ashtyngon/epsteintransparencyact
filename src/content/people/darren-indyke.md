@@ -43,4 +43,4 @@ The U.S. Virgin Islands sued over Epstein's crimes in 2020, with the estate, Ind
 
 ## Is Darren Indyke in the Epstein files?
 
-Yes. Darren Indyke sent Epstein about 280 emails, and Epstein sent him about 650. His name is in about 9,100 other emails and about 5,900 other files. His name is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Darren Indyke sent Epstein about 280 emails, and Epstein sent him about 650. His name is in about 1,600 other emails that Epstein sent or received and in about 13,400 other files. His name is not on the list of names the Justice Department sent to Congress on February 14, 2026.

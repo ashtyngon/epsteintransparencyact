@@ -31,4 +31,4 @@ We found no news report about his contact with Epstein and no public statement f
 
 ## Is Keith Frankel in the Epstein files?
 
-Yes. He sent Epstein about 100 emails and Epstein sent him about 200. About 90 other emails mention his name. He is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. He sent Epstein about 100 emails and Epstein sent him about 200. His name is in 87 other emails that Epstein sent or received and in 22 other files. He is not on the list of names that the Justice Department published on February 14, 2026.

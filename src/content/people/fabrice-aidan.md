@@ -38,4 +38,4 @@ The French foreign ministry referred the case to the Paris prosecutor on Februar
 
 ## Is Fabrice Aidan in the Epstein files?
 
-Yes. Fabrice Aidan sent Epstein about 35 emails and received about 30 from him. About 85 other emails and about 12 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Fabrice Aidan sent Epstein about 35 emails and received about 30 from him. The name is in 64 other emails that Epstein sent or received and in 35 other files. The name is not on the Justice Department's February 14, 2026 list.

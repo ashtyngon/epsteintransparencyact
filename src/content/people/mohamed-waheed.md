@@ -39,4 +39,4 @@ The Edition, a newspaper in the Maldives, reported that he shared confidential s
 
 ## Is Mohamed Waheed in the Epstein files?
 
-Yes. He sent Epstein about 100 emails and Epstein sent him about 70. About 80 other emails mention his name. He is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. He sent Epstein about 100 emails and Epstein sent him about 70. His name is in 63 other emails that Epstein sent or received and in 44 other files. He is not on the list of names that the Justice Department published on February 14, 2026.

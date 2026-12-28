@@ -39,4 +39,4 @@ No statement by da Silva himself was found.
 
 ## Is Reinaldo Avila da Silva in the Epstein files?
 
-Yes. Reinaldo Avila da Silva sent Epstein about 25 emails and received about 35 from him. About 14 other emails and 1 other file mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Reinaldo Avila da Silva sent Epstein about 25 emails and received about 35 from him. The name is in 13 other emails that Epstein sent or received and in two other files. The name is not on the Justice Department's February 14, 2026 list.

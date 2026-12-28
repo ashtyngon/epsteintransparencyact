@@ -15,7 +15,7 @@ const num = (n: number) => n.toLocaleString('en-US');
 const last = (n: string) => n.replace(/,? (Jr\.|II|III|V)$/, '').split(' ').at(-1) as string;
 const row = (id: string) => ({ id, name: names.get(id)!.name, role: names.get(id)!.role, f: getFiles(id) });
 const byContact = (a: ReturnType<typeof row>, b: ReturnType<typeof row>) =>
-  b.f.w + b.f.r - (a.f.w + a.f.r) || b.f.m - a.f.m;
+  b.f.w + b.f.r - (a.f.w + a.f.r) || b.f.m - a.f.m || b.f.o - a.f.o;
 
 let lists: { heading: string; rows: ReturnType<typeof row>[] }[] = [];
 if (table === 'celebrities') {
@@ -38,12 +38,12 @@ const others = (famous as Famous[])
       <table style="max-width:1000px">
         <thead>
           <tr>
-            <th scope="col">Name</th><th scope="col">{FILE_ROLE.w}</th><th scope="col">{FILE_ROLE.r}</th><th scope="col">{FILE_ROLE.m}</th>
+            <th scope="col">Name</th><th scope="col">{FILE_ROLE.w}</th><th scope="col">{FILE_ROLE.r}</th><th scope="col">{FILE_ROLE.m}</th><th scope="col">{FILE_ROLE.o}</th>
           </tr>
         </thead>
         <tbody>
           {rows.map(({ id, name, f }) => (
-            <tr><td><a href={`/people/${id}/`}>{name}</a></td><td>{num(f.w)}</td><td>{num(f.r)}</td><td>{num(f.m)}</td></tr>
+            <tr><td><a href={`/people/${id}/`}>{name}</a></td><td>{num(f.w)}</td><td>{num(f.r)}</td><td>{num(f.m)}</td><td>{num(f.o)}</td></tr>
           ))}
         </tbody>
       </table>

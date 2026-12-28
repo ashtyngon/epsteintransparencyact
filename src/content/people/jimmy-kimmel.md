@@ -40,4 +40,4 @@ A new false list spread in December 2026. It named Kimmel, Barack Obama, Beyonc√
 
 ## Is Jimmy Kimmel in the Epstein files?
 
-Yes, as a mention. His name appears in 13 emails between other people and in eight other files. No email is from him or to him. His name is not on the Justice Department's list of February 14, 2026.
+Yes, as a mention. His name is in seven emails that Epstein sent or received and in 14 other files. No email is from him or to him. His name is not on the Justice Department's list of February 14, 2026.

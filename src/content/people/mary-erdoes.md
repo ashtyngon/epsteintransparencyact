@@ -41,4 +41,4 @@ JPMorgan told the committee in October 2025 that its executives, except Staley, 
 
 ## Is Mary Erdoes in the Epstein files?
 
-Yes. Mary Erdoes sent Epstein about 105 emails and received about 180 from him. About 190 other emails and about 80 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Mary Erdoes sent Epstein about 105 emails and received about 180 from him. The name is in about 140 other emails that Epstein sent or received and in about 130 other files. The name is not on the Justice Department's February 14, 2026 list.

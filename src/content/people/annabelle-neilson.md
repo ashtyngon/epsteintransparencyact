@@ -38,4 +38,4 @@ The emails became public in January 2026, more than seven years after Neilson's 
 
 ## Is Annabelle Neilson in the Epstein files?
 
-Yes. Neilson sent Epstein about 80 emails and received about 40. Her name is in about 25 other emails. Neilson is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Neilson sent Epstein about 80 emails and received about 40. Her name is in 23 other emails that Epstein sent or received and in 10 other files. Neilson is not on the list of names the Justice Department sent to Congress on February 14, 2026.

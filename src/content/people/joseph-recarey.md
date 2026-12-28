@@ -37,4 +37,4 @@ The Miami Herald also reported that two boxes of Epstein case files were later f
 
 ## Is Joseph Recarey in the Epstein files?
 
-Yes. About 20 emails and about 130 other files contain his name, because of the police case. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.
+Yes. His name is in one email that Epstein sent or received and in about 150 other files, because of the police case. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.

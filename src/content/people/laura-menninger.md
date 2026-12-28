@@ -35,4 +35,4 @@ In August 2022, Menninger's firm sued Maxwell, her brother and her husband. The 
 
 ## Is Laura Menninger in the Epstein files?
 
-Yes. About 130 emails and about 230 other files contain her name, because of her work for Maxwell. We counted no emails between her and Epstein. She is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. Her name is in 15 emails that Epstein sent or received and in about 340 other files, because of her work for Maxwell. We counted no emails between her and Epstein. She is not on the list of names that the Justice Department published on February 14, 2026.

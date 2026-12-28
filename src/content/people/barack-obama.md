@@ -37,4 +37,4 @@ In December 2023, USA TODAY checked a picture of the Obama family in front of a 
 
 ## Is Barack Obama in the Epstein files?
 
-Yes. Barack Obama's name is in about 540 emails and 247 other files, mostly news items. The files show no emails between Obama and Epstein. The name is on the Justice Department's February 14, 2026 list.
+Yes. Barack Obama's name is in about 240 emails that Epstein sent or received and in about 550 other files, mostly news items. The files show no emails between Obama and Epstein. The name is on the Justice Department's February 14, 2026 list.

@@ -30,4 +30,4 @@ Sitrick sued Epstein in 2013 and said he was owed $103,500. The court ordered Ep
 
 ## Is Mike Sitrick in the Epstein files?
 
-Yes. Mike Sitrick sent Epstein about 95 emails and received about 160 from him. About 20 other emails and about 12 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Mike Sitrick sent Epstein about 95 emails and received about 160 from him. The name is in 15 other emails that Epstein sent or received and in 20 other files. The name is not on the Justice Department's February 14, 2026 list.

@@ -41,4 +41,4 @@ We found no public statement by Venter about Epstein and no report that Epstein 
 
 ## Is Craig Venter in the Epstein files?
 
-Yes. His name appears in 144 emails between other people and in 43 other files. One more email from Epstein answers a group invitation with Venter's name on it. No email from Venter to Epstein is in our set. His name is not on the Justice Department's list of February 14, 2026.
+Yes. His name is in about 140 emails that Epstein sent or received and in 49 other files. One more email from Epstein answers a group invitation with Venter's name on it. No email from Venter to Epstein is in our set. His name is not on the Justice Department's list of February 14, 2026.

@@ -38,4 +38,4 @@ Fox News said Willis is not accused of wrongdoing. His representative did not im
 
 ## Is Bruce Willis in the Epstein files?
 
-Yes. Bruce Willis's name is in 7 emails and 13 other files. The files show no emails between Willis and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Bruce Willis's name is in three emails that Epstein sent or received and in 17 other files. The files show no emails between Willis and Epstein. The name is not on the Justice Department's February 14, 2026 list.

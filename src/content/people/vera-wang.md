@@ -33,6 +33,6 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The files we checked hold no email between Epstein and Wang. In all, 258 emails name her or her company.
+The files we checked hold no email between Epstein and Wang. Her name or her company's name is in about 190 emails that Epstein sent or received and in about 170 other files.
 
 On February 13, 2013, a calendar reminder for Epstein's staff said to [call Vera Wang's office](/files/EFTA02148294/) about an appointment moved to February 19 at noon, and asked if Wang could go. The name of the person it was for is blacked out. The schedule [Lesley Groff](/people/lesley-groff/) sent Epstein for February 19, 2013 says: ["2:00 go to Vera Wang with"](/files/EFTA01908622/). The next name is blacked out. These emails do not show whether Wang was there.

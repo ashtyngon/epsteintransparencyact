@@ -34,4 +34,4 @@ These are the statements of the report's authors. The report does not say Beskar
 
 ## Is Arda Beskardes in the Epstein files?
 
-Yes. Arda Beskardes sent Epstein about 135 emails and received about 160 from him. About 200 other emails and about 130 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Arda Beskardes sent Epstein about 135 emails and received about 160 from him. The name is in 68 other emails that Epstein sent or received and in about 260 other files. The name is not on the Justice Department's February 14, 2026 list.

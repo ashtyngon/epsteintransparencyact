@@ -36,4 +36,4 @@ Some victims and their lawyers said Epstein's lawyers had too much influence ove
 
 ## Is Jack Goldberger in the Epstein files?
 
-Yes. He sent Epstein about 40 emails and Epstein sent him about 70. About 640 other emails and about 1,250 other files contain his name, many of them legal papers. He is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. He sent Epstein about 40 emails and Epstein sent him about 70. His name is in about 240 other emails that Epstein sent or received and in about 1,600 other files, many of them legal papers. He is not on the list of names that the Justice Department published on February 14, 2026.

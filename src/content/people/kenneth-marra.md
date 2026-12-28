@@ -33,4 +33,4 @@ On September 16, 2019, after Epstein had died, Marra ruled that the victims woul
 
 ## Is Kenneth Marra in the Epstein files?
 
-Yes. About 270 emails and about 530 other files contain his name, because of his work as a judge. We counted no emails between him and Epstein. He is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. His name is in 26 emails that Epstein sent or received and in about 770 other files, because of his work as a judge. We counted no emails between him and Epstein. He is not on the list of names that the Justice Department published on February 14, 2026.

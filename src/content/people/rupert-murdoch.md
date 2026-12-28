@@ -43,4 +43,4 @@ The judge wrote that the complaint "falls short of pleading actual malice". That
 
 ## Is Rupert Murdoch in the Epstein files?
 
-Yes, as a mention. His name appears in 47 emails between other people and in 34 other files. There is no email between him and Epstein in those files. His name is on the Justice Department's list of February 14, 2026.
+Yes, as a mention. His name is in 30 emails that Epstein sent or received and in 51 other files. There is no email between him and Epstein in those files. His name is on the Justice Department's list of February 14, 2026.

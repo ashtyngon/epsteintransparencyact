@@ -37,4 +37,4 @@ Ting told The Advocate about the women he treated: "They all were adults. There 
 
 ## Is Jess Ting in the Epstein files?
 
-Yes. Ting sent Epstein about 35 emails and received about 15. His name is in about 320 other emails and 100 other files. Ting is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Ting sent Epstein about 35 emails and received about 15. His name is in 96 other emails that Epstein sent or received and in about 330 other files. Ting is not on the list of names the Justice Department sent to Congress on February 14, 2026.

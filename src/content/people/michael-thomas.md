@@ -34,4 +34,4 @@ Thomas admitted that he did not do the inmate counts at midnight, 3 a.m. and 5 a
 
 ## Is Michael Thomas in the Epstein files?
 
-Yes. The name Michael Thomas is in 56 emails and 174 other files. The name is common, so some of these may be about other people. The files show no emails between Thomas and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. The name Michael Thomas is in about 230 files. None of them is an email that Epstein sent or received. The name is common, so some of these may be about other people. The files show no emails between Thomas and Epstein. The name is not on the Justice Department's February 14, 2026 list.

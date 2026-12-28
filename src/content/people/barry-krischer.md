@@ -38,4 +38,4 @@ In July 2024, a judge released the grand jury records. [Bradley Edwards](/people
 
 ## Is Barry Krischer in the Epstein files?
 
-Yes. About 80 emails and about 150 other files contain his name. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.
+Yes. His name is in 10 emails that Epstein sent or received and in about 220 other files. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.

@@ -33,4 +33,4 @@ The Crimson White wrote that the files do not point to misconduct by Alexander. 
 
 ## Is Stephen Alexander in the Epstein files?
 
-Yes. Alexander sent Epstein about ten emails in this count and received about seven. The name is in about 34 other emails and 22 other files. The Crimson White, which also searched for his email handle, counted more than 700 results. Alexander is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Alexander sent Epstein about ten emails in this count and received about seven. The name is in 29 other emails that Epstein sent or received and in 27 other files. The Crimson White, which also searched for his email handle, counted more than 700 results. Alexander is not on the list of names the Justice Department sent to Congress on February 14, 2026.

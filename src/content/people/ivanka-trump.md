@@ -35,4 +35,4 @@ The Justice Department said some documents contain "untrue and sensationalist cl
 
 ## Is Ivanka Trump in the Epstein files?
 
-Yes. Ivanka Trump's name is in about 67 emails and 26 other files, mostly news items. The files show no emails between her and Epstein. The name is on the Justice Department's February 14, 2026 list.
+Yes. Ivanka Trump's name is in nine emails that Epstein sent or received and in 84 other files, mostly news items. The files show no emails between her and Epstein. The name is on the Justice Department's February 14, 2026 list.

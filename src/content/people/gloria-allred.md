@@ -32,7 +32,7 @@ Allred has also weighed in on proposals for congressional hearings on the Epstei
 
 ## What the emails say
 
-The released files have no emails between Allred and Epstein. Her name is in emails with investigators from after Epstein's arrest in July 2019, about the people she represents.
+The released files have no emails between Allred and Epstein. Her name is in three emails that Epstein sent or received and in about 180 other files. Many of those are emails with investigators from after Epstein's arrest in July 2019, about the people she represents.
 
 - In August 2019, Allred wrote about [a client's flight to New York](https://www.justice.gov/epstein/files/DataSet%209/EFTA00079893.pdf) for a meeting.
 - On October 30, 2020, an FBI employee [passed on comments from Allred](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01651510.pdf) about an invitation from the Justice Department.

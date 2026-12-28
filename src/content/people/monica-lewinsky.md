@@ -44,4 +44,4 @@ Lewinsky published an essay on the files in Vanity Fair on February 26, 2026. Sh
 
 ## Is Monica Lewinsky in the Epstein files?
 
-Yes, as a mention. Her name appears in 34 emails between other people and in 32 other files. There is no email between her and Epstein in those files. Her name is on the Justice Department's list of February 14, 2026.
+Yes, as a mention. Her name is in 19 emails that Epstein sent or received and in 47 other files. There is no email between her and Epstein in those files. Her name is on the Justice Department's list of February 14, 2026.

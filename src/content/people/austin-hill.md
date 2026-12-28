@@ -36,4 +36,4 @@ Decrypt reported that Epstein invited Hill and Back to his island in 2014. Hill 
 
 ## Is Austin Hill in the Epstein files?
 
-Yes. Austin Hill sent Epstein about 125 emails and received about 115 from him. About 165 other emails and about 50 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Austin Hill sent Epstein about 125 emails and received about 115 from him. The name is in about 120 other emails that Epstein sent or received and in 98 other files. The name is not on the Justice Department's February 14, 2026 list.

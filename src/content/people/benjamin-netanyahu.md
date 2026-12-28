@@ -39,4 +39,4 @@ Posts in 2026 claimed that Epstein wrote to Netanyahu in April 2009 about a "tor
 
 ## Is Benjamin Netanyahu in the Epstein files?
 
-Yes. Benjamin Netanyahu's name is in about 350 emails and 74 other files, mostly news articles. The files show no emails between Netanyahu and Epstein. The name is on the Justice Department's February 14, 2026 list.
+Yes. Benjamin Netanyahu's name is in about 120 emails that Epstein sent or received and in about 310 other files, mostly news articles. The files show no emails between Netanyahu and Epstein. The name is on the Justice Department's February 14, 2026 list.

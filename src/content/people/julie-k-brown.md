@@ -65,7 +65,7 @@ Her work is considered a landmark of accountability journalism — a case study 
 
 ## What the emails say
 
-The released files have no emails between Brown and Epstein. Brown's name appears in emails that other people sent.
+The released files have no emails between Brown and Epstein. Brown's name is in 15 emails between Epstein and other people and in about 150 other files.
 
 On February 21, 2019, Epstein asked the publicist Matthew Hiltzik whether to request a meeting with Brown and her editors. Hiltzik [told him to leave it](https://www.justice.gov/epstein/files/DataSet%209/EFTA01032694.pdf). On February 23, 2019, Epstein [asked the lawyer Martin Weinberg](https://www.justice.gov/epstein/files/DataSet%209/EFTA01032592.pdf) whether to share a text from Brown with another person.
 

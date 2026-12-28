@@ -43,7 +43,7 @@ MIT placed Lloyd on paid administrative leave while it reviewed the situation. T
 
 ## What the emails say
 
-The files we checked hold 63 emails from Lloyd to Epstein, sent between 2012 and 2018, and 616 other emails that name him.
+The files we checked hold 63 emails from Lloyd to Epstein, sent between 2012 and 2018. Lloyd's name is in about 390 other emails that Epstein sent or received and in about 500 other files.
 
 On December 1, 2012, Epstein's accountant [Richard Kahn](/people/richard-kahn/) wrote about money left ["after 50k to seth lloyd"](/files/EFTA00948864/). On December 18, 2012, Lloyd told Epstein's office that the two had ["a long and productive conversation on Saturday"](/files/EFTA00399070/).
 

@@ -188,7 +188,7 @@ On February 27, 2026, Clinton gave [a sworn deposition](https://oversight.house.
 
 ## What the emails say
 
-Clinton's name is in about 500 of the released emails. None was sent by him to Epstein or by Epstein to him.
+Clinton's name is in about 270 emails that Epstein sent or received and in about 1,000 other files. None was sent by him to Epstein or by Epstein to him.
 
 On January 28, 2010, [Boris Nikolic](/people/boris-nikolic/) [wrote to Epstein](/files/EFTA00744787/): "Met your friend bill clinton yesterday". On July 20, 2010, Nikolic [told Epstein that many of his friends were at the Life Ball](/files/EFTA00737899/) in Vienna, and named Clinton. On January 29, 2011, Epstein [offered to find out if Clinton and others were in town](/files/EFTA00648294/).
 

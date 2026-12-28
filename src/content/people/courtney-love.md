@@ -38,4 +38,4 @@ The files we read do not contradict her. The address book shows that Epstein had
 
 ## Is Courtney Love in the Epstein files?
 
-Yes, as a mention. Her name appears in three emails between other people and in eight other files. There is no email between her and Epstein in those files. Her name is not on the Justice Department's list of February 14, 2026.
+Yes, as a mention. Her name is in two emails that Epstein sent or received and in nine other files. There is no email between her and Epstein in those files. Her name is not on the Justice Department's list of February 14, 2026.

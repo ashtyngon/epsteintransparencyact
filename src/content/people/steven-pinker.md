@@ -57,7 +57,7 @@ Pinker's case illustrates how Epstein moved through overlapping academic and lit
 
 ## What the emails say
 
-The files we checked hold no emails between Pinker and Epstein. Another 160 emails name him.
+The files we checked hold no emails between Pinker and Epstein. His name is in about 140 emails that Epstein sent or received and in 96 other files.
 
 In June 2011 the organizer of a science event in Napa, California asked Epstein for support. The email says ["Martin and Pinker would be very happy"](/files/EFTA00649356/) if Epstein came.
 

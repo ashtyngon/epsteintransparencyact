@@ -39,4 +39,4 @@ Nathan became a judge on the U.S. Court of Appeals for the Second Circuit in Mar
 
 ## Is Alison Nathan in the Epstein files?
 
-Yes. About 170 emails and about 520 other files contain her name, because of her work as a judge. We counted no emails between her and Epstein. She is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. Her name is in about 690 files, because of her work as a judge. None of them is an email that Epstein sent or received. We counted no emails between her and Epstein. She is not on the list of names that the Justice Department published on February 14, 2026.

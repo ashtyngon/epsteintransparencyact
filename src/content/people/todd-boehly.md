@@ -30,7 +30,7 @@ The Journal reported that the 2011 correspondence connected Boehly to a proposed
 
 ## What the emails say
 
-The files we checked hold no emails that Boehly and Epstein sent straight to each other. Another 56 emails name him, and most were written by [David Mitchell](/people/david-mitchell/) or by Epstein's staff in 2011.
+The files we checked hold no emails that Boehly and Epstein sent straight to each other. His name is in 44 emails that Epstein sent or received and in 26 other files. Most were written by [David Mitchell](/people/david-mitchell/) or by Epstein's staff in 2011.
 
 In January 2011 Mitchell set up a meeting for Epstein on a Tuesday, and named [Todd Boehly](/files/EFTA00901974/). On April 1, 2011, [Lesley Groff](/people/lesley-groff/) told Epstein that Boehly [had not answered a call](https://www.justice.gov/epstein/files/DataSet%209/EFTA00654370.pdf) and that she had asked his office to call back.
 

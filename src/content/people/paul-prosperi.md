@@ -36,4 +36,4 @@ Justice Department records show that Prosperi was sentenced in March 1998 for fi
 
 ## Is Paul Prosperi in the Epstein files?
 
-Yes. Paul Prosperi sent Epstein about 5 emails and received about 225 from him. About 140 other emails and about 45 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Paul Prosperi sent Epstein about 5 emails and received about 225 from him. The name is in about 120 other emails that Epstein sent or received and in 62 other files. The name is not on the Justice Department's February 14, 2026 list.

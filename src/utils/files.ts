@@ -1,7 +1,8 @@
 /**
  * Released Justice Department documents per person (src/data/files.json).
  * w = emails they sent to Jeffrey Epstein, r = emails he sent to them,
- * m = other emails that contain their name, o = files that are not emails.
+ * m = other emails Epstein sent or received that contain their name,
+ * o = all other files with their name, including emails between other people.
  * Copies of the same email count once.
  * docs = files listed on the site: [date, document id, role].
  */

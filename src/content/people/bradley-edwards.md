@@ -39,4 +39,4 @@ In February 2026, Edwards and Brittany Henderson told two judges about "thousand
 
 ## Is Bradley Edwards in the Epstein files?
 
-Yes. The files hold about 80 emails from him to Epstein and about 160 from Epstein to him. About 820 other emails and about 1,980 other files contain his name, many of them court papers. He is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. The files hold about 80 emails from him to Epstein and about 160 from Epstein to him. His name is in about 250 other emails that Epstein sent or received and in about 2,600 other files, many of them court papers. He is not on the list of names that the Justice Department published on February 14, 2026.

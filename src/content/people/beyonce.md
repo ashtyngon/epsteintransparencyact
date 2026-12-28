@@ -37,4 +37,4 @@ The Journal, an Irish news site, also found that the images were made with AI. I
 
 ## Is Beyoncé in the Epstein files?
 
-Yes. Beyoncé's name is in about 71 emails and 21 other files, mostly about tickets and music. The files show no emails between her and Epstein. The name is on the Justice Department's February 14, 2026 list.
+Yes. Beyoncé's name is in 40 emails that Epstein sent or received and in 52 other files, mostly about tickets and music. The files show no emails between her and Epstein. The name is on the Justice Department's February 14, 2026 list.

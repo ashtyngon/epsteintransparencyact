@@ -49,7 +49,7 @@ The institutional response extended across the Atlantic. Queen's University Belf
 
 ## What the emails say
 
-The released files have no emails between Mitchell and Epstein. About 145 emails mention Mitchell, mostly messages between Epstein and his office.
+The released files have no emails between Mitchell and Epstein. Mitchell's name is in about 120 emails that Epstein sent or received, mostly messages between Epstein and his office, and in about 110 other files.
 
 - On August 13, 2010, an assistant told Epstein that [Mitchell had called](/files/EFTA02407975/) and wanted him to call back.
 - On September 11, 2011, [Lesley Groff](/people/lesley-groff/) told Epstein that Mitchell had left a message and ["could come by to see you"](/files/EFTA01855541/) the next day. Epstein said yes. On September 12 she wrote that [the senator was due at 4:30](/files/EFTA01854027/). The emails do not show whether the visit took place.

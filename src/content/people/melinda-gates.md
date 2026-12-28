@@ -38,4 +38,4 @@ In February 2026, NPR asked her about new files that mention Bill Gates. She sai
 
 ## Is Melinda Gates in the Epstein files?
 
-Yes. Melinda Gates's name is in about 260 emails and 176 other files, mostly in the name of the foundation. The files show no emails between her and Epstein. The name is on the Justice Department's February 14, 2026 list.
+Yes. Melinda Gates's name is in 64 emails that Epstein sent or received and in about 190 other files, mostly in the name of the foundation. The files show no emails between her and Epstein. The name is on the Justice Department's February 14, 2026 list.

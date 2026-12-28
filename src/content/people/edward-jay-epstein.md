@@ -41,4 +41,4 @@ The Daily Beast interviewed him in September 2019, after Jeffrey Epstein's death
 
 ## Is Edward Jay Epstein in the Epstein files?
 
-Yes. He sent Jeffrey Epstein about 17 emails and received about 18. His name is in about 60 other emails and 20 other files. He is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. He sent Jeffrey Epstein about 17 emails and received about 18. His name is in 47 other emails that Epstein sent or received and in 30 other files. He is not on the list of names the Justice Department sent to Congress on February 14, 2026.

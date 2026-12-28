@@ -35,4 +35,4 @@ Roya News reported that mentions of her were removed from UAE government website
 
 ## Is Hind Alowais in the Epstein files?
 
-Yes. She sent Epstein about 100 emails and he sent her about 140. About 100 other emails mention her name. She is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. She sent Epstein about 100 emails and he sent her about 140. Her name is in 50 other emails that Epstein sent or received and in 98 other files. She is not on the list of names that the Justice Department published on February 14, 2026.

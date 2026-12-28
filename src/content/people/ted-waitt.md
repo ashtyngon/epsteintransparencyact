@@ -36,7 +36,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The files we checked hold no emails between Waitt and Epstein. Another 206 emails name him, and many are messages between Waitt and Ghislaine Maxwell from 2004.
+The files we checked hold no emails between Waitt and Epstein. His name is in five emails that Epstein sent or received and in about 260 other files, many of them messages between Waitt and Ghislaine Maxwell from 2004.
 
 On March 30, 2004, Waitt told Maxwell that Gateway had speakers called GMAX, like the name she used in her email. He wrote: ["We also have the trademark on GMAX"](/files/EFTA02332712/). On April 1, 2004, he told her he had [just arrived in Florida](/files/EFTA02332727/).
 

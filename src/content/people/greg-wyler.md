@@ -40,4 +40,4 @@ Wyler answered on X. He said that his interactions with Epstein "at all times we
 
 ## Is Greg Wyler in the Epstein files?
 
-Yes. Greg Wyler sent Epstein about 410 emails, and Epstein sent him about 420. About 170 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Greg Wyler sent Epstein about 410 emails, and Epstein sent him about 420. His name is in about 130 other emails that Epstein sent or received and in about 130 other files. He is not on the Justice Department's February 14, 2026 list of names.

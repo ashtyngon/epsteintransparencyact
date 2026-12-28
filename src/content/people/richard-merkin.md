@@ -38,4 +38,4 @@ We found no public statement by Merkin about Epstein.
 
 ## Is Richard Merkin in the Epstein files?
 
-Yes. Richard Merkin sent Epstein about 340 emails, and Epstein sent him about 570. About 270 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Richard Merkin sent Epstein about 340 emails, and Epstein sent him about 570. His name is in about 220 other emails that Epstein sent or received and in about 180 other files. He is not on the Justice Department's February 14, 2026 list of names.

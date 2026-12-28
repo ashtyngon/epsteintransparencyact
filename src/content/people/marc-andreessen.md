@@ -37,4 +37,4 @@ We found no public statement by Andreessen about Epstein and no report of a meet
 
 ## Is Marc Andreessen in the Epstein files?
 
-Yes, as a mention. His name appears in 33 emails between other people and in five other files. There is no email between him and Epstein in those files. His firm is on the Justice Department's list of February 14, 2026, and his own name is not.
+Yes, as a mention. His name is in 32 emails that Epstein sent or received and in six other files. There is no email between him and Epstein in those files. His firm is on the Justice Department's list of February 14, 2026, and his own name is not.

@@ -29,4 +29,4 @@ No independent news report on the contact between Zagat and Epstein was found, a
 
 ## Is Tim Zagat in the Epstein files?
 
-Yes. Tim Zagat sent Epstein about 50 emails and received about 105 from him. About 1,100 other emails and about 590 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Tim Zagat sent Epstein about 50 emails and received about 105 from him. The name is in about 780 other emails that Epstein sent or received and in about 900 other files. The name is not on the Justice Department's February 14, 2026 list.

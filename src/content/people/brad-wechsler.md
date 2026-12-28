@@ -36,4 +36,4 @@ We found no public statement by Wechsler about Epstein.
 
 ## Is Brad Wechsler in the Epstein files?
 
-Yes. Brad Wechsler sent Epstein about 780 emails, and Epstein sent Wechsler about 1,030. About 1,120 other emails mention the name. Wechsler is not on the Justice Department's February 14, 2026 list of names.
+Yes. Brad Wechsler sent Epstein about 780 emails, and Epstein sent Wechsler about 1,030. The name is in about 930 other emails that Epstein sent or received and in about 490 other files. Wechsler is not on the Justice Department's February 14, 2026 list of names.

@@ -31,4 +31,4 @@ Lefcourt told ABC News that he would not have made that statement to prosecutors
 
 ## Is Gerald Lefcourt in the Epstein files?
 
-Yes. About 80 emails and about 290 other files contain his name. We counted no emails between him and Epstein. He is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. His name is in five emails that Epstein sent or received and in about 370 other files. We counted no emails between him and Epstein. He is not on the list of names that the Justice Department published on February 14, 2026.

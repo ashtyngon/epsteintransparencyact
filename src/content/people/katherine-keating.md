@@ -34,4 +34,4 @@ Keating also said that she never went to Epstein's island or flew on his plane, 
 
 ## Is Katherine Keating in the Epstein files?
 
-Yes. Katherine Keating sent Epstein about 250 emails, and he sent her about 230. About 350 other emails mention her name. She is not on the Justice Department's February 14, 2026 list of names.
+Yes. Katherine Keating sent Epstein about 250 emails, and he sent her about 230. Her name is in about 200 other emails that Epstein sent or received and in about 310 other files. She is not on the Justice Department's February 14, 2026 list of names.

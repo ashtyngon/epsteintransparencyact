@@ -33,4 +33,4 @@ Roubini worked at the White House Council of Economic Advisers and the U.S. Trea
 
 ## Is Nouriel Roubini in the Epstein files?
 
-Yes. Roubini's name is in about 28 emails and five other files. The files have no direct emails between Roubini and Epstein. The messages were with Epstein's assistant. Roubini is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Roubini's name is in 14 emails that Epstein sent or received and in 19 other files. The files have no direct emails between Roubini and Epstein. The messages were with Epstein's assistant. Roubini is not on the list of names the Justice Department sent to Congress on February 14, 2026.

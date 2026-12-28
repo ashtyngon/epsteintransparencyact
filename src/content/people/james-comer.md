@@ -32,7 +32,7 @@ The dispute over the format of Bondi's appearance became a point of contention. 
 
 ## What the emails say
 
-The released files have no emails between Comer and Epstein. About 20 emails mention Comer, mostly as chairman of the House Oversight Committee. An FBI email of February 2025 is about [five letters from Comer and Chairwoman Luna](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655627.pdf) that ask for briefings on declassifying files. A news summary of August 19, 2025 says that Comer [welcomed the plan to give Epstein records](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01654393.pdf) to his committee. FBI news summaries from 2023 and 2024 mention Comer's inquiry into [the family of Joe Biden](https://www.justice.gov/epstein/files/DataSet%209/EFTA00160409.pdf).
+The released files have no emails between Comer and Epstein. Comer's name is in one email that Epstein sent or received and in 32 other files, mostly as chairman of the House Oversight Committee. An FBI email of February 2025 is about [five letters from Comer and Chairwoman Luna](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655627.pdf) that ask for briefings on declassifying files. A news summary of August 19, 2025 says that Comer [welcomed the plan to give Epstein records](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01654393.pdf) to his committee. FBI news summaries from 2023 and 2024 mention Comer's inquiry into [the family of Joe Biden](https://www.justice.gov/epstein/files/DataSet%209/EFTA00160409.pdf).
 
 ## Contempt vote on Leon Black
 

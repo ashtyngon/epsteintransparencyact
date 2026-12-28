@@ -31,4 +31,4 @@ The report says Yu asked in October 2017, "Is your island out of commission?" Ep
 
 ## Is Gino Yu in the Epstein files?
 
-Yes. Gino Yu sent Epstein about 230 emails and received about 120 from him. About 280 other emails and about 180 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Gino Yu sent Epstein about 230 emails and received about 120 from him. The name is in about 120 other emails that Epstein sent or received and in about 330 other files. The name is not on the Justice Department's February 14, 2026 list.

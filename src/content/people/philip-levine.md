@@ -36,4 +36,4 @@ In 2026, a former Epstein assistant told the House Oversight Committee that Levi
 
 ## Is Philip Levine in the Epstein files?
 
-Yes. The files hold about 100 emails sent to Epstein under his name, about 20 from Epstein, and about 150 other emails that mention him. His name is not on the list that the Justice Department published on February 14, 2026.
+Yes. The files hold about 100 emails sent to Epstein under his name, and about 20 from Epstein. His name is in 21 other emails that Epstein sent or received and in about 160 other files. His name is not on the list that the Justice Department published on February 14, 2026.

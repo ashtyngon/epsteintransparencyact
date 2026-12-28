@@ -32,7 +32,7 @@ Rudd, through his office, has denied any meeting or relationship with Epstein. H
 
 ## What the emails say
 
-The released files have no emails between Rudd and Epstein. Rudd's name is in emails between other people.
+The released files have no emails between Rudd and Epstein. Rudd's name is in 37 emails between Epstein and other people and in 89 other files.
 
 On September 27, 2010, Epstein was sent [an article on Rudd's speech to the United Nations](/files/EFTA00754917/). On January 21, 2014, Epstein told Lawrence Summers that for a meeting on January 24, 2014, ["kevin rudd will also be on the phone"](/files/EFTA00982236/). On June 6, 2014, Epstein asked for different food, ["as now kevin rudd is also coming"](/files/EFTA00368218/).
 

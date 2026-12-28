@@ -39,4 +39,4 @@ In March 2026, Lefkowitz said he would retire. In a statement he said that "know
 
 ## Is Jay Lefkowitz in the Epstein files?
 
-Yes. He sent Epstein about 20 emails and Epstein sent him about 40. About 450 other emails and about 470 other files contain his name. He is on the list of names that the Justice Department published on February 14, 2026.
+Yes. He sent Epstein about 20 emails and Epstein sent him about 40. His name is in 84 other emails that Epstein sent or received and in about 840 other files. He is on the list of names that the Justice Department published on February 14, 2026.

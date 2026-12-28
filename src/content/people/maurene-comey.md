@@ -33,4 +33,4 @@ On October 26, 2026, Judge Jesse Furman ruled that the firing was unlawful, CBS 
 
 ## Is Maurene Comey in the Epstein files?
 
-Yes. Maurene Comey's name is in 17 emails and 36 other files, all about the criminal cases. The files show no emails between Comey and Epstein. The Justice Department's February 14, 2026 list has her as "Maureen Comey."
+Yes. Maurene Comey's name is in 53 files, all about the criminal cases. None of them is an email that Epstein sent or received. The files show no emails between Comey and Epstein. The Justice Department's February 14, 2026 list has her as "Maureen Comey."

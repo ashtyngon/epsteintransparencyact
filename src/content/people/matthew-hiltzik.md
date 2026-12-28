@@ -36,4 +36,4 @@ Hiltzik told the magazine that he never worked on managing the publication of an
 
 ## Is Matthew Hiltzik in the Epstein files?
 
-Yes. Matthew Hiltzik sent Epstein about 115 emails and received about 125 from him. About 145 other emails and about 60 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Matthew Hiltzik sent Epstein about 115 emails and received about 125 from him. The name is in 56 other emails that Epstein sent or received and in about 150 other files. The name is not on the Justice Department's February 14, 2026 list.

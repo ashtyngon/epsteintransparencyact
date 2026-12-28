@@ -35,4 +35,4 @@ Colom told Mediapart that he knew of Epstein's earlier conviction, but knew noth
 
 ## Is Olivier Colom in the Epstein files?
 
-Yes. Olivier Colom sent Epstein about 560 emails, and Epstein sent him about 640. About 260 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Olivier Colom sent Epstein about 560 emails, and Epstein sent him about 640. His name is in about 200 other emails that Epstein sent or received and in about 310 other files. He is not on the Justice Department's February 14, 2026 list of names.

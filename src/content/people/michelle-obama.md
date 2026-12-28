@@ -38,4 +38,4 @@ Snopes checked a made-up Epstein flight list in December 2026. The list named Ba
 
 ## Is Michelle Obama in the Epstein files?
 
-Yes, as a mention. Her name appears in 20 emails between other people and in eight other files. There is no email from her to Epstein or from Epstein to her in those files. Fox News reported that her name is on the Justice Department's list of February 14, 2026, which covers public figures who appear in the files at least once, for any reason.
+Yes, as a mention. Her name is in 14 emails that Epstein sent or received and in 14 other files. There is no email from her to Epstein or from Epstein to her in those files. Fox News reported that her name is on the Justice Department's list of February 14, 2026, which covers public figures who appear in the files at least once, for any reason.

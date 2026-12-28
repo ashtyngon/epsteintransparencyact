@@ -39,4 +39,4 @@ The Boston Globe reported in 2024 that Hillis has more than 300 patents and work
 
 ## Is Danny Hillis in the Epstein files?
 
-Yes. Danny Hillis sent Epstein about 100 emails and received about 160 from him. About 800 other emails and about 370 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Danny Hillis sent Epstein about 100 emails and received about 160 from him. The name is in about 490 other emails that Epstein sent or received and in about 680 other files. The name is not on the Justice Department's February 14, 2026 list.

@@ -5,7 +5,7 @@ seoDescription: "Barr was attorney general when Epstein died in 2019. His name i
 aliases: ["Bill Barr", "William P. Barr"]
 role: "U.S. attorney general from 1991 to 1993 and from 2019 to 2020"
 category: official
-shortBio: "William Barr was U.S. attorney general when Jeffrey Epstein was charged and died in jail in 2019. His name is in news articles, emails between other people and FBI records in the files."
+shortBio: "William Barr was U.S. attorney general when Jeffrey Epstein was charged and died in jail in 2019. His name is in news articles, emails and FBI records in the files."
 notableConnections: []
 image: "/images/people/william-barr.jpg"
 imageCredit: "The United States Department of Justice"
@@ -42,4 +42,4 @@ In 2026, a New York Times analysis found that the Justice Department had not pub
 
 ## Is William Barr in the Epstein files?
 
-Yes. About 80 emails and about 110 other files contain his name. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.
+Yes. His name is in seven emails that Epstein sent or received and in about 180 other files. We counted no emails between him and Epstein. He is on the list of names that the Justice Department published on February 14, 2026.

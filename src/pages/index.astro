@@ -15,13 +15,13 @@ const total = people.length;
 const last = (name: string) => name.replace(/,? (Jr\.|III)$/, '').split(' ').at(-1) as string;
 const byName = [...people].sort((a, b) => last(a.data.name).localeCompare(last(b.data.name)) || a.data.name.localeCompare(b.data.name));
 
-// The wall: people with at least one email. No survivors, no Epstein. Without a photo, the tile has the name only.
-const ROLES = ['w', 'r', 'm'] as const;
+// The wall: people named in at least one file. No survivors, no Epstein. Without a photo, the tile has the name only.
+const ROLES = ['w', 'r', 'm', 'o'] as const;
 const wall = people
   .filter((p) => p.data.category !== 'victim-survivor' && p.id !== 'jeffrey-epstein')
   .map((p) => ({ p, f: getFiles(p.id) }))
-  .filter(({ f }) => f.w + f.r + f.m > 0)
-  .sort((a, b) => b.f.w - a.f.w || b.f.r - a.f.r || b.f.m - a.f.m);
+  .filter(({ f }) => f.w + f.r + f.m + f.o > 0)
+  .sort((a, b) => b.f.w - a.f.w || b.f.r - a.f.r || b.f.m - a.f.m || b.f.o - a.f.o);
 const num = (n: number) => n.toLocaleString('en-US');
 
 const news = (await getCollection('articles', (a) => a.data.status === 'published'))
@@ -58,7 +58,7 @@ const itemListJsonLd = {
   </div>
   <ul class="wall" id="wall">
     {wall.map(({ p, f }, i) => (
-      <li data-w={f.w} data-r={f.r} data-m={f.m} data-n={[p.data.name, ...p.data.aliases].join(' | ')} hidden={f.w === 0}>
+      <li data-w={f.w} data-r={f.r} data-m={f.m} data-o={f.o} data-n={[p.data.name, ...p.data.aliases].join(' | ')} hidden={f.w === 0}>
         <a href={`/people/${p.id}/`}>
           {p.data.image && <img src={thumb(p.data.image)} alt="" width="400" height="400" loading={i < 12 ? 'eager' : 'lazy'} />}
           <span>{p.data.name} <b>{num(f.w)} {f.w === 1 ? "email" : "emails"}</b></span>
@@ -146,7 +146,7 @@ const itemListJsonLd = {
   // says on each tile which lists the person is on, until a list is chosen again.
   function draw() {
     const n = (li: HTMLLIElement, r = role) => Number(li.dataset[r]);
-    const count = (k: number) => `${k.toLocaleString('en-US')} ${k === 1 ? 'email' : 'emails'}`;
+    const count = (k: number) => `${k.toLocaleString('en-US')} ${role === 'o' ? 'file' : 'email'}${k === 1 ? '' : 's'}`;
     const text = q.value.trim();
     const show = new Set((text ? find(text) : items).filter((li) => !role || n(li) > 0));
     const by = role || 'w';
@@ -155,7 +155,7 @@ const itemListJsonLd = {
       li.hidden = !show.has(li);
       li.querySelector('b')!.textContent = role
         ? count(n(li))
-        : ['w', 'r', 'm'].filter((r) => n(li, r)).map((r) => `${label[r]}: ${n(li, r).toLocaleString('en-US')}`).join('\n');
+        : ['w', 'r', 'm', 'o'].filter((r) => n(li, r)).map((r) => `${label[r]}: ${n(li, r).toLocaleString('en-US')}`).join('\n');
     }
     wall.append(...order);
     none.hidden = show.size > 0;

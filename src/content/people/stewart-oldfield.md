@@ -1,7 +1,7 @@
 ---
 name: "Stewart Oldfield"
 seoTitle: "Is Stewart Oldfield in the Epstein files?"
-seoDescription: "Deutsche Bank banker for Epstein from about 2016 to 2019. About 5,400 emails mention Stewart Oldfield, most of them with Epstein's accountant."
+seoDescription: "Deutsche Bank banker for Epstein from about 2016 to 2019. Most emails with Stewart Oldfield's name are with Epstein's accountant."
 aliases: []
 role: "Former Deutsche Bank director who handled Epstein's accounts"
 category: associate
@@ -38,4 +38,4 @@ Neither Oldfield nor Deutsche Bank has been charged with bank fraud over Epstein
 
 ## Is Stewart Oldfield in the Epstein files?
 
-Yes. Stewart Oldfield sent Epstein only about 8 emails, and Epstein sent him about 14. About 5,400 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Stewart Oldfield sent Epstein only about 8 emails, and Epstein sent him about 14. His name is in about 400 other emails that Epstein sent or received and in about 6,600 other files. He is not on the Justice Department's February 14, 2026 list of names.

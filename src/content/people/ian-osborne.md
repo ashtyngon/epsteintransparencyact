@@ -38,4 +38,4 @@ Osborne told The Telegraph that he "never witnessed, nor was aware of, the repel
 
 ## Is Ian Osborne in the Epstein files?
 
-Yes. Ian Osborne sent Epstein about 960 emails, and Epstein sent him about 1,340. His name is in about 730 other emails and about 410 other files. His name is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Ian Osborne sent Epstein about 960 emails, and Epstein sent him about 1,340. His name is in about 460 other emails that Epstein sent or received and in about 690 other files. His name is not on the list of names the Justice Department sent to Congress on February 14, 2026.

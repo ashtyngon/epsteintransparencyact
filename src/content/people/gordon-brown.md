@@ -34,7 +34,7 @@ In February 2026, Brown took an active role as a campaigner pressing for account
 
 ## What the emails say
 
-The released files have no emails between Brown and Epstein. About 60 emails mention Brown's name.
+The released files have no emails between Brown and Epstein. Brown's name is in 48 emails that Epstein sent or received and in 24 other files.
 
 - On October 12, 2009, Epstein sent [Jes Staley](/people/jes-staley/) [a quote by Brown about selling £16 billion of state assets](/files/EFTA00740550/). Epstein gave it as a reason to "sit with peter".
 - On January 5, 2010, [Sultan Ahmed Bin Sulayem](/people/sultan-ahmed-bin-sulayem/) told Epstein that he had [flown to London to open a port with Brown](/files/EFTA00765914/).

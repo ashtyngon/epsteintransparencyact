@@ -38,4 +38,4 @@ Drop Site News reported that Barak told Epstein on April 29, 2016 that he had me
 
 ## Is Boris Collardi in the Epstein files?
 
-Yes. Boris Collardi sent Epstein about 110 emails and received about 180 from him. About 20 other emails and about 70 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Boris Collardi sent Epstein about 110 emails and received about 180 from him. The name is in 18 other emails that Epstein sent or received and in 77 other files. The name is not on the Justice Department's February 14, 2026 list.

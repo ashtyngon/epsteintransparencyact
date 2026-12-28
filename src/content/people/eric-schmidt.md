@@ -42,4 +42,4 @@ The Daily Wildcat, the student newspaper, read some of the files. It reported th
 
 ## Is Eric Schmidt in the Epstein files?
 
-Yes. His name appears in 121 emails between other people and in 65 other files in our set. Those include the exchange in which his office turned down a dinner. His name is not on the Justice Department's list of February 14, 2026.
+Yes. His name is in 82 emails that Epstein sent or received and in about 100 other files. Those include the exchange in which his office turned down a dinner. His name is not on the Justice Department's list of February 14, 2026.

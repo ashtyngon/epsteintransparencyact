@@ -43,4 +43,4 @@ Variety asked Previn and a representative of Allen for comment and had no answer
 
 ## Is Soon-Yi Previn in the Epstein files?
 
-Yes. Soon-Yi Previn sent Epstein about 780 emails, and he sent her about 810. The emails run from May 2012 to May 2018. Her name is in about 2,020 other emails and about 1,340 other files. Her name is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Soon-Yi Previn sent Epstein about 780 emails, and he sent her about 810. The emails run from May 2012 to May 2018. Her name is in about 1,100 other emails that Epstein sent or received and in about 2,300 other files. Her name is not on the list of names the Justice Department sent to Congress on February 14, 2026.

@@ -35,4 +35,4 @@ A report on Yahoo said he was also a former board member at Maserati and a forme
 
 ## Is Eduardo Teodorani in the Epstein files?
 
-Yes. Teodorani sent Epstein about 130 emails, and Epstein sent him about 240. His name is in about 370 other emails and about 130 other files. His name is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. Teodorani sent Epstein about 130 emails, and Epstein sent him about 240. His name is in about 200 other emails that Epstein sent or received and in about 300 other files. His name is not on the list of names that the Justice Department published on February 14, 2026.

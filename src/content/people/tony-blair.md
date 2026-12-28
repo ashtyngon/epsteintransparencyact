@@ -33,7 +33,7 @@ Being named in the files is not evidence of any crime or wrongdoing.
 
 ## What the emails say
 
-The files we checked hold no emails between Blair and Epstein. Another 175 emails name him.
+The files we checked hold no emails between Blair and Epstein. His name is in about 150 emails that Epstein sent or received and in 94 other files.
 
 On November 29, 2009, Epstein advised [Jes Staley](/people/jes-staley/) on JPMorgan's work in the Middle East and wrote: ["tony blair can lead that charge."](/files/EFTA00742761/) In June 2010 Epstein edited the opening of [Peter Mandelson](/people/peter-mandelson/)'s book, which describes [his years with Blair and Gordon Brown](/files/EFTA00747715/).
 

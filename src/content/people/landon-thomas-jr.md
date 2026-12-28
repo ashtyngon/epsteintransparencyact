@@ -38,4 +38,4 @@ Al Jazeera reported that in September 2007 Thomas advised Epstein to give an int
 
 ## Is Landon Thomas Jr. in the Epstein files?
 
-Yes. Landon Thomas Jr. sent Epstein about 160 emails, and Epstein sent him about 240. About 370 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Landon Thomas Jr. sent Epstein about 160 emails, and Epstein sent him about 240. His name is in about 330 other emails that Epstein sent or received and in about 220 other files. He is not on the Justice Department's February 14, 2026 list of names.

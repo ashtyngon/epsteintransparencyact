@@ -39,4 +39,4 @@ In February 2026, posts said the files prove that Biden died in 2019 and was rep
 
 ## Is Joe Biden in the Epstein files?
 
-Yes. Joe Biden's name is in about 220 emails and 158 other files. The files show no emails between Biden and Epstein. The name is on the Justice Department's February 14, 2026 list.
+Yes. Joe Biden's name is in 35 emails that Epstein sent or received and in about 340 other files. The files show no emails between Biden and Epstein. The name is on the Justice Department's February 14, 2026 list.

@@ -42,4 +42,4 @@ The White House press office said the photo was released with redactions "to pro
 
 ## Is Diana Ross in the Epstein files?
 
-Yes, as a mention. Her name appears in eight emails between other people and in two other files of our set. There is no email between her and Epstein in those files. Her name is on the Justice Department's list of February 14, 2026.
+Yes, as a mention. Her name is in six emails that Epstein sent or received and in four other files. There is no email between her and Epstein in those files. Her name is on the Justice Department's list of February 14, 2026.

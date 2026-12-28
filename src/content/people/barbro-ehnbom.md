@@ -39,4 +39,4 @@ Ehnbom told SVT in April 2026 that she had been close to someone who is a monste
 
 ## Is Barbro Ehnbom in the Epstein files?
 
-Yes. Barbro Ehnbom sent Epstein about 90 emails and received about 65 from him. About 420 other emails and about 110 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Barbro Ehnbom sent Epstein about 90 emails and received about 65 from him. The name is in about 220 other emails that Epstein sent or received and in about 320 other files. The name is not on the Justice Department's February 14, 2026 list.

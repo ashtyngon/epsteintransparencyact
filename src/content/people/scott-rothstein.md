@@ -38,4 +38,4 @@ Rothstein was sentenced to 50 years in prison. In December 2026, a federal judge
 
 ## Is Scott Rothstein in the Epstein files?
 
-Yes. Scott Rothstein's name is in about 175 emails and 1,377 other files. The files show no emails between Rothstein and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Scott Rothstein's name is in about 140 emails that Epstein sent or received and in about 1,400 other files. The files show no emails between Rothstein and Epstein. The name is not on the Justice Department's February 14, 2026 list.

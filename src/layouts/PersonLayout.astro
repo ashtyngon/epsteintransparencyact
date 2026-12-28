@@ -24,7 +24,7 @@ const { name, seoTitle, seoDescription, role, category, shortBio, aliases, sourc
 
 const files = getFiles(person.id);
 const isEpstein = person.id === 'jeffrey-epstein';
-const showCounts = !isEpstein && category !== 'victim-survivor' && files.w + files.r + files.m > 0;
+const showCounts = !isEpstein && category !== 'victim-survivor' && files.w + files.r + files.m + files.o > 0;
 
 const pdfs = category === 'victim-survivor' ? [] : pdfsIn(person.body, ...sources.map((s) => s.url));
 
@@ -56,7 +56,7 @@ const jsonLd = personJsonLd({ name, shortBio, role, slug: person.id, image, sour
       {aliases.length > 0 && <p class="soft">Also known as {aliases.join(', ')}</p>}
       {showCounts && (
         <dl class="counts">
-          {(['w', 'r', 'm'] as const).map((k) => (
+          {(['w', 'r', 'm', 'o'] as const).map((k) => (
             <div>
               <dt class="with-icon"><Icon name={ROLE_ICON[k]} />{FILE_ROLE[k]}</dt>
               <dd>{files[k].toLocaleString('en-US')}</dd>

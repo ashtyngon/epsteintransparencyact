@@ -38,4 +38,4 @@ Ehud Barak has said that he regrets knowing Epstein, NBC News reported. We found
 
 ## Is Nili Priell Barak in the Epstein files?
 
-Yes. Nili Priell Barak sent Epstein about 510 emails, and Epstein sent her about 330. About 970 other emails mention her name. She is not on the Justice Department's February 14, 2026 list of names.
+Yes. Nili Priell Barak sent Epstein about 510 emails, and Epstein sent her about 330. Her name is in about 240 other emails that Epstein sent or received and in about 1,200 other files. She is not on the Justice Department's February 14, 2026 list of names.

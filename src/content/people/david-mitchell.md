@@ -40,4 +40,4 @@ We found no public statement by Mitchell about these emails.
 
 ## Is David Mitchell in the Epstein files?
 
-Yes. David Mitchell sent Epstein about 1,510 emails, and Epstein sent him about 980. His name is in about 2,300 other emails and about 1,430 other files. His name is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. David Mitchell sent Epstein about 1,510 emails, and Epstein sent him about 980. His name is in about 1,400 other emails that Epstein sent or received and in about 2,300 other files. His name is not on the list of names the Justice Department sent to Congress on February 14, 2026.

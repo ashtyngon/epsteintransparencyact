@@ -39,4 +39,4 @@ In 2026, after victims' names appeared in the released files, Cassell said: "Ext
 
 ## Is Paul Cassell in the Epstein files?
 
-Yes. About 280 emails and about 380 other files contain his name, mostly from court cases. We counted no emails between him and Epstein. He is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. His name is in 13 emails that Epstein sent or received and in about 650 other files, mostly from court cases. We counted no emails between him and Epstein. He is not on the list of names that the Justice Department published on February 14, 2026.

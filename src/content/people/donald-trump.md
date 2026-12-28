@@ -259,7 +259,7 @@ His name appears in the Epstein files more than 38,000 times — more than Harry
 
 ## What the emails say
 
-The released files have no emails between Trump and Epstein. About 760 emails between other people, or between Epstein and other people, mention Trump's name. Many of them are news articles.
+The released files have no emails between Trump and Epstein. Trump's name is in about 360 emails that Epstein sent or received and in about 1,100 other files. Many of them are news articles.
 
 - On March 25, 2011, Epstein asked his lawyer Jack Goldberger who Trump's attorney was, and [got an answer about two lawyers](/files/EFTA00907394/).
 - On April 19, 2012, a person told Epstein that Trump was [in Istanbul "to open the Trump Tower Istanbul"](/files/EFTA00660338/).

@@ -43,4 +43,4 @@ An article online said in 2020 that Clooney was in the middle of Epstein's crime
 
 ## Is George Clooney in the Epstein files?
 
-Yes, as a mention. His name appears in 48 emails between other people and in 20 other files. There is no email between him and Epstein in those files. His name is on the Justice Department's list of February 14, 2026, which covers public figures who are named at least once.
+Yes, as a mention. His name is in 33 emails that Epstein sent or received and in 35 other files. There is no email between him and Epstein in those files. His name is on the Justice Department's list of February 14, 2026, which covers public figures who are named at least once.

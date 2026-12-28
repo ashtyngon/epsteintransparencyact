@@ -35,4 +35,4 @@ Lion Capital and the charity did not return the newspaper's calls and emails. Th
 
 ## Is Lyndon Lea in the Epstein files?
 
-Yes. Lyndon Lea sent Epstein about 80 emails and received about 90 from him. About 115 other emails and about 13 other files mention the name. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Lyndon Lea sent Epstein about 80 emails and received about 90 from him. The name is in about 110 other emails that Epstein sent or received and in 21 other files. The name is not on the Justice Department's February 14, 2026 list.

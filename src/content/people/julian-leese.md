@@ -31,4 +31,4 @@ The Reload reported that Leese invited Epstein to shoot birds in Sussex, England
 
 ## Is Julian Leese in the Epstein files?
 
-Yes. Leese sent Epstein about 25 emails and received about 20. His name is in about 145 other emails and 60 other files. Leese is not on the list of names the Justice Department sent to Congress on February 14, 2026.
+Yes. Leese sent Epstein about 25 emails and received about 20. His name is in about 100 other emails that Epstein sent or received and in 99 other files. Leese is not on the list of names the Justice Department sent to Congress on February 14, 2026.

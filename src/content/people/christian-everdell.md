@@ -29,4 +29,4 @@ Fox News reported in 2020 that Everdell had spent more than a decade as an assis
 
 ## Is Christian Everdell in the Epstein files?
 
-Yes. Christian Everdell's name is in about 100 emails and 207 other files, nearly all from the Maxwell court case. The files show no emails between Everdell and Epstein. The name is not on the Justice Department's February 14, 2026 list.
+Yes. Christian Everdell's name is in about 310 files, nearly all from the Maxwell court case. None of them is an email that Epstein sent or received. The files show no emails between Everdell and Epstein. The name is not on the Justice Department's February 14, 2026 list.

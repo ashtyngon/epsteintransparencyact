@@ -34,4 +34,4 @@ We found no public statement by Jonathan Farkas about the emails.
 
 ## Is Jonathan Farkas in the Epstein files?
 
-Yes. Jonathan Farkas sent Epstein about 370 emails, and Epstein sent him about 180. About 190 other emails mention his name. He is not on the Justice Department's February 14, 2026 list of names.
+Yes. Jonathan Farkas sent Epstein about 370 emails, and Epstein sent him about 180. His name is in about 100 other emails that Epstein sent or received and in about 180 other files. He is not on the Justice Department's February 14, 2026 list of names.

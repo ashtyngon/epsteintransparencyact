@@ -35,4 +35,4 @@ CNN reported that Epstein wrote to him on September 30, 2018: "the meeting today
 
 ## Is Anas Alrasheed in the Epstein files?
 
-Yes. Epstein sent him about 240 emails and got about 20 back. About 40 other emails mention his name. He is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. Epstein sent him about 240 emails and got about 20 back. His name is in 27 other emails that Epstein sent or received and in 55 other files. He is not on the list of names that the Justice Department published on February 14, 2026.

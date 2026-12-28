@@ -36,4 +36,4 @@ The International Business Times UK reported that three pieces of the Kiswa, the
 
 ## Is Aziza Alahmadi in the Epstein files?
 
-Yes. She sent Epstein about 260 emails and he sent her about 130. About 220 other emails mention her name. She is not on the list of names that the Justice Department published on February 14, 2026.
+Yes. She sent Epstein about 260 emails and he sent her about 130. Her name is in 29 other emails that Epstein sent or received and in about 310 other files. She is not on the list of names that the Justice Department published on February 14, 2026.
